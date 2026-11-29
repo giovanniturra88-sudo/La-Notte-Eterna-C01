@@ -54,6 +54,6 @@ Custodisce le prigioni de [[Il Rana]].
 - **Punti Ferita:** 10
 - **Stress:** 5
 - **Soglie:** Minore 1-5, Maggiore 6-11, Grave 12+
-- **Attacchi:** Ascia bipenne (+4 vs Difficoltà, 1d12+4 danni fisici taglienti); Sfondamento (+4 vs Difficoltà, 2d4+4 danni fisici contundenti + Tiro Reazione di Forza (15))
+- **Attacchi:** Ascia bipenne (+4 vs Evasione, 1d12+4 danni fisici taglienti); Sfondamento (+4 vs Evasione, 2d4+4 danni fisici contundenti + Tiro Reazione di Forza (15))
 - **Tratti:** Bruto (dado extra di danno)
 - **Capacità:** Chiamata d'aiuto (6 sgherri) se il suo sonno viene disturbato.

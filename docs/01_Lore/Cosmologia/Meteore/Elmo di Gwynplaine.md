@@ -1,8 +1,8 @@
-﻿---
+---
 status: Canonico
 type: Artefatto
 ---
-![[elmo_di_gwynplaine_pic.png|159]]]
+![[elmo_di_gwynplaine_pic.png|159]]
 
 *Oggetto Magico Senziente e Malfunzionante (Elmo, Neutrale), Molto Raro, Richiede accordo*
 

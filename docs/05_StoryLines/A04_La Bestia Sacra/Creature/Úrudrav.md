@@ -31,7 +31,7 @@ storyline:
 
 ## Statistiche Daggerheart
 ### Statistiche Base
-- **Rango:** 9
+- **Rango:** 3
 - **Difficoltà:** 15
 - **Punti Ferita:** 135
 - **Stress:** 8

@@ -4,7 +4,7 @@ type:
 status: Da verificare
 fazione: "[[Scuola delle Parole che Uccidono]]"
 ---
-Cupo Rettore della [[Scuola delle Parole che Uccidono]]. Un ambizioso nobile da poco coinvolto in prima persona nella complessa politica della [[01_Lore/Geografia/Repubblica di Mendulia’s Rock|Repubblica di Mendulia's Rock]].
+Cupo Rettore della [[Scuola delle Parole che Uccidono]]. Un ambizioso nobile da poco coinvolto in prima persona nella complessa politica della [[01_Lore/Geografia/Repubblica di Mendulia's Rock|Repubblica di Mendulia's Rock]].
 
 ## Ganci per Daggerheart
 - **Ambizione:** Wonderrod può offrire accesso alla Scuola delle Parole che Uccidono in cambio di un servizio politicamente pericoloso.

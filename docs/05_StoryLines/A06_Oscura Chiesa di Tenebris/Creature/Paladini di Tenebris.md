@@ -65,6 +65,6 @@ Tutta l'area entro 3 m dal paladino è cosparsa di fiamme vorticanti, una creatu
 - **Punti Ferita:** 10
 - **Stress:** 5
 - **Soglie:** Minor 1-5 · Major 6-11 · Severe 12+
-- **Attacchi:** Mazzafrusto (+8 vs Difficoltà, 1d8+4 + 3d8 fuoco)
+- **Attacchi:** Mazzafrusto (+8 vs Evasione, 1d8+4 + 3d8 fuoco)
 - **Tratti:** Armi demoniache; Velo di fiamme
 - **Capacità:** Immunità ai danni magici da fuoco; immunità alle condizioni Avvelenato e Affascinato

@@ -32,7 +32,7 @@ Eneli si trasforma in Giudice dei Mondi al termine del rituale sacro.
 
 ## Statistiche Daggerheart
 ### Statistiche Base
-- **Rango:** 23
+- **Rango:** 4
 - **Difficoltà:** 25
 - **Punti Ferita:** 400
 - **Stress:** 17

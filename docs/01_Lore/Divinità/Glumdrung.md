@@ -1,8 +1,8 @@
-﻿---
+---
 status: Da verificare
 type: Divinità
 ---
-![[glumdrung_simbolo_pic.png]]]
+![[glumdrung_simbolo_pic.png]]
 
 Glumdrung, dio dei mari e dei fiumi, difende libertà e solidarietà attraverso azioni impetuose. Chiamato “il Sommo dei Flutti”, il suo avatar ha l'aspetto di una creatura ibrida, metà pesce e metà uomo.
 

@@ -1,8 +1,8 @@
-﻿---
+---
 status: Canonico
 type: Artefatto
 ---
-![[frusta_fiammeggiante_pic.png]]]
+![[frusta_fiammeggiante_pic.png]]
 
 *Arma Magica (Frusta), Rara, Richiede un accordo narrativo con la sua fiamma*
 

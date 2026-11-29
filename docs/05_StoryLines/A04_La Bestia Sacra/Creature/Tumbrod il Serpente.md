@@ -32,7 +32,7 @@ Tumbrod attacca gli avventurieri dopo il naufragio.
 
 ## Statistiche Daggerheart
 ### Statistiche Base
-- **Rango:** 11
+- **Rango:** 4
 - **Difficoltà:** 16
 - **Punti Ferita:** 161
 - **Stress:** 11

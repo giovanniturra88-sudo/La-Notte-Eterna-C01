@@ -30,9 +30,9 @@ Eneli si trasforma in Comandante delle Legioni Infernali al raggiungimento di 5 
 - [[Chiesa di Garod]]
 - [[Ghyzzman]]
 
-## Statistiche Daggerheart
+## Statistiche 5e (da convertire)
 ### Statistiche Base
-- **Rango:** 22
+- **Rango:** 4
 - **Difficoltà:** 21
 - **Punti Ferita:** 304
 - **Stress:** 13

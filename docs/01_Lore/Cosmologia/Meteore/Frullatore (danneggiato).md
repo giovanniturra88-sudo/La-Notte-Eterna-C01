@@ -1,10 +1,10 @@
-﻿---
+---
 status: Canonico
 type: Artefatto
 aliases:
  - Scudo di Lame
 ---
-![[frullatore_danneggiato_pic.png]]]
+![[frullatore_danneggiato_pic.png]]
 
 *Oggetto Magico Instabile (Scudo), Raro*
 

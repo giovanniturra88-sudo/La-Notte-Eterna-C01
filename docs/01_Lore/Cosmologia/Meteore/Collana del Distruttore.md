@@ -1,8 +1,8 @@
-﻿---
+---
 status: Canonico
 type: Artefatto
 ---
-![[collana_del_distruttore_pic.png]]]
+![[collana_del_distruttore_pic.png]]
 
 *Artefatto maledetto (Collana), Molto raro, legato alla Furia*
 

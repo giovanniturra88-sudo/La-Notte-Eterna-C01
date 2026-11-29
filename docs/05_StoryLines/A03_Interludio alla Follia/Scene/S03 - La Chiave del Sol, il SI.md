@@ -109,7 +109,7 @@ La stanza B ha le pareti e il soffitto completamente dipinti da spartiti musical
 
 Sulla parete sud di questa stanza è presente una testa di drago nero impagliata. Dalle sue fauci aperte fuoriesce un gas velenoso che riempie tutta la stanza. Il gas è incolore, ha un leggero odore d'erba marcia ma non esce dal tracciato delle mattonelle nere, come se una forza invisibile lo trattenesse all'interno della stanza.
 
-I personaggi che entrano nella stanza devono effettuare un Tiro Reazione di Forza (14) o essere avvelenati e subire 2d8 danni fisici da veleno per ogni round in cui rimangono all'interno della stanza. Per interrompere il flusso di gas è necessario chiudere la bocca del drago, individuando il meccanismo nascosto nella mascella con una Tiro Conoscenza (12). Interrotto il flusso, la stanza si purifica in 1d4 turni. Con una seconda Tiro Conoscenza (14) è possibile individuare il meccanismo che sblocca il passaggio segreto che dal rigo 1 permette di accedere alla stanza D.
+I personaggi che entrano nella stanza devono effettuare un Tiro Reazione di Forza (14) o essere avvelenati e subire 2d8 danni fisici da veleno per ogni turno in cui rimangono all'interno della stanza. Per interrompere il flusso di gas è necessario chiudere la bocca del drago, individuando il meccanismo nascosto nella mascella con una Tiro Conoscenza (12). Interrotto il flusso, la stanza si purifica in 1d4 turni. Con una seconda Tiro Conoscenza (14) è possibile individuare il meccanismo che sblocca il passaggio segreto che dal rigo 1 permette di accedere alla stanza D.
 
 ### Stanza D
 

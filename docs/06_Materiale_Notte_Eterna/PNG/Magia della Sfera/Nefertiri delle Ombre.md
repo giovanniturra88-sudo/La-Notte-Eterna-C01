@@ -1,9 +1,9 @@
-﻿---
+---
 type:
  - "[[PNG]]"
 status: Da verificare
 ---
-![[nefertiri_delle_ombre_pic.png|700]]]
+![[nefertiri_delle_ombre_pic.png|700]]
 # NEFERTIRI DELLE OMBRE
 *La Generalessa dei Non Morti*
 

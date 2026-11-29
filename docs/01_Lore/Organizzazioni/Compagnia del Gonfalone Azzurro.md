@@ -7,7 +7,7 @@ status: Da verificare
 
 # Compagnia del Gonfalone Azzurro
 
-La Compagnia del Gonfalone Azzurro, talvolta chiamata informalmente Compagnia del Gonfalone Blu, è la potente compagnia mercantile della [[01_Lore/Geografia/Repubblica di Mendulia’s Rock|Repubblica di Mendulia's Rock]], emanazione economica del prestigioso [[Gonfalone Azzurro]].
+La Compagnia del Gonfalone Azzurro, talvolta chiamata informalmente Compagnia del Gonfalone Blu, è la potente compagnia mercantile della [[01_Lore/Geografia/Repubblica di Mendulia's Rock|Repubblica di Mendulia's Rock]], emanazione economica del prestigioso [[Gonfalone Azzurro]].
 
 Negli ultimi vent'anni la compagnia si è resa protagonista di un forte espansionismo mercantilista lungo la costa orientale di [[Neir]], dove di fatto detiene un monopolio commerciale attraverso trattati o atti di pirateria astutamente camuffati. La ricca e potente famiglia patrizia degli Ashcroft, che detiene una cospicua quota societaria, ha fatto della compagnia lo strumento del proprio potere: il Senatore [[Bruin Ashcroft]] ha rafforzato i legami tra le colonie della [[Baia di Redoro]] e [[Mendulia's Rock]], aprendo nuovi mercati con l'opera di persuasione e, se necessario, con la forza, arrivando persino a compiere atti di pirateria. D'accordo con le alte sfere della Repubblica, la compagnia ha popolato le sue colonie lungo la [[Baia di Redoro]] con migliaia di galeotti, innestando enclavi mendus nella Provincia di [[Petralta]], formalmente sotto l'autorità dell'[[Impero delle Terre Nascoste]].
 

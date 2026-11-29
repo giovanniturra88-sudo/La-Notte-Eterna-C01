@@ -52,6 +52,6 @@ Controllano gli accessi alla locanda e all'asta.
 - **Punti Ferita:** 6
 - **Stress:** 3
 - **Soglie:** Minore 1-5, Maggiore 6-11, Grave 12+
-- **Attacchi:** Mazza ferrata (+2 vs Difficoltà, 1d8+2 danni fisici contundenti); Spada corta (+2 vs Difficoltà, 1d6+2 danni fisici perforanti)
+- **Attacchi:** Mazza ferrata (+2 vs Evasione, 1d8+2 danni fisici contundenti); Spada corta (+2 vs Evasione, 1d6+2 danni fisici perforanti)
 - **Tratti:** Attacchi Multipli
 - **Capacità:** Chiamano aiuto appena si accorgono di un intruso.

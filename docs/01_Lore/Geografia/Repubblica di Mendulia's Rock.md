@@ -3,7 +3,7 @@ type: Luogo
 status: Da adattare
 aliases:
   - "Repubblica di Mendulia's Rock"
-  - "Repubblica di Mendulia’s Rock"
+  - "Repubblica di Mendulia's Rock"
   - "Repubblica Mendus"
 ---
 
@@ -53,7 +53,7 @@ Maschili: Alex, Alexius, Alexoi, David, Davie, Derek, Tames, Terek, Xanthie.
 Femminili: Alexie, Alexine, Desea, Danielle, Gamia, Gabrielle, Helena, Hevea, Marzia.
 ### Linguaggio
 I mendus parlano l'imperiale, da migliaia di anni lingua franca di [[Neir]]. L'imperiale, come la maggior parte dei linguaggi umani, deriva dall'alfabeto nanico.
-L'imperiale è la lingua madre dei cittadini della [[01_Lore/Geografia/Repubblica di Mendulia’s Rock|Repubblica di Mendulia's Rock]]. Tuttavia, gli stranieri considerano la parlata mendus particolarmente ostica da comprendere. Il motivo di questa percezione risiede nel fatto che, mentre l'imperiale diffuso in altre regioni di [[Neir]] viene insegnato e appreso meticolosamente nella sua forma più classica, solo a [[Mendulia's Rock]] e a [[Forte Arundex]] la lingua continua a essere influenzata dall'uso quotidiano che ne fanno i parlanti.
+L'imperiale è la lingua madre dei cittadini della [[01_Lore/Geografia/Repubblica di Mendulia's Rock|Repubblica di Mendulia's Rock]]. Tuttavia, gli stranieri considerano la parlata mendus particolarmente ostica da comprendere. Il motivo di questa percezione risiede nel fatto che, mentre l'imperiale diffuso in altre regioni di [[Neir]] viene insegnato e appreso meticolosamente nella sua forma più classica, solo a [[Mendulia's Rock]] e a [[Forte Arundex]] la lingua continua a essere influenzata dall'uso quotidiano che ne fanno i parlanti.
 ### Moda
 I patrizi non hanno perduto l'usanza di indossare ampie e comode tuniche, simili alle nubias benché prive di tasche. La gente comune veste ampie camicie e calzoni sformati o gonne.
 ### Alimentazione

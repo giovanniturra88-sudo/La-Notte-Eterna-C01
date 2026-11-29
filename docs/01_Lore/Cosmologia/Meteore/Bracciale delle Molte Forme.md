@@ -1,8 +1,8 @@
-﻿---
+---
 status: Canonico
 type: Artefatto
 ---
-![[bracciale_delle_molte_forme_pic.png]]]
+![[bracciale_delle_molte_forme_pic.png]]
 
 *Artefatto (Bracciale), Molto raro, legato alle forme conosciute*
 

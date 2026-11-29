@@ -31,7 +31,7 @@ Il Golem di Argilla Potenziato emerge durante l'ammonizione del Circolo.
 
 ## Statistiche Daggerheart
 ### Statistiche Base
-- **Rango:** 15
+- **Rango:** 4
 - **Difficoltà:** 18
 - **Punti Ferita:** 210
 - **Stress:** 12

@@ -58,6 +58,6 @@ Affrontano i personaggi nello scontro finale.
 - **Punti Ferita:** 10
 - **Stress:** 5
 - **Soglie:** Minore 1-5, Maggiore 6-11, Grave 12+
-- **Attacchi:** Morning star (+4 vs Difficoltà, 1d8+4 danni fisici contundenti); Giavellotto avvelenato (+4 vs Difficoltà, 2d6+4 danni fisici perforanti + veleno); Scudo da sfondamento (+4 vs Difficoltà, 2d4+4 danni fisici contundenti + Tiro Reazione di Forza (15))
+- **Attacchi:** Morning star (+4 vs Evasione, 1d8+4 danni fisici contundenti); Giavellotto avvelenato (+4 vs Evasione, 2d6+4 danni fisici perforanti + veleno); Scudo da sfondamento (+4 vs Evasione, 2d4+4 danni fisici contundenti + Tiro Reazione di Forza (15))
 - **Tratti:** Bruto (dado extra di danno)
 - **Capacità:** Parata (+3 alla CA contro un attacco in mischia).

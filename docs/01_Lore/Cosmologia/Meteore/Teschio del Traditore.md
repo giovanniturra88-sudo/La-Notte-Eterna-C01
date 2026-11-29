@@ -1,8 +1,8 @@
-﻿---
+---
 status: Canonico
 type: Artefatto
 ---
-![[teschio_del_traditore_pic.png|259]]]
+![[teschio_del_traditore_pic.png|259]]
 
 *Oggetto Magico Instabile (Cranio), Raro, richiede un accordo narrativo con la persona che decide di usarlo*
 

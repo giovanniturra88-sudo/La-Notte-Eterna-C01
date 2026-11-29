@@ -1,8 +1,8 @@
-﻿---
+---
 status: Da adattare
 type: Artefatto
 ---
-![[tridente_del_mare_eterno_pic.png]]]
+![[tridente_del_mare_eterno_pic.png]]
 
 *Arma magica, rara, richiede sintonia*
 

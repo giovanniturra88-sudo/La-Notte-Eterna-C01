@@ -43,7 +43,7 @@ Le [[Anima Struggente]] sono una delle minacce più temute dai viaggiatori nella
 - [[Krea]]
 - [[When Angels Cry]]
 
-## Statistiche Daggerheart
+## Statistiche 5e (da convertire)
 ### Statistiche Base
 - **Classe Armatura:** 15 (naturale)
 - **Punti Ferita:** 60 (10d8 + 20)

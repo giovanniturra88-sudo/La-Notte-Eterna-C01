@@ -1,8 +1,8 @@
-﻿---
+---
 status: Canonico
 type: Artefatto
 ---
-![[occhio_del_demone_pic.png]]]
+![[occhio_del_demone_pic.png]]
 
 *Oggetto Magico Maledetto (Occhio Demoniaco), Molto Raro, Richiede un rituale per essere identificato*
 

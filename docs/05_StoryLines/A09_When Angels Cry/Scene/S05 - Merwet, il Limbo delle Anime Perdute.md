@@ -56,7 +56,7 @@ La tabella che segue fornisce una lista di eventi e situazioni in cui gli avvent
 | 9 | Luce illusoria. Una luce ingannevole conduce i personaggi verso un baratro. Tiro Reazione di Istinto (15) per evitare di cadere e subire 6d6 danni da caduta. |
 | 10 | Vento gelido. Un vento freddo attraversa l'area, infliggendo 1d6 danni magici da freddo e riducendo la velocità di movimento degli avventurieri della metà per 1d4 turni. |
 | 11 | Cacciatore di Anime. Un cacciatore di anime (vedi il manuale "Mostri ed Eroi") piomba sui personaggi. |
-| 12 | Manifestazione di Ĭzafer. [[Ĭzafer]] appare per un breve momento, causando un Tiro Reazione di Istinto (16). Su un tiro fallito, i personaggi sono posseduti da un profondo senso di angoscia. Il personaggio che fallisce il tiro subisce 1d8 danni per turno, ma può ritentare il tiro all'inizio del round successivo per terminare gli effetti. Ogni tiro fallito comporta 1 dado danni aggiuntivo per turno. |
+| 12 | Manifestazione di Ĭzafer. [[Ĭzafer]] appare per un breve momento, causando un Tiro Reazione di Istinto (16). Su un tiro fallito, i personaggi sono posseduti da un profondo senso di angoscia. Il personaggio che fallisce il tiro subisce 1d8 danni per turno, ma può ritentare il tiro all'inizio del turno successivo per terminare gli effetti. Ogni tiro fallito comporta 1 dado danni aggiuntivo per turno. |
 
 ## Atmosfera
 Malinconia eterna, angoscia palpabile, dolore e rimpianto, autunno che non diventa mai inverno.

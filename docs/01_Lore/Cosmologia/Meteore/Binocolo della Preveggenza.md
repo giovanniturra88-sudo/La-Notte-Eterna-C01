@@ -1,8 +1,8 @@
-﻿---
+---
 status: Canonico
 type: Artefatto
 ---
-![[binocolo_della_preveggenza_pic.png]]]
+![[binocolo_della_preveggenza_pic.png]]
 
 *Artefatto (Binocolo), Raro, legato alla curiosità del portatore*
 

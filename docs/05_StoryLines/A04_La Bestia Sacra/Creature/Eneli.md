@@ -35,7 +35,7 @@ Eneli è il personaggio centrale dell'avventura.
 
 ## Statistiche Daggerheart
 ### Statistiche Base
-- **Rango:** 6
+- **Rango:** 3
 - **Difficoltà:** 15
 - **Punti Ferita:** 78
 - **Stress:** 5

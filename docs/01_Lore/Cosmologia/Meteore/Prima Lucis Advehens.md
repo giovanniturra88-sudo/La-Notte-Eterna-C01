@@ -1,10 +1,10 @@
-﻿---
+---
 status: Canonico
 type: Artefatto
 aliases:
  - Portatore della Prima Alba
 ---
-![[prima_lucis_advehens_pic.png]]]
+![[prima_lucis_advehens_pic.png]]
 
 *Arma Magica (Pistola), Leggendaria, richiede un legame con una persona animata da intenti benevoli*
 

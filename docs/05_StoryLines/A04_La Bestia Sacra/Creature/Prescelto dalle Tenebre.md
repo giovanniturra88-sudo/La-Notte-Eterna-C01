@@ -33,7 +33,7 @@ I Prescelti dalle Tenebre tendono agguati agli avventurieri.
 
 ## Statistiche Daggerheart
 ### Statistiche Base
-- **Rango:** 8
+- **Rango:** 3
 - **Difficoltà:** 13
 - **Punti Ferita:** 58
 - **Stress:** 6

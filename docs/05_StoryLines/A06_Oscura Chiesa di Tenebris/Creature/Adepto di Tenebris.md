@@ -59,12 +59,12 @@ L'adepto è un incantatore di 9° livello. La sua statistica da incantatore è l
 ### Azioni
 - **Pugnale.** Attacco con Arma da Mischia o a Distanza: +6 a colpire, portata 1,5 m o gittata 6/18 m., un bersaglio. Colpito: 5 (1d4+3).
 
-## Statistiche Daggerheart
+## Statistiche 5e (da convertire)
 - **Rango:** 1
 - **Difficoltà:** 14
 - **Punti Ferita:** 9
 - **Stress:** 5
 - **Soglie:** Minor 1-5 · Major 6-11 · Severe 12+
-- **Attacchi:** Pugnale (+6 vs Difficoltà, 1d4+3)
+- **Attacchi:** Pugnale (+6 vs Evasione, 1d4+3)
 - **Tratti:** Incantatore di 9° livello (Saggezza)
 - **Capacità:** Immunità ai danni magici da fuoco; immunità alle condizioni Avvelenato e Affascinato

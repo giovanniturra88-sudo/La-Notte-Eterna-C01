@@ -1,8 +1,8 @@
-﻿---
+---
 status: Canonico
 type: Artefatto
 ---
-![[collana_del_mutaforma_pic.png]]]
+![[collana_del_mutaforma_pic.png]]
 
 *Oggetto Magico Maledetto (Collana), Molto Raro*
 

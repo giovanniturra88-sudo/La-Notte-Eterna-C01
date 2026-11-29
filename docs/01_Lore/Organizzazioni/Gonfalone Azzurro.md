@@ -7,7 +7,7 @@ status: Da verificare
 
 # Gonfalone Azzurro
 
-Il Gonfalone Azzurro, talvolta soprannominato Gonfalone Blu, è la prestigiosa gilda che tutela gli interessi di marinai, cartografi e maestri d'ascia della [[01_Lore/Geografia/Repubblica di Mendulia’s Rock|Repubblica di Mendulia's Rock]], la talassocrazia governata dalla metropoli di [[Mendulia's Rock]]. La gilda ha sedi in ogni città costiera e fluviale di [[Neir]]; aborre la pirateria, se a suo svantaggio, e la sua politica economica è talmente irrequieta da sfiorare i limiti della legalità.
+Il Gonfalone Azzurro, talvolta soprannominato Gonfalone Blu, è la prestigiosa gilda che tutela gli interessi di marinai, cartografi e maestri d'ascia della [[01_Lore/Geografia/Repubblica di Mendulia's Rock|Repubblica di Mendulia's Rock]], la talassocrazia governata dalla metropoli di [[Mendulia's Rock]]. La gilda ha sedi in ogni città costiera e fluviale di [[Neir]]; aborre la pirateria, se a suo svantaggio, e la sua politica economica è talmente irrequieta da sfiorare i limiti della legalità.
 
 A capo del Gonfalone vi è il Nostromo, che governa la gilda dalla sua sede principale a [[Mendulia's Rock]]; le sedi distaccate sono invece governate da un Timoniere, più o meno importante a seconda dell'area di competenza. L'iscrizione alla gilda ha un costo che varia in base alla professione e al grado dell'aspirante membro; tra i vantaggi dell'affiliazione vi sono gli imbarchi garantiti e la cassa marittima, una compensazione versata al socio o alla sua famiglia in caso di infortuni o morte durante il periodo trascorso a terra, tra un imbarco e l'altro.
 

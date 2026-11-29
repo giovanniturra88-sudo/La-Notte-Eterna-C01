@@ -1,8 +1,8 @@
-﻿---
+---
 status: Canonico
 type: Artefatto
 ---
-![[anelli_degli_elementi_pic.png]]]
+![[anelli_degli_elementi_pic.png]]
 
 *Artefatto instabile (Anello), Non comune, con legame elementale*
 

@@ -1,8 +1,8 @@
-﻿---
+---
 status: Da verificare
 type: Divinità
 ---
-![[doomkhan_simbolo_pic.png]]]
+![[doomkhan_simbolo_pic.png]]
 
 Doomkhan, dio del destino, mantiene un equilibrio fra impulso, necessità e conseguenza. Conosciuto come "il Fato" e "l'Inevitabile", il suo avatar ha l'aspetto di uno gnomo erudito.
 

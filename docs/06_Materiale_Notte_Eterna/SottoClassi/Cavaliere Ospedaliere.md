@@ -10,7 +10,7 @@ source: La Notte Eterna
 status: Da verificare
 location:
   - "[[Ducato di Öuin]]"
-  - "[[Repubblica di Mendulia’s Rock]]"
+  - "[[Repubblica di Mendulia's Rock]]"
 ---
 ![](../../04_Risorse/Pictures/cavaliere_ospedaliere_pic.png)
 # Sottoclasse: Cavaliere Ospedaliere

@@ -65,6 +65,6 @@ Quando l'assassino colpisce una creatura disponendo di vantaggio al tiro attacco
 - **Punti Ferita:** 14
 - **Stress:** 5
 - **Soglie:** Minor 1-5 · Major 6-11 · Severe 12+
-- **Attacchi:** Spada corta (+9 vs Difficoltà, 1d6+5); Pugnale venefico (+9 vs Difficoltà, 1d4+5 + 2d10 veleno)
+- **Attacchi:** Spada corta (+9 vs Evasione, 1d6+5); Pugnale venefico (+9 vs Evasione, 1d4+5 + 2d10 veleno)
 - **Tratti:** Corsa nelle fiamme; Attacco furtivo (1/turno, 5d6 extra)
 - **Capacità:** Immunità ai danni fisici da veleno e fuoco; immunità alle condizioni Avvelenato, Terrorizzato

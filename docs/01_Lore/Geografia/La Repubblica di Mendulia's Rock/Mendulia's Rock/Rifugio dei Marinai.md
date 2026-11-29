@@ -1,7 +1,7 @@
-﻿---
+---
 type: Luogo
 ---
-![[rifugio_dei_marinai_pic.png]]]
+![[rifugio_dei_marinai_pic.png]]
 
 Le prime parole di un novello avventore varcando la soglia di questa mastodontica locanda sono:
 

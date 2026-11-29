@@ -43,7 +43,7 @@ I [[Mal'akh Okel]] sono una delle minacce più temute dai viaggiatori nella [[Di
 - [[Isole dei Virtuosi]]
 - [[When Angels Cry]]
 
-## Statistiche Daggerheart
+## Statistiche 5e (da convertire)
 ### Statistiche Base
 - **Classe Armatura:** 17 (manto di luce)
 - **Punti Ferita:** 81 (10d8 + 30)

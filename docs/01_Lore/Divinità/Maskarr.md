@@ -1,10 +1,10 @@
-﻿---
+---
 status: Da verificare
 type: Divinità
 aliases:
   - dio Gatto
 ---
-![[maskarr_simbolo_pic.png]]]
+![[maskarr_simbolo_pic.png]]
 
 Maskarr, dio dei ladri, privilegia il cambiamento, l'imprevedibilità e la libertà d'azione. Conosciuto come "lo Sfuggente", "il Silenzioso" e "il Gatto", il suo avatar ha l'aspetto di un halfling dai marcati tratti felini.
 

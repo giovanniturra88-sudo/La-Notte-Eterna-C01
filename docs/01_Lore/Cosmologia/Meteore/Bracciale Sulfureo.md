@@ -1,8 +1,8 @@
-﻿---
+---
 status: Da adattare
 type: Artefatto
 ---
-![[bracciale_sulfureo_pic.png]]]
+![[bracciale_sulfureo_pic.png]]
 
 *Oggetto Magico Maledetto (Bracciale), Non comune, Richiede sintonia*
 

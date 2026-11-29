@@ -48,7 +48,7 @@ Se un personaggio sprofondato fallisce il Tiro Reazione di Forza (19), la sua si
 
 Se un personaggio immerso fallisce un Tiro Reazione di Forza (21) soccombe alla presa implacabile delle sabbie mobili: il personaggio si ritrova completamente inghiottito dalla sabbia: inizia a soffocare immediatamente senza avere la possibilità di trattenere il fiato. Se supera il Tiro Reazione torna ad essere sommerso.
 
-Un personaggio inghiottito può sopravvivere per un numero di round pari al proprio modificatore di Costituzione (minimo 1 turni). All'inizio del suo turno successivo, scende a 0 punti ferita ed è morente: non può recuperare punti ferita o venire stabilizzato finché non torna a respirare.
+Un personaggio inghiottito può sopravvivere per un numero di turno pari al proprio modificatore di Costituzione (minimo 1 turni). All'inizio del suo turno successivo, scende a 0 punti ferita ed è morente: non può recuperare punti ferita o venire stabilizzato finché non torna a respirare.
 
 Se il personaggio riceve aiuto dai compagni tramite una corda o qualche incantesimo adeguato, ottiene vantaggio alle prove per sfuggire alle sabbie mobili.
 

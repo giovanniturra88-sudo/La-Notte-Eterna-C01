@@ -62,7 +62,7 @@ Le [[Guardia del Dolore]] le sono fedeli.
 ### Manifestazione di Ĭzafer
 [[Ĭzafer]] appare brevemente, causando un Tiro Reazione di Istinto (16).
 
-## Statistiche Daggerheart
+## Statistiche 5e (da convertire)
 ### Statistiche Base
 - **Classe Armatura:** 22
 - **Punti Ferita:** 600 (40d20 + 240)
@@ -91,7 +91,7 @@ L'abilità da incantatore innato di [[Ĭzafer]] è Carisma (Difficoltà del Tiro
 ### Azioni Leggendarie
 In aggiunta alle sue azioni e capacità speciale, [[Ĭzafer]] ha due usi di Azioni Leggendarie che può utilizzare per una delle opzioni sottostanti. [[Ĭzafer]] recupera un uso all'inizio del proprio turno successivo.
 - **Affondo Psichico.** [[Ĭzafer]] si concentra, i suoi occhi brillano di un bagliore oscuro mentre l'energia psichica avvolge lo Scettro del Tormento (v. Equipaggiamento). Con un gesto rapido, scaglia un'onda di energia diretta entro un'area di 18 metri, lasciando dietro di sé una scia di malinconia e terrore. Le creature bersaglio effettuano un Tiro Reazione di Istinto (25) o subiscono svantaggio alla prossima prova.
-- **Richiamo di Merwet (Costa 2 azioni).** [[Ĭzafer]] solleva il suo Scettro del Tormento verso il cielo, invocando 5d10 [[Anima Struggente]] dal limbo di [[Merwet]]. Queste anime appaiono come ombre sfocate e disperate, lanciandosi con un grido silenzioso contro i nemici di [[Ĭzafer]] e attaccando nello stesso round in cui vengono evocate.
+- **Richiamo di Merwet (Costa 2 azioni).** [[Ĭzafer]] solleva il suo Scettro del Tormento verso il cielo, invocando 5d10 [[Anima Struggente]] dal limbo di [[Merwet]]. Queste anime appaiono come ombre sfocate e disperate, lanciandosi con un grido silenzioso contro i nemici di [[Ĭzafer]] e attaccando nello stesso turno in cui vengono evocate.
 
 ### Equipaggiamento
 - **Scettro del Tormento.** Questo scettro dalla forma elegante racchiude alla base del suo manico una gemma pallida che si dice sia l'ultima lacrima versata da [[Ĭzafer]] quando era ancora mortale. La sua forma è ottimizzata per canalizzare devastanti attacchi psichici.

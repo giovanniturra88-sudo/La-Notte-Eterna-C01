@@ -1,8 +1,8 @@
-﻿---
+---
 status: Canonico
 type: Artefatto
 ---
-![[dozhdboli_pic.png]]]
+![[dozhdboli_pic.png]]
 
 *Arma Maledetta (Ascia), Leggendaria, Richiede discendenza o accordo con un karevi*
 

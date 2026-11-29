@@ -67,6 +67,6 @@ I cristalli del divoratore sono divenuti rosso sangue, carichi di energia infern
 - **Punti Ferita:** 23
 - **Stress:** 6
 - **Soglie:** Minor 1-5 · Major 6-11 · Severe 12+
-- **Attacchi:** Morso (+11 vs Difficoltà, 4d12+6)
+- **Attacchi:** Morso (+11 vs Evasione, 4d12+6)
 - **Tratti:** Divoratore di carcasse; Cristallo infernale; Salto Mortale; Rotolata di cristalli; Polvere di cristallo; Sotterrare
 - **Capacità:** Immunità ai danni fisici da veleno, gelo, necrotico, fuoco; immunità alle condizioni Avvelenato, Terrorizzato

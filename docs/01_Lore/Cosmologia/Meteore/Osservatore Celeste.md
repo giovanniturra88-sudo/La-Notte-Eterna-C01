@@ -1,8 +1,8 @@
-﻿---
+---
 status: Canonico
 type: Artefatto
 ---
-![[osservatore_celeste_pic.png]]]
+![[osservatore_celeste_pic.png]]
 
 *Oggetto Magico (Disco Metallico), Molto Raro*
 

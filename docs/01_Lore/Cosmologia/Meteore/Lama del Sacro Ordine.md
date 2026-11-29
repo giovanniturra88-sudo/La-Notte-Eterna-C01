@@ -1,8 +1,8 @@
-﻿---
+---
 status: Canonico
 type: Artefatto
 ---
-![[lama_del_sacro_ordine_pic.png]]]
+![[lama_del_sacro_ordine_pic.png]]
 
 *Arma Magica (Spada Lunga), Molto Rara, Richiede un giuramento compatibile con l'ordine di [[Halthea]]*
 

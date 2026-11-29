@@ -1,8 +1,8 @@
-﻿---
+---
 status: Da verificare
 type: Divinità
 ---
-![[iliar_simbolo_pic.png]]]
+![[iliar_simbolo_pic.png]]
 
 Iliar, dea della natura e in particolare delle terre boschive, mantiene un equilibrio fra impulso, necessità e conseguenza. Chiamata "la Signora dei Boschi", il suo avatar ha l'aspetto di un'elfa dalla chioma di foglie.
 

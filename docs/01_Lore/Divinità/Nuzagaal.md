@@ -1,8 +1,8 @@
-﻿---
+---
 status: Da verificare
 type: Divinità
 ---
-![[nuzagaal_simblo_pic.png]]]
+![[nuzagaal_simblo_pic.png]]
 
 Nuzagaal, dio della distruzione, privilegia distruzione, impulso e desiderio senza freni. Conosciuto come "lo Sterminatore", il suo avatar ha l'aspetto di un orco indomito e selvaggio.
 

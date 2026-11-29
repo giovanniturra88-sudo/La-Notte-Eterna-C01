@@ -16,7 +16,7 @@ status: Canonico
 
 La società di **[[Neir]]** è spietata. Con poche eccezioni, la schiavitù è diffusa, accettata e regolamentata ovunque. Popoli umanoidi, fati e comunità tradizionalmente considerati “mostruosi” convivono per necessità: in un mondo ostile, forza, astuzia e alleanze contano più delle antiche divisioni.
 
-Per le creazione dei personaggi, l'**ascendenza** descrive i tratti innati, la **comunità** l'ambiente sociale d'origine e la **provenienza** il luogo, il popolo o l'istituzione specifici di Neir. Le espressioni storiche e i pregiudizi locali non definiscono da soli ciò che un personaggio è o può diventare.
+Per le creazione dei personaggi, l'**Origine** descrive i tratti innati, la **comunità** l'ambiente sociale d'origine e la **provenienza** il luogo, il popolo o l'istituzione specifici di Neir. Le espressioni storiche e i pregiudizi locali non definiscono da soli ciò che un personaggio è o può diventare.
 
 ---
 

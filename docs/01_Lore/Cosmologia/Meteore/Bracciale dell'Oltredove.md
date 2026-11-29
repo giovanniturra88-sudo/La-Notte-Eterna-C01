@@ -1,9 +1,9 @@
-﻿---
+---
 status: Da adattare
 type: Artefatto
 ---
 
- ![[bracciale_dell_oltre_dove_pic.png]]]
+ ![[bracciale_dell_oltre_dove_pic.png]]
 
 *Oggetto Magico (Bracciale), Raro, Richiede sintonia*
 

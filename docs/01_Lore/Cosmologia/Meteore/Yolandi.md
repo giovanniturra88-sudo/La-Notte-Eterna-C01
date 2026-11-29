@@ -1,8 +1,8 @@
-﻿---
+---
 status: Da adattare
 type: Artefatto
 ---
-![[yolandi_pic.png|237]]]
+![[yolandi_pic.png|237]]
 
 *Leggendaria, richiede sintonia, arma magica senziente*
 

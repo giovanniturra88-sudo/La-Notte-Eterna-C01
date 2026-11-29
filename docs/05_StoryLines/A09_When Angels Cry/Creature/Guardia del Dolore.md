@@ -42,7 +42,7 @@ Sorvegliano l'accesso al [[Lago delle Lacrime a Venire]].
 - [[Ĭzafer]]
 - [[When Angels Cry]]
 
-## Statistiche Daggerheart
+## Statistiche 5e (da convertire)
 ### Statistiche Base
 - **Classe Armatura:** 18 (armatura naturale)
 - **Punti Ferita:** 112 (15d10 + 30)

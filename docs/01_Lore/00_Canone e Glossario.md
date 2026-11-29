@@ -83,7 +83,7 @@ Una nota non deve essere marcata `Canonico` finché contiene regole incompatibil
 | Regione Mistica | Foresta Mistica | `Regione Mistica` è il nome geografico canonico; descrivere la Foresta Mistica come parte o caratteristica regionale solo se il contesto lo richiede. |
 | Wiloi | Wîloi, wiloi | Grafia del popolo e della lingua. Nel testo iniziale di una frase usare la maiuscola. |
 | Klorss | - | Grafia canonica invariabile. |
-| Urakian | - | Ascendenza e popolo; `Uraki` è la lingua. |
+| Urakian | - | Origine e popolo; `Uraki` è la lingua. |
 | Magocrazia di Nü | Magocrazia di Nũ | Usare la dieresi. |
 
 ## Canone temporale approvato
@@ -100,9 +100,9 @@ I seguenti eventi costituiscono il canone da usare nella correzione delle singol
 
 | Conflitto                             | Occorrenze principali                                                                   | Azione richiesta                                                                                                                                                   |
 | ------------------------------------- | --------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Crisi e caduta di Nore Aad            | [[Repubblica di Mendulia’s Rock\|Repubblica di Mendulia's Rock]], [[Dor]], [[Nore Aad]] | Nel **1628 E.S.** Gundazar impose il blocco e avviò la crisi; nel **1625 E.S.** avvennero il saccheggio, la morte di Mendulia e la distruzione finale della città. |
+| Crisi e caduta di Nore Aad            | [[Repubblica di Mendulia's Rock\|Repubblica di Mendulia's Rock]], [[Dor]], [[Nore Aad]] | Nel **1628 E.S.** Gundazar impose il blocco e avviò la crisi; nel **1625 E.S.** avvennero il saccheggio, la morte di Mendulia e la distruzione finale della città. |
 | Riconquista di Forte Arundex          | [[Valli dei Giganti]]                                                                   | La città cadde nel **121 E.S.** e fu riconquistata nel **119 E.S.**; il riferimento al 191 E.S. è un errore da correggere.                                         |
-| Assedio di Mendulia's Rock nel 4 N.E. | [[Repubblica di Mendulia’s Rock\|Repubblica di Mendulia's Rock]], [[Magocrazia di Nü]]  | La **Magocrazia di Nü** sostenne la città inviando una flotta wiloi.                                                                                               |
+| Assedio di Mendulia's Rock nel 4 N.E. | [[Repubblica di Mendulia's Rock\|Repubblica di Mendulia's Rock]], [[Magocrazia di Nü]]  | La **Magocrazia di Nü** sostenne la città inviando una flotta wiloi.                                                                                               |
 
 ## Procedura per nuove decisioni
 

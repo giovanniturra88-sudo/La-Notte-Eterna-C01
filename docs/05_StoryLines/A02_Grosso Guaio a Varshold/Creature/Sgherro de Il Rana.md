@@ -51,6 +51,6 @@ Pattugliano i cunicoli del covo.
 - **Punti Ferita:** 7
 - **Stress:** 3
 - **Soglie:** Minore 1-5, Maggiore 6-11, Grave 12+
-- **Attacchi:** Morning star (+2 vs Difficoltà, 1d8+2 danni fisici contundenti); Pugnale avvelenato (+2 vs Difficoltà, 1d4+2 danni fisici perforanti + veleno)
+- **Attacchi:** Morning star (+2 vs Evasione, 1d8+2 danni fisici contundenti); Pugnale avvelenato (+2 vs Evasione, 1d4+2 danni fisici perforanti + veleno)
 - **Tratti:** Attacchi Multipli
 - **Capacità:** Pugnale avvelenato (Tiro Reazione di Forza (15), 3d6 danni fisici da veleno).

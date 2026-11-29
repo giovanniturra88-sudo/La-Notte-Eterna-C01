@@ -1,8 +1,8 @@
-﻿---
+---
 status: Canonico
 type: Artefatto
 ---
-![[cormagio_pic.png|262]]]
+![[cormagio_pic.png|262]]
 
 *Arma Magica (Guanto d'Arme), Raro, Richiede accordo*
 
