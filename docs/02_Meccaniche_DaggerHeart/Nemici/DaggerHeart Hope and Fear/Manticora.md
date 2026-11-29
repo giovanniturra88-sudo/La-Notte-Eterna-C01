@@ -20,8 +20,8 @@ aliases:
  * **Enigma per Me - Passiva:** La Manticora è ossessionata dai puzzle e può essere distratta da indovinelli, giochi di parole o altre distrazioni semi-intellettuali.
  * **Alata - Passiva:** Mentre è in volo, la Manticora guadagna un bonus di +2 alla sua Difficoltà e ai tiri d'attacco.
  * **Attacco in Tuffo - Azione:** Spendere una Paura per far tuffare la Manticora a distanza Ravvicinata di un bersaglio entro distanza Lontana ed effettuare un attacco contro di esso. In caso di successo, infliggi 3d20+6 danni fisici e il bersaglio diventa tremante finché non spende una Speranza. Mentre è tremante, il bersaglio effettua i tiri d'attacco con lo svantaggio.
- * **Aculeo Paralizzante - Azione:** Marcare uno Stress per effettuare un tiro d'attacco contro un bersaglio entro distanza Ravvicinata. In caso di successo, il bersaglio subisce 3d8 danni fisici e diventa *Trattenuto* finché non supera la tossina con un Tiro di Forza riuscito.
- * **Mascelle Bloccanti - Reazione:** Quando la Manticora riesce su un attacco standard contro un bersaglio entro distanza Ravvicinata, puoi marcare uno Stress per bloccare le sue mascelle sul bersaglio, rendendolo *Trattenuto* e *Vulnerabile* finché non si libera con un Tiro di Forza riuscito (19).
+ * **Aculeo Paralizzante - Azione:** Marcare uno Stress per effettuare un tiro d'attacco contro un bersaglio entro distanza Ravvicinata. In caso di successo, il bersaglio subisce 3d8 danni fisici e diventa *Trattenuto* finché non supera la tossina con un Tiro Forza riuscito.
+ * **Mascelle Bloccanti - Reazione:** Quando la Manticora riesce su un attacco standard contro un bersaglio entro distanza Ravvicinata, puoi marcare uno Stress per bloccare le sue mascelle sul bersaglio, rendendolo *Trattenuto* e *Vulnerabile* finché non si libera con un Tiro Forza riuscito (19).
 
 ```statblock
 layout: DaggerHeart Nemici
@@ -48,7 +48,7 @@ capacita_speciali:
   - name: "Attacco in Tuffo"
     desc: "*- Azione:* Spendere una Paura per far tuffare la Manticora a distanza Ravvicinata di un bersaglio entro distanza Lontana ed effettuare un attacco contro di esso. In caso di successo, infliggi 3d20+6 danni fisici e il bersaglio diventa tremante finché non spende una Speranza. Mentre è tremante, il bersaglio effettua i tiri d'attacco con lo svantaggio."
   - name: "Aculeo Paralizzante"
-    desc: "*- Azione:* Marcare uno Stress per effettuare un tiro d'attacco contro un bersaglio entro distanza Ravvicinata. In caso di successo, il bersaglio subisce 3d8 danni fisici e diventa *Trattenuto* finché non supera la tossina con un Tiro di Forza riuscito."
+    desc: "*- Azione:* Marcare uno Stress per effettuare un tiro d'attacco contro un bersaglio entro distanza Ravvicinata. In caso di successo, il bersaglio subisce 3d8 danni fisici e diventa *Trattenuto* finché non supera la tossina con un Tiro Forza riuscito."
   - name: "Mascelle Bloccanti"
-    desc: "*- Reazione:* Quando la Manticora riesce su un attacco standard contro un bersaglio entro distanza Ravvicinata, puoi marcare uno Stress per bloccare le sue mascelle sul bersaglio, rendendolo *Trattenuto* e *Vulnerabile* finché non si libera con un Tiro di Forza riuscito (19)."
+    desc: "*- Reazione:* Quando la Manticora riesce su un attacco standard contro un bersaglio entro distanza Ravvicinata, puoi marcare uno Stress per bloccare le sue mascelle sul bersaglio, rendendolo *Trattenuto* e *Vulnerabile* finché non si libera con un Tiro Forza riuscito (19)."
 ```

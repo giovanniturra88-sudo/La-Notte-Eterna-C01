@@ -16,7 +16,7 @@ type:
 * **Tratti e Capacità:**
  * **Esplosione Debilitante - Azione:** **Spendere una Paura** per effettuare un attacco standard contro un bersaglio entro portata. In caso di successo, il bersaglio deve marcare uno Stress.
  * **Manto dei Caduti - Azione:** **Marcare uno Stress** per avvolgere un alleato entro portata in un _Manto di Protezione_ fino a quando l'Adepto non marca il suo ultimo PF. Mentre è _Protetto_, il bersaglio ha resistenza a tutti i danni.
- * **Catene d'Ombra - Azione:** **Spendere una Paura** e scegliere un punto entro distanza Lontana. Tutti i bersagli entro distanza Ravvicinata a quel punto sono _Trattenuti_ in catene di fumo fino a quando non si liberano con un successo su un Tiro di Forza o Istinto. Un bersaglio _Trattenuto_ da questa caratteristica deve spendere una Speranza per effettuare un tiro d'azione.
+ * **Catene d'Ombra - Azione:** **Spendere una Paura** e scegliere un punto entro distanza Lontana. Tutti i bersagli entro distanza Ravvicinata a quel punto sono _Trattenuti_ in catene di fumo fino a quando non si liberano con un successo su un Tiro Forza o Istinto. Un bersaglio _Trattenuto_ da questa caratteristica deve spendere una Speranza per effettuare un tiro d'azione.
  * **La Paura è Carburante - Reazione:** Due volte per scena, quando un PG fallisce con Paura, cancella uno Stress.
 
 ```statblock
@@ -39,7 +39,7 @@ capacita_speciali:
   - name: "Manto dei Caduti"
     desc: "*- Azione:* Marcare uno Stress per avvolgere un alleato entro portata in un Manto di Protezione fino a quando l'Adepto non marca il suo ultimo PF. Mentre è Protetto, il bersaglio ha resistenza a tutti i danni."
   - name: "Catene d'Ombra"
-    desc: "*- Azione:* Spendere una Paura e scegliere un punto entro distanza Lontana. Tutti i bersagli entro distanza Ravvicinata a quel punto sono Trattenuti in catene di fumo fino a quando non si liberano con un successo su un Tiro di Forza o Istinto. Un bersaglio Trattenuto da questa caratteristica deve spendere una Speranza per effettuare un tiro d'azione."
+    desc: "*- Azione:* Spendere una Paura e scegliere un punto entro distanza Lontana. Tutti i bersagli entro distanza Ravvicinata a quel punto sono Trattenuti in catene di fumo fino a quando non si liberano con un successo su un Tiro Forza o Istinto. Un bersaglio Trattenuto da questa caratteristica deve spendere una Speranza per effettuare un tiro d'azione."
   - name: "La Paura è Carburante"
     desc: "*- Reazione:* Due volte per scena, quando un PG fallisce con Paura, cancella uno Stress."
 ```

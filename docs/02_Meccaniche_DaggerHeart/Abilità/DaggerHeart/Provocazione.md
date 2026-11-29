@@ -7,6 +7,6 @@ Tipologia Carta: "[[Abilità]]"
 Titolo Inglese: Goad them on
 ---
 
-Descrivi come provochi un bersaglio entro portata ravvicinata, quindi effettua un **Tiro di Presenza** contro di lui. In caso di successo, il bersaglio deve marcare uno Stress, e la prossima volta che il GM lo metterà in evidenza, dovrà attaccarti con un attacco effettuato con svantaggio.
+Descrivi come provochi un bersaglio entro portata ravvicinata, quindi effettua un **Tiro Presenza** contro di lui. In caso di successo, il bersaglio deve marcare uno Stress, e la prossima volta che il GM lo metterà in evidenza, dovrà attaccarti con un attacco effettuato con svantaggio.
 
 ![[GOAD THEM ON.png]]

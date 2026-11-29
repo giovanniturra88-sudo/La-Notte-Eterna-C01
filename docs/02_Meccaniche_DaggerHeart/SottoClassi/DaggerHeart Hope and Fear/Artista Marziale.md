@@ -40,7 +40,7 @@ Guadagni un bonus di **+2 alle tue soglie di danno**. Finché sei in questa posi
 I tiri d'attacco contro di te da distanza di Mischia hanno **svantaggio**, a meno che l'attaccante non marchi uno Stress per annullare lo svantaggio.
 
 #### Dall'Altro Mondo (Otherworldly)
-Su un attacco andato a marco, puoi scegliere di infliggere **danni fisici o magici** (utilizzando la stessa riserva di dadi).
+Su un attacco andato a segno, puoi scegliere di infliggere **danni fisici o magici** (utilizzando la stessa riserva di dadi).
 
 ---
 
@@ -50,7 +50,7 @@ Su un attacco andato a marco, puoi scegliere di infliggere **danni fisici o magi
 Su un attacco andato a segno a distanza di Mischia, puoi spendere Concentrazione o marcare uno Stress per **Trattenere** (Restrain) temporaneamente il bersaglio o scaraventarlo fino a distanza Ravvicinata.
 
 #### Temibile (Scary)
-Su un attacco andato a marco, costringi il bersaglio a marcare **uno Stress**.
+Su un attacco andato a segno, costringi il bersaglio a marcare **uno Stress**.
 
 #### Stabile (Stable)
 Puoi spendere un gettone Concentrazione invece di marcare una Casella Armatura per ridurre i danni subiti.

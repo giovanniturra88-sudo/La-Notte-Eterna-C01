@@ -16,7 +16,7 @@ type:
 * **Tratti e Capacità:**
  * **Telepatico - Passiva:** Lo Yufo può comunicare mentalmente con le creature entro distanza Remota.
  * **Cassaforte Psichica - Passiva:** Lo Yufo è immune a abilità e tratti che influenzerebbero o altererebbero i suoi pensieri o le sue emozioni.
- * **Onda di Distorsione - Azione:** Spendere una Paura e scegliere fino a tre bersagli entro distanza Ravvicinata. Ogni bersaglio deve superare un Tiro Reazione di Istinto o diventare desincronizzato dalla realtà e avere svantaggio sui tiri di Istinto finché non usa una mossa di interludio per ancorare la sua psiche al presente.
+ * **Onda di Distorsione - Azione:** Spendere una Paura e scegliere fino a tre bersagli entro distanza Ravvicinata. Ogni bersaglio deve superare un Tiro Reazione di Istinto o diventare desincronizzato dalla realtà e avere svantaggio sui tiri Istinto finché non usa una mossa di interludio per ancorare la sua psiche al presente.
  * **Corrosione Temporale - Reazione:** Quando lo Yufo ha successo su un attacco standard, puoi marcare uno Stress per far sì che lo Yufo secerni un acido entropico attraverso la sua pelle, infliggendo al bersaglio una penalità di -2 alle sue soglie di danno finché non usa una mossa di interludio per riparare la sua armatura.
 
 ```statblock
@@ -40,7 +40,7 @@ tratti:
     desc: "*- Passiva:* Lo Yufo è immune a abilità e tratti che influenzerebbero o altererebbero i suoi pensieri o le sue emozioni."
 capacita_speciali:
   - name: "Onda di Distorsione"
-    desc: "*- Azione:* Spendere una Paura e scegliere fino a tre bersagli entro distanza Ravvicinata. Ogni bersaglio deve superare un Tiro Reazione di Istinto o diventare desincronizzato dalla realtà e avere svantaggio sui tiri di Istinto finché non usa una mossa di interludio per ancorare la sua psiche al presente."
+    desc: "*- Azione:* Spendere una Paura e scegliere fino a tre bersagli entro distanza Ravvicinata. Ogni bersaglio deve superare un Tiro Reazione di Istinto o diventare desincronizzato dalla realtà e avere svantaggio sui tiri Istinto finché non usa una mossa di interludio per ancorare la sua psiche al presente."
   - name: "Corrosione Temporale"
     desc: "*- Reazione:* Quando lo Yufo ha successo su un attacco standard, puoi marcare uno Stress per far sì che lo Yufo secerni un acido entropico attraverso la sua pelle, infliggendo al bersaglio una penalità di -2 alle sue soglie di danno finché non usa una mossa di interludio per riparare la sua armatura."
 ```

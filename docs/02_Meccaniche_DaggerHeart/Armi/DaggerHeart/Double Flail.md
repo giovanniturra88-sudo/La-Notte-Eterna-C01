@@ -15,5 +15,5 @@ type:
 
 ### EFFETTO
 
-**_Potente:_** In caso di attacco andato a marco, lancia un dado del danno aggiuntivo e scarta il risultato più basso.
+**_Potente:_** In caso di attacco andato a segno, lancia un dado del danno aggiuntivo e scarta il risultato più basso.
 ---

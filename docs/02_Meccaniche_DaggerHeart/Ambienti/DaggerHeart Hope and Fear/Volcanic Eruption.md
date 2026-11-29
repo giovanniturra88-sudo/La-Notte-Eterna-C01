@@ -13,7 +13,7 @@ type:
 
 ### CARATTERISTICHE
 
-**_Terreno Instabile - Passiva:** Il terreno qui è irregolare, soggetto a cedimenti e in continuo movimento. I PG che falliscono un Tiro di Agilità per muoversi devono marcare un PF e sono temporaneamente _Trattenuti_. _Quali strane forme e colori vedono i PG nella lava raffreddata? Come fanno le persone che vivono nelle vicinanze a mantenere l'equilibrio sulla superficie scivolosa e lucida?_
+**_Terreno Instabile - Passiva:** Il terreno qui è irregolare, soggetto a cedimenti e in continuo movimento. I PG che falliscono un Tiro Agilità per muoversi devono marcare un PF e sono temporaneamente _Trattenuti_. _Quali strane forme e colori vedono i PG nella lava raffreddata? Come fanno le persone che vivono nelle vicinanze a mantenere l'equilibrio sulla superficie scivolosa e lucida?_
 
 **_Eruzione Violenta - Azione:** Spendi una Paura per far eruttare il terreno in un punto a tua scelta, sputando lava in aria e spargendola sul terreno. Tutti i bersagli entro distanza Prossima da quel punto perdono una Speranza e subiscono 3d8+3 danni fisici. L'area entro distanza Prossima dal punto dell'eruzione diventa lava fino alla fine della scena. Una creatura che si muove nella o attraverso la lava subisce 3d8+3 danni fisici. Fino alla fine della scena, puoi spendere una Paura per espandere l'area di lava di un gradino (per esempio da Prossima a Ravvicinata o da Ravvicinata a Lontana). _Cosa fa sembrare viva la lava? Come possono i PG prevederne il comportamento?_
 

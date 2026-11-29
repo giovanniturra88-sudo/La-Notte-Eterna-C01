@@ -17,7 +17,7 @@ aliases:
  * **Unghie Lunghe:** +2 | Ravvicinata | 2d6+7 fisico
 * **Tratti e Capacità:**
  * **Unirsi o Morire - Passiva:** La Sanguisuga delle Viscere muore se non ha ricollegato le sue metà superiore e inferiore entro l'alba.
- * **Viscere Intrappolanti - Azione:** Spendere una Paura per far sì che la Sanguisuga delle Viscere si aggrappi a un bersaglio entro distanza Prossima, rendendolo *Trattenuto* finché non ne sfugge con un tiro di Forza riuscito (16).
+ * **Viscere Intrappolanti - Azione:** Spendere una Paura per far sì che la Sanguisuga delle Viscere si aggrappi a un bersaglio entro distanza Prossima, rendendolo *Trattenuto* finché non ne sfugge con un tiro Forza riuscito (16).
  * **Sanguisugamento - Azione:** Marcare uno Stress per far sì che la Sanguisuga delle Viscere beva sangue da un bersaglio *Trattenuto* entro distanza Ravvicinata. Il bersaglio marca un PF, e la Sanguisuga delle Viscere rimuove un PF.
 
 ```statblock
@@ -39,7 +39,7 @@ tratti:
     desc: "*- Passiva:* La Sanguisuga delle Viscere muore se non ha ricollegato le sue metà superiore e inferiore entro l'alba."
 capacita_speciali:
   - name: "Viscere Intrappolanti"
-    desc: "*- Azione:* Spendere una Paura per far sì che la Sanguisuga delle Viscere si aggrappi a un bersaglio entro distanza Prossima, rendendolo Trattenuto finché non ne sfugge con un tiro di Forza riuscito (16)."
+    desc: "*- Azione:* Spendere una Paura per far sì che la Sanguisuga delle Viscere si aggrappi a un bersaglio entro distanza Prossima, rendendolo Trattenuto finché non ne sfugge con un tiro Forza riuscito (16)."
   - name: "Sanguisugamento"
     desc: "*- Azione:* Marcare uno Stress per far sì che la Sanguisuga delle Viscere beva sangue da un bersaglio Trattenuto entro distanza Ravvicinata. Il bersaglio marca un PF, e la Sanguisuga delle Viscere rimuove un PF."
 ```

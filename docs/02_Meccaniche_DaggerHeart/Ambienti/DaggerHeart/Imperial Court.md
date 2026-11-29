@@ -13,7 +13,7 @@ type:
 
 ### CARATTERISTICHE
 
-**_Tutte le Strade Portano Qui - Passiva:_** Mentre si trova nella Corte Imperiale, un PG ha svantaggio sui Tiri di Presenza effettuati per compiere azioni che non si confanno al modo di vivere imperiale o che non sostengono il dominio dell'impero. _In che modo l'uso del linguaggio rende difficile persino discutere stili di vita alternativi? Quali evidenti benefici legati alla lealtà creano attrito quando provi a parlare di alternative?_
+**_Tutte le Strade Portano Qui - Passiva:_** Mentre si trova nella Corte Imperiale, un PG ha svantaggio sui Tiri Presenza effettuati per compiere azioni che non si confanno al modo di vivere imperiale o che non sostengono il dominio dell'impero. _In che modo l'uso del linguaggio rende difficile persino discutere stili di vita alternativi? Quali evidenti benefici legati alla lealtà creano attrito quando provi a parlare di alternative?_
 
 **_Vassalli Rivali - Passiva:_** I PG possono trovare sudditi imperiali, vassalli e supplici a corte, tutti in gara per il favore, in cerca di vicinanza al potere, che scambiano favori per lealtà e innalzano il proprio status sopra quello degli altri. Alcuni potrebbero essere disperati di minare i propri rivali, mentre altri potrebbero persino essere aperti a discussioni che rasentano la sedizione. _Come traggono beneficio dal vassallaggio e cosa è costato loro? Quale sfruttamento li spinge a prendere in considerazione l'idea di opporsi a ciò che è inarrestabile?_
 

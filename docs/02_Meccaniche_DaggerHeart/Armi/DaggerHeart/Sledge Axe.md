@@ -15,5 +15,5 @@ type:
 
 ### EFFETTO
 
-**_Distruttivo:_** -1 alla Agilità; in caso di attacco andato a segno, tutti gli avversari entro Distanza Prossima devono marcare uno Stress.
+**_Distruttivo:_** -1 all'Agilità; in caso di attacco andato a segno, tutti gli avversari entro Distanza Prossima devono marcare uno Stress.
 ---

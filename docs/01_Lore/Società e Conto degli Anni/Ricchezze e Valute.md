@@ -59,7 +59,7 @@ Per pagamenti e ricompense si usa una scala narrativa riferita al potere d'acqui
 | Scrigno | 100-500 oro | proprietà, grandi forniture, ricatto bottino |
 | Tesoro | 1.000+ oro | risorsa di campagna, acquisto politico o transazione straordinaria |
 
-Il GM sceglie la fascia in base all'impatto narrativo. Apprezzare o negoziare un bene molto raro può richiedere un tiro di Presenza o Conoscenza; pagare esattamente il valore indicato non elimina prezzi sociali, condizioni o pressioni delle fazioni.
+Il GM sceglie la fascia in base all'impatto narrativo. Apprezzare o negoziare un bene molto raro può richiedere un tiro Presenza o Conoscenza; pagare esattamente il valore indicato non elimina prezzi sociali, condizioni o pressioni delle fazioni.
 
 ---
 

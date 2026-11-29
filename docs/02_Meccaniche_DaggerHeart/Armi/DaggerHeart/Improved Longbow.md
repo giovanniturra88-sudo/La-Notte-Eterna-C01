@@ -15,5 +15,5 @@ type:
 
 ### EFFETTO
 
-**_Ingombrante:_** -1 alla Perizia
+**_Ingombrante:_** -1 all'Astuzia
 ---

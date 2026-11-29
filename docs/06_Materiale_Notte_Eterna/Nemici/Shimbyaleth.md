@@ -13,8 +13,8 @@ status: Canonico
  * **Sferzata Tentacolare:** **+5** | Prossima | **3d10+8** Contundente
 * **Tratti e Capacità:**
  * **Inesorabile (2) - Passiva:** Shimbyaleth può diventare protagonista due volte per turno del GM; spendi 1 Paura per la seconda azione.
- * **Tentacoli delle Profondità - Azione:** **Marcare 1 Stress**; scegli fino a due bersagli entro distanza Prossima. Effettua un attacco contro ciascuno; chi viene colpito è *Trattenuto* finché non supera un Tiro di Forza o Shimbyaleth subisce danni Gravi.
- * **Stritolamento Abissale - Passiva:** Una creatura *Trattenuta* da Shimbyaleth marca 1 Stress all’inizio del proprio turno. Può liberarsi con un Tiro di Forza riuscito.
+ * **Tentacoli delle Profondità - Azione:** **Marcare 1 Stress**; scegli fino a due bersagli entro distanza Prossima. Effettua un attacco contro ciascuno; chi viene colpito è *Trattenuto* finché non supera un Tiro Forza o Shimbyaleth subisce danni Gravi.
+ * **Stritolamento Abissale - Passiva:** Una creatura *Trattenuta* da Shimbyaleth marca 1 Stress all’inizio del proprio turno. Può liberarsi con un Tiro Forza riuscito.
 
 ```statblock
 layout: DaggerHeart Nemici
@@ -34,8 +34,8 @@ tratti:
   - name: "Inesorabile (2)"
     desc: "*- Passiva:* Shimbyaleth può diventare protagonista due volte per turno del GM; spendi 1 Paura per la seconda azione."
   - name: "Stritolamento Abissale"
-    desc: "*- Passiva:* Una creatura *Trattenuta* da Shimbyaleth marca 1 Stress all’inizio del proprio turno. Può liberarsi con un Tiro di Forza riuscito."
+    desc: "*- Passiva:* Una creatura *Trattenuta* da Shimbyaleth marca 1 Stress all’inizio del proprio turno. Può liberarsi con un Tiro Forza riuscito."
 capacita_speciali:
   - name: "Tentacoli delle Profondità"
-    desc: "*- Azione:* **Marcare 1 Stress**; scegli fino a due bersagli entro distanza Prossima. Effettua un attacco contro ciascuno; chi viene colpito è *Trattenuto* finché non supera un Tiro di Forza o Shimbyaleth subisce danni Gravi."
+    desc: "*- Azione:* **Marcare 1 Stress**; scegli fino a due bersagli entro distanza Prossima. Effettua un attacco contro ciascuno; chi viene colpito è *Trattenuto* finché non supera un Tiro Forza o Shimbyaleth subisce danni Gravi."
 ```

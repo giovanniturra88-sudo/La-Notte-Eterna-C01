@@ -14,7 +14,7 @@ type:
 * **Attacchi:**
  * **Fiamma Spirituale:** +3 | Lontano | 3d8+5 magico
 * **Tratti e Capacità:**
- * **Attratta dalla Ricchezza - Passiva:** I PG che portano almeno una borsa d'oro hanno vantaggio sui Tiri di Presenza effettuati per influenzare la Catrin.
+ * **Attratta dalla Ricchezza - Passiva:** I PG che portano almeno una borsa d'oro hanno vantaggio sui Tiri Presenza effettuati per influenzare la Catrin.
  * **Il Peso dell'Opulenza - Azione:** Spendere una Paura per far volgere lo sguardo della Catrin verso il PG che porta più oro. Il bersaglio deve superare un Tiro Reazione d'Istinto o perdere una Speranza per ogni borsa d'oro che porta. Se il PG perde l'ultima Speranza o non ne ha da perdere, marca Stress invece.
  * **Fallimento Costoso - Reazione:** Quando un PG entro distanza Ravvicinata fallisce un tiro di azione, puoi marcare uno Stress per far rubare alla Catrin, con spudoratezza, un pugno d'oro al PG.
 
@@ -34,7 +34,7 @@ attacchi:
     desc: "**+3** | Lontano | **3d8+5** magico"
 tratti:
   - name: "Attratta dalla Ricchezza"
-    desc: "*- Passiva:* I PG che portano almeno una borsa d'oro hanno vantaggio sui Tiri di Presenza effettuati per influenzare la Catrin."
+    desc: "*- Passiva:* I PG che portano almeno una borsa d'oro hanno vantaggio sui Tiri Presenza effettuati per influenzare la Catrin."
 capacita_speciali:
   - name: "Il Peso dell'Opulenza"
     desc: "*- Azione:* Spendere una Paura per far volgere lo sguardo della Catrin verso il PG che porta più oro. Il bersaglio deve superare un Tiro Reazione d'Istinto o perdere una Speranza per ogni borsa d'oro che porta. Se il PG perde l'ultima Speranza o non ne ha da perdere, marca Stress invece."

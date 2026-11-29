@@ -16,7 +16,7 @@ aliases:
 * **Attacchi:**
  * **Denti Serrati:** +1 | Ravvicinata | 2d6+4 fisico
 * **Tratti e Capacità:**
- * **Attacco della Lingua - Azione:** Marcare uno Stress per attaccare una creatura entro distanza Ravvicinata. In caso di successo, il bersaglio viene trattenuto a distanza Ravvicinata con la Derisione e *Trattenuto* finché non si libera con un Tiro di Forza riuscito, e puoi spendere una Paura per attivare il tratto *Divorare* della Derisione contro il bersaglio.
+ * **Attacco della Lingua - Azione:** Marcare uno Stress per attaccare una creatura entro distanza Ravvicinata. In caso di successo, il bersaglio viene trattenuto a distanza Ravvicinata con la Derisione e *Trattenuto* finché non si libera con un Tiro Forza riuscito, e puoi spendere una Paura per attivare il tratto *Divorare* della Derisione contro il bersaglio.
  * **Divorare - Azione:** Attacca un bersaglio entro distanza Ravvicinata. In caso di successo, la Derisione *Ingoia* il bersaglio. Mentre è *Ingoiato*, il bersaglio è *Trattenuto* e marca un PF quando la Derisione diventa protagonista. La Derisione sputa tutte le creature *Ingoiate* quando subisce danni Maggiori o Gravi.
  * **Mai Solo Uno - Azione:** Spendere una Paura per rivelare che un altro oggetto sul campo di battaglia è sempre stato una Derisione Vorace, poi renderlo immediatamente protagonista.
 
@@ -36,7 +36,7 @@ attacchi:
     desc: "**+1** | Ravvicinata | **2d6+4** fisico"
 tratti:
   - name: "Attacco della Lingua"
-    desc: "*- Azione:* Marcare uno Stress per attaccare una creatura entro distanza Ravvicinata. In caso di successo, il bersaglio viene trattenuto a distanza Ravvicinata con la Derisione e *Trattenuto* finché non si libera con un Tiro di Forza riuscito, e puoi spendere una Paura per attivare il tratto *Divorare* della Derisione contro il bersaglio."
+    desc: "*- Azione:* Marcare uno Stress per attaccare una creatura entro distanza Ravvicinata. In caso di successo, il bersaglio viene trattenuto a distanza Ravvicinata con la Derisione e *Trattenuto* finché non si libera con un Tiro Forza riuscito, e puoi spendere una Paura per attivare il tratto *Divorare* della Derisione contro il bersaglio."
   - name: "Divorare"
     desc: "*- Azione:* Attacca un bersaglio entro distanza Ravvicinata. In caso di successo, la Derisione *Ingoia* il bersaglio. Mentre è *Ingoiato*, il bersaglio è *Trattenuto* e marca un PF quando la Derisione diventa protagonista. La Derisione sputa tutte le creature *Ingoiate* quando subisce danni Maggiori o Gravi."
   - name: "Mai Solo Uno"

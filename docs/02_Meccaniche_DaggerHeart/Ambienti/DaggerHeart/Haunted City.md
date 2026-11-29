@@ -13,7 +13,7 @@ type:
 
 ### CARATTERISTICHE
 
-**_Conoscenza Sepolta - Passiva:_** La città custodisce innumerevoli misteri da svelare. Un PG che cerca conoscenze sulla città caduta può effettuare un Tiro di Istinto o di Conoscenza per apprendere informazioni su questo luogo e scoprire bottino (potenzialmente infestato). _Quali segreti più grandi custodisce la città? Perché così tanti fantasmi sono rimasti qui? Quali avventurieri condannati hanno già incontrato un triste destino in questo luogo?_
+**_Conoscenza Sepolta - Passiva:_** La città custodisce innumerevoli misteri da svelare. Un PG che cerca conoscenze sulla città caduta può effettuare un Tiro Istinto o di Conoscenza per apprendere informazioni su questo luogo e scoprire bottino (potenzialmente infestato). _Quali segreti più grandi custodisce la città? Perché così tanti fantasmi sono rimasti qui? Quali avventurieri condannati hanno già incontrato un triste destino in questo luogo?_
 
 - **Successo Critico:** ottieni informazioni preziose e un oggetto utile correlato.
 - **Successo con Speranza:** ottieni informazioni preziose.

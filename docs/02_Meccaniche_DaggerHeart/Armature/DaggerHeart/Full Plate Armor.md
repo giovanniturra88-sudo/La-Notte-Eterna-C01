@@ -14,4 +14,4 @@ alias: ["Armatura Completa"]
 
 ### TRATTO DELL'ARMATURA
 
-**_Molto Pesante:_** -2 alla Penalità all'Evasione; -1 all'Agilità
+**_Molto Pesante:_** -2 alla all'Evasione; -1 all'Agilità

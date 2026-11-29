@@ -14,7 +14,7 @@ type:
  * **Onda Schiantante:** +3 | Prossima | 3d4+1 magico
 * **Tratti e Capacità:**
  * **Getto d'Acqua - Azione:** **Marcare uno Stress** per attaccare un bersaglio a distanza Prossima. In caso di successo, infliggi **2d4+7** danni fisici e l'azione successiva del bersaglio ha svantaggio. In caso di fallimento, il bersaglio deve marcare uno Stress.
- * **Abbraccio dell'Annegamento - Azione:** **Spendere una Paura** per effettuare un attacco contro tutti i bersagli a distanza Prossima. I bersagli colpiti diventano _Trattenuti_ e _Vulnerabili_ mentre iniziano ad affogare. Un bersaglio può liberarsi, terminando entrambe le condizioni, con un tiro di Forza o Istinto riuscito.
+ * **Abbraccio dell'Annegamento - Azione:** **Spendere una Paura** per effettuare un attacco contro tutti i bersagli a distanza Prossima. I bersagli colpiti diventano _Trattenuti_ e _Vulnerabili_ mentre iniziano ad affogare. Un bersaglio può liberarsi, terminando entrambe le condizioni, con un tiro Forza o Istinto riuscito.
  * **Marea Alta - Reazione:** Quando l'Elementale effettua un attacco standard riuscito, puoi **marcare uno Stress** per spingere il bersaglio indietro a distanza Ravvicinata.
 
 ```statblock
@@ -34,7 +34,7 @@ capacita_speciali:
   - name: "Getto d'Acqua"
     desc: "*- Azione:* Marcare uno Stress per attaccare un bersaglio a distanza Prossima. In caso di successo, infliggi 2d4+7 danni fisici e l'azione successiva del bersaglio ha svantaggio. In caso di fallimento, il bersaglio deve marcare uno Stress."
   - name: "Abbraccio dell'Annegamento"
-    desc: "*- Azione:* Spendere una Paura per effettuare un attacco contro tutti i bersagli a distanza Prossima. I bersagli colpiti diventano Trattenuti e Vulnerabili mentre iniziano ad affogare. Un bersaglio può liberarsi, terminando entrambe le condizioni, con un tiro di Forza o Istinto riuscito."
+    desc: "*- Azione:* Spendere una Paura per effettuare un attacco contro tutti i bersagli a distanza Prossima. I bersagli colpiti diventano Trattenuti e Vulnerabili mentre iniziano ad affogare. Un bersaglio può liberarsi, terminando entrambe le condizioni, con un tiro Forza o Istinto riuscito."
   - name: "Marea Alta"
     desc: "*- Reazione:* Quando l'Elementale effettua un attacco standard riuscito, puoi marcare uno Stress per spingere il bersaglio indietro a distanza Ravvicinata."
 ```

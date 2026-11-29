@@ -14,7 +14,7 @@ type:
 * **Attacchi:**
  * **Arco Lungo:** +1 | Lontana | 1d8+3 fisico
 * **Tratti e Capacità:**
- * **Colpo Zoppicante - Azione:** Effettua un attacco contro un bersaglio entro distanza Lontana. In caso di successo, **marcare uno Stress** per infliggere **1d12+3** danni fisici. Se il bersaglio marca PF da questo attacco, ha svantaggio sui Tiri di Agilità fino a quando non ripristina almeno 1 PF.
+ * **Colpo Zoppicante - Azione:** Effettua un attacco contro un bersaglio entro distanza Lontana. In caso di successo, **marcare uno Stress** per infliggere **1d12+3** danni fisici. Se il bersaglio marca PF da questo attacco, ha svantaggio sui Tiri Agilità fino a quando non ripristina almeno 1 PF.
 
 ```statblock
 layout: DaggerHeart Nemici
@@ -32,5 +32,5 @@ attacchi:
     desc: "**+1** | Lontana | **1d8+3** fisico"
 capacita_speciali:
   - name: "Colpo Zoppicante"
-    desc: "*- Azione:* Effettua un attacco contro un bersaglio entro distanza Lontana. In caso di successo, marcare uno Stress per infliggere 1d12+3 danni fisici. Se il bersaglio marca PF da questo attacco, ha svantaggio sui Tiri di Agilità fino a quando non ripristina almeno 1 PF."
+    desc: "*- Azione:* Effettua un attacco contro un bersaglio entro distanza Lontana. In caso di successo, marcare uno Stress per infliggere 1d12+3 danni fisici. Se il bersaglio marca PF da questo attacco, ha svantaggio sui Tiri Agilità fino a quando non ripristina almeno 1 PF."
 ```

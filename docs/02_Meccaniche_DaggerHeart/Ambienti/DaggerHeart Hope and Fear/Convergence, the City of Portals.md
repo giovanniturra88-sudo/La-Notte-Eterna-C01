@@ -17,7 +17,7 @@ type:
 
 **_Nel Multiverso - Passiva:** La città di Convergenza ha un portale o una porta verso ogni reame dell'esistenza. _Dove (o quando) vuole andare il gruppo? Dove si trova quel portale, e chi controlla quella zona?_
 
-**_Inventario Infinito - Passiva:** Questa città ha la soluzione a qualsiasi problema, se riesci a trovarla. Un PG in cerca di un particolare oggetto dalle proprietà meravigliose può effettuare un Tiro di Istinto o Presenza per trovarlo nel pandemonio del mercato cittadino.
+**_Inventario Infinito - Passiva:** Questa città ha la soluzione a qualsiasi problema, se riesci a trovarla. Un PG in cerca di un particolare oggetto dalle proprietà meravigliose può effettuare un Tiro Istinto o Presenza per trovarlo nel pandemonio del mercato cittadino.
 - **Successo Critico:** Il PG trova l'oggetto perfetto, e il mercante che lo possiede vuole in cambio solo qualcosa che il PG considera di poco conto.
 - **Successo con Speranza:** Il PG trova l'oggetto perfetto e può scambiarlo con qualcosa di pari valore.
 - **Successo con Paura:** Il PG trova l'oggetto perfetto, ma il mercante che lo possiede lo scambierà solo con qualcosa che il gruppo non può dargli... per ora.

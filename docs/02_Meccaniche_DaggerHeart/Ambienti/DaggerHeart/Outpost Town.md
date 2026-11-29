@@ -13,7 +13,7 @@ type:
 
 ### CARATTERISTICHE
 
-**_Voci Ovunque - Passiva:_** I pettegolezzi sono la valuta che viaggia più in fretta nel regno. Un PG può informarsi sugli eventi principali effettuando un Tiro di Presenza. Ciò che apprende dipende dall'esito del tiro, secondo i seguenti criteri. _Quali notizie hanno i PG che potrebbero condividere con i viaggiatori curiosi? Cosa pensano i locali di questi eventi?_
+**_Voci Ovunque - Passiva:_** I pettegolezzi sono la valuta che viaggia più in fretta nel regno. Un PG può informarsi sugli eventi principali effettuando un Tiro Presenza. Ciò che apprende dipende dall'esito del tiro, secondo i seguenti criteri. _Quali notizie hanno i PG che potrebbero condividere con i viaggiatori curiosi? Cosa pensano i locali di questi eventi?_
 
 - **Successo Critico:** apprendi informazioni su due eventi principali. Il PG può porre una domanda di approfondimento su una delle voci e ottenere una risposta sincera (anche se non sempre completa).
 - **Successo con Speranza:** apprendi informazioni su due eventi, almeno uno dei quali pertinente al background del personaggio.

@@ -17,7 +17,7 @@ type:
  * **Inesorabile (3) - Passiva:** Il Roc può diventare protagonista fino a tre volte per turno del GM. Spendere Paura come di consueto per renderlo protagonista.
  * **Uccello Predatore - Passiva:** Una volta per turno del GM, il Roc può muoversi fino a distanza Remota prima o dopo di compiere un'azione.
  * **Ecco la Bomba - Azione:** Spendere una Paura per far scatenare al Roc una tempesta di fulmini e tuoni. Effettua un tiro d'attacco contro 1d4+1 bersagli entro distanza Lontana. I bersagli contro cui il Roc ha successo subiscono 3d12 danni magici. Poi ogni bersaglio entro distanza Lontana del Roc deve effettuare un Tiro Reazione di Agilità (20). I bersagli che falliscono subiscono 3d8 danni fisici e vengono respinti a distanza Ravvicinata. I bersagli che riescono devono marcare uno Stress.
- * **Pressione Schiacciante - Reazione:** Quando il Roc effettua un attacco standard riuscito, puoi marcare uno Stress per far schiacciare al Roc il bersaglio con i suoi artigli, costringendolo a marcare 1d4 Stress e *Rendendo Trattenuto* il bersaglio finché non supera un Tiro di Forza (20).
+ * **Pressione Schiacciante - Reazione:** Quando il Roc effettua un attacco standard riuscito, puoi marcare uno Stress per far schiacciare al Roc il bersaglio con i suoi artigli, costringendolo a marcare 1d4 Stress e *Rendendo Trattenuto* il bersaglio finché non supera un Tiro Forza (20).
  * **Guardiano del Nido - Evoluzione:** Quando le uova del Roc sono minacciate, guadagna i seguenti tratti:
  * **Sdegnato - Passiva:** Il Roc guadagna un bonus di +2 alla sua Difficoltà e un bonus ai tiri di danno pari al numero di Stress che ha marcato.
  * **Aura Elettificante - Passiva:** Il Roc ha resistenza ai danni magici. I PG che falliscono un tiro entro distanza Prossima devono spendere una Speranza o marcare 1d4 Stress.
@@ -45,7 +45,7 @@ capacita_speciali:
   - name: "Ecco la Bomba"
     desc: "*- Azione:* Spendere una Paura per far scatenare al Roc una tempesta di fulmini e tuoni. Effettua un tiro d'attacco contro 1d4+1 bersagli entro distanza Lontana. I bersagli contro cui il Roc ha successo subiscono 3d12 danni magici. Poi ogni bersaglio entro distanza Lontana del Roc deve effettuare un Tiro Reazione di Agilità (20). I bersagli che falliscono subiscono 3d8 danni fisici e vengono respinti a distanza Ravvicinata. I bersagli che riescono devono marcare uno Stress."
   - name: "Pressione Schiacciante"
-    desc: "*- Reazione:* Quando il Roc effettua un attacco standard riuscito, puoi marcare uno Stress per far schiacciare al Roc il bersaglio con i suoi artigli, costringendolo a marcare 1d4 Stress e *Rendendo Trattenuto* il bersaglio finché non supera un Tiro di Forza (20)."
+    desc: "*- Reazione:* Quando il Roc effettua un attacco standard riuscito, puoi marcare uno Stress per far schiacciare al Roc il bersaglio con i suoi artigli, costringendolo a marcare 1d4 Stress e *Rendendo Trattenuto* il bersaglio finché non supera un Tiro Forza (20)."
   - name: "Guardiano del Nido (Evoluzione)"
     desc: "*- Evoluzione:* Quando le uova del Roc sono minacciate, guadagna i tratti 'Sdegnato' e 'Aura Elettificante'."
 ```

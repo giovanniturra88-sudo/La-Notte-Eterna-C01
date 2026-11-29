@@ -20,4 +20,4 @@ type:
 
 ### Tratto dell'arma
 
-**_Coppia d'Elementi:_** Una volta per scena, dopo aver messo a segno un attacco mentre impugni entrambi i bastoni, puoi spendere 1 Speranza per aggiungere +d6 danni elementali oppure ottenere Vantaggio sul prossimo tiro di Istinto.
+**_Coppia d'Elementi:_** Una volta per scena, dopo aver messo a segno un attacco mentre impugni entrambi i bastoni, puoi spendere 1 Speranza per aggiungere +d6 danni elementali oppure ottenere Vantaggio sul prossimo tiro Istinto.

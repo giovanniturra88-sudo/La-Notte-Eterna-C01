@@ -15,7 +15,7 @@ type:
  * **Pinzette:** +1 | Ravvicinata | 1d12+2 fisico
 * **Tratti e Capacità:**
  * **Doppio Colpo - Azione:** **Marcare uno Stress** per effettuare un attacco standard contro due bersagli a distanza Ravvicinata.
- * **Veleno - Azione:** Effettua un attacco contro un bersaglio a distanza Prossima. In caso di successo, **Spendere una Paura** per infliggere **1d4+4** danni fisici e _Avvelenarlo_ fino al loro prossimo riposo o finché non riescono a superare un Tiro di Conoscenza (16). Mentre è _Avvelenato_, il bersaglio deve lanciare un **d6** prima di effettuare un tiro d'azione. Su un risultato pari o inferiore a 4, deve marcare uno Stress.
+ * **Veleno - Azione:** Effettua un attacco contro un bersaglio a distanza Prossima. In caso di successo, **Spendere una Paura** per infliggere **1d4+4** danni fisici e _Avvelenarlo_ fino al loro prossimo riposo o finché non riescono a superare un Tiro Conoscenza (16). Mentre è _Avvelenato_, il bersaglio deve lanciare un **d6** prima di effettuare un tiro d'azione. Su un risultato pari o inferiore a 4, deve marcare uno Stress.
  * **Impeto - Reazione:** Quando lo Scorpione infligge un attacco riuscito contro un PG, guadagni una Paura.
 
 ```statblock
@@ -36,7 +36,7 @@ capacita_speciali:
   - name: "Doppio Colpo"
     desc: "*- Azione:* Marcare uno Stress per effettuare un attacco standard contro due bersagli a distanza Ravvicinata."
   - name: "Veleno"
-    desc: "*- Azione:* Effettua un attacco contro un bersaglio a distanza Prossima. In caso di successo, Spendere una Paura per infliggere 1d4+4 danni fisici e Avvelenarlo fino al loro prossimo riposo o finché non riescono a superare un Tiro di Conoscenza (16). Mentre è Avvelenato, il bersaglio deve lanciare un d6 prima di effettuare un tiro d'azione. Su un risultato pari o inferiore a 4, deve marcare uno Stress."
+    desc: "*- Azione:* Effettua un attacco contro un bersaglio a distanza Prossima. In caso di successo, Spendere una Paura per infliggere 1d4+4 danni fisici e Avvelenarlo fino al loro prossimo riposo o finché non riescono a superare un Tiro Conoscenza (16). Mentre è Avvelenato, il bersaglio deve lanciare un d6 prima di effettuare un tiro d'azione. Su un risultato pari o inferiore a 4, deve marcare uno Stress."
   - name: "Impeto"
     desc: "*- Reazione:* Quando lo Scorpione infligge un attacco riuscito contro un PG, guadagni una Paura."
 ```

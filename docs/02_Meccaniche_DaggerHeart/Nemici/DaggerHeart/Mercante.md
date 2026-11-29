@@ -14,8 +14,8 @@ type:
 * **Attacchi:**
  * **Club:** -4 | Ravvicinata | 1d4+1 fisico
 * **Tratti e Capacità:**
- * **Trattamento Preferenziale - Passiva:** Un PG che supera un Tiro di Presenza contro il Mercante ottiene uno sconto sugli acquisti. Un PG che fallisce un Tiro di Presenza contro il Mercante deve pagare di più e ha svantaggio sui futuri Tiri di Presenza contro il Mercante.
- * **L'Imbroglio - Passiva:** Quando un PG tira 14 o meno su un Tiro di Presenza effettuato contro il Mercante, deve marcare uno Stress.
+ * **Trattamento Preferenziale - Passiva:** Un PG che supera un Tiro Presenza contro il Mercante ottiene uno sconto sugli acquisti. Un PG che fallisce un Tiro Presenza contro il Mercante deve pagare di più e ha svantaggio sui futuri Tiri Presenza contro il Mercante.
+ * **L'Imbroglio - Passiva:** Quando un PG tira 14 o meno su un Tiro Presenza effettuato contro il Mercante, deve marcare uno Stress.
 
 ```statblock
 layout: DaggerHeart Nemici
@@ -33,7 +33,7 @@ attacchi:
     desc: "**-4** | Ravvicinata | **1d4+1** fisico"
 tratti:
   - name: "Trattamento Preferenziale"
-    desc: "*- Passiva:* Un PG che supera un Tiro di Presenza contro il Mercante ottiene uno sconto sugli acquisti. Un PG che fallisce un Tiro di Presenza contro il Mercante deve pagare di più e ha svantaggio sui futuri Tiri di Presenza contro il Mercante."
+    desc: "*- Passiva:* Un PG che supera un Tiro Presenza contro il Mercante ottiene uno sconto sugli acquisti. Un PG che fallisce un Tiro Presenza contro il Mercante deve pagare di più e ha svantaggio sui futuri Tiri Presenza contro il Mercante."
   - name: "L'Imbroglio"
-    desc: "*- Passiva:* Quando un PG tira 14 o meno su un Tiro di Presenza effettuato contro il Mercante, deve marcare uno Stress."
+    desc: "*- Passiva:* Quando un PG tira 14 o meno su un Tiro Presenza effettuato contro il Mercante, deve marcare uno Stress."
 ```

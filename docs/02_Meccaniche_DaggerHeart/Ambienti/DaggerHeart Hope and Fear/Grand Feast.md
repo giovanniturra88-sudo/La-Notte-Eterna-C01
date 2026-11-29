@@ -13,7 +13,7 @@ type:
 
 ### CARATTERISTICHE
 
-**_Bocche Sciolte e Amici Veri - Passiva:** Tutti sono qui per divertirsi. I PG hanno vantaggio sui Tiri di Presenza per socializzare con gli altri festaioli. _Cosa sta festeggiando tutti? Dov'è la festa? Chi paga il conto?_
+**_Bocche Sciolte e Amici Veri - Passiva:** Tutti sono qui per divertirsi. I PG hanno vantaggio sui Tiri Presenza per socializzare con gli altri festaioli. _Cosa sta festeggiando tutti? Dov'è la festa? Chi paga il conto?_
 
 **_L'Intrattenimento della Serata - Azione:** L'ospite del banchetto dà il via alla parte di intrattenimento della serata. Ogni PG può effettuare un tiro d'azione per dare inizio a un'esibizione, una competizione o un'altra distrazione spensierata. Un PG che riesce diventa un *Ospite d'Onore*. Finché il banchetto non termina, un *Ospite d'Onore* può reclamare un regalo dall'ospite e poi rimuovere la condizione. _Cosa vuole vedere o sentire l'ospite più di ogni altra cosa? Cosa possono offrire in cambio ai PG?_
 

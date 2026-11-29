@@ -13,7 +13,7 @@ type:
 
 ### CARATTERISTICHE
 
-**_Ingresso Segreto - Passiva:_** Un PG può trovare o ricordare un passaggio segreto per entrare nel castello con un Tiro di Istinto o di Conoscenza riuscito. _Come entrano senza rivelare il passaggio agli attaccanti? Qualcuno dei difensori sorveglia questo percorso?_
+**_Ingresso Segreto - Passiva:_** Un PG può trovare o ricordare un passaggio segreto per entrare nel castello con un Tiro Istinto o di Conoscenza riuscito. _Come entrano senza rivelare il passaggio agli attaccanti? Qualcuno dei difensori sorveglia questo percorso?_
 
 **_Armi d'Assedio (Cambiamento d'Ambiente) - Azione:_** _Conto alla Rovescia di Conseguenze (6)._ La forza d'attacco schiera armi d'assedio per tentare di radere al suolo le fortificazioni dei difensori. Attiva il conto alla rovescia quando inizia l'assedio (per un assedio prolungato, trasformalo invece in un conto alla rovescia a lungo termine). Quando si attiva, le fortificazioni dei difensori sono state violate e gli attaccanti irrompono all'interno. Ottieni 2 Paure, poi passa all'ambiente Battaglia Campale e mettilo protagonista. _Quali armi d'assedio vengono schierate? Sono magiche, comuni o un misto di entrambe? Quali difese devono superare i personaggi per espugnare il castello?_
 

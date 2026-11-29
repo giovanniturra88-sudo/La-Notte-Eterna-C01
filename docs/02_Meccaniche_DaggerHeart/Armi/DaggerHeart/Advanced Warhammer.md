@@ -15,5 +15,5 @@ type:
 
 ### EFFETTO
 
-**_Pesante:_** -1 alla Penaltà all'Evasione
+**_Pesante:_** -1 alla all'Evasione
 ---

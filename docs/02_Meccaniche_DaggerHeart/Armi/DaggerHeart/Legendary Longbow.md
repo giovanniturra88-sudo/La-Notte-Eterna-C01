@@ -15,5 +15,5 @@ type:
 
 ### EFFETTO
 
-**_Ingombrante:_** -1 alla Astuzia
+**_Ingombrante:_** -1 all'Astuzia
 ---

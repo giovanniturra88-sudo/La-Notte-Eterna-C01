@@ -14,7 +14,7 @@ type:
 * **Attacchi:**
  * **Pugnale:** -3 | Ravvicinata | 1d4+3 fisico
 * **Tratti e Capacità:**
- * **Sguardo Acuto - Reazione:** Quando un PG entro distanza Ravvicinata effettua un Tiro di Presenza, puoi **marcare uno Stress** per lanciare uno sguardo sulle conseguenze. Se il bersaglio fallisce, deve marcare 2 Stress e diventa _Vulnerabile_ fino alla fine della scena o finché non riesce in un'azione sociale contro la Cortigiana. Se il bersaglio ha successo, deve marcare uno Stress.
+ * **Sguardo Acuto - Reazione:** Quando un PG entro distanza Ravvicinata effettua un Tiro Presenza, puoi **marcare uno Stress** per lanciare uno sguardo sulle conseguenze. Se il bersaglio fallisce, deve marcare 2 Stress e diventa _Vulnerabile_ fino alla fine della scena o finché non riesce in un'azione sociale contro la Cortigiana. Se il bersaglio ha successo, deve marcare uno Stress.
 
 ```statblock
 layout: DaggerHeart Nemici
@@ -32,5 +32,5 @@ attacchi:
     desc: "**-3** | Ravvicinata | **1d4+3** fisico"
 capacita_speciali:
   - name: "Sguardo Acuto"
-    desc: "*- Reazione:* Quando un PG entro distanza Ravvicinata effettua un Tiro di Presenza, puoi marcare uno Stress per lanciare uno sguardo sulle conseguenze. Se il bersaglio fallisce, deve marcare 2 Stress e diventa Vulnerabile fino alla fine della scena o finché non riesce in un'azione sociale contro la Cortigiana. Se il bersaglio ha successo, deve marcare uno Stress."
+    desc: "*- Reazione:* Quando un PG entro distanza Ravvicinata effettua un Tiro Presenza, puoi marcare uno Stress per lanciare uno sguardo sulle conseguenze. Se il bersaglio fallisce, deve marcare 2 Stress e diventa Vulnerabile fino alla fine della scena o finché non riesce in un'azione sociale contro la Cortigiana. Se il bersaglio ha successo, deve marcare uno Stress."
 ```

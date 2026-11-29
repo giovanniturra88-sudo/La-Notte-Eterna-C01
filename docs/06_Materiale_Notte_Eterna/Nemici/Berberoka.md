@@ -14,7 +14,7 @@ status: Canonico
  * **Bomba d'Acqua:** **+2** | Lontana | **1d10+4** Contundente
 * **Tratti e Capacità:**
  * **Falso Aspetto - Passiva:** Quando è immobile in acqua o vegetazione, il Berberoka è *Nascosto* finché non agisce.
- * **Groviglio Trattenente - Azione:** **Spendere 1 Paura**; scegli un’area entro distanza Prossima. Le creature nell’area effettuano un Tiro Reazione di Agilità; chi fallisce è *Trattenuto* finché non supera un Tiro di Forza o la zona scompare all’inizio del tuo prossimo turno.
+ * **Groviglio Trattenente - Azione:** **Spendere 1 Paura**; scegli un’area entro distanza Prossima. Le creature nell’area effettuano un Tiro Reazione di Agilità; chi fallisce è *Trattenuto* finché non supera un Tiro Forza o la zona scompare all’inizio del tuo prossimo turno.
 
 ```statblock
 layout: DaggerHeart Nemici
@@ -36,5 +36,5 @@ tratti:
   - name: "Falso Aspetto"
     desc: "*- Passiva:* Quando è immobile in acqua o vegetazione, il Berberoka è *Nascosto* finché non agisce."
   - name: "Groviglio Trattenente"
-    desc: "*- Azione:* **Spendere 1 Paura**; scegli un’area entro distanza Prossima. Le creature nell’area effettuano un Tiro Reazione di Agilità; chi fallisce è *Trattenuto* finché non supera un Tiro di Forza o la zona scompare all’inizio del tuo prossimo turno."
+    desc: "*- Azione:* **Spendere 1 Paura**; scegli un’area entro distanza Prossima. Le creature nell’area effettuano un Tiro Reazione di Agilità; chi fallisce è *Trattenuto* finché non supera un Tiro Forza o la zona scompare all’inizio del tuo prossimo turno."
 ```

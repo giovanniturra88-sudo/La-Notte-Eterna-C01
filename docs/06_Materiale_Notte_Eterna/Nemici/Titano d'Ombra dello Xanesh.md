@@ -15,7 +15,7 @@ status: Canonico
  * **Inesorabile (2) - Passiva:** Il Titano può diventare protagonista due volte per turno del GM; spendi 1 Paura per la seconda azione.
  * **Corpo di Tenebra - Passiva:** La prima volta in ciascun turno che subisce danni fisici, il danno viene ridotto di 1d6 prima di convertire i PF.
  * **Mantello del Xanesh - Azione:** **Spendere 1 Paura**; tutte le creature entro distanza Prossima effettuano un Tiro Reazione di Istinto o sono *Vulnerabili* e non possono usare vantaggi fino alla fine del proprio prossimo turno.
- * **Marea d'Ombra - Azione:** **Marcare 2 Stress**; scegli un’area entro distanza Lontana. Le creature che vi entrano o iniziano il turno sono *Trattenute* finché non superano un Tiro di Forza; l’area scompare all’inizio del prossimo turno del Titano.
+ * **Marea d'Ombra - Azione:** **Marcare 2 Stress**; scegli un’area entro distanza Lontana. Le creature che vi entrano o iniziano il turno sono *Trattenute* finché non superano un Tiro Forza; l’area scompare all’inizio del prossimo turno del Titano.
 
 ```statblock
 layout: DaggerHeart Nemici
@@ -40,5 +40,5 @@ capacita_speciali:
   - name: "Mantello del Xanesh"
     desc: "*- Azione:* **Spendere 1 Paura**; tutte le creature entro distanza Prossima effettuano un Tiro Reazione di Istinto o sono *Vulnerabili* e non possono usare vantaggi fino alla fine del proprio prossimo turno."
   - name: "Marea d'Ombra"
-    desc: "*- Azione:* **Marcare 2 Stress**; scegli un’area entro distanza Lontana. Le creature che vi entrano o iniziano il turno sono *Trattenute* finché non superano un Tiro di Forza; l’area scompare all’inizio del prossimo turno del Titano."
+    desc: "*- Azione:* **Marcare 2 Stress**; scegli un’area entro distanza Lontana. Le creature che vi entrano o iniziano il turno sono *Trattenute* finché non superano un Tiro Forza; l’area scompare all’inizio del prossimo turno del Titano."
 ```

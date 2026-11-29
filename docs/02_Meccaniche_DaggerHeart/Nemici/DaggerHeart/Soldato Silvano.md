@@ -16,7 +16,7 @@ type:
 * **Tratti e Capacità:**
  * **Tattiche di Branco - Passiva:** Se il Soldato effettua un attacco standard e un altro Soldato Silvano è a distanza Ravvicinata dal bersaglio, infligge **1d8+5** danni fisici invece del danno standard.
  * **Controllo della Foresta - Azione:** **Spendere una Paura** per far crollare un albero a distanza Ravvicinata. Una creatura colpita dall'albero deve superare un Tiro Reazione di Agilità (15) o subire **1d10** danni fisici.
- * **Fondersi con l'Ambiente - Reazione:** Quando il Soldato effettua un attacco riuscito, puoi **Marcare uno Stress** per diventare _Nascosto_ fino all'attacco successivo del Soldato o fino a quando un PG non supera un Tiro di Istinto (14) per trovarlo.
+ * **Fondersi con l'Ambiente - Reazione:** Quando il Soldato effettua un attacco riuscito, puoi **Marcare uno Stress** per diventare _Nascosto_ fino all'attacco successivo del Soldato o fino a quando un PG non supera un Tiro Istinto (14) per trovarlo.
 
 ```statblock
 layout: DaggerHeart Nemici
@@ -39,5 +39,5 @@ capacita_speciali:
   - name: "Controllo della Foresta"
     desc: "*- Azione:* Spendere una Paura per far crollare un albero a distanza Ravvicinata. Una creatura colpita dall'albero deve superare un Tiro Reazione di Agilità (15) o subire 1d10 danni fisici."
   - name: "Fondersi con l'Ambiente"
-    desc: "*- Reazione:* Quando il Soldato effettua un attacco riuscito, puoi Marcare uno Stress per diventare Nascosto fino all'attacco successivo del Soldato o fino a quando un PG non supera un Tiro di Istinto (14) per trovarlo."
+    desc: "*- Reazione:* Quando il Soldato effettua un attacco riuscito, puoi Marcare uno Stress per diventare Nascosto fino all'attacco successivo del Soldato o fino a quando un PG non supera un Tiro Istinto (14) per trovarlo."
 ```

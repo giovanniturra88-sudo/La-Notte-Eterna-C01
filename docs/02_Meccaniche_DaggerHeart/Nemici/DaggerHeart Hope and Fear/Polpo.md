@@ -16,7 +16,7 @@ aliases:
 * **Attacchi:**
  * **Becco:** -1 | Ravvicinata | 1d6 fisico
 * **Tratti e Capacità:**
- * **Aggancio - Azione:** Effettua un tiro d'attacco contro un bersaglio entro distanza Ravvicinata. In caso di successo, il bersaglio diventa *Trattenuto* e *Vulnerabile* finché non si libera con un Tiro di Forza riuscito.
+ * **Aggancio - Azione:** Effettua un tiro d'attacco contro un bersaglio entro distanza Ravvicinata. In caso di successo, il bersaglio diventa *Trattenuto* e *Vulnerabile* finché non si libera con un Tiro Forza riuscito.
  * **Sputare Inchiostro - Azione:** Marcare uno Stress per far sputare inchiostro al Polpo. Sulla terraferma, l'inchiostro copre il terreno entro distanza Prossima. Ogni creatura che si muove attraverso quell'area deve superare un Tiro Reazione di Agilità o scivolare e cadere, diventando *Vulnerabile* finché non esce dall'area. Se questo tratto è usato mentre il Polpo è sott'acqua, crea invece una nube di oscurità che riempie un'area entro distanza Prossima e blocca la linea di vista.
 
 ```statblock
@@ -35,7 +35,7 @@ attacchi:
     desc: "**-1** | Ravvicinata | **1d6** fisico"
 tratti:
   - name: "Aggancio"
-    desc: "*- Azione:* Effettua un tiro d'attacco contro un bersaglio entro distanza Ravvicinata. In caso di successo, il bersaglio diventa *Trattenuto* e *Vulnerabile* finché non si libera con un Tiro di Forza riuscito."
+    desc: "*- Azione:* Effettua un tiro d'attacco contro un bersaglio entro distanza Ravvicinata. In caso di successo, il bersaglio diventa *Trattenuto* e *Vulnerabile* finché non si libera con un Tiro Forza riuscito."
   - name: "Sputare Inchiostro"
     desc: "*- Azione:* Marcare uno Stress per far sputare inchiostro al Polpo. Sulla terraferma, l'inchiostro copre il terreno entro distanza Prossima. Ogni creatura che si muove attraverso quell'area deve superare un Tiro Reazione di Agilità o scivolare e cadere, diventando *Vulnerabile* finché non esce dall'area. Se questo tratto è usato mentre il Polpo è sott'acqua, crea invece una nube di oscurità che riempie un'area entro distanza Prossima e blocca la linea di vista."
 ```

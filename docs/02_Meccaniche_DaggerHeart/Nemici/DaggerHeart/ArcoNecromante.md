@@ -17,7 +17,7 @@ type:
  * **Danza della Morte - Azione:** **Marcare uno Stress** per rendere protagonisti **1d4** alleati. Gli attacchi che effettuano mentre sono protagonisti in questo modo infliggono danni dimezzati, o danni completi se tu **spendi una Paura**.
  * **Raggio di Decadimento - Azione:** **Marcare 2 Stress** per far sì che tutti i bersagli entro distanza Lontana effettuino un Tiro Reazione di Forza. I bersagli che falliscono subiscono **2d20+12** danni magici e tu guadagni una Paura. I bersagli che riescono subiscono metà danno. Un bersaglio che marca 2 o più PF deve anche marcare **2 Stress** e diventa _Vulnerabile_ fino a quando non tira con Speranza.
  * **Apri le Porte della Morte - Azione:** **Spendere una Paura** per evocare una Legione di Zombie, che appare a distanza Ravvicinata e subito diventa protagonista.
- * **Non Oggi, Care Mie - Reazione:** Quando il Necromante ha marcato 7 o più dei suoi PF, puoi **spendere una Paura** per farlo teletrasportare in una posizione sicura per riprendersi. Un PG che riesce su un Tiro di Istinto può rintracciare la magia del teletrasporto fino alla sua destinazione.
+ * **Non Oggi, Care Mie - Reazione:** Quando il Necromante ha marcato 7 o più dei suoi PF, puoi **spendere una Paura** per farlo teletrasportare in una posizione sicura per riprendersi. Un PG che riesce su un Tiro Istinto può rintracciare la magia del teletrasporto fino alla sua destinazione.
  * **La Tua Vita È Mia - Reazione: Conto alla Rovescia (Ciclo 2d6):** Quando il Necromante ha marcato 6 o più dei suoi PF, attiva il conto alla rovescia. Quando scatta, infliggi **2d10+6** danni magici diretti a un bersaglio entro distanza Ravvicinata. Il Necromante quindi **rimuove una quantità di Stress o PF** uguale al numero di PF marcati dal bersaglio in questo attacco.
 
 ```statblock
@@ -42,7 +42,7 @@ capacita_speciali:
   - name: "Apri le Porte della Morte"
     desc: "*- Azione:* Spendere una Paura per evocare una Legione di Zombie, che appare a distanza Ravvicinata e subito diventa protagonista."
   - name: "Non Oggi, Care Mie"
-    desc: "*- Reazione:* Quando il Necromante ha marcato 7 o più dei suoi PF, puoi spendere una Paura per farlo teletrasportare in una posizione sicura per riprendersi. Un PG che riesce su un Tiro di Istinto può rintracciare la magia del teletrasporto fino alla sua destinazione."
+    desc: "*- Reazione:* Quando il Necromante ha marcato 7 o più dei suoi PF, puoi spendere una Paura per farlo teletrasportare in una posizione sicura per riprendersi. Un PG che riesce su un Tiro Istinto può rintracciare la magia del teletrasporto fino alla sua destinazione."
   - name: "La Tua Vita È Mia"
     desc: "*- Reazione: Conto alla Rovescia (Ciclo 2d6):* Quando il Necromante ha marcato 6 o più dei suoi PF, attiva il conto alla rovescia. Quando scatta, infliggi 2d10+6 danni magici diretti a un bersaglio entro distanza Ravvicinata. Il Necromante quindi rimuove una quantità di Stress o PF uguale al numero di PF marcati dal bersaglio in questo attacco."
 ```

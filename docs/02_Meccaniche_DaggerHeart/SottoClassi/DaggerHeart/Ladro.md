@@ -37,4 +37,4 @@ Una volta per sessione, puoi evocare brevemente un contatto losco o alleato di g
 **Supporto Affidabile (Reliable Backup):**
 Puoi utilizzare la tua caratteristica **Contatti Ovunque** fino a tre volte per sessione. Inoltre, vengono aggiunte le seguenti opzioni tra cui scegliere:
 * Quando stai per marcare 1 o più PF, il contatto salta davanti a te per farti da scudo, riducendo di 1 i PF marcati.
-* Quando effettui un tiro di Presenza in una conversazione, il tuo contatto ti supporta facendoti tirare un **d20** come tuo dado di Speranza.
+* Quando effettui un tiro Presenza in una conversazione, il tuo contatto ti supporta facendoti tirare un **d20** come tuo dado di Speranza.

@@ -16,7 +16,7 @@ type:
 * **Tratti e Capacità:**
  * **Costrizione - Azione:** Marcare uno Stress per far avvolgere alla Lamia la sua coda attorno a un PG entro distanza Ravvicinata e stringere. Il bersaglio deve superare un Tiro Reazione di Astuzia o diventare *Costritto* finché la Lamia non si muove o subisce danni Maggiori o superiori. Mentre è *Costritto*, il bersaglio è *Trattenuto* e deve marcare uno Stress quando la Lamia diventa protagonista.
  * **Dreno di Vita - Azione:** Marcare uno Stress per costringere un bersaglio *Vulnerabile* o *Trattenuto* entro distanza Ravvicinata a marcare 1d4-1 PF. La Lamia rimuove poi un numero uguale di PF.
- * **Tossina del Sonno - Reazione:** Quando la Lamia effettua un attacco standard riuscito contro un PG, puoi spendere una Paura per renderlo *Vulnerabile* finché non supera un Tiro di Istinto (19).
+ * **Tossina del Sonno - Reazione:** Quando la Lamia effettua un attacco standard riuscito contro un PG, puoi spendere una Paura per renderlo *Vulnerabile* finché non supera un Tiro Istinto (19).
 
 ```statblock
 layout: DaggerHeart Nemici
@@ -38,5 +38,5 @@ tratti:
   - name: "Dreno di Vita"
     desc: "*- Azione:* Marcare uno Stress per costringere un bersaglio *Vulnerabile* o *Trattenuto* entro distanza Ravvicinata a marcare 1d4-1 PF. La Lamia rimuove poi un numero uguale di PF."
   - name: "Tossina del Sonno"
-    desc: "*- Reazione:* Quando la Lamia effettua un attacco standard riuscito contro un PG, puoi spendere una Paura per renderlo *Vulnerabile* finché non supera un Tiro di Istinto (19)."
+    desc: "*- Reazione:* Quando la Lamia effettua un attacco standard riuscito contro un PG, puoi spendere una Paura per renderlo *Vulnerabile* finché non supera un Tiro Istinto (19)."
 ```

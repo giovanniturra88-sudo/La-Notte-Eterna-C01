@@ -18,7 +18,7 @@ type:
  * **Rivolta del Malvagio - Azione:** Marcare uno Stress per effettuare un attacco contro un PG entro distanza Ravvicinata. In caso di successo, il bersaglio deve marcare uno Stress e diventa temporaneamente *Vulnerabile* mentre il Masque Muerte lo assale con una serie di provocazioni insultanti.
  * **Suplex Spettrale - Azione:** Spendere una Paura per far eseguire al Masque Muerte un suplex a un PG *Trattenuto*, infliggendogli 1d10+6 danni magici.
  * **Morte Svelata - Azione:** Spendere una Paura per far rimuovere momentaneamente al Masque Muerte la sua maschera, rivelando il suo volto terrificante sottostante. Ogni PG entro distanza Ravvicinata deve superare un Tiro Reazione di Presenza o marcare uno Stress.
- * **In Coppia - Reazione:** Quando il Masque Muerte infligge danni a un PG, puoi spendere una Paura per far apparire un lottatore spettrale che *Fissa* il bersaglio finché non si libera con un Tiro di Forza riuscito. Mentre è *Fissato*, il bersaglio è *Trattenuto* e subisce 1d12 danni magici aggiuntivi dagli attacchi del Masque Muerte.
+ * **In Coppia - Reazione:** Quando il Masque Muerte infligge danni a un PG, puoi spendere una Paura per far apparire un lottatore spettrale che *Fissa* il bersaglio finché non si libera con un Tiro Forza riuscito. Mentre è *Fissato*, il bersaglio è *Trattenuto* e subisce 1d12 danni magici aggiuntivi dagli attacchi del Masque Muerte.
 
 ```statblock
 layout: DaggerHeart Nemici
@@ -45,5 +45,5 @@ capacita_speciali:
   - name: "Morte Svelata"
     desc: "*- Azione:* Spendere una Paura per far rimuovere momentaneamente al Masque Muerte la sua maschera, rivelando il suo volto terrificante sottostante. Ogni PG entro distanza Ravvicinata deve superare un Tiro Reazione di Presenza o marcare uno Stress."
   - name: "In Coppia"
-    desc: "*- Reazione:* Quando il Masque Muerte infligge danni a un PG, puoi spendere una Paura per far apparire un lottatore spettrale che *Fissa* il bersaglio finché non si libera con un Tiro di Forza riuscito. Mentre è *Fissato*, il bersaglio è *Trattenuto* e subisce 1d12 danni magici aggiuntivi dagli attacchi del Masque Muerte."
+    desc: "*- Reazione:* Quando il Masque Muerte infligge danni a un PG, puoi spendere una Paura per far apparire un lottatore spettrale che *Fissa* il bersaglio finché non si libera con un Tiro Forza riuscito. Mentre è *Fissato*, il bersaglio è *Trattenuto* e subisce 1d12 danni magici aggiuntivi dagli attacchi del Masque Muerte."
 ```

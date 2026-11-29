@@ -17,7 +17,7 @@ aliases:
  * **Proiettile della Morte:** +2 | Lontano | 2d6+2 magico
 * **Tratti e Capacità:**
  * **Rinvigorire - Azione:** Marcare uno Stress per scegliere fino a tre alleati entro distanza Lontana. Ciascuno di essi guadagna vantaggio sul suo prossimo tiro d'attacco.
- * **Ultima Presa - Azione:** Spendere una Paura per scegliere un PG entro distanza Lontana. Mani scheletriche spuntano dal terreno ai piedi del PG e lo rendono *Trattenuto* finché non si libera con un Tiro di Forza riuscito. Quando un bersaglio *Trattenuto* in questo modo spende Speranza, guadagni una Paura.
+ * **Ultima Presa - Azione:** Spendere una Paura per scegliere un PG entro distanza Lontana. Mani scheletriche spuntano dal terreno ai piedi del PG e lo rendono *Trattenuto* finché non si libera con un Tiro Forza riuscito. Quando un bersaglio *Trattenuto* in questo modo spende Speranza, guadagni una Paura.
  * **Tocco Gelo - Azione:** Marcare uno Stress per effettuare un attacco standard contro un bersaglio entro distanza Ravvicinata. In caso di successo, il bersaglio subisce danni standard e deve marcare 1d4 Stress. Se il bersaglio marca l'ultimo Stress da questo attacco, guadagni una Paura.
 
 ```statblock
@@ -38,7 +38,7 @@ capacita_speciali:
   - name: "Rinvigorire"
     desc: "*- Azione:* Marcare uno Stress per scegliere fino a tre alleati entro distanza Lontana. Ciascuno di essi guadagna vantaggio sul suo prossimo tiro d'attacco."
   - name: "Ultima Presa"
-    desc: "*- Azione:* Spendere una Paura per scegliere un PG entro distanza Lontana. Mani scheletriche spuntano dal terreno ai piedi del PG e lo rendono *Trattenuto* finché non si libera con un Tiro di Forza riuscito. Quando un bersaglio *Trattenuto* in questo modo spende Speranza, guadagni una Paura."
+    desc: "*- Azione:* Spendere una Paura per scegliere un PG entro distanza Lontana. Mani scheletriche spuntano dal terreno ai piedi del PG e lo rendono *Trattenuto* finché non si libera con un Tiro Forza riuscito. Quando un bersaglio *Trattenuto* in questo modo spende Speranza, guadagni una Paura."
   - name: "Tocco Gelo"
     desc: "*- Azione:* Marcare uno Stress per effettuare un attacco standard contro un bersaglio entro distanza Ravvicinata. In caso di successo, il bersaglio subisce danni standard e deve marcare 1d4 Stress. Se il bersaglio marca l'ultimo Stress da questo attacco, guadagni una Paura."
 ```

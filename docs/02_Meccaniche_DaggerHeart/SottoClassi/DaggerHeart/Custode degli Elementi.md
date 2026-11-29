@@ -23,7 +23,7 @@ Marca uno Stress per Incanalare (*Channel*) uno dei seguenti elementi finché no
 * **Fuoco:** Quando un avversario entro distanza di Mischia ti infligge danni, subisce 1d10 danni magici.
 * **Terra:** Ottieni un bonus alle deine soglie di danno pari alla tua Competenza.
 * **Acqua:** Quando infliggi danni a un avversario entro distanza di Mischia, tutti gli altri avversari entro distanza Prossima devono marcare uno Stress.
-* **Aria:** Puoi fluttuare a mezz'aria, ottenendo vantaggio sui tiri di Agilità.
+* **Aria:** Puoi fluttuare a mezz'aria, ottenendo vantaggio sui tiri Agilità.
 
 ## Caratteristica di Specializzazione (Specialization)
 **Aura Elementale (Elemental Aura):**

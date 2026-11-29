@@ -10,7 +10,7 @@ status: Canonico
 * **Punti Ferita:** 4 | **Stress:** 2
 * **Esperienza:** Trappole +2
 * **Attacchi:**
- * **Morsicone Spinoso:** **+3** | Ravvicinata | **1d10+4** Perforante; in caso di successo, il bersaglio è *Trattenuto* finché non supera un Tiro di Forza o il Fungo viene sconfitto.
+ * **Morsicone Spinoso:** **+3** | Ravvicinata | **1d10+4** Perforante; in caso di successo, il bersaglio è *Trattenuto* finché non supera un Tiro Forza o il Fungo viene sconfitto.
 * **Tratti e Capacità:**
  * **Immobile / Agguato - Passiva:** Il Fungo è *Nascosto* finché non attacca. Quando attacca da *Nascosto*, ha vantaggio.
  * **Succo Gastrico - Passiva:** All’inizio di ciascun turno, una creatura *Trattenuta* dal Fungo marca 1 Stress e subisce 1d6 danni magici da acido.
@@ -28,7 +28,7 @@ esperienza: "Trappole +2"
 soglia_danni: "6/8"
 attacchi:
   - name: "Morsicone Spinoso"
-    desc: "**+3** | Ravvicinata | **1d10+4** Perforante; in caso di successo, il bersaglio è *Trattenuto* finché non supera un Tiro di Forza o il Fungo viene sconfitto."
+    desc: "**+3** | Ravvicinata | **1d10+4** Perforante; in caso di successo, il bersaglio è *Trattenuto* finché non supera un Tiro Forza o il Fungo viene sconfitto."
 tratti:
   - name: "Immobile / Agguato"
     desc: "*- Passiva:* Il Fungo è *Nascosto* finché non attacca. Quando attacca da *Nascosto*, ha vantaggio."

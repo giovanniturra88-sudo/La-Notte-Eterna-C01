@@ -15,5 +15,5 @@ type:
 
 ### EFFETTO
 
-**_Agganciato:_** In caso di successo all'attacco, puoi trascinare il bersaglio nella tua portata di Misura.
+**_Agganciato:_** Se l'attacco ha successo, potete trascinare il bersaglio a distanza di Mischia.
 ---

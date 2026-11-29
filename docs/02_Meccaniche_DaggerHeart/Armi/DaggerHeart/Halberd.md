@@ -15,5 +15,5 @@ type:
 
 ### EFFETTO
 
-**_Ingombrante:_** -1 alla Agilità
+**_Ingombrante:_** -1 all'Agilità
 ---

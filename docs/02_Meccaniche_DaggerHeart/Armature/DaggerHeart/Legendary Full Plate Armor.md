@@ -14,4 +14,4 @@ alias: ["Armatura Completa Leggendaria"]
 
 ### TRATTO DELL'ARMATURA
 
-**_Molto Pesante:_** -2 alla prova di Evasione; -1 all'Agilità
+**_Molto Pesante:_** -2 alla all'Evasione; -1 all'Agilità

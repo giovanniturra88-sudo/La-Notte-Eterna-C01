@@ -12,7 +12,7 @@ status: Canonico
 * **Attacchi:**
  * **Artigli d'Ombra:** **+2** | Ravvicinata | **1d8+3** Necrotico
 * **Tratti e Capacità:**
- * **Volo d'Ombra - Passiva:** Il Qal vola liberamente tra le rovine. Dopo essersi mosso, è *Nascosto* finché non attacca o un bersaglio supera un Tiro di Istinto.
+ * **Volo d'Ombra - Passiva:** Il Qal vola liberamente tra le rovine. Dopo essersi mosso, è *Nascosto* finché non attacca o un bersaglio supera un Tiro Istinto.
 
 ```statblock
 layout: DaggerHeart Nemici
@@ -30,5 +30,5 @@ attacchi:
     desc: "**+2** | Ravvicinata | **1d8+3** Necrotico"
 tratti:
   - name: "Volo d'Ombra"
-    desc: "*- Passiva:* Il Qal vola liberamente tra le rovine. Dopo essersi mosso, è *Nascosto* finché non attacca o un bersaglio supera un Tiro di Istinto."
+    desc: "*- Passiva:* Il Qal vola liberamente tra le rovine. Dopo essersi mosso, è *Nascosto* finché non attacca o un bersaglio supera un Tiro Istinto."
 ```

@@ -18,8 +18,8 @@ aliases:
 * **Tratti e Capacità:**
  * **Inesorabile (3) - Passiva:** Il Polpo può diventare protagonista fino a tre volte per turno del GM. Spendere Paura come di consueto per renderlo protagonista.
  * **Armato e Pericoloso - Passiva:** Quando il Polpo appare per la prima volta, posiziona un d8 su questa scheda con il valore 8 rivolto verso l'alto. Quando il Polpo effettua un attacco standard riuscito contro un PG, puoi aggiungere il valore del dado ai danni inflitti. Dopo aver aggiunto il suo valore a un tiro, riduci il valore del dado di 1.
- * **Aggancio - Reazione:** Quando il Polpo riesce su un attacco standard, puoi spendere una Paura per far *Agganciare* al Polpo il bersaglio. Mentre è *Agganciato*, il bersaglio è *Trattenuto* e *Vulnerabile* finché non si libera con un Tiro di Forza o di Astuzia riuscito.
- * **Schiacciare - Azione:** Marcare uno Stress per infliggere 3d8 danni fisici diretti a un bersaglio *Agganciato* dal Polpo.
+ * **Aggancio - Reazione:** Quando il Polpo riesce su un attacco standard, puoi spendere una Paura per far *Fissare* al Polpo il bersaglio. Mentre è *Fissato*, il bersaglio è *Trattenuto* e *Vulnerabile* finché non si libera con un Tiro Forza o di Astuzia riuscito.
+ * **Schiacciare - Azione:** Marcare uno Stress per infliggere 3d8 danni fisici diretti a un bersaglio *Fissato* dal Polpo.
 
 ```statblock
 layout: DaggerHeart Nemici
@@ -42,7 +42,7 @@ tratti:
     desc: "*- Passiva:* Quando il Polpo appare per la prima volta, posiziona un d8 su questa scheda con il valore 8 rivolto verso l'alto. Quando il Polpo effettua un attacco standard riuscito contro un PG, puoi aggiungere il valore del dado ai danni inflitti. Dopo aver aggiunto il suo valore a un tiro, riduci il valore del dado di 1."
 capacita_speciali:
   - name: "Aggancio"
-    desc: "*- Azione:* Quando il Polpo riesce su un attacco standard, puoi spendere una Paura per far *Agganciare* al Polpo il bersaglio. Mentre è *Agganciato*, il bersaglio è *Trattenuto* e *Vulnerabile* finché non si libera con un Tiro di Forza o di Astuzia riuscito."
+    desc: "*- Azione:* Quando il Polpo riesce su un attacco standard, puoi spendere una Paura per far *Fissare* al Polpo il bersaglio. Mentre è *Fissato*, il bersaglio è *Trattenuto* e *Vulnerabile* finché non si libera con un Tiro Forza o di Astuzia riuscito."
   - name: "Schiacciare"
-    desc: "*- Azione:* Marcare uno Stress per infliggere 3d8 danni fisici diretti a un bersaglio *Agganciato* dal Polpo."
+    desc: "*- Azione:* Marcare uno Stress per infliggere 3d8 danni fisici diretti a un bersaglio *Fissato* dal Polpo."
 ```

@@ -16,7 +16,7 @@ aliases:
 * **Attacchi:**
  * **Zanne:** +1 | Ravvicinata | 1d8+1 fisico
 * **Tratti e Capacità:**
- * **Avvolgere nella Seta d'Ombra - Azione:** Marcare uno Stress per effettuare un attacco contro un bersaglio entro distanza Ravvicinata. In caso di successo, il bersaglio è *Vulnerabile* e *Trattenuto* finché non riesce su un Tiro di Forza (10).
+ * **Avvolgere nella Seta d'Ombra - Azione:** Marcare uno Stress per effettuare un attacco contro un bersaglio entro distanza Ravvicinata. In caso di successo, il bersaglio è *Vulnerabile* e *Trattenuto* finché non riesce su un Tiro Forza (10).
  * **Zanna d'Ombra - Reazione:** Quando il Tessitore effettua un attacco riuscito contro un bersaglio entro distanza Ravvicinata, puoi spendere una Paura per rendere il bersaglio tremante finché non riesce su un Tiro d'Istinto (10). Mentre è tremante, il bersaglio ha svantaggio sui tiri d'attacco.
 
 ```statblock
@@ -35,7 +35,7 @@ attacchi:
     desc: "**+1** | Ravvicinata | **1d8+1** fisico"
 capacita_speciali:
   - name: "Avvolgere nella Seta d'Ombra"
-    desc: "*- Azione:* Marcare uno Stress per effettuare un attacco contro un bersaglio entro distanza Ravvicinata. In caso di successo, il bersaglio è *Vulnerabile* e *Trattenuto* finché non riesce su un Tiro di Forza (10)."
+    desc: "*- Azione:* Marcare uno Stress per effettuare un attacco contro un bersaglio entro distanza Ravvicinata. In caso di successo, il bersaglio è *Vulnerabile* e *Trattenuto* finché non riesce su un Tiro Forza (10)."
   - name: "Zanna d'Ombra"
     desc: "*- Reazione:* Quando il Tessitore effettua un attacco riuscito contro un bersaglio entro distanza Ravvicinata, puoi spendere una Paura per rendere il bersaglio tremante finché non riesce su un Tiro d'Istinto (10). Mentre è tremante, il bersaglio ha svantaggio sui tiri d'attacco."
 ```

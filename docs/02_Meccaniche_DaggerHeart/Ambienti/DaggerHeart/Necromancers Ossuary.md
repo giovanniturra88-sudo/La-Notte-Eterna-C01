@@ -15,7 +15,7 @@ type:
 
 **_Nessun Posto per i Vivi - Passiva:_** Una caratteristica o un'azione che recupera Punti Ferita richiede di spendere una Speranza per essere usata. Se costa già una Speranza, un PG deve spendere una Speranza aggiuntiva. _Cosa si prova a tentare di guarire in un luogo così antitetico alla vita?_
 
-**_Secoli di Conoscenza - Passiva:_** Un PG può esplorare la biblioteca e il laboratorio ed effettuare un Tiro di Conoscenza per apprendere informazioni relative agli arcani, alla storia locale e ai piani del Necromante. _Come si chiamano i tomi? A quale progetto sta lavorando il necromante e cosa rivela delle sue intenzioni?_
+**_Secoli di Conoscenza - Passiva:_** Un PG può esplorare la biblioteca e il laboratorio ed effettuare un Tiro Conoscenza per apprendere informazioni relative agli arcani, alla storia locale e ai piani del Necromante. _Come si chiamano i tomi? A quale progetto sta lavorando il necromante e cosa rivela delle sue intenzioni?_
 
 **_Esplosione Scheletrica - Azione:_** Tutti i bersagli entro distanza Ravvicinata da un punto che scegli in questo ambiente devono superare un Tiro Reazione di Agilità o subire **4d8+8** danni fisici da schegge ossee mentre parte dell'ossario esplode intorno a loro. _Quale antica architettura scheletrica viene distrutta? Quali ossa restano conficcate nella tua armatura?_
 

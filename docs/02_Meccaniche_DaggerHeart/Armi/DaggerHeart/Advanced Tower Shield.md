@@ -15,5 +15,5 @@ type:
 
 ### EFFETTO
 
-**_Barriera:_** +4 al Punteggio di Armatura; -1 alla Penalità all'Evasione
+**_Barriera:_** +4 al Punteggio di Armatura; -1 alla all'Evasione
 ---

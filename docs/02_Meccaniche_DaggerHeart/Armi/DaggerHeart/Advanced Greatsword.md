@@ -15,5 +15,5 @@ type:
 
 ### EFFETTO
 
-**_Massiccio:_** Penalità all'Evasione: -1; in caso di successo all'attacco, lancia un dado di danno aggiuntivo e scarta il risultato più basso.
+**_Massiccio:_** all'Evasione: -1; in caso di successo all'attacco, lancia un dado di danno aggiuntivo e scarta il risultato più basso.
 ---

@@ -15,7 +15,7 @@ type:
  * **Armi dal Tesoro:** +3 | Ravvicinata | 11 fisico
 * **Tratti e Capacità:**
  * **Seguace (13) - Passiva:** Il Wyrmfiend viene sconfitto quando subisce qualsiasi danno. Per ogni 13 danni che un PG infligge al Wyrmfiend, il PG sconfigge un Seguace aggiuntivo entro la portata contro cui l'attacco avrebbe successo.
- * **Morso Velenoso - Azione:** Spendere una Paura per effettuare un attacco contro un PG a distanza Ravvicinata. In caso di successo, infliggi 4d4+4 danni fisici e *Avvelena* il bersaglio finché non supera un tiro di Forza (20). Mentre è *Avvelenato*, il bersaglio deve tirare un d6 prima di effettuare un tiro d'azione. Su un risultato di 4 o inferiore, il bersaglio deve marcare uno Stress.
+ * **Morso Velenoso - Azione:** Spendere una Paura per effettuare un attacco contro un PG a distanza Ravvicinata. In caso di successo, infliggi 4d4+4 danni fisici e *Avvelena* il bersaglio finché non supera un tiro Forza (20). Mentre è *Avvelenato*, il bersaglio deve tirare un d6 prima di effettuare un tiro d'azione. Su un risultato di 4 o inferiore, il bersaglio deve marcare uno Stress.
  * **Attacco di Gruppo - Azione:** Spendere una Paura per scegliere un bersaglio e rendere protagonisti tutti i Wyrmfiend entro distanza Ravvicinata di esso. Quei Seguaci si muovono a distanza Ravvicinata del bersaglio ed effettuano un tiro d'attacco condiviso. In caso di successo, infliggono 11 danni fisici ciascuno. Combina questi danni.
 
 ```statblock
@@ -37,7 +37,7 @@ tratti:
     desc: "*- Passiva:* Il Wyrmfiend viene sconfitto quando subisce qualsiasi danno. Per ogni 13 danni che un PG infligge al Wyrmfiend, il PG sconfigge un Seguace aggiuntivo entro la portata contro cui l'attacco avrebbe successo."
 capacita_speciali:
   - name: "Morso Velenoso"
-    desc: "*- Azione:* Spendere una Paura per effettuare un attacco contro un PG a distanza Ravvicinata. In caso di successo, infliggi 4d4+4 danni fisici e Avvelena il bersaglio finché non supera un tiro di Forza (20). Mentre è Avvelenato, il bersaglio deve tirare un d6 prima di effettuare un tiro d'azione. Su un risultato di 4 o inferiore, il bersaglio deve marcare uno Stress."
+    desc: "*- Azione:* Spendere una Paura per effettuare un attacco contro un PG a distanza Ravvicinata. In caso di successo, infliggi 4d4+4 danni fisici e Avvelena il bersaglio finché non supera un tiro Forza (20). Mentre è Avvelenato, il bersaglio deve tirare un d6 prima di effettuare un tiro d'azione. Su un risultato di 4 o inferiore, il bersaglio deve marcare uno Stress."
   - name: "Attacco di Gruppo"
     desc: "*- Azione:* Spendere una Paura per scegliere un bersaglio e rendere protagonisti tutti i Wyrmfiend entro distanza Ravvicinata di esso. Quei Seguaci si muovono a distanza Ravvicinata del bersaglio ed effettuano un tiro d'attacco condiviso. In caso di successo, infliggono 11 danni fisici ciascuno. Combina questi danni."
 ```

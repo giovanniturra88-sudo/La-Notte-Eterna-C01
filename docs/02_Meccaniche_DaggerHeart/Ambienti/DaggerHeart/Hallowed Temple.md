@@ -15,7 +15,7 @@ type:
 
 **_Un Luogo di Guarigione - Passiva:_** Un PG che riposa nel Tempio Consacrato recupera automaticamente tutti i Punti Ferita. _Che profumo ha l'incenso? Che tipo di canti intonano gli accoliti?_
 
-**_Guida Divina - Passiva:_** Un PG che prega una divinità mentre si trova nel Tempio Consacrato può effettuare un Tiro di Istinto per ricevere risposte. Se la divinità a cui si rivolgono non è gradita in questo tempio, il tiro viene effettuato con svantaggio. _Cosa provi quando questa visione ti tocca? Quale sensazione rimane dopo che le immagini sono svanite?_
+**_Guida Divina - Passiva:_** Un PG che prega una divinità mentre si trova nel Tempio Consacrato può effettuare un Tiro Istinto per ricevere risposte. Se la divinità a cui si rivolgono non è gradita in questo tempio, il tiro viene effettuato con svantaggio. _Cosa provi quando questa visione ti tocca? Quale sensazione rimane dopo che le immagini sono svanite?_
 
 - **Successo Critico:** il PG ottiene informazioni chiare. Inoltre, ottiene **1d4** Speranze, che possono essere distribuite tra il gruppo se condivide la visione e la guida ricevute.
 - **Successo con Speranza:** il PG riceve informazioni chiare.

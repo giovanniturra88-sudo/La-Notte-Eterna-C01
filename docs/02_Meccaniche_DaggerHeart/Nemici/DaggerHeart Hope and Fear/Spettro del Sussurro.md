@@ -18,7 +18,7 @@ aliases:
 * **Tratti e Capacità:**
  * **Grande Spettro - Passiva:** Lo Spettro ha resistenza ai danni fisici e può muoversi attraverso oggetti solidi.
  * **Spaventoso - Passiva:** Quando lo Spettro effettua un attacco riuscito, tutti i PG entro distanza Ravvicinata devono marcare uno Stress, e guadagni una Paura.
- * **Mantello dell'Incubo - Azione:** Spendere una Paura per far sì che lo Spettro si avvolga attorno a un PG a distanza Ravvicinata, *Avvolgendo* il bersaglio finché non supera un tiro di Forza per staccare lo Spettro o lo Spettro subisce danni Maggiori o superiori. Mentre è *Avvolto*, il bersaglio ha svantaggio sui tiri d'attacco e marca uno Stress quando tira con Paura. Inoltre, i danni che dovrebbero essere inflitti allo Spettro vengono divisi equamente tra lo Spettro e il bersaglio *Avvolto*.
+ * **Mantello dell'Incubo - Azione:** Spendere una Paura per far sì che lo Spettro si avvolga attorno a un PG a distanza Ravvicinata, *Avvolgendo* il bersaglio finché non supera un tiro Forza per staccare lo Spettro o lo Spettro subisce danni Maggiori o superiori. Mentre è *Avvolto*, il bersaglio ha svantaggio sui tiri d'attacco e marca uno Stress quando tira con Paura. Inoltre, i danni che dovrebbero essere inflitti allo Spettro vengono divisi equamente tra lo Spettro e il bersaglio *Avvolto*.
 
 ```statblock
 layout: DaggerHeart Nemici
@@ -41,5 +41,5 @@ tratti:
     desc: "*- Passiva:* Quando lo Spettro effettua un attacco riuscito, tutti i PG entro distanza Ravvicinata devono marcare uno Stress, e guadagni una Paura."
 capacita_speciali:
   - name: "Mantello dell'Incubo"
-    desc: "*- Azione:* Spendere una Paura per far sì che lo Spettro si avvolga attorno a un PG a distanza Ravvicinata, Avvolgendo il bersaglio finché non supera un tiro di Forza per staccare lo Spettro o lo Spettro subisce danni Maggiori o superiori. Mentre è Avvolto, il bersaglio ha svantaggio sui tiri d'attacco e marca uno Stress quando tira con Paura. Inoltre, i danni che dovrebbero essere inflitti allo Spettro vengono divisi equamente tra lo Spettro e il bersaglio Avvolto."
+    desc: "*- Azione:* Spendere una Paura per far sì che lo Spettro si avvolga attorno a un PG a distanza Ravvicinata, Avvolgendo il bersaglio finché non supera un tiro Forza per staccare lo Spettro o lo Spettro subisce danni Maggiori o superiori. Mentre è Avvolto, il bersaglio ha svantaggio sui tiri d'attacco e marca uno Stress quando tira con Paura. Inoltre, i danni che dovrebbero essere inflitti allo Spettro vengono divisi equamente tra lo Spettro e il bersaglio Avvolto."
 ```
