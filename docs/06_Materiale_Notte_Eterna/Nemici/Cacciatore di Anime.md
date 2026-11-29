@@ -14,7 +14,7 @@ status: Canonico
  * **Artigli della Notte:** **+4** | Ravvicinata | **2d10+5** Tagliente
 * **Tratti e Capacità:**
  * **Passeggiata Eterea - Azione:** **Spendere 1 Paura**; il Cacciatore si sposta entro distanza Lontana e non può subire danni fisici fino all’inizio del proprio prossimo turno.
- * **Rigenerazione Tenebrosa - Passiva:** All’inizio del proprio turno, se non ha subito danni radianti dal proprio turno precedente, rimuove 1 PF marcato.
+ * **Rigenerazione Tenebrosa - Passiva:** All’inizio del proprio turno, se non ha subito danni magici radianti dal proprio turno precedente, rimuove 1 PF marcato.
 
 ```statblock
 layout: DaggerHeart Nemici
@@ -36,5 +36,5 @@ tratti:
   - name: "Passeggiata Eterea"
     desc: "*- Azione:* **Spendere 1 Paura**; il Cacciatore si sposta entro distanza Lontana e non può subire danni fisici fino all’inizio del proprio prossimo turno."
   - name: "Rigenerazione Tenebrosa"
-    desc: "*- Passiva:* All’inizio del proprio turno, se non ha subito danni radianti dal proprio turno precedente, rimuove 1 PF marcato."
+    desc: "*- Passiva:* All’inizio del proprio turno, se non ha subito danni magici radianti dal proprio turno precedente, rimuove 1 PF marcato."
 ```

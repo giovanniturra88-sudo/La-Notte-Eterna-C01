@@ -39,7 +39,7 @@ Evochi un'imponente sfera di energia lunare. Chiunque si trovi nell'area al mome
 * **Durata:** fino al termine della scena
 * **Gittata:** Linea Retta fino a Lontano
 
-Proietti una linea fiammeggiante fino a distanza Lontana. Le creature travolte effettuano un Tiro Reazione di Agilità: con un fallimento subiscono `4d8` danni da fuoco, dimezzati con successo. Come azione nei turni successivi puoi riorientare il raggio, ma l'effetto termina dopo la scena o se perdi il contatto visivo con l'area.
+Proietti una linea fiammeggiante fino a distanza Lontana. Le creature travolte effettuano un Tiro Reazione di Agilità: con un fallimento subiscono `4d8` danni magici da fuoco, dimezzati con successo. Come azione nei turni successivi puoi riorientare il raggio, ma l'effetto termina dopo la scena o se perdi il contatto visivo con l'area.
 
 ---
 
@@ -50,7 +50,7 @@ Proietti una linea fiammeggiante fino a distanza Lontana. Le creature travolte e
 * **Durata:** fino al termine della scena
 * **Gittata:** Remota
 
-Crea un globo violaceo opaco. Le creature al suo interno effettuano un Tiro Reazione di Conoscenza: con un fallimento subiscono `2d8` danni psichici e sono **Stordite** fino alla fine del proprio turno successivo. Puoi muovere la sfera fino a portata Prossima nel tuo turno; subire danni pone fine all'effetto.
+Crea un globo violaceo opaco. Le creature al suo interno effettuano un Tiro Reazione di Conoscenza: con un fallimento subiscono `2d8` danni magici psichici e sono **Stordite** fino alla fine del proprio turno successivo. Puoi muovere la sfera fino a portata Prossima nel tuo turno; subire danni pone fine all'effetto.
 
 ---
 

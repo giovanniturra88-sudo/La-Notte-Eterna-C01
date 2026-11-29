@@ -16,7 +16,7 @@ aliases:
 * **Attacchi:**
  * **Falce:** +1 | Ravvicinata | 2d6+1 fisico
 * **Tratti e Capacità:**
- * **Fatto di Paglia - Passiva:** Lo Spaventapasseri ha resistenza ai danni fisici ma subisce il doppio dei danni da fuoco.
+ * **Fatto di Paglia - Passiva:** Lo Spaventapasseri ha resistenza ai danni fisici ma subisce il doppio dei danni magici da fuoco.
  * **Visione del Terrore - Azione:** Spendere una Paura per far fissare lo Spaventapasseri a un PG entro distanza Prossima, infliggendo 2d8 danni magici e rendendolo *Vulnerabile* finché non tira con Speranza.
 
 ```statblock
@@ -35,7 +35,7 @@ attacchi:
     desc: "**+1** | Ravvicinata | **2d6+1** fisico"
 tratti:
   - name: "Fatto di Paglia"
-    desc: "*- Passiva:* Lo Spaventapasseri ha resistenza ai danni fisici ma subisce il doppio dei danni da fuoco."
+    desc: "*- Passiva:* Lo Spaventapasseri ha resistenza ai danni fisici ma subisce il doppio dei danni magici da fuoco."
 capacita_speciali:
   - name: "Visione del Terrore"
     desc: "*- Azione:* Spendere una Paura per far fissare lo Spaventapasseri a un PG entro distanza Prossima, infliggendo 2d8 danni magici e rendendolo *Vulnerabile* finché non tira con Speranza."

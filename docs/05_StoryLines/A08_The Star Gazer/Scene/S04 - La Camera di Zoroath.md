@@ -22,7 +22,7 @@ La camera da letto di [[Zoroath Mastu]] e il corridoio del secondo piano.
 
 ## Cosa apprendono i PG
 - Nella camera da letto, gli avventurieri trovano 10 abiti di buona fattura ma assai stravaganti, del valore di 15 monete d'oro ciascuno.
-- Investigare CD 15 rivela un volantino: "L'Allegra Compagnia - Musici, acrobati e danzatrici - Novità! Gyri-Gyri il pupazzo parlante".
+- Investigare Difficoltà 15 rivela un volantino: "L'Allegra Compagnia - Musici, acrobati e danzatrici - Novità! Gyri-Gyri il pupazzo parlante".
 - Nel corridoio, gli avventurieri scoprono un umano – uno dei saltimbanchi ingaggiati da [[Zoroath Mastu]] – intento a cannibalizzare i resti di una persona.
 
 ## Indizi

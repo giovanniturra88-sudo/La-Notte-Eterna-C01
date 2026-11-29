@@ -47,13 +47,13 @@ Una volta sconfitta [[Chiomabianca]], le anime - e le voci - saranno liberate ri
 
 ## Le Righe del Pentagramma
 
-Il sotterraneo contenuto in questo semipiano è composto da cinque righe, che rappresentano il rigo dei pentagrammi. Ogni rigo ha al suo interno un mimic con le sembianze di pianoforte che suona una nota specifica, rubando quella stessa nota dalla voce di chi lo ascolta. Il 6° rigo è una linea di confine tra il reale e il semipiano, sarà anche l'unico mezzo per i personaggi di tornare a casa. Una volta scese le scale, si accorgeranno che sono sparite nel nulla. Lanciare l'incantesimo Individuazione del magico o Arcana CD 16 rivelerà al gruppo di essere in un semipiano dove i normali incantesimi per spostarsi tra le dimensioni sembrano non funzionare.
+Il sotterraneo contenuto in questo semipiano è composto da cinque righe, che rappresentano il rigo dei pentagrammi. Ogni rigo ha al suo interno un mimic con le sembianze di pianoforte che suona una nota specifica, rubando quella stessa nota dalla voce di chi lo ascolta. Il 6° rigo è una linea di confine tra il reale e il semipiano, sarà anche l'unico mezzo per i personaggi di tornare a casa. Una volta scese le scale, si accorgeranno che sono sparite nel nulla. Lanciare l'incantesimo Individuazione del magico o Arcana Difficoltà 16 rivelerà al gruppo di essere in un semipiano dove i normali incantesimi per spostarsi tra le dimensioni sembrano non funzionare.
 
 ### Rigo 1: Nota Mi
 
-Il rigo del Mi presenta un pianoforte mimic con la facoltà di creare confusione: finché il pianoforte suona, tutto il rigo è sotto l'effetto dell'incantesimo confusione (CD 13); chi supera il tiro salvezza sarà immune all'effetto di confusione. Se un personaggio immune esce dal rigo del Mi e poi vi rientra e il pianoforte suona ancora, perde l'immunità e dovrà ripetere il tiro salvezza su Saggezza.
+Il rigo del Mi presenta un pianoforte mimic con la facoltà di creare confusione: finché il pianoforte suona, tutto il rigo è sotto l'effetto dell'incantesimo confusione (Difficoltà 13); chi supera il Tiro Reazione sarà immune all'effetto di confusione. Se un personaggio immune esce dal rigo del Mi e poi vi rientra e il pianoforte suona ancora, perde l'immunità e dovrà ripetere il Tiro Reazione di Istinto.
 
-In questo corridoio sono presenti 2 cubi gelatinosi a guardia del pianoforte, e tre trappole a tenaglia che emergono dal pavimento causando 2d8 danni perforanti, dimezzabili superando un tiro salvezza su Destrezza CD 14, e che si riarmano da sole dopo 1d3+2 turni.
+In questo corridoio sono presenti 2 cubi gelatinosi a guardia del pianoforte, e tre trappole a tenaglia che emergono dal pavimento causando 2d8 danni fisici perforanti, dimezzabili superando un Tiro Reazione di Agilità (14), e che si riarmano da sole dopo 1d3+2 turni.
 
 È collegato a una stanza a forma di nota (stanza C). In fondo a est del corridoio è presente una porta segreta che può essere azionata risolvendo l'enigma presente sotto la testa di drago della stanza C: il passaggio segreto una volta aperto conduce alla stanza D.
 
@@ -61,27 +61,27 @@ In questo corridoio sono presenti 2 cubi gelatinosi a guardia del pianoforte, e 
 
 Questo è il rigo di entrata dei personaggi: una volta che saranno entrati tutti, le scale scompariranno e non potranno più andarsene se non sconfiggendo [[Chiomabianca]]. Il semipiano è considerato separato dalla [[Dimora di Mortimer]] e quindi cercare di distruggere le pareti o il soffitto non riporterà i personaggi alla dimensione reale. Il rigo 6 è il 'cordone ombelicale' che unisce il semipiano a Neir ma potrà essere raggiunto solo dopo aver sconfitto la banshee.
 
-Il rigo del Sol presenta un pianoforte mimic con la facoltà di suonare una melodia maledetta: finché il pianoforte suona, tutto il rigo è sotto l'effetto dell'incantesimo scagliare maledizione CD 13, chi fallisce il tiro salvezza su Saggezza subirà svantaggio a tutti i tiri per colpire, soffrendo spasmi involontari a tempo di musica; chi supera il tiro salvezza sarà immune alla maledizione. Se un personaggio immune esce dal rigo del Sol e poi vi rientra e il pianoforte suona ancora, perde l'immunità e dovrà ripetere il tiro salvezza su Saggezza.
+Il rigo del Sol presenta un pianoforte mimic con la facoltà di suonare una melodia maledetta: finché il pianoforte suona, tutto il rigo è sotto l'effetto dell'incantesimo scagliare maledizione Difficoltà 13, chi fallisce il Tiro Reazione di Istinto subirà svantaggio a tutti i tiro attacco, soffrendo spasmi involontari a tempo di musica; chi supera il Tiro Reazione sarà immune alla maledizione. Se un personaggio immune esce dal rigo del Sol e poi vi rientra e il pianoforte suona ancora, perde l'immunità e dovrà ripetere il Tiro Reazione di Istinto.
 
 Il rigo 2 è collegato a due stanze (A e B) dove è presente una scala che scende e risale, facendo passare gli avventurieri sotto il livello del passaggio tra la stanza B e C.
 
 ### Rigo 3: Nota Si
 
-Per accedere al rigo 3 i personaggi devono aver scoperto il passaggio segreto della stanza D. Il rigo del Si presenta un pianoforte mimic con la facoltà di creare allucinazioni: finché il pianoforte suona tutto il rigo è sotto l'effetto dell'incantesimo allucinazione di forza CD 15, chi fallisce il tiro salvezza su Intelligenza subirà l'allucinazione di massi che si staccano dal soffitto colpendolo, spuntoni che sbucano dal pavimento e altre trappole, subendo 3d6 danni psichici; chi supera il tiro salvezza sarà immune all'allucinazione. Se un personaggio immune esce dal rigo del Si e poi vi rientra e il pianoforte suona ancora, perde l'immunità e dovrà ripetere il tiro salvezza su Saggezza.
+Per accedere al rigo 3 i personaggi devono aver scoperto il passaggio segreto della stanza D. Il rigo del Si presenta un pianoforte mimic con la facoltà di creare allucinazioni: finché il pianoforte suona tutto il rigo è sotto l'effetto dell'incantesimo allucinazione di forza Difficoltà 15, chi fallisce il Tiro Reazione di Conoscenza subirà l'allucinazione di massi che si staccano dal soffitto colpendolo, spuntoni che sbucano dal pavimento e altre trappole, subendo 3d6 danni magici psichici; chi supera il Tiro Reazione sarà immune all'allucinazione. Se un personaggio immune esce dal rigo del Si e poi vi rientra e il pianoforte suona ancora, perde l'immunità e dovrà ripetere il Tiro Reazione di Istinto.
 
-Il rigo 3 è collegato a due stanze (D ed E), e due passaggi di scale che passano sotto ai corridoi delle stanze A, C e B. Il sottopassaggio a est nasconde una vera trappola a soffitto: se viene attivata fa scendere delle lame acuminate che infliggono 2d10 danni perforanti, dimezzabili con un tiro salvezza su Destrezza CD 12.
+Il rigo 3 è collegato a due stanze (D ed E), e due passaggi di scale che passano sotto ai corridoi delle stanze A, C e B. Il sottopassaggio a est nasconde una vera trappola a soffitto: se viene attivata fa scendere delle lame acuminate che infliggono 2d10 danni fisici perforanti, dimezzabili con un Tiro Reazione di Agilità (12).
 
 ### Rigo 4: Nota Re
 
-Il rigo del Re è accessibile solamente trovando il passaggio segreto celato nella stanza D (CD 16). Questo rigo non ha stanze collegate.
+Il rigo del Re è accessibile solamente trovando il passaggio segreto celato nella stanza D (Difficoltà 16). Questo rigo non ha stanze collegate.
 
-Il rigo del Re presenta un pianoforte mimic con la facoltà di animare i defunti: appena la porta verrà aperta e i personaggi sentiranno la musica, delle ossa sul pavimento inizieranno ad animarsi e il gruppo verrà attaccato da 8 scheletri, 8 zombi e un wight, che i PG potranno identificare come il corpo defunto di [[Mortimer]]. Finché il pianoforte suonerà, il wight non potrà essere sconfitto. Se scende a 0 PF ritornerà dopo 1 round evocando altri 2 scheletri e 2 zombi. Se i personaggi distruggeranno il pianoforte il wight si trasformerà in una statua di cristallo, mentre l'anima del bardo sarà finalmente libera, senza però poter uscire dal semipiano fino alla sconfitta di [[Chiomabianca]].
+Il rigo del Re presenta un pianoforte mimic con la facoltà di animare i defunti: appena la porta verrà aperta e i personaggi sentiranno la musica, delle ossa sul pavimento inizieranno ad animarsi e il gruppo verrà attaccato da 8 scheletri, 8 zombi e un wight, che i PG potranno identificare come il corpo defunto di [[Mortimer]]. Finché il pianoforte suonerà, il wight non potrà essere sconfitto. Se scende a 0 PF ritornerà dopo 1 turni evocando altri 2 scheletri e 2 zombi. Se i personaggi distruggeranno il pianoforte il wight si trasformerà in una statua di cristallo, mentre l'anima del bardo sarà finalmente libera, senza però poter uscire dal semipiano fino alla sconfitta di [[Chiomabianca]].
 
 ### Rigo 5: Nota FA
 
 L'ultima riga è la nota del Fa e vi si accede soltanto dalla stanza F. Questo rigo presenta un pianoforte mimic con la facoltà di evocare uno shimbyaleth (Mostri ed Eroi): la creatura apparirà davanti al pianoforte e attaccherà tutti gli intrusi. Se viene uccisa, un altro shimbyaleth viene evocato nel turno successivo dal pianoforte mimic, finché il pianoforte non viene distrutto.
 
-Sono presenti inoltre 2 cubi gelatinosi come guardiani e sono presenti tre trappole a tenaglia che emergono dal pavimento causando 2d8 danni perforanti, dimezzabili superando un tiro salvezza su destrezza CD 14, e che si riarmano da sole dopo 1d3 turni.
+Sono presenti inoltre 2 cubi gelatinosi come guardiani e sono presenti tre trappole a tenaglia che emergono dal pavimento causando 2d8 danni fisici perforanti, dimezzabili superando un Tiro Reazione di destrezza (14), e che si riarmano da sole dopo 1d3 turni.
 
 ### Rigo 6: Nota Senza-Suono
 
@@ -109,7 +109,7 @@ La stanza B ha le pareti e il soffitto completamente dipinti da spartiti musical
 
 Sulla parete sud di questa stanza è presente una testa di drago nero impagliata. Dalle sue fauci aperte fuoriesce un gas velenoso che riempie tutta la stanza. Il gas è incolore, ha un leggero odore d'erba marcia ma non esce dal tracciato delle mattonelle nere, come se una forza invisibile lo trattenesse all'interno della stanza.
 
-I personaggi che entrano nella stanza devono effettuare un tiro salvezza su Costituzione CD 14 o essere avvelenati e subire 2d8 danni da veleno per ogni round in cui rimangono all'interno della stanza. Per interrompere il flusso di gas è necessario chiudere la bocca del drago, individuando il meccanismo nascosto nella mascella con una prova di Indagare CD 12. Interrotto il flusso, la stanza si purifica in 1d4 round. Con una seconda prova di Indagare CD 14 è possibile individuare il meccanismo che sblocca il passaggio segreto che dal rigo 1 permette di accedere alla stanza D.
+I personaggi che entrano nella stanza devono effettuare un Tiro Reazione di Forza (14) o essere avvelenati e subire 2d8 danni fisici da veleno per ogni round in cui rimangono all'interno della stanza. Per interrompere il flusso di gas è necessario chiudere la bocca del drago, individuando il meccanismo nascosto nella mascella con una Tiro Conoscenza (12). Interrotto il flusso, la stanza si purifica in 1d4 turni. Con una seconda Tiro Conoscenza (14) è possibile individuare il meccanismo che sblocca il passaggio segreto che dal rigo 1 permette di accedere alla stanza D.
 
 ### Stanza D
 
@@ -128,14 +128,14 @@ La quinta domanda verrà fatta solo dopo qualche loro curiosità riguardo [[Mort
 
 L'occhio ha 110 PF e CA 16. Se viene attaccato si difenderà con i seguenti incantesimi, che eseguirà con l'ordine descritto fino alla sua distruzione o finché i PG non lasceranno la stanza:
 - Sguardo penetrante (nauseato);
-- Onda distruttiva (danni necrotici);
+- Onda distruttiva (danni magici necrotici);
 - Catena di fulmini.
 
 Nella parte sud è presente uno scrigno che contiene i seguenti tesori: 1000 imperiali d'argento, pugnale d'argento +2 (maledetto), una pozione della Chiaroveggenza e una pietra di Ioun (sostentamento).
 
 ### Stanza E
 
-Questa stanza è completamente immersa in una sorta di nebbia maleodorante: il pavimento è pieno di ossa e ed ectoplasma. Al suo interno si nasconde uno spettro. È l'ultimo guardiano prima di incontrare [[Chiomabianca]]: lo spettro attacca la prima volta con sorpresa se i PG non superano una prova di Percezione (CD 16). Lo spettro non inseguirà i personaggi fuori dalle mattonelle nere.
+Questa stanza è completamente immersa in una sorta di nebbia maleodorante: il pavimento è pieno di ossa e ed ectoplasma. Al suo interno si nasconde uno spettro. È l'ultimo guardiano prima di incontrare [[Chiomabianca]]: lo spettro attacca la prima volta con sorpresa se i PG non superano una Tiro Istinto (16). Lo spettro non inseguirà i personaggi fuori dalle mattonelle nere.
 
 A nord si apre un corridoio che conduce alla stanza F.
 

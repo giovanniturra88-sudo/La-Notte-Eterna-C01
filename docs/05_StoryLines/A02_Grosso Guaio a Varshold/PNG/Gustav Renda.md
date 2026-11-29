@@ -32,7 +32,7 @@ Partecipa ai festeggiamenti della Notte della Luna Smunta fingendosi un uomo aff
 
 ## Segreti
 - Le monete di [[Gustav Renda]] sono contraffazioni.
-- La truffa può essere scoperta con una prova di Intuizione (CD 15) o Percezione (CD 20).
+- La truffa può essere scoperta con una Tiro Istinto (15) o Percezione (Difficoltà 20).
 
 ## Relazioni
 ### Alleati

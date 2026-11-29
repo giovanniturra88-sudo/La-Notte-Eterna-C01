@@ -76,16 +76,16 @@ Il suo passato da sicario può essere scoperto.
 - **Velocità:** 12 m
 - **Tiri Salvezza:** Des +5, For +2
 - **Abilità:** Furtività +7*, Intuito +5, Acrobazia +5, Storia +4, Inganno +3, Persuasione +3
-- **Sensi:** Scurovisione 18 metri, Percezione passiva 10
+- **Sensi:** vede nel buio 18 metri, **Percepire:** 10
 - **Lingue:** Imperiale, Karevi
 - **Grado sfida:** 3 (700 PE)
 - *Sabira raddoppia la sua competenza in questa abilità.
 - **Karevi:** Vedere le capacità di razza dei Karevi sul manuale base de La Notte Eterna 5e.
 - **Verme nell'ombra:** Quando [[Sabira]] si trova in oscurità o in luce fioca la sua velocità di movimento aumenta di 3 m.
-- **Colpo di tenebra (1/turno):** Quando [[Sabira]] si trova in condizioni di oscurità e colpisce una creatura con un attacco, può infliggere danni necrotici al bersaglio, in aggiunta ai danni dell'arma. I danni extra sono 7 (3d4).
+- **Colpo di tenebra (1/turno):** Quando [[Sabira]] si trova in condizioni di oscurità e colpisce una creatura con un attacco, può infliggere danni magici necrotici al bersaglio, in aggiunta ai danni dell'arma. I danni extra sono 7 (3d4).
 - **Azioni:**
-  - Multiattacco. [[Sabira]] può effettuare tre attacchi senz'armi.
-  - Attacco senz'armi. Attacco senz'armi: +5 al tiro per colpire, portata 1,5 m, un bersaglio. Colpito: 5 (1d4 +3) danni contundenti.
+  - **Attacchi Multipli - Azione:** [[Sabira]] può effettuare tre attacchi senz'armi.
+  - Attacco senz'armi. Attacco senz'armi: +5 al tiro attacco, portata 1,5 m, un bersaglio. Colpito: 5 (1d4 +3) danni fisici contundenti.
 - **Attributi:** FOR 10 (+0), DES 16 (+3), COS 14 (+2), INT 14 (+2), SAG 16 (+3), CAR 12 (+1)
 
 ## Citazione

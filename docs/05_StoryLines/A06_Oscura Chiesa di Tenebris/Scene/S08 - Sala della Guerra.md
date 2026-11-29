@@ -27,13 +27,13 @@ Trovare la scala a chiocciola nascosta.
 - È solo in questo luogo che vengono aperti i dispacci sigillati, al cospetto dei più alti funzionari del culto.
 - Si può accedere al piano più basso del sotterraneo tramite una scala a chiocciola nascosta.
 - Il meccanismo per rilevarla si aziona tramite una chiave che il capitano delle guardie porta al collo e che va posta in una serratura nascosta sul bordo del tavolo.
-- La serratura può essere individuata superando una prova di Indagare (CD 16).
+- La serratura può essere individuata superando una Tiro Conoscenza (16).
 
 ## Indizi
 ### La Mappa
 La mappa dettagliata dello [[Xanesh]] indica le operazioni del culto.
 ### La Serratura Nascosta
-La serratura nascosta sul bordo del tavolo può essere individuata con una prova di Indagare (CD 16).
+La serratura nascosta sul bordo del tavolo può essere individuata con una Tiro Conoscenza (16).
 
 ## Atmosfera
 L'atmosfera è strategica e minacciosa.

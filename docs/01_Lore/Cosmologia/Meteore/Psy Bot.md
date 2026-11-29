@@ -25,7 +25,7 @@ Quando il suo portatore sostiene una prova importante, Psy Bot può fornire Vant
 ## Sviluppo
 Il GM può far avanzare Psy Bot dopo una prova decisiva o un evento emotivamente importante. Ogni fase sostituisce o integra quella precedente senza recuperare usi spesi.
 
-- **Fase 1 — Malfunzionante:** Psy Bot è minuscolo e potrebbe mancargli un arto. I suoi cannoni non funzionano, ma su comando può autodistruggersi. Le creature entro portata Vicina effettuano una reazione di Agilità contro la Difficoltà del GM: se falliscono subiscono 3d10 danni da fuoco; se riescono dimezzano i danni. P.B. si ripara solo dopo un intervento straordinario.
+- **Fase 1 — Malfunzionante:** Psy Bot è minuscolo e potrebbe mancargli un arto. I suoi cannoni non funzionano, ma su comando può autodistruggersi. Le creature entro portata Vicina effettuano una reazione di Agilità contro la Difficoltà del GM: se falliscono subiscono 3d10 danni magici da fuoco; se riescono dimezzano i danni. P.B. si ripara solo dopo un intervento straordinario.
 - **Fase 2 — Riparato:** una volta per scena può attivare **Dardo di Fuoco** contro un bersaglio entro distanza Lontana, infliggendo 1d10 danni. Il colpo richiede una Prova di Tratto del portatore o del costrutto, con Difficoltà stabilita dal GM.
 - **Fase 3 — Cannoni:** Psy Bot può librarsi a portata Prossima e planare fino a terra. Le sue braccia diventano cannoni; durante un uso di Dardo di Fuoco può colpire due bersagli distinti, dividendo fra loro 1d10 danni totali.
 - **Fase 4 — Ali:** una volta per scena può volare fino a portata Remota per attraversare l'area corrente. La gittata di Dardo di Fuoco diventa Remota e il danno 2d10.

@@ -13,7 +13,7 @@ status: Canonico
  * **Zanne Feroci:** **+4** | Ravvicinata | **2d8+6** Tagliente
  * **Pestone Sanguinario:** **+3** | Ravvicinata | **2d6+5** Contundente
 * **Tratti e Capacità:**
- * **Alone di Insetti - Azione:** **Marcare 1 Stress**; un bersaglio entro distanza Prossima effettua un Tiro Reazione di Istinto o subisce 1d8 danni da veleno e marca 1 Stress.
+ * **Alone di Insetti - Azione:** **Marcare 1 Stress**; un bersaglio entro distanza Prossima effettua un Tiro Reazione di Istinto o subisce 1d8 danni fisici da veleno e marca 1 Stress.
  * **Tenacia Mortale - Reazione:** Quando il Bonguru viene sconfitto, effettua subito un attacco standard contro una creatura entro distanza Ravvicinata prima di essere rimosso.
 
 ```statblock
@@ -34,7 +34,7 @@ attacchi:
     desc: "**+3** | Ravvicinata | **2d6+5** Contundente"
 tratti:
   - name: "Alone di Insetti"
-    desc: "*- Azione:* **Marcare 1 Stress**; un bersaglio entro distanza Prossima effettua un Tiro Reazione di Istinto o subisce 1d8 danni da veleno e marca 1 Stress."
+    desc: "*- Azione:* **Marcare 1 Stress**; un bersaglio entro distanza Prossima effettua un Tiro Reazione di Istinto o subisce 1d8 danni fisici da veleno e marca 1 Stress."
   - name: "Tenacia Mortale"
     desc: "*- Reazione:* Quando il Bonguru viene sconfitto, effettua subito un attacco standard contro una creatura entro distanza Ravvicinata prima di essere rimosso."
 ```

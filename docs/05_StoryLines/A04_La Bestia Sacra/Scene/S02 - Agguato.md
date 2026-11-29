@@ -39,7 +39,7 @@ Il fitto della selva di alberi-fungo, a ovest della [[Baia di Redoro]].
 - Se gli avventurieri rifiutano la sua offerta, [[Alysara]] si congeda, impegnandosi a cercare un altro momento opportuno per completare la sua missione.
 
 ## Atmosfera
-Mentre gli avventurieri sono occupati a orientarsi (Sopravvivenza CD 13) per trovare la via di uscita dalla selva, dalle ombre emergono delle misteriose figure ammantate di nero. I personaggi devono superare una prova di Percezione CD 16 o essere colti alla sprovvista.
+Mentre gli avventurieri sono occupati a orientarsi (Sopravvivenza Difficoltà 13) per trovare la via di uscita dalla selva, dalle ombre emergono delle misteriose figure ammantate di nero. I personaggi devono superare una Tiro Istinto (16) o essere colti alla sprovvista.
 
 ## Prossime Scene
 - [[S03 - Il Circolo dei Segreti Attacca]]

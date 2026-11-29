@@ -30,7 +30,7 @@ Evochi una lama di energia bluastra con 3 usi. Puoi attivarla come arma a portat
 * **Durata:** fino al termine della scena
 * **Gittata:** Remota
 
-Evochi un vento gelido in un'area a portata Remota. L'area diventa oscurata e chi vi entra o vi inizia il turno effettua un Tiro Reazione di Forza. Con un fallimento subisce `2d6` danni da freddo ed è **Trattenuto** fino alla fine del proprio turno successivo; con un successo subisce metà danno. Il ghiaccio si spezza se la creatura subisce danni da fuoco.
+Evochi un vento gelido in un'area a portata Remota. L'area diventa oscurata e chi vi entra o vi inizia il turno effettua un Tiro Reazione di Forza. Con un fallimento subisce `2d6` danni magici da freddo ed è **Trattenuto** fino alla fine del proprio turno successivo; con un successo subisce metà danno. Il ghiaccio si spezza se la creatura subisce danni magici da fuoco.
 
 ---
 
@@ -63,4 +63,4 @@ Mentre ti muovi, i tuoi passi scuotono il suolo. Ogni creatura a terra entro git
 * **Durata:** fino al termine della scena
 * **Gittata:** Area Prossima
 
-Un'aura necromantica fa spuntare mani scheletriche dal terreno in un'area attorno a te. Chiunque non sia designato da te vi entra effettua un Tiro Reazione di Agilità. Con un fallimento subisce `2d6+2` danni necrotici ed è **Trattenuto** fino alla fine del proprio turno successivo; con un successo subisce metà danno. Una creatura Trattenuta subisce nuovamente il danno solo quando inizia il turno nell'area.
+Un'aura necromantica fa spuntare mani scheletriche dal terreno in un'area attorno a te. Chiunque non sia designato da te vi entra effettua un Tiro Reazione di Agilità. Con un fallimento subisce `2d6+2` danni magici necrotici ed è **Trattenuto** fino alla fine del proprio turno successivo; con un successo subisce metà danno. Una creatura Trattenuta subisce nuovamente il danno solo quando inizia il turno nell'area.

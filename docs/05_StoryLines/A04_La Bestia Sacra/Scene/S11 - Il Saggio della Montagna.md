@@ -32,7 +32,7 @@ Una maestosa catena montuosa.
 - Per ulteriori dettagli, fare riferimento alla sezione Conclusioni che fornisce ulteriori informazioni sulle possibili soluzioni alla storia.
 
 ## Ricompensa
-- **Benedizione di Lurtan:** ogni personaggio ottiene un bonus permanente alla Costituzione di +2, immunità ai danni da veleno e immunità alla condizione di avvelenato.
+- **Benedizione di Lurtan:** ogni personaggio ottiene un bonus permanente alla Costituzione di +2, immunità ai danni fisici da veleno e immunità alla condizione di avvelenato.
 
 ## Prossime Scene
 - [[S12 - Niente Sarà Più lo Stesso]]

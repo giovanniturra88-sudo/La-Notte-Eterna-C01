@@ -14,6 +14,6 @@ La Balestra della Vita non necessita di proiettili e scaglia un dardo lucente di
 Come Reazione, una volta per scena, il portatore può spendere 1 Stress per deviare un proiettile rivolto contro sé stesso o una creatura visibile entro portata Vicina. Il bersaglio riduce il danno di una soglia; se il danno così ridotto sarebbe Minore, il proiettile è deviato completamente.
 
 ## Balestra della Morte
-È la controparte della Balestra della Vita e funziona allo stesso modo, ma può colpire esclusivamente creature viventi. Non possiede il potere di deviare i proiettili; contro un essere vivente, un colpo riuscito infligge `1d10` danni necrotici e, con Speranza, ulteriori `1d6` danni. Costrutti, non morti e oggetti restano intatti.
+È la controparte della Balestra della Vita e funziona allo stesso modo, ma può colpire esclusivamente creature viventi. Non possiede il potere di deviare i proiettili; contro un essere vivente, un colpo riuscito infligge `1d10` danni magici necrotici e, con Speranza, ulteriori `1d6` danni. Costrutti, non morti e oggetti restano intatti.
 
 Per entrambe le balestre, il GM decide se il bersaglio appartiene alla categoria richiesta in base alla sua natura narrativa, non alle sole origini dei danni.

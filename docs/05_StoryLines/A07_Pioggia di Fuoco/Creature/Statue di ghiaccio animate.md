@@ -25,7 +25,7 @@ Compare nella Camera delle statue congelate della [[Caverna dei Cristalli]].
 - Velocità 9 m
 - Resistenze ai Danni: contundente, perforante e tagliente da armi non magiche e non adamentine
 - Immunità ai Danni: freddo, veleno
-- Immunità alle Condizioni: affascinato, avvelenato, paralizzato, pietrificato, sfinimento, spaventato
+- Immunità alle Condizioni: Affascinato, Avvelenato, Trattenuto, Pietrificato, sfinimento, Terrorizzato
 - Sfida 2 (450 PE)
 - Forma Immutabile; Falso Aspetto
 ## Collegamenti

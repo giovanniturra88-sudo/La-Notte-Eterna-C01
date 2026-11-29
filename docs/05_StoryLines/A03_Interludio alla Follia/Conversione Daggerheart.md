@@ -44,7 +44,7 @@ I personaggi scopriranno la canzone segreta di [[Mortimer]]?
 [[Mortimer]] non rivela mai direttamente come si accede alla [[Chiave di Violino]].
 ### Escalation
 1. I personaggi non trovano lo spartito della danza macabra.
-2. Suonano note a caso, subendo danni necrotici.
+2. Suonano note a caso, subendo danni magici necrotici.
 3. L'enigma del rituale non viene risolto.
 4. I personaggi rimangono intrappolati nella casa.
 ### Risoluzione

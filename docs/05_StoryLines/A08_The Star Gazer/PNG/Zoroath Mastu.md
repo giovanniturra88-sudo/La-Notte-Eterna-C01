@@ -38,7 +38,7 @@ In occasione del decimo anniversario della Casa delle Cose Assurde, Zoroath ha d
 ### Il Volantino
 Nel taschino di uno degli abiti del guardaroba si trova un volantino dai colori vivaci: "L'Allegra Compagnia - Musici, acrobati e danzatrici - Novità! Gyri-Gyri il pupazzo parlante".
 ### La Morte
-Zoroath è trovato nudo, disteso e infilzato da centinaia di spilli nel suo studio. Medicina CD 14 rivela che era ancora in vita quando gli sono stati cavati gli occhi e strappata la lingua.
+Zoroath è trovato nudo, disteso e infilzato da centinaia di spilli nel suo studio. Medicina Difficoltà 14 rivela che era ancora in vita quando gli sono stati cavati gli occhi e strappata la lingua.
 
 ## Relazioni
 ### Alleati

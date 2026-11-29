@@ -13,7 +13,7 @@ luoghi:
 Antagonista Secondario. Halfling e primo cittadino di [[Exran]].
 
 ## Descrizione
-[[Jamino]] è un halfling (neutrale malvagio, bardo 3) originario di Milfor ma da tempo trapiantato in [[Exran]]. È l'esponente locale della [[Gilda degli Archivisti]] e si presenta come un affabile burocrate; dietro questa facciata innocua si nasconde però un meschino arrivista pronto a tutto.
+[[Jamino]] è un halfling (di indole malvagia, bardo 3) originario di Milfor ma da tempo trapiantato in [[Exran]]. È l'esponente locale della [[Gilda degli Archivisti]] e si presenta come un affabile burocrate; dietro questa facciata innocua si nasconde però un meschino arrivista pronto a tutto.
 
 ## Personalità
 - Ambizioso

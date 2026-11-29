@@ -13,7 +13,7 @@ status: Canonico
  * **Sferzata d'Ombra:** **+3** | Ravvicinata | **2d8+4** Necrotico
  * **Buio Terrificante:** **+3** | Area Ravvicinata | **2d10** Necrotico; in caso di successo, il bersaglio perde 1 Speranza.
 * **Tratti e Capacità:**
- * **Forma d'Ombra - Passiva:** L’Elementale riduce di 1 i PF marcati da attacchi fisici non magici; i danni radianti gli fanno marcare 1 PF aggiuntivo.
+ * **Forma d'Ombra - Passiva:** L’Elementale riduce di 1 i PF marcati da attacchi fisici non magici; i danni magici radianti gli fanno marcare 1 PF aggiuntivo.
  * **Lanciare il Buio - Azione:** **Marcare 1 Stress**; fino alla fine del proprio prossimo turno, l’area entro distanza Prossima è oscurata e le creature nemiche vi hanno svantaggio sugli attacchi.
 
 ```statblock
@@ -34,7 +34,7 @@ attacchi:
     desc: "**+3** | Area Ravvicinata | **2d10** Necrotico; in caso di successo, il bersaglio perde 1 Speranza."
 tratti:
   - name: "Forma d'Ombra"
-    desc: "*- Passiva:* L’Elementale riduce di 1 i PF marcati da attacchi fisici non magici; i danni radianti gli fanno marcare 1 PF aggiuntivo."
+    desc: "*- Passiva:* L’Elementale riduce di 1 i PF marcati da attacchi fisici non magici; i danni magici radianti gli fanno marcare 1 PF aggiuntivo."
   - name: "Lanciare il Buio"
     desc: "*- Azione:* **Marcare 1 Stress**; fino alla fine del proprio prossimo turno, l’area entro distanza Prossima è oscurata e le creature nemiche vi hanno svantaggio sugli attacchi."
 ```

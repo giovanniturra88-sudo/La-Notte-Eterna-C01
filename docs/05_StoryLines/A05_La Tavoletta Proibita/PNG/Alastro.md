@@ -99,15 +99,15 @@ Alastro non cederà la [[Tavoletta Proibita]] senza combattere, continuando a di
 - **Velocità:** 9 m
 - **Tiri Salvezza:** Carisma +6, Destrezza +4
 - **Abilità:** Inganno +6, Intrattenere +6, Persuasione +6, Arcana +4
-- **Sensi:** Percezione passiva 12
+- **Sensi:** **Percepire:** 12
 - **Lingue:** Imperiale
 - **Sfida:** 1/2 (100 PE)
-- **Posseduto:** Lo spirito di [[Marut]] abita il corpo di Alastro ma non lo possiede. Alastro segue i comandi di [[Marut]] come se fosse sotto l'effetto di "dominio mentale". Alastro inoltre possiede resistenza ai danni necrotici e da fuoco ed è immune alla condizione spaventato e affascinato.
-- **Incantesimi:** Alastro è un incantatore di 1° livello. La sua caratteristica da incantatore è Carisma (tiro salvezza degli incantesimi CD 14, +6 al tiro per colpire degli attacchi con incantesimo).
-  - Trucchetti (A Volontà): beffa crudele, illusione minore
+- **Posseduto:** Lo spirito di [[Marut]] abita il corpo di Alastro ma non lo possiede. Alastro segue i comandi di [[Marut]] come se fosse sotto l'effetto di "dominio mentale". Alastro inoltre possiede resistenza ai danni magici necrotici e da fuoco ed è immune alla condizione Terrorizzato e affascinato.
+- **Incantesimi:** Alastro è un incantatore di 1° livello. La sua caratteristica da incantatore è Carisma (Difficoltà del Tiro Incantesimo 14, +6 al tiro attacco degli attacchi con incantesimo).
+  - Effetti minori (a volontà): beffa crudele, illusione minore
   - 1° livello (2 slot): amicizia con gli animali, parlare con gli animali, passo veloce, risata incontenibile
 - **Azioni:**
-  - Scimitarra. Attacco con Arma in Mischia: +4 al tiro per colpire, portata 1,5 m, un bersaglio. Colpito: 5 (1d6 +2) danni taglienti.
+  - Scimitarra. Attacco con Arma in Mischia: +4 al tiro attacco, portata 1,5 m, un bersaglio. Colpito: 5 (1d6 +2) danni fisici taglienti.
 - **Attributi:** FOR 12 (+1), DES 15 (+2), COS 15 (+2), INT 15 (+2), SAG 14 (+2), CAR 18 (+4)
 
 ## Citazione

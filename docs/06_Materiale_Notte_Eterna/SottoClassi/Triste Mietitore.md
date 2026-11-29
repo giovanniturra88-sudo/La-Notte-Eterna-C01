@@ -32,7 +32,7 @@ Paladini risorti per volere di [[Krea]], che non seguono la via del bene o del m
 ---
 
 ### Maestria
-**_Avatar della Dama Nera:_** Una volta per riposo lungo puoi spendere **3 Speranze** per assumere la forma scheletrica di [[Krea]] fino alla fine della scena. Puoi volare; una volta durante la trasformazione riduci di una soglia i danni necrotici subiti. Fino a due volte nella scena, quando metti a marco un attacco, cancella **1 Stress**.
+**_Avatar della Dama Nera:_** Una volta per riposo lungo puoi spendere **3 Speranze** per assumere la forma scheletrica di [[Krea]] fino alla fine della scena. Puoi volare; una volta durante la trasformazione riduci di una soglia i danni magici necrotici subiti. Fino a due volte nella scena, quando metti a marco un attacco, cancella **1 Stress**.
 
 ---
 

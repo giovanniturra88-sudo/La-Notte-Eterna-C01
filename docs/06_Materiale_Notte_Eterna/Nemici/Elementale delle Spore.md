@@ -13,7 +13,7 @@ status: Canonico
  * **Tocco Fungino:** **+3** | Ravvicinata | **2d6+4** Veleno
  * **Nube di Spore:** **+3** | Area Ravvicinata | **2d8** Veleno; chi viene colpito è *Vulnerabile* fino alla fine del proprio prossimo turno.
 * **Tratti e Capacità:**
- * **Esplosione alla Morte - Reazione:** Quando viene sconfitto, le creature entro distanza Ravvicinata effettuano un Tiro Reazione di Agilità o subiscono 2d6 danni da veleno.
+ * **Esplosione alla Morte - Reazione:** Quando viene sconfitto, le creature entro distanza Ravvicinata effettuano un Tiro Reazione di Agilità o subiscono 2d6 danni fisici da veleno.
 
 ```statblock
 layout: DaggerHeart Nemici
@@ -33,5 +33,5 @@ attacchi:
     desc: "**+3** | Area Ravvicinata | **2d8** Veleno; chi viene colpito è *Vulnerabile* fino alla fine del proprio prossimo turno."
 tratti:
   - name: "Esplosione alla Morte"
-    desc: "*- Reazione:* Quando viene sconfitto, le creature entro distanza Ravvicinata effettuano un Tiro Reazione di Agilità o subiscono 2d6 danni da veleno."
+    desc: "*- Reazione:* Quando viene sconfitto, le creature entro distanza Ravvicinata effettuano un Tiro Reazione di Agilità o subiscono 2d6 danni fisici da veleno."
 ```

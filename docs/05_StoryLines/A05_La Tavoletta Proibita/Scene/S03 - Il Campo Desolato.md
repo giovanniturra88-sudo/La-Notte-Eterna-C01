@@ -41,12 +41,12 @@ Attraversare le difese erette da [[Marut]] e raggiungere il [[Pozzo dei Sigilli]
 ## Primo Cerchio
 Un primo cerchio, più esterno, è ricoperto da una lussureggiante vegetazione, al cui interno si celano 16 [[Arbusto Maligno|arbusti maligni]] e 10 [[Rampicante Maligno|rampicanti maligni]], che presidiano la zona senza però uscire dal limitare del campo.
 
-I personaggi che attraversano questa prima zona di piante senza rimanere entro 3 metri dalla [[Tavoletta Proibita]] iniziano a muoversi al rallentatore, come da effetti dell'incantesimo lentezza (CD 16).
+I personaggi che attraversano questa prima zona di piante senza rimanere entro 3 metri dalla [[Tavoletta Proibita]] iniziano a muoversi al rallentatore, come da effetti dell'incantesimo lentezza (Difficoltà 16).
 
 ## Secondo Cerchio
 Il cratere di circa 10 metri di diametro con pareti molto ripide, risultato dell'impatto della meteora, separa la zona più interna del secondo cerchio. Sull'argine esterno del cratere sono cresciuti degli strani funghi luminescenti, le cui spore sono causa degli effetti dell'inaridimento dei campi della città.
 
-L'interno del cratere è invece completamente secco e riarso: appena passata la cresta del cratere i personaggi subiscono gli effetti dell'incantesimo inaridire (CD 14). Chi si trova entro 3 metri dalla [[Tavoletta Proibita]] dimezza invece i danni, o li annulla se supera il tiro salvezza.
+L'interno del cratere è invece completamente secco e riarso: appena passata la cresta del cratere i personaggi subiscono gli effetti dell'incantesimo inaridire (Difficoltà 14). Chi si trova entro 3 metri dalla [[Tavoletta Proibita]] dimezza invece i danni, o li annulla se supera il Tiro Reazione.
 
 A guardia dell'entrata del pozzo ci sono due [[Smarrito|smarriti]], richiamati qui dal volere di [[Marut]]. Gli smarriti non faranno passare nessuno, nemmeno con la [[Tavoletta Proibita]], ma non inseguiranno gli intrusi fuori dal cratere.
 

@@ -36,7 +36,7 @@ Gli avventurieri sono chiamati a compiere un'ardua scelta: potranno sostenere [[
 
 ## Indizi
 ### Unirsi alla rivolta dei vampiri
-I personaggi accolgono la proposta di infiltrarsi nelle segrete del Consiglio Hjilaki e rubare un reliquiario che contiene i canini di Arkanis, Luaar, Nefertiri e Uzkal. Durante la missione, affronteranno varie trappole (CD 18) e dovranno scontrarsi con n. 4 guardie scelte hjilaki e 2 cacciatori di anime.
+I personaggi accolgono la proposta di infiltrarsi nelle segrete del Consiglio Hjilaki e rubare un reliquiario che contiene i canini di Arkanis, Luaar, Nefertiri e Uzkal. Durante la missione, affronteranno varie trappole (Difficoltà 18) e dovranno scontrarsi con n. 4 guardie scelte hjilaki e 2 cacciatori di anime.
 ### In missione per Agan
 Gli avventurieri si uniscono ad [[Agan]] nella sua battaglia contro la dragona [[Azanzan]]. Prima di fronteggiare il drago dovranno distruggere i tre comandanti dell'esercito di [[Azanzan]] (n. 3 draconidi guerrieri di 12° livello) che potranno rivelargli anche dove si nasconde la loro sovrana.
 ### Agli ordini della Matrona di Sangue

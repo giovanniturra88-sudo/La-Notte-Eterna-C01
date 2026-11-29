@@ -16,8 +16,8 @@ Non appena nota la presenza degli avventurieri riacquista vigore ed emette un gr
 - **Soglie di Danno:** 10 / 20
 - **Punti Ferita:** 7
 - **Stress:** 4
-- **Artiglio — Mischia:** 1d10 danni taglienti. Con Speranza, il bersaglio subisce anche 1 Stress.
-- **Morso — Prossima:** 1d12 danni perforanti.
+- **Artiglio — Mischia:** 1d10 danni fisici taglienti. Con Speranza, il bersaglio subisce anche 1 Stress.
+- **Morso — Prossima:** 1d12 danni fisici perforanti.
 - **Resistenza Agonistica — Passiva:** i Tiri Reazione contro gli effetti magici del Fante avvengono con Svantaggio per chi li impone; il Fante è resistente al fuoco e al freddo e immune al veleno.
 - **Vista del Demone — Passiva:** vede nel buio fino alla distanza Lontana e distingue illusioni e occultamento magico ordinari.
 - **Assalto Furioso — Spotlight:** il GM può mettere in pericolo fino a due bersagli in Mischia o uno in Mischia e uno alla portata Prossima; risolve gli attacchi separatamente senza concatenare automaticamente l'esito.

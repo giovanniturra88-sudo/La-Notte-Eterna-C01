@@ -7,7 +7,7 @@ storyline:
 # Golem di Argilla Potenziato
 
 ## Descrizione
-Il Golem di Argilla Potenziato è un costrutto enorme di taglia enorme, senza allineamento. Emerge da un profondo baratro oscuro durante l'ammonizione del [[Circolo dei Segreti]].
+Il Golem di Argilla Potenziato è un costrutto enorme di taglia enorme, senza indole definita. Emerge da un profondo baratro oscuro durante l'ammonizione del [[Circolo dei Segreti]].
 
 ## Aspetto
 Il Golem di Argilla Potenziato è un costrutto enorme di argilla contaminata.
@@ -41,23 +41,23 @@ Il Golem di Argilla Potenziato emerge durante l'ammonizione del Circolo.
   - *Severe:* 12+
 - **Velocità:** 12 m
 - **Immunità ai Danni:** acido, veleno, psichico; contundente, perforazione e taglio da attacchi non magici con armi non adamantine
-- **Immunità alle condizioni:** ammaliato, avvelenato, esausto, paralizzato, pietrificato, spaventato
-- **Sensi:** Scurovisione 18 m, Percezione passiva 9
+- **Immunità alle condizioni:** Affascinato, Avvelenato, esausto, Trattenuto, Pietrificato, Terrorizzato
+- **Sensi:** vede nel buio (18 m), **Percepire:** 9
 - **Lingue:** Comprende l'elfico ma non sa parlare.
 
 ### Attacchi
-- **Schianto:** +12 al tiro per colpire, portata 3 m, un bersaglio. Colpito: 29 (4d10 + 7) danni contundenti. Se il bersaglio è una creatura, deve riuscire un tiro salvezza di Costituzione (CD 18) o vedere i suoi punti ferita massimi ridotti di un ammontare pari al danno subito.
-- **Multiattacco:** Il golem effettua due attacchi di schianto.
+- **Schianto:** +12 al tiro attacco, portata 3 m, un bersaglio. Colpito: 29 (4d10 + 7) danni fisici contundenti. Se il bersaglio è una creatura, deve riuscire un Tiro Reazione di Costituzione (Difficoltà 18) o vedere i suoi punti ferita massimi ridotti di un ammontare pari al danno subito.
+- **Attacchi Multipli - Azione:** Il golem effettua due attacchi di schianto.
 
 ### Capacità
 - **Furia:** Ogni volta che il golem inizia il suo turno con 110 punti ferita o meno, tira un d6. Se ottieni 6, il golem cade in preda alla furia.
 - **Armi magiche:** Gli attacchi del golem sono magici.
-- **Assorbimento acido:** Quando il golem subisce danni da acido, non subisce il danno e si cura di un ammontare pari ai danni da acido che avrebbe dovuto subire.
+- **Assorbimento acido:** Quando il golem subisce danni magici da acido, non subisce il danno e si cura di un ammontare pari ai danni magici da acido che avrebbe dovuto subire.
 - **Forma immutabile:** Il golem è immune a tutte le magie o effetti che altererebbero la sua forma.
 - **Natura di costrutto:** Il golem non ha bisogno di bere, mangiare, dormire o respirare.
-- **Resistenza alla magia:** Il golem ha vantaggio ai tiri salvezza contro incantesimi ed altri effetti magici.
-- **Resistenza Leggendaria (3/giorno):** Se il golem fallisce un tiro salvezza, può invece scegliere di superarlo.
+- **Resistenza alla magia:** Il golem ha vantaggio ai Tiro Reazione contro incantesimi ed altri effetti magici.
+- **Resistenza Leggendaria (3/giorno):** Se il golem fallisce un Tiro Reazione, può invece scegliere di superarlo.
 
 ### Azioni Leggendarie
 - **Schianto:** Il golem effettua un attacco di schianto.
-- **Onda di Argilla (Costa 2 Azioni):** Il golem scioglie la sua forma di argilla, trasformandosi in un'onda vorticosa di argilla contaminata che si abbatte sugli avventurieri. Ogni creatura in un cono di 9 metri deve effettuare un tiro salvezza su Destrezza (CD 18), subendo 42 (8d10) danni contundenti e 21 (6d6) danni necrotici se lo fallisce, o la metà di questi danni se lo supera.
+- **Onda di Argilla (Costa 2 Azioni):** Il golem scioglie la sua forma di argilla, trasformandosi in un'onda vorticosa di argilla contaminata che si abbatte sugli avventurieri. Ogni creatura in un cono di 9 metri deve effettuare un Tiro Reazione di Agilità (18), subendo 42 (8d10) danni fisici contundenti e 21 (6d6) danni magici necrotici se lo fallisce, o la metà di questi danni se lo supera.

@@ -29,7 +29,7 @@ Il suo fiore è in grado, attraverso i pori, di captare alterazioni chimiche ent
 
 Quando percepisce una minaccia, la Vanta Olvar si sradica dal terreno per darsi alla fuga:
 - **Accuratezza:** Si orienta con precisione entro 12 metri grazie ai suoi pori.
-- **Velocità:** Raggiunge una velocità di **6 metri per round** grazie alle nervature interne del fusto e all'elasticità delle radici.
+- **Velocità:** Raggiunge una velocità di **6 metri per turno** grazie alle nervature interne del fusto e all'elasticità delle radici.
 - **Durata e Riposo:** La pianta si ferma quando i pori smettono di fiutare pericoli o dopo **20 minuti di corsa**. A quel punto riaffonda le radici nel terreno (le occorrono almeno **12 ore** prima di poter correre nuovamente).
 
 > *Vedere decine di queste piantine darsi alla fuga è senza dubbio uno degli spettacoli più bizzarri delle Terre Nascoste.*

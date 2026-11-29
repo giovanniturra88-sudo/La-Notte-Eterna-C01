@@ -26,9 +26,9 @@ Il portale in adamantio, ornato con intricati motivi infernali.
 
 ## Cosa apprendono i PG
 - Il portale può essere aperto solo recitando ad alta voce l'iscrizione in lingua infernale "Tenebris, lux mea".
-- Un paladino o un chierico di una divinità buona dovranno superare un tiro salvezza su Costituzione CD 15 o subire 8d6 danni psichici al solo pronunciare questa infausta invocazione.
+- Un paladino o un chierico di una divinità buona dovranno superare un Tiro Reazione di Forza (15) o subire 8d6 danni magici psichici al solo pronunciare questa infausta invocazione.
 - Eventuali tentativi di aprire il portale scassinandolo o tentando di spezzare l'incantesimo di cui è permeato sono destinati a fallire.
-- Una prova in Arcano CD 13 lascia intuire che l'incantesimo Dissolvi Magie è in grado di dissipare, almeno temporaneamente, l'allarme magico che segnala al Gran Sacerdote l'arrivo di visitatori.
+- Una prova in Arcano Difficoltà 13 lascia intuire che l'incantesimo Dissolvi Magie è in grado di dissipare, almeno temporaneamente, l'allarme magico che segnala al Gran Sacerdote l'arrivo di visitatori.
 
 ## Indizi
 ### L'Invocazione

@@ -17,7 +17,7 @@ Il portatore ha Vantaggio su una Prova di Presenza per scena volta a ingannare, 
 Il portatore tratta i salti e le cadute come se avesse una categoria di grandezza superiore per quanto riguarda sicurezza e controllo. In una Prova per saltare, arrampicarsi o attenuare una caduta, riduce di una categoria le conseguenze di un fallimento.
 
 ## Infidi Artigli
-Il portatore può far emergere artigli da Mischia che infliggono **d6 danni taglienti**. Può farli comparire o scomparire senza interrompere la propria reazione a una minaccia.
+Il portatore può far emergere artigli da Mischia che infliggono **d6 danni fisici taglienti**. Può farli comparire o scomparire senza interrompere la propria reazione a una minaccia.
 
 ## Comunicazione Felina
 Il portatore può parlare con i gatti e comprenderli. I gatti conservano comunque il proprio temperamento.

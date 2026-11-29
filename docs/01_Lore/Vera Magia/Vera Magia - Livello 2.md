@@ -55,11 +55,11 @@ La tua pelle si ricopre di sigilli luminosi. Una volta per turno, un attacco con
 * **Durata:** fino al termine della scena
 * **Gittata:** Lontana
 
-Evochi una ruota infuocata. Se colpisci una creatura a distanza Lontana, infliggi `1d12` danni magici da fuoco. Nel turno successivo puoi spostarla senza un nuovo tiro; se attraversa una creatura, questa effettua un Tiro Reazione di Agilità per evitare `1d6` danni da fuoco.
+Evochi una ruota infuocata. Se colpisci una creatura a distanza Lontana, infliggi `1d12` danni magici da fuoco. Nel turno successivo puoi spostarla senza un nuovo tiro; se attraversa una creatura, questa effettua un Tiro Reazione di Agilità per evitare `1d6` danni magici da fuoco.
 
 ---
 
-### Vera Scurovisione
+### Vera vede nel buio
 * **Livello:** 2
 * **Costo:** 1 Speranza
 * **Tiro d'Attacco / Magia:** Automatico

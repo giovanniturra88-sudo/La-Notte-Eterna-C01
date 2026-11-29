@@ -18,7 +18,7 @@ Guerriero nativo delle gelide tundre delle Valli dei Giganti, temprato dal gelo 
 ---
 
 ### Fondazione
-**_Il Gelo è Casa:_** Una volta per scena, contro ghiaccio, bufere, freddo ambientale o danni da freddo puoi ottenere **Vantaggio** a una prova o ridurre di una soglia i Punti Ferita marcati.
+**_Il Gelo è Casa:_** Una volta per scena, contro ghiaccio, bufere, freddo ambientale o danni magici da freddo puoi ottenere **Vantaggio** a una prova o ridurre di una soglia i Punti Ferita marcati.
 
 ---
 
@@ -29,7 +29,7 @@ Guerriero nativo delle gelide tundre delle Valli dei Giganti, temprato dal gelo 
 ---
 
 ### Maestria
-**_Vento Glaciale:_** Una volta per riposo lungo, puoi spendere **2 Speranze** per esalare un soffio di gelo verso nemici a portata **Vicina**. Ogni nemico nell'area subisce **1d8** danni da freddo ed è **Vulnerabile** fino alla tua prossima azione.
+**_Vento Glaciale:_** Una volta per riposo lungo, puoi spendere **2 Speranze** per esalare un soffio di gelo verso nemici a portata **Vicina**. Ogni nemico nell'area subisce **1d8** danni magici da freddo ed è **Vulnerabile** fino alla tua prossima azione.
 
 ---
 

@@ -8,7 +8,7 @@ storyline:
 ## Descrizione
 I Ragni del Gelo sono aracnidi originari delle regioni ghiacciate. Uno spesso strato di brina ne ricopre le membra, mentre le zampe affilate gli consentono di scalare facilmente le superfici ghiacciate e tendere imboscate anche in luoghi particolarmente impervi.
 ## Aspetto
-Mostruosità media, ricoperta da uno spesso strato di brina.
+Mostruosità di taglia media, ricoperta da uno spesso strato di brina.
 ## Comportamento
 Attacca con il morso e la ragnatela di ghiaccio.
 ## Origine
@@ -19,7 +19,7 @@ Guardiani della [[Caverna dei Cristalli]].
 ### [[Pioggia di Fuoco]]
 Compare nel Tunnel d'ingresso della [[Caverna dei Cristalli]].
 ## Statistiche 5e
-- Mostruosità media, senza allineamento
+- Mostruosità di taglia media, senza indole definita
 - CA 13 (armatura naturale)
 - Punti Ferita 45 (7d8+14)
 - Velocità 9 m, scalare 9 m

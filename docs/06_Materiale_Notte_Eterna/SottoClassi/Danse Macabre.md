@@ -25,9 +25,9 @@ La musica proibita non è scritta su nessun spartito accademico, ma viene sussur
 ---
 
 ### Specializzazione
-**_Danza degli Spettri:_** Una volta per scena, quando ti sposti, puoi marcare **1 Stress**: fino alla tua prossima azione gli attacchi diretti contro di te hanno **Svantaggio**, puoi attraversare ostacoli narrativi senza restarvi bloccato e un nemico oltrepassato subisce **1d6** danni da freddo.
+**_Danza degli Spettri:_** Una volta per scena, quando ti sposti, puoi marcare **1 Stress**: fino alla tua prossima azione gli attacchi diretti contro di te hanno **Svantaggio**, puoi attraversare ostacoli narrativi senza restarvi bloccato e un nemico oltrepassato subisce **1d6** danni magici da freddo.
 
-**_Sinfonia della Dama Nera:_** Una volta per scena puoi spendere **2 Speranze**: fino alla fine della scena, i servitori non morti sotto il tuo controllo entro **Lontana** ottengono **Vantaggio** al loro prossimo attacco oppure aggiungono **1d6** danni necrotici al loro prossimo colpo riuscito.
+**_Sinfonia della Dama Nera:_** Una volta per scena puoi spendere **2 Speranze**: fino alla fine della scena, i servitori non morti sotto il tuo controllo entro **Lontana** ottengono **Vantaggio** al loro prossimo attacco oppure aggiungono **1d6** danni magici necrotici al loro prossimo colpo riuscito.
 
 **_Canto della Carne Morta:_** Quando una creatura muore entro portata **Lontana** da te, puoi marcare **1 Stress** per rianimarla all'istante come **Zombie Marionetta** (minion) per la durata della scena. Ne hai al massimo una. Non agisce da sola: una volta per scena aggiunge 1d6 danni al tuo attacco oppure si distrugge per ridurre di uno i Punti Ferita che marchi.
 

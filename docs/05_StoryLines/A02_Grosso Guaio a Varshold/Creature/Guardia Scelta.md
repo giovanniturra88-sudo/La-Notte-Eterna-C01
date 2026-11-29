@@ -7,7 +7,7 @@ storyline:
 # Guardia Scelta
 
 ## Descrizione
-Umanoide Medio (Umano), legale malvagio. Guardia personale de [[Il Rana]].
+Umanoide di taglia media (Umano), di indole malvagia e disciplinata. Guardia personale de [[Il Rana]].
 
 ## Aspetto
 Umano, armato di morning star, giavellotto avvelenato e scudo. Indossa un'armatura di cuoio borchiato.
@@ -35,7 +35,7 @@ Affrontano i personaggi nello scontro finale.
 - **Velocità:** 9 m
 - **Tiri Salvezza:** For +7, Des +5, Cos +6
 - **Abilità:** Atletica +7, Intimidire +5
-- **Sensi:** Percezione passiva 11
+- **Sensi:** **Percepire:** 11
 - **Linguaggi:** Gergo ladresco, Xaan
 - **Sfida:** 5 (1.800 PE)
 - **Caratteristiche:** FOR 18 (+4), DES 15 (+2), COS 16 (+3), INT 10 (+0), SAG 12 (+1), CAR 15 (+2)
@@ -44,10 +44,10 @@ Affrontano i personaggi nello scontro finale.
 - **Bruto:** Quando la guardia scelta colpisce con un'arma da mischia, l'attacco infligge un dado extra del tipo di danno dell'arma (già incluso nell'attacco).
 
 ### Azioni
-- **Multiattacco:** La guardia scelta effettua tre attacchi in mischia o due attacchi a distanza.
-- **Morningstar:** Attacco con Arma da Mischia: +7 al tiro per colpire, portata 1,5 m, un bersaglio. Colpito: 8 (1d8 +4) danni contundenti o 10 (1d10 +4) danni contundenti se usata a due mani.
-- **Giavellotto:** Attacco con Arma a distanza: +7 al tiro per colpire, gittata 6/18 m, un bersaglio. Colpito: 11 (2d6 + 4) danni perforanti e il bersaglio deve effettuare un tiro salvezza su Costituzione con CD 15; se lo fallisce subisce 10 (3d6) danni da veleno, mentre se lo supera, subisce la metà di quei danni.
-- **Scudo da Sfondamento:** Attacco con Arma da Mischia: +7 al tiro per colpire, portata 1,5 m, una creatura. Colpito: 9 (2d4 +4) danni contundenti. Se il bersaglio è una creatura di taglia Media o inferiore, deve superare un tiro salvezza su Forza con CD 15, altrimenti cade a terra prono.
+- **Attacchi Multipli - Azione:** La guardia scelta effettua tre attacchi in mischia o due attacchi a distanza.
+- **Morningstar:** Attacco con Arma da Mischia: +7 al tiro attacco, portata 1,5 m, un bersaglio. Colpito: 8 (1d8 +4) danni fisici contundenti o 10 (1d10 +4) danni fisici contundenti se usata a due mani.
+- **Giavellotto:** Attacco con Arma a distanza: +7 al tiro attacco, gittata 6/18 m, un bersaglio. Colpito: 11 (2d6 + 4) danni fisici perforanti e il bersaglio deve effettuare un Tiro Reazione di Forza con Difficoltà 15; se lo fallisce subisce 10 (3d6) danni fisici da veleno, mentre se lo supera, subisce la metà di quei danni.
+- **Scudo da Sfondamento:** Attacco con Arma da Mischia: +7 al tiro attacco, portata 1,5 m, una creatura. Colpito: 9 (2d4 +4) danni fisici contundenti. Se il bersaglio è una creatura di taglia Media o inferiore, deve superare un Tiro Reazione di Forza con Difficoltà 15, altrimenti cade a terra a terra.
 
 ### Reazioni
 - **Parata:** La guardia scelta aggiunge 3 alla sua CA contro un attacco in mischia che lo colpirebbe. Per farlo, la guardia scelta deve vedere l'attaccante e deve impugnare un'arma da mischia.
@@ -58,6 +58,6 @@ Affrontano i personaggi nello scontro finale.
 - **Punti Ferita:** 10
 - **Stress:** 5
 - **Soglie:** Minore 1-5, Maggiore 6-11, Grave 12+
-- **Attacchi:** Morning star (+4 vs Difficoltà, 1d8+4 danni contundenti); Giavellotto avvelenato (+4 vs Difficoltà, 2d6+4 danni perforanti + veleno); Scudo da sfondamento (+4 vs Difficoltà, 2d4+4 danni contundenti + tiro salvezza su Forza CD 15)
+- **Attacchi:** Morning star (+4 vs Difficoltà, 1d8+4 danni fisici contundenti); Giavellotto avvelenato (+4 vs Difficoltà, 2d6+4 danni fisici perforanti + veleno); Scudo da sfondamento (+4 vs Difficoltà, 2d4+4 danni fisici contundenti + Tiro Reazione di Forza (15))
 - **Tratti:** Bruto (dado extra di danno)
 - **Capacità:** Parata (+3 alla CA contro un attacco in mischia).

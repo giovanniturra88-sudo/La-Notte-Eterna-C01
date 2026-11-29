@@ -80,14 +80,14 @@ La loro complicità con [[Crompon Salistrade]] può essere scoperta.
 - **Tiri Salvezza:** Des +5, Int +4
 - **Abilità:** Inganno +7*, Persuasione +7*, Percezione +5*, Intuito +3, Furtività +5, Indagare +4
 - **Resistenze ai danni:** Fuoco
-- **Sensi:** Scurovisione 18 metri, Percezione passiva 15
+- **Sensi:** vede nel buio 18 metri, **Percepire:** 15
 - **Lingue:** Imperiale, Xaan, Gergo ladresco
 - **Grado sfida:** 1 (200 PE)
 - *Cremy raddoppia la sua competenza in queste abilità
 - **Morto di fatica (1/giorno):** Cremy è in grado di usare i cadaveri come operai usa e getta. Cremy può bersagliare un cadavere di tipo umanoide di taglia media o inferiore. Il cadavere si anima come scheletro o zombi (a scelta), denominato "Morto di Fatica". Cremy può dare ordini al Morto di Fatica, che svolgerà al massimo delle sue capacità. Il Morto di Fatica non è in grado di attaccare o difendere e può solo svolgere semplici compiti (es. portare una cosa da punto A fino a punto B, scavare un buco, aprire una porta o un contenitore ecc.). Il Morto di Fatica scompare se termina i suoi punti ferita, se Cremy muore o se viene generato un altro Morto di Fatica. Quando Cremy uccide una creatura umanoide di taglia media o inferiore, può usare la sua reazione per generare un Morto di Fatica.
-- **Attacco furtivo (1/turno):** Cremy sa come colpire abilmente e sfruttare la distrazione del nemico, Cremy può infliggere 10 (3d6) danni extra a una creatura colpita con un attacco se ha vantaggio sul tiro per colpire. L'attacco deve utilizzare un'arma accurata o a distanza. Cremy non ha bisogno di vantaggio al tiro per colpire se un altro nemico del bersaglio si trova entro 1,5 metri da esso, e quel nemico non è incapacitato e Cremy non ha svantaggio al tiro per colpire.
+- **Attacco furtivo (1/turno):** Cremy sa come colpire abilmente e sfruttare la distrazione del nemico, Cremy può infliggere 10 (3d6) danni extra a una creatura colpita con un attacco se ha vantaggio sul tiro attacco. L'attacco deve utilizzare un'arma accurata o a distanza. Cremy non ha bisogno di vantaggio al tiro attacco se un altro nemico del bersaglio si trova entro 1,5 metri da esso, e quel nemico non è incapacitato e Cremy non ha svantaggio al tiro attacco.
 - **Azioni:**
-  - Spada corta. Attacco con Arma in Mischia: +5 al tiro per colpire, portata 1,5 m, un bersaglio. Colpito: 6 (1d6 +3) danni taglienti.
+  - Spada corta. Attacco con Arma in Mischia: +5 al tiro attacco, portata 1,5 m, un bersaglio. Colpito: 6 (1d6 +3) danni fisici taglienti.
 - **Attributi:** FOR 10 (+0), DES 16 (+3), COS 12 (+1), INT 14 (+2), SAG 12 (+1), CAR 16 (+3)
 
 ## Statistiche 5e — Numork
@@ -99,19 +99,19 @@ La loro complicità con [[Crompon Salistrade]] può essere scoperta.
 - **Tiri Salvezza:** For +6, Cos +5
 - **Abilità:** Atletica +6, Intimidire +4, Addestrare animali +1
 - **Resistenze ai danni:** Fuoco
-- **Sensi:** Scurovisione 18 metri, Percezione passiva 9
+- **Sensi:** vede nel buio 18 metri, **Percepire:** 9
 - **Lingue:** Imperiale, Xaan
 - **Grado sfida:** 3 (700 PE)
 - **Azioni:**
-  - Multiattacco. Numork può effettuare due attacchi.
-  - Ascia bipenne. Attacco con Arma in Mischia: +6 al tiro per colpire, portata 1,5 m, un bersaglio. Colpito: 10 (1d12 +4) danni taglienti.
+  - **Attacchi Multipli - Azione:** Numork può effettuare due attacchi.
+  - Ascia bipenne. Attacco con Arma in Mischia: +6 al tiro attacco, portata 1,5 m, un bersaglio. Colpito: 10 (1d12 +4) danni fisici taglienti.
 - **Azioni Bonus:**
   - Ira fiammeggiante (3/riposo lungo). Mentre è in ira, Numork ottiene i seguenti benefici se non indossa un'armatura pesante:
-    - Ha vantaggio alle prove di Forza e ai tiri salvezza su Forza.
+    - Ha vantaggio alle prove di Forza e ai Tiri Reazione di Forza.
     - Quando effettua un attacco con un'arma da mischia usando la Forza, ottiene un bonus al tiro per i danni pari a +2.
-    - Ha resistenza ai danni contundenti, perforanti e taglienti.
-    - La sua resistenza ai danni da fuoco diviene immunità e ogni creatura che inizia il suo turno entro 1,5 m da Numork subisce 3 (1d6) danni da fuoco.
-    - L'ira di Numork dura 1 minuto. Termina se perde i sensi o se il suo turno termina e non ha attaccato una creatura ostile dal suo ultimo turno o non ha subito danni da allora. Numork può anche porre fine alla sua ira durante il suo turno come azione bonus.
+    - Ha resistenza ai danni fisici contundenti, perforanti e taglienti.
+    - La sua resistenza ai danni magici da fuoco diviene immunità e ogni creatura che inizia il suo turno entro 1,5 m da Numork subisce 3 (1d6) danni magici da fuoco.
+    - L'ira di Numork dura 1 minuto. Termina se perde i sensi o se il suo turno termina e non ha attaccato una creatura ostile dal suo ultimo turno o non ha subito danni da allora. Numork può anche porre fine alla sua ira durante il suo turno senza spendere un'azione.
     - Una volta che sei andato in ira per il numero di volte indicato per il tuo livello da barbaro nella colonna Ira della tabella Barbaro, devi terminare un riposo lungo prima di poter entrare di nuovo in ira.
 - **Attributi:** FOR 18 (+4), DES 14 (+2), COS 16 (+3), INT 12 (+1), SAG 8 (-1), CAR 14 (+2)
 

@@ -64,4 +64,4 @@ Fornisce a te o a un alleato visioni del futuro immediato. Per la scena, il bers
 * **Durata:** fino al termine della scena
 * **Gittata:** Lontana
 
-Evochi un raggio di luce scura. Con successo, il bersaglio subisce `4d8` danni necrotici. Se viene sconfitto, il GM può rianimarlo come Ghoul nemico o alleato per il resto della scena, scegliendo in modo coerente con l'effetto e senza trasferire automaticamente statistiche fuori scena al personaggio.
+Evochi un raggio di luce scura. Con successo, il bersaglio subisce `4d8` danni magici necrotici. Se viene sconfitto, il GM può rianimarlo come Ghoul nemico o alleato per il resto della scena, scegliendo in modo coerente con l'effetto e senza trasferire automaticamente statistiche fuori scena al personaggio.

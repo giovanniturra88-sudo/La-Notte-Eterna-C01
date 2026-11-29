@@ -27,7 +27,7 @@ Una vecchia torre in rovina sulla strada per [[Gundazar]].
 ## Cosa apprendono i PG
 - Gli avventurieri vengono raggiunti nei pressi di una vecchia torre in rovina sulla strada per [[Gundazar]], dove inizia una battaglia all'ultimo sangue.
 - [[Ghyzzman]] si oppone al piano di [[Alysara]] di fare di Eneli una campionessa di Halthea: cercherà di tenere un discorso agli avventurieri, affermando che la [[Chiesa di Garod]] è determinata a restituire la ragazza ai suoi genitori, lontano da chi vuole sfruttarla o ucciderla.
-- I personaggi possono capire che sta mentendo superando una prova di Intuizione CD 15.
+- I personaggi possono capire che sta mentendo superando una Tiro Istinto (15).
 - Dopo alcuni turni di combattimento, Ghyzzman offrirà agli avventurieri un'ultima opportunità di consegnare Eneli in cambio dell'incredibile cifra di 20.000 monete di platino e delle loro vite.
 
 ## Segreti

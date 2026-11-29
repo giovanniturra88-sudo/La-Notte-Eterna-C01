@@ -24,7 +24,7 @@ Ti avvicini al cratere fumante, attirato dal bagliore ultraterreno visibile da l
  * **Artiglio:** +2 | Ravvicinata | 1d8+4 taglienti
  * **Morso:** +2 | Prossima | 1d10+4 perforanti
 * **Tratti e Capacità:**
- * **Resistenza agli Incantesimi - Passiva:** Il primo Tiro Incantesimo contro il Demone in ogni scena subisce Svantaggio. Il Demone riduce di una casella il danno da fuoco o freddo ricevuto la prima volta nella scena ed è immune ai danni da veleno.
+ * **Resistenza agli Incantesimi - Passiva:** Il primo Tiro Incantesimo contro il Demone in ogni scena subisce Svantaggio. Il Demone riduce di una casella il danno da fuoco o freddo ricevuto la prima volta nella scena ed è immune ai danni fisici da veleno.
  * **Vista del Demone - Passiva:** Vede nel buio e attraverso illusioni o occultamenti non divini.
  * **Attacchi Multipli - Azione:** Il Demone può attaccare con Artiglio due bersagli entro portata Vicina, oppure colpire un solo bersaglio con Artiglio e Morso. La seconda opzione richiede il successo del primo attacco.
  * **Frenesia - Reazione:** Una volta per scena, quando il Demone sconfigge una creatura rilevante, può effettuare immediatamente un altro attacco standard.

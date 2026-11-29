@@ -32,7 +32,7 @@ Dopo circa 6 metri di discesa, sul lato del pozzo si trova un'apertura che lasci
 
 Attraversando l'apertura si entra in una stanza che contiene due enormi statue di serpenti, alte fino al soffitto, con la faccia e la lingua rivolte verso il pozzo. Sono immortalati in posizione di attacco e minacciosi.
 
-All'interno della bocca del serpente a nord è presente una grossa chiave di metallo, che serve per la porta 3 e la porta 6, e può essere individuata superando una prova di Percezione (CD 15). Nella bocca del serpente a sud c'è uno strano pezzo di stoffa magico che risulta sempre freddo, utile per prendere la pietra azzurra 12, che può essere individuato superando una prova di Percezione (CD 10).
+All'interno della bocca del serpente a nord è presente una grossa chiave di metallo, che serve per la porta 3 e la porta 6, e può essere individuata superando una Tiro Istinto (15). Nella bocca del serpente a sud c'è uno strano pezzo di stoffa magico che risulta sempre freddo, utile per prendere la pietra azzurra 12, che può essere individuato superando una Tiro Istinto (10).
 
 La stanza è molto umida e le pareti sono ricavate nella nuda roccia grigia e nera. Non c'è alcun tipo d'illuminazione oltre alla poca luce che potrebbe filtrare dal pozzo.
 
@@ -46,7 +46,7 @@ Alla fine dell'ampio corridoio, il passaggio è bloccato da una robusta porta di
 
 In realtà la porta è un Mimic, tenuto in stasi dalla magia, che si attiva se tenta di forzare la porta. Una volta sconfitto il mostro, o utilizzando la chiave, la porta si apre su un corridoio lungo e buio.
 
-Sulla parete sud, qualche metro oltre la porta, si trova un muro illusorio (4) che può essere individuato superando una prova di Percezione (CD 16) oppure tramite l'incantesimo individuazione del magico.
+Sulla parete sud, qualche metro oltre la porta, si trova un muro illusorio (4) che può essere individuato superando una Tiro Istinto (16) oppure tramite l'incantesimo individuazione del magico.
 
 ## 4 — La Stanza degli Scheletri
 A questa stanza si accede attraverso il muro illusorio: al di là della soglia un forte odore di carne putrefatta, che non si sente da oltre l'illusione, permea un corridoio che conduce a una stanza il cui pavimento è pieno di ossa e sangue rattrappito. Fitte ragnatele scendono come drappi dal soffitto e impediscono di avere una perfetta visuale della stanza.
@@ -68,10 +68,10 @@ Una corta scala di pietra scende verso un corridoio che piega verso ovest. Al te
 
 Nella stanza alla fine del corridoio degli enormi funghi hanno occupato tutto lo spazio.
 
-Il terreno dove sorgono i funghi è considerato terreno difficile: se i personaggi passano in mezzo ai funghi o li tagliano, verranno investiti da uno sbuffo di spore velenose e dovranno superare un tiro salvezza su Costituzione (CD 14) o divenire avvelenati per un'ora, oltre a subire 1d6 danni da veleno per round fin quando rimangono all'interno della nube di spore o questa non viene dispersa. Con una prova di Percezione (CD 16) i PG potranno intravedere un passaggio segreto nel muro a ovest.
+Il terreno dove sorgono i funghi è considerato terreno difficile: se i personaggi passano in mezzo ai funghi o li tagliano, verranno investiti da uno sbuffo di spore velenose e dovranno superare un Tiro Reazione di Forza (14) o divenire avvelenati per un'ora, oltre a subire 1d6 danni fisici da veleno per turno fin quando rimangono all'interno della nube di spore o questa non viene dispersa. Con una Tiro Istinto (16) i PG potranno intravedere un passaggio segreto nel muro a ovest.
 
 ## 8 — La Pietra Sigillo Rossa
-Il passaggio segreto si apre con facilità, dato che una parte è stata danneggiata dalle scosse causate dall'impatto della meteora. La piccola stanza semicircolare contiene un altro altare dei sigilli. Il pavimento è completamente cosparso di sangue rappreso: il primo individuo che toccherà la pietra per prenderla subirà 2d6 danni da forza e il suo sangue si spargerà per terra. Ogni volta che la pietra viene passata da una mano all'altra, il personaggio che la prende subirà 2d6 danni da forza. Se viene riposta in una sacca o altri contenitori, la pietra scompare e ritorna immediatamente sopra il proprio altare. L'unico modo per trasportarla è che uno dei personaggi la tenga in mano fino al [[Sigillatore]].
+Il passaggio segreto si apre con facilità, dato che una parte è stata danneggiata dalle scosse causate dall'impatto della meteora. La piccola stanza semicircolare contiene un altro altare dei sigilli. Il pavimento è completamente cosparso di sangue rappreso: il primo individuo che toccherà la pietra per prenderla subirà 2d6 danni magici e il suo sangue si spargerà per terra. Ogni volta che la pietra viene passata da una mano all'altra, il personaggio che la prende subirà 2d6 danni magici. Se viene riposta in una sacca o altri contenitori, la pietra scompare e ritorna immediatamente sopra il proprio altare. L'unico modo per trasportarla è che uno dei personaggi la tenga in mano fino al [[Sigillatore]].
 
 ## 9 — La Stanza della Lava
 La diramazione a sud conduce di fronte a una statua raffigurante una figura umanoide con un mantello che la avvolge e un cappuccio che copre parte del viso dalle fattezze femminili. Dal mantello sporgono due mani: una molto affusolata che regge una bottiglia di vetro vuota della grandezza di una fiasca, l'altra, aperta con il palmo rivolto in alto, su cui arde in maniera perenne del fuoco.
@@ -87,7 +87,7 @@ Se tutti i personaggi escono dalla stanza, la statua si chiuderà di nuovo e il 
 ## 10 — L'Altare di Krea
 Sulla parete sud del corridoio un anfratto contiene un altare devozionale a Krea. L'altare è pieno di incensi ormai spenti e di pietre e legni che formano delle piccole sculture devozionali. Una statua raffigurante Krea sembra essere stata scolpita direttamente dalla pietra della parete.
 
-Se un personaggio si ferma a pregare e compie un gesto di sincera devozione, come accendere un incenso o costruire una scultura devozionale, l'altare lo cura 2d6 punti ferita o permette di recuperare 2 slot di incantesimi di 1° livello o 1 slot di 2° livello. Questo effetto non si ripete sullo stesso personaggio più di una volta al giorno.
+Se un personaggio si ferma a pregare e compie un gesto di sincera devozione, come accendere un incenso o costruire una scultura devozionale, l'altare lo cura 2d6 punti ferita o permette di recuperare 2 slot di incantesimi di 1° livello o 1 slot di 2° livello. Questo effetto non si ripete sullo stesso personaggio più di una volta per scena.
 
 ## 11 — La Pietra Sigillo Verde e la Pietra Falsa
 A questa grande stanza si accede attraverso una breve scalinata in pietra e un grande arco. Sulla parete nord sono presenti due alcove con due altari delle pietre dei sigilli. L'altare a sinistra contiene una pietra verde molto luminosa, mentre quello a destra una pietra rossa con una luminosità più bassa: quest'ultima pietra è falsa e non funziona come ingrediente per attivare il [[Sigillatore]], ma risulta identica nell'aspetto e nel comportamento a quella nella stanza 8, salvo non provocare danni quando viene raccolta.

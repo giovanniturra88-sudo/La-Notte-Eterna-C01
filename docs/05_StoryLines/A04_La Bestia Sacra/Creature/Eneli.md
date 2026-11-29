@@ -45,13 +45,13 @@ Eneli è il personaggio centrale dell'avventura.
   - *Severe:* 12+
 - **Velocità:** 9 m, 9 m volo
 - **Resistenze ai danni:** Radianti, Fuoco
-- **Sensi:** Scurovisione 36 m, Percezione passiva 15
+- **Sensi:** vede nel buio (36 m), **Percepire:** 15
 - **Lingue:** Celestiale, infernale
 
 ### Attacchi
-- **Colpo senz'armi:** +6 a colpire, portata 1,5 m, un bersaglio. Colpisce: 6 (1d6 + 3) danni contundenti.
-- **Multiattacco:** Eneli effettua due attacchi senz'armi.
+- **Colpo senz'armi:** +6 a colpire, portata 1,5 m, un bersaglio. Colpisce: 6 (1d6 + 3) danni fisici contundenti.
+- **Attacchi Multipli - Azione:** Eneli effettua due attacchi senz'armi.
 
 ### Capacità
-- **Corpo arcano:** I colpi senz'armi di Eneli sono considerati magici. Inoltre, se colpisce con successo una creatura con un colpo senz'armi, può scegliere di infliggere danni radianti o da fuoco (a sua scelta) invece di danni contundenti.
-- **Incantesimi:** Eneli è un'incantatrice di 4° livello. La sua caratteristica da incantatore è Carisma (tiro salvezza degli incantesimi CD 15, +6 al tiro per colpire con attacchi con incantesimi).
+- **Corpo arcano:** I colpi senz'armi di Eneli sono considerati magici. Inoltre, se colpisce con successo una creatura con un colpo senz'armi, può scegliere di infliggere danni magici radianti o da fuoco (a sua scelta) invece di danni fisici contundenti.
+- **Incantesimi:** Eneli è un'incantatrice di 4° livello. La sua caratteristica da incantatore è Carisma (Difficoltà del Tiro Incantesimo 15, +6 al tiro attacco con attacchi con incantesimi).

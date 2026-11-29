@@ -17,7 +17,7 @@ status: Da adattare
 * **Durata:** Permanenza / Giorni
 * **Gittata:** Vasta Area / Intera Mappa di Gioco
 
-Trasforma un'ampia regione in un cataclisma brullo di geyser e lava. Il terreno diventa difficile e pericoloso: chiunque vi inizi il turno effettua un Tiro Reazione di Agilità. Con un fallimento subisce `3d8+3` danni da fuoco.
+Trasforma un'ampia regione in un cataclisma brullo di geyser e lava. Il terreno diventa difficile e pericoloso: chiunque vi inizi il turno effettua un Tiro Reazione di Agilità. Con un fallimento subisce `3d8+3` danni magici da fuoco.
 Se il rito viene ripetuto nello stesso luogo nei giorni successivi:
 - **Dopo 1 settimana:** Si aprono crateri vulcanici e il danno sale a `4d10`.
 - **Dopo 1 mese:** Il danno sale a `5d10` e l'area diventa permanentemente il cuore di un vulcano attivo.
@@ -42,7 +42,7 @@ Carichi di energia primordiale un cuore organico. Ingerendolo, riduci di una cas
 * **Durata:** fino al termine della scena
 * **Gittata:** Lontana
 
-Imponi un marchio argentato che rivela la creatura anche se invisibile. Il primo attacco di ciascun turno contro la creatura marchiata ottiene Vantaggio e infligge `+1d8` danni radiosi. Alla fine del turno, la creatura effettua un Tiro Reazione di Istinto; con un fallimento subisce `1d8` danni radiosi e `1d8` danni necrotici. Se viene sconfitta, puoi trasferire il marchio su un nuovo bersaglio spendendo 1 Speranza.
+Imponi un marchio argentato che rivela la creatura anche se invisibile. Il primo attacco di ciascun turno contro la creatura marchiata ottiene Vantaggio e infligge `+1d8` danni radiosi. Alla fine del turno, la creatura effettua un Tiro Reazione di Istinto; con un fallimento subisce `1d8` danni radiosi e `1d8` danni magici necrotici. Se viene sconfitta, puoi trasferire il marchio su un nuovo bersaglio spendendo 1 Speranza.
 
 ### Reale Miraggio di Sagister
 * **Dominio / Tipo:** Incantesimo (Vera Magia)

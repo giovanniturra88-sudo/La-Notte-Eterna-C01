@@ -38,7 +38,7 @@ Scagli un massiccio dardo d'energia azzurra contro un bersaglio a distanza Lonta
 * **Durata:** 1 Scena
 * **Gittata:** Mischia
 
-Infondi di energia una lappola. Quando consumata da te o da un alleato, per una scena concede Vantaggio alle prove e ai Tiri Reazione basati su Forza, resistenza ai danni da veleno e `+1d4` al primo attacco in Mischia riuscito. Al termine dell'effetto, chi ne ha usufruito marca **1 Stress**.
+Infondi di energia una lappola. Quando consumata da te o da un alleato, per una scena concede Vantaggio alle prove e ai Tiri Reazione basati su Forza, resistenza ai danni fisici da veleno e `+1d4` al primo attacco in Mischia riuscito. Al termine dell'effetto, chi ne ha usufruito marca **1 Stress**.
 
 ---
 

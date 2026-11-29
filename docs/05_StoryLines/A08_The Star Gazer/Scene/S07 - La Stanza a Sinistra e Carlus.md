@@ -22,7 +22,7 @@ La stanza a sinistra del primo piano.
 - La porta è chiusa e nessuna prova di scassinare o forzatura riuscirà ad aprirla.
 - Posando la mano sulla maniglia, una voce allarmata dall'interno chiederà: "Un bivio porta a due paesi diversi: in uno ci sono solo persone che dicono la verità, nell'altro solo persone che mentono. Un viandante vuole sapere qual è il paese della verità e, incrociando un uomo che sta venendo da uno dei due paesi, glielo chiede. Che domanda gli fa per sapere con certezza qual è il paese della verità?"
 - SOLUZIONE: Al viandante è sufficiente chiedere: "Portami al tuo paese". Nel caso in cui l'uomo dica la verità, infatti, lo porterà proprio nel paese desiderato. Se mente, lo porterà comunque nel paese della verità.
-- La porta è sotto gli effetti di Glifo di Interdizione (Rune esplosive, danni da acido) e si aprirà senza causare danni solo una volta pronunciata la risposta corretta.
+- La porta è sotto gli effetti di Glifo di Interdizione (Rune esplosive, danni magici da acido) e si aprirà senza causare danni solo una volta pronunciata la risposta corretta.
 - [[Carlus]] è uno specchio maggiordomo che dall'alto dei suoi 600 anni è dotato di una memoria e una cultura prodigiosa.
 
 ## Indizi

@@ -21,7 +21,7 @@ Malinconia eterna, angoscia palpabile, dolore e rimpianto.
 - Cielo perennemente crepuscolare.
 
 ## Pericoli
-- Per ogni giorno trascorso a [[Merwet]], gli avventurieri devono effettuare un tiro salvezza su Saggezza CD 13 per non cedere al rimpianto di un amore perduto.
+- Per ogni giorno trascorso a [[Merwet]], gli avventurieri devono effettuare un Tiro Reazione di Istinto (13) per non cedere al rimpianto di un amore perduto.
 - Dopo 3 tiri falliti consecutivi, si trasformano in [[Anima Struggente]] e perdono il controllo del personaggio.
 - Eventi casuali: nebbia di angoscia, coro dei lamenti, lacrime del dolore, echi del passato, smarriti, Cuore Straziato di Merwet, fantasmi del rimpianto, anima ingannatrice, luce illusoria, vento gelido, cacciatore di anime, manifestazione di [[Ĭzafer]].
 

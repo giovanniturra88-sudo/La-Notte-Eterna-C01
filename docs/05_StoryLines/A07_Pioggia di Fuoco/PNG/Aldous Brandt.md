@@ -43,14 +43,14 @@ Il suo disprezzo per gli altri lo rende vulnerabile a chi sa leggere le sue inte
 ### S03 - Ducato di Öuin
 Tenta di mettere [[Lewyn]] contro [[Düreferen]] e gli avventurieri.
 ## Statistiche 5e
-- Umanoide Medio, Legale Malvagio
+- Umanoide di taglia media, di indole malvagia e disciplinata
 - CA 17 (preveggenza arcana)
 - Punti Ferita 114 (16d6+48)
 - Velocità 9 m
 - Tiri Salvezza: Intelligenza +10, Saggezza +6
 - Competenze: Arcano +10, Intuizione +6, Medicina +6, Storia +10
 - Sfida 14 (11 500 PE)
-- Incantatore di 16° livello (Intelligenza, CD 18, +10)
+- Incantatore di 16° livello (Intelligenza, Difficoltà 18, +10)
 - Equipaggiamento: Anello della Conservazione degli Incantesimi, Bacchetta delle Palle di Fuoco, Vesti della Difesa Arcana
 ## Citazione
 > "Chiunque io ritenga inferiore a me non merita di esistere."

@@ -60,7 +60,7 @@ Imperiale, Elfico, Wiloi, Xaan
 - Religione +6
 - Storia +10
 ### Poteri
-[[Carlus]] può utilizzare l'incantesimo Glifo di Interdizione una volta al giorno.
+[[Carlus]] può utilizzare l'incantesimo Glifo di Interdizione una volta per scena.
 ### Velocità
 3 m
 

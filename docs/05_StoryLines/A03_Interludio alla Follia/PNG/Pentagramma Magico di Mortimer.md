@@ -26,7 +26,7 @@ Non appena la pergamena si trova sopra la collina su cui sorge la dimora, si tra
 Una volta entrati nel semipiano, il pentagramma diventerà un contatto diretto con [[Chiomabianca]], che li confonderà con promesse di enormi tesori e terribili minacce. La banshee cercherà di sfruttare quanto ha scoperto sul gruppo, cercando di seminare discordia e mettendoli l'uno contro l'altro.
 
 ### 4° livello: Interludio Funebre di Mortimer
-Solo se i personaggi uccideranno [[Chiomabianca]] e usciranno dalla casa si attiverà il 4° livello di potere. Si tratta di uno spartito magico che suonerà l'ultimo pezzo di danza macabra per [[Mortimer]] prima di diventare una pergamena magica che permette di lanciare una volta al giorno tre incantesimi: modificare memoria (5° livello), legame telepatico (5° livello) e suggestione di massa (6° livello).
+Solo se i personaggi uccideranno [[Chiomabianca]] e usciranno dalla casa si attiverà il 4° livello di potere. Si tratta di uno spartito magico che suonerà l'ultimo pezzo di danza macabra per [[Mortimer]] prima di diventare una pergamena magica che permette di lanciare una volta per scena tre incantesimi: modificare memoria (5° livello), legame telepatico (5° livello) e suggestione di massa (6° livello).
 
 ## Modalità di Ritrovamento
 Il GM può decidere come far trovare il [[Pentagramma Magico di Mortimer]], che diventerà lo "spirito guida" dell'intera avventura. Il GM può anche tirare a sorte (1d4) e leggere il risultato:

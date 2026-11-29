@@ -24,8 +24,8 @@ Superare le trappole senza subire danni.
 ## Cosa apprendono i PG
 - Le trappole si attivano in presenza di ospiti indesiderati.
 - Le trappole consistono in una decina di lame rotanti a forma di mezzaluna che escono dal pavimento in sequenza.
-- Per superarle occorre riuscire in una prova di Acrobazia (CD 15).
-- I bardi possono invece effettuare una prova di Intrattenere (CD 15) per studiare il ritmo con il quale le lame lasciano sufficiente spazio libero per passare in sicurezza.
+- Per superarle occorre riuscire in una Tiro Agilità (15).
+- I bardi possono invece effettuare una Tiro Intrattenere (15) per studiare il ritmo con il quale le lame lasciano sufficiente spazio libero per passare in sicurezza.
 
 ## Indizi
 ### Le Lame Rotanti

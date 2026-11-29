@@ -30,7 +30,7 @@ Gli yamyam sono estensioni dell'anima dei [[Wiloi]]. Sono la feature *Anima Geme
 2. **Difesa:** usa la Difficoltà appropriata del narratore; non possiede un punteggio autonomo di Evasione.
 3. **Esperienze:** due, a +2 ciascuna (es. *Sussurri Arcani*, *Sempre all'Erta*, *Fedele fino alla Fine*).
 4. **Attacco:** *Proiettile Arcano*, danni magici, dado d6, portata **Vicina**.
-5. **Aspetto:** scegli Purezza, Protezione o Furia. Riflette l'indole del possessore, non è un allineamento morale.
+5. **Aspetto:** scegli Purezza, Protezione o Furia. Riflette l'indole del possessore, non è un indole morale.
 6. **Stress:** 3 caselle (valore provvisorio, da allineare alla scheda del Compagno ufficiale).
 
 ---
@@ -64,7 +64,7 @@ Gli yamyam sono estensioni dell'anima dei [[Wiloi]]. Sono la feature *Anima Geme
 | :--- | :--- | :--- |
 | 🪽 **Purezza** | *Tocco Curativo* | Spendi 2 *Speranze*: una creatura toccata cancella 1 Punto Ferita o 2 *Stress*. |
 | 🛡️ **Protezione** | *Scudo Arcano* | Una volta per scena, quando un alleato entro Vicina sta per marcare Punti Ferita, spendi 1 *Speranza*: ne marca 1 in meno. |
-| 🗡️ **Furia** | *Tocco Mortale* | Quando il *Proiettile Arcano* va a marco, spendi 1 *Speranza* per aggiungere 1d8 danni necrotici. |
+| 🗡️ **Furia** | *Tocco Mortale* | Quando il *Proiettile Arcano* va a marco, spendi 1 *Speranza* per aggiungere 1d8 danni magici necrotici. |
 
 ---
 

@@ -12,7 +12,7 @@ luoghi:
 Vescovo di Garod nella provincia di Petralta, antagonista principale di [[La Bestia Sacra]]. Guida la caccia dei [[Prescelti dalle Tenebre]] a [[Eneli]].
 
 ## Descrizione
-Ghyzzman è un karevi, un umanoide medio di allineamento legale malvagio.
+Ghyzzman è un karevi, un umanoide medio di indole malvagia e disciplinata.
 
 ## Personalità
 - Devoto
@@ -31,7 +31,7 @@ La Chiesa Madre di Ezakran nominò Ghyzzman vescovo di Petralta con il compito p
 
 ## Segreti
 - Ghyzzman mente quando afferma che la Chiesa di Garod è determinata a restituire la ragazza ai suoi genitori.
-- I personaggi possono capire che sta mentendo superando una prova di Intuizione CD 15.
+- I personaggi possono capire che sta mentendo superando una Tiro Istinto (15).
 
 ## Relazioni
 ### Alleati

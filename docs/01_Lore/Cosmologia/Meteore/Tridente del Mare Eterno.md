@@ -14,6 +14,6 @@ Il tridente permette di nuotare a portata Vicina, respirare sott'acqua e vedere 
 ## Comunicare con gli Abissi
 Una volta per riposo breve, il tridente permette di comunicare con una creatura marina come se condividesse un linguaggio.
 ## Scuotere i Mari
-Una volta per riposo lungo, il portatore può emanare un potente raggio d'acqua fino a distanza Lontana. Ogni creatura nella linea effettua un Tiro Reazione di Forza: con un fallimento subisce `3d6` danni contundenti e cade a terra; con un successo subisce metà danno e resta in piedi.
+Una volta per riposo lungo, il portatore può emanare un potente raggio d'acqua fino a distanza Lontana. Ogni creatura nella linea effettua un Tiro Reazione di Forza: con un fallimento subisce `3d6` danni fisici contundenti e cade a terra; con un successo subisce metà danno e resta in piedi.
 ## Creatura Marina
 Finché è in sintonia, il portatore deve immergersi o bagnarsi almeno una volta durante ogni riposo lungo e consuma il doppio dell'acqua normale. Se trascura questo dovere, il GM ottiene una Paura e il portatore marca 1 Stress. Il portatore si rifiuta inoltre di nutrirsi di creature marine.

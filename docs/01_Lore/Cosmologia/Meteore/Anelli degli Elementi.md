@@ -14,7 +14,7 @@ Il GM sceglie o assegna l'elemento più adatto all'avventura:
 |---|---|
 | Anello dell'Acqua | Una volta per scena, il portatore può modellare acqua esistente per aprire un passaggio, spegnere un incendio o spingere creature entro portata Vicina. I bersagli possono opporsi con un Tiro Reazione di Forza stabilito dal GM. |
 | Anello dell'Aria | Una volta per scena, il portatore ignora terreno pericoloso, corrente o caduta mentre si muove fra due portate consentite dalla scena. Può anche rallentare una caduta propria o di una creatura entro portata Vicina. |
-| Anello del Fuoco | Una volta per scena, il portatore può erigere una barriera ardente fino a portata Vicina. Le creature che la attraversano subiscono `2d8` danni da fuoco o possono tentare un Tiro Reazione di Agilità contro la Difficoltà del GM per dimezzarli. La barriera dura fino al termine della scena. |
+| Anello del Fuoco | Una volta per scena, il portatore può erigere una barriera ardente fino a portata Vicina. Le creature che la attraversano subiscono `2d8` danni magici da fuoco o possono tentare un Tiro Reazione di Agilità contro la Difficoltà del GM per dimezzarli. La barriera dura fino al termine della scena. |
 | Anello della Terra | Una volta per scena, quando il portatore subirebbe danno, può ridurre l'effetto di una soglia: un colpo Maggiore diventa Minore, mentre un colpo Minore viene assorbito senza danno ma causa 1 Stress. |
 
 ## Instabilità

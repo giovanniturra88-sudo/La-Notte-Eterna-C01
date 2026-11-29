@@ -14,7 +14,7 @@ Corpo defunto di [[Mortimer]].
 
 ## Comportamento
 - Attacca gli intrusi.
-- Se scende a 0 PF ritornerà dopo 1 round evocando altri 2 scheletri e 2 zombi.
+- Se scende a 0 PF ritornerà dopo 1 turni evocando altri 2 scheletri e 2 zombi.
 - Se i personaggi distruggeranno il pianoforte il wight si trasformerà in una statua di cristallo.
 
 ## Origine

@@ -21,8 +21,8 @@ Un campo arido e desolato, invaso da una vegetazione fungina sinistre e ombre ch
 
 ## Pericoli
 - 16 [[Arbusto Maligno|arbusti maligni]] e 10 [[Rampicante Maligno|rampicanti maligni]] nel primo cerchio.
-- Effetti dell'incantesimo lentezza (CD 16) nel primo cerchio.
-- Effetti dell'incantesimo inaridire (CD 14) nel secondo cerchio.
+- Effetti dell'incantesimo lentezza (Difficoltà 16) nel primo cerchio.
+- Effetti dell'incantesimo inaridire (Difficoltà 14) nel secondo cerchio.
 - Due [[Smarrito|smarriti]] a guardia dell'entrata del [[Pozzo dei Sigilli]].
 - Funghi luminescenti le cui spore causano l'inaridimento dei campi.
 

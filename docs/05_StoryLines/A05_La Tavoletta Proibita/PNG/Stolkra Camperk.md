@@ -73,13 +73,13 @@ Il suo spirito tirannico la rende impopolare.
 - **Velocità:** 9 m
 - **Tiri Salvezza:** For +5, Cos +4
 - **Abilità:** Atletica +5, Intimidire +4, Sopravvivenza +3, Storia +3
-- **Sensi:** Percezione passiva 11
+- **Sensi:** **Percepire:** 11
 - **Lingue:** Imperiale
 - **Grado sfida:** 2 (450 PE)
 - **Recuperare energie migliorato:** [[Stolkra Camperk]] sa approfittare di ogni istante disponibile per rimettersi in forze: può usare il suo privilegio Recuperare energie anche come reazione. Inoltre [[Stolkra Camperk]] recupera punti ferita extra pari al suo punteggio di Costituzione quando usa Recuperare Energie. Qualsiasi quantità di punti ferita che supera l'ammontare massimo viene convertita in punti ferita temporanei.
 - **Azioni:**
-  - Multiattacco. [[Stolkra Camperk]] può effettuare due attacchi.
-  - Spada lunga. Attacco con Arma in Mischia: +5 al tiro per colpire, portata 1,5 m, un bersaglio. Colpito: 7 (1d8 +3) danni taglienti o 8 (1d10 + 3) danni taglienti se impugnata con due mani.
+  - **Attacchi Multipli - Azione:** [[Stolkra Camperk]] può effettuare due attacchi.
+  - Spada lunga. Attacco con Arma in Mischia: +5 al tiro attacco, portata 1,5 m, un bersaglio. Colpito: 7 (1d8 +3) danni fisici taglienti o 8 (1d10 + 3) danni fisici taglienti se impugnata con due mani.
 - **Azioni Bonus:**
   - Recuperare energie (1/riposo corto). [[Stolkra Camperk]] ha una riserva di resistenza limitata a cui puoi attingere per proteggerti dai danni. Durante il suo turno, [[Stolkra Camperk]] può recuperare punti ferita pari a 1d10 + 5.
 - **Attributi:** FOR 16 (+3), DES 12 (+1), COS 14 (+2), INT 12 (+1), SAG 12 (+1), CAR 14 (+2)

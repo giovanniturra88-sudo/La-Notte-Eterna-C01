@@ -37,7 +37,7 @@ I PG fuggono senza uccidere [[Chiomabianca]], attraversano la porta del rigo 6, 
 
 ### Pentagramma Magico di Mortimer (4° livello)
 
-Solo se i personaggi uccideranno [[Chiomabianca]] e usciranno dalla casa si attiverà il 4° livello di potere. Si tratta di uno spartito magico che suonerà l'ultimo pezzo di danza macabra per [[Mortimer]] prima di diventare una pergamena magica che permette di lanciare una volta al giorno tre incantesimi: modificare memoria (5° livello), legame telepatico (5° livello) e suggestione di massa (6° livello).
+Solo se i personaggi uccideranno [[Chiomabianca]] e usciranno dalla casa si attiverà il 4° livello di potere. Si tratta di uno spartito magico che suonerà l'ultimo pezzo di danza macabra per [[Mortimer]] prima di diventare una pergamena magica che permette di lanciare una volta per scena tre incantesimi: modificare memoria (5° livello), legame telepatico (5° livello) e suggestione di massa (6° livello).
 
 ## Prossime Scene
 

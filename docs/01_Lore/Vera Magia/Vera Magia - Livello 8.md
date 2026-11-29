@@ -56,7 +56,7 @@ Evochi 3 stelle fluttuanti che orbitano intorno a te.
 Sacrifichi componenti maledette per scatenare un'ondata di morte che devasta il territorio circostante.
 
 Tutte le creature viventi nell'area dell'esplosione effettuano un Tiro Reazione di Forza:
-* **Fallimento:** Subiscono `5d10` danni necrotici.
+* **Fallimento:** Subiscono `5d10` danni magici necrotici.
 * **Successo:** Subiscono metà danno.
 
 **Risveglio dei Ghoul:** Il GM può rianimare come Ghoul fino a 2 umanoidi sconfitti, utilizzandoli come Alleati per il resto della scena.

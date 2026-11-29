@@ -150,7 +150,7 @@ Preferisce:
 - proiettare onde di energia psichica.
 ### Fear Move
 Quando il GM spende Fear:
-- Ĭzafer appare brevemente e causa un tiro salvezza su Saggezza;
+- Ĭzafer appare brevemente e causa un Tiro Reazione di Istinto;
 - un personaggio è posseduto da un profondo senso di angoscia;
 - Ĭzafer evoca 5d10 [[Anima Struggente]] dal limbo;
 - Ĭzafer proietta un velo mentale in un raggio di 18 metri.

@@ -20,7 +20,7 @@ Chi viene colpito dalla pistola resta avvolto da una luce fioca per il resto del
 All'interno dell'arma risiede una sfera di brillante luce dorata, simulacro del sole che fu. L'arma genera luce solare fino a portata Vicina e penombra per un'ulteriore portata Vicina.
 
 ## Raggio di Sole
-Una volta per riposo lungo, il portatore può incanalare la sfera e tracciare una linea fino a distanza Lontana. Ogni creatura nella linea effettua una reazione di Agilità contro la Difficoltà del GM. Chi fallisce subisce 2d12 danni radianti e, se supera una Soglia di Danno, marca 1 Stress; chi riesce subisce la metà dei danni e non marca Stress. Non morti e immondi effettuano la reazione con Svantaggio.
+Una volta per riposo lungo, il portatore può incanalare la sfera e tracciare una linea fino a distanza Lontana. Ogni creatura nella linea effettua una reazione di Agilità contro la Difficoltà del GM. Chi fallisce subisce 2d12 danni magici radianti e, se supera una Soglia di Danno, marca 1 Stress; chi riesce subisce la metà dei danni e non marca Stress. Non morti e immondi effettuano la reazione con Svantaggio.
 
 Fino al prossimo riposo breve, dopo questo impiego Prima Lucis non può infliggere il danno radiante aggiuntivo.
 
@@ -33,10 +33,10 @@ Quando un personaggio entra in possesso dell'arma è costantemente ricercato dal
 ## Ultima Luce
 Il portatore può afferrare la sfera luminosa, marcare 3 Stress e strappare il cuore dalla Prima Lucis. La saetta risultante raggiunge un punto entro portata Remota; ogni creatura entro portata Vicina da esso effettua una reazione di Forza contro la Difficoltà del GM.
 
-Chi fallisce subisce 4d12 danni radianti, marca 1 Stress aggiuntivo ed è accecato fino al prossimo riposo. Chi riesce dimezza i danni e non è accecato. Non morti e immondi reagiscono con Svantaggio. L'esplosione genera luce solare fino a portata Remota. Dopo l'uso, la pistola si sgretola e la sfera non esiste più.
+Chi fallisce subisce 4d12 danni magici radianti, marca 1 Stress aggiuntivo e non vede fino al prossimo riposo. Chi riesce dimezza i danni e non subisce l'accecamento. Non morti e immondi reagiscono con Svantaggio. L'esplosione genera luce solare fino a portata Remota. Dopo l'uso, la pistola si sgretola e la sfera non esiste più.
 
 ## Distruggere l'Arma
 Il solo possessore può rimuovere la sfera solare al suo interno, distruggendo la Prima Lucis come descritto in Ultima Luce.
 
 ## Ripudio del Male
-Se un non morto, un immondo o un personaggio che agisce apertamente per scopi crudeli tenta di legarsi all'arma, Prima Lucis emette luce solare. Il personaggio effettua una reazione di Forza contro la Difficoltà del GM: in caso di fallimento subisce 2d8 danni radianti, marca 1 Stress ed è accecato fino alla fine della scena; in caso di successo dimezza i danni e non è accecato. Non morti e immondi effettuano la reazione con Svantaggio. La pistola vola quindi verso il personaggio benevolo più vicino oppure, se non ve ne sono, cade a terra.
+Se un non morto, un immondo o un personaggio che agisce apertamente per scopi crudeli tenta di legarsi all'arma, Prima Lucis emette luce solare. Il personaggio effettua una reazione di Forza contro la Difficoltà del GM: in caso di fallimento subisce 2d8 danni magici radianti, marca 1 Stress e non vede fino alla fine della scena; in caso di successo dimezza i danni e non subisce l'accecamento. Non morti e immondi effettuano la reazione con Svantaggio. La pistola vola quindi verso il personaggio benevolo più vicino oppure, se non ve ne sono, cade a terra.

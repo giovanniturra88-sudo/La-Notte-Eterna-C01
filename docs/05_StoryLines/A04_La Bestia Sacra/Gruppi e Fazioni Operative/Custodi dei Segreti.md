@@ -36,8 +36,8 @@ I Custodi dei Segreti provengono da un'enclave del [[Circolo dei Segreti]]. [[El
 ### Privilegi di Classe Condivisi
 Tutti e quattro i Custodi dei Segreti condividono i seguenti privilegi di classe:
 - **Fuoco Segreto:** Può spendere un uso di forma selvatica per riguadagnare uno slot incantesimo consumato di 1° o 2° livello.
-- **Percezione Arcana:** Può lanciare individuazione del magico come azione bonus a volontà. Una volta al giorno, può lanciare occhio arcano, divinazione e conoscenza delle leggende senza spendere uno slot incantesimo.
-- **Uno con la Fiamma:** Può diventare immune agli effetti di un incantesimo o di un'abilità magica come reazione dopo aver fallito un tiro salvezza o una prova di caratteristica 3 volte al giorno.
+- **Percezione Arcana:** Può lanciare individuazione del magico senza spendere un'azione a volontà. Una volta per scena, può lanciare occhio arcano, divinazione e conoscenza delle leggende senza spendere uno slot incantesimo.
+- **Uno con la Fiamma:** Può diventare immune agli effetti di un incantesimo o di un'abilità magica come reazione dopo aver fallito un Tiro Reazione o un Tiro di Tratto 3 volte per scena.
 
 ## Relazioni
 ### Organizzazione

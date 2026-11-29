@@ -13,7 +13,7 @@ Uno spettro è una creatura che si nasconde nella stanza E del semipiano. È l'u
 Non descritto nel dettaglio nel PDF.
 
 ## Comportamento
-- Attacca la prima volta con sorpresa se i PG non superano una prova di Percezione (CD 16).
+- Attacca la prima volta con sorpresa se i PG non superano una Tiro Istinto (16).
 - Non insegue i personaggi fuori dalle mattonelle nere.
 
 ## Origine

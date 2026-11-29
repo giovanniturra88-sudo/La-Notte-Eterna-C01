@@ -40,15 +40,15 @@ Le sabbie mobili possono causare quattro condizioni, di pericolosità crescente:
 - **Immerso:** velocità base su terreno ridotta a 0, tre quarti copertura;
 - **Inghiottito:** velocità base su terreno ridotta a 0, copertura totale.
 
-Quando entra nell'area la prima volta in un turno o vi termina il proprio turno, una creatura deve effettuare un tiro salvezza su Destrezza CD 15: superandolo, il personaggio mantiene l'equilibrio, evitando di essere risucchiato dalle sabbie mobili; se un personaggio fallisce il tiro salvezza, inciampa e cade prono, restando invischiato nelle sabbie mobili.
+Quando entra nell'area la prima volta in un turno o vi termina il proprio turno, una creatura deve effettuare un Tiro Reazione di Agilità (15): superandolo, il personaggio mantiene l'equilibrio, evitando di essere risucchiato dalle sabbie mobili; se un personaggio fallisce il Tiro Reazione, inciampa e cade a terra, restando invischiato nelle sabbie mobili.
 
-Nel suo turno un personaggio invischiato può ripetere il tiro salvezza su Forza CD 17 per liberarsi: in caso di successo il personaggio riesce a risalire e può spostarsi liberamente; in caso di fallimento scende ancora di più diventando sprofondato. L'aiuto di un alleato con una corda fornisce vantaggio alla prova.
+Nel suo turno un personaggio invischiato può ripetere il Tiro Reazione di Forza (17) per liberarsi: in caso di successo il personaggio riesce a risalire e può spostarsi liberamente; in caso di fallimento scende ancora di più diventando sprofondato. L'aiuto di un alleato con una corda fornisce vantaggio alla prova.
 
-Se un personaggio sprofondato fallisce il tiro salvezza su Forza CD 19, la sua situazione peggiora e diventa immerso, con la sabbia fino al collo; superando il tiro invece riesce a risalire e diventa invischiato.
+Se un personaggio sprofondato fallisce il Tiro Reazione di Forza (19), la sua situazione peggiora e diventa immerso, con la sabbia fino al collo; superando il tiro invece riesce a risalire e diventa invischiato.
 
-Se un personaggio immerso fallisce un tiro salvezza su Forza CD 21 soccombe alla presa implacabile delle sabbie mobili: il personaggio si ritrova completamente inghiottito dalla sabbia: inizia a soffocare immediatamente senza avere la possibilità di trattenere il fiato. Se supera il tiro salvezza torna ad essere sommerso.
+Se un personaggio immerso fallisce un Tiro Reazione di Forza (21) soccombe alla presa implacabile delle sabbie mobili: il personaggio si ritrova completamente inghiottito dalla sabbia: inizia a soffocare immediatamente senza avere la possibilità di trattenere il fiato. Se supera il Tiro Reazione torna ad essere sommerso.
 
-Un personaggio inghiottito può sopravvivere per un numero di round pari al proprio modificatore di Costituzione (minimo 1 round). All'inizio del suo turno successivo, scende a 0 punti ferita ed è morente: non può recuperare punti ferita o venire stabilizzato finché non torna a respirare.
+Un personaggio inghiottito può sopravvivere per un numero di round pari al proprio modificatore di Costituzione (minimo 1 turni). All'inizio del suo turno successivo, scende a 0 punti ferita ed è morente: non può recuperare punti ferita o venire stabilizzato finché non torna a respirare.
 
 Se il personaggio riceve aiuto dai compagni tramite una corda o qualche incantesimo adeguato, ottiene vantaggio alle prove per sfuggire alle sabbie mobili.
 

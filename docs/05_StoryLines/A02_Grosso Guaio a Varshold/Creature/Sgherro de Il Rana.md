@@ -7,7 +7,7 @@ storyline:
 # Sgherro de Il Rana
 
 ## Descrizione
-Umanoide Medio (Umano), legale malvagio. Uomini de [[Il Rana]] che pattugliano i cunicoli del covo.
+Umanoide di taglia media (Umano), di indole malvagia e disciplinata. Uomini de [[Il Rana]] che pattugliano i cunicoli del covo.
 
 ## Aspetto
 Umani, armati di morning star e pugnale avvelenato. Indossano armature di cuoio borchiato.
@@ -35,15 +35,15 @@ Pattugliano i cunicoli del covo.
 - **Velocità:** 9 m
 - **Tiri Salvezza:** For +5, Des +5, Sag +2
 - **Abilità:** Atletica +5, Percezione +2
-- **Sensi:** Percezione passiva 10
+- **Sensi:** **Percepire:** 10
 - **Linguaggi:** Gergo ladresco, Imperiale, Xaan
 - **Sfida:** 3 (700 PE)
 - **Caratteristiche:** FOR 16 (+3), DES 16 (+3), COS 14 (+2), INT 14 (+2), SAG 11 (+0), CAR 16 (+2)
 
 ### Azioni
-- **Multiattacco:** Lo sgherro de [[Il Rana]] effettua tre attacchi in mischia: due con la morning star e uno con il pugnale.
-- **Morning Star:** Attacco con Arma da Mischia: +5 al tiro per colpire, portata 1,5 m, un bersaglio. Colpito: 7 (1d8 +3) danni contundenti o 8 (1d10 +3) danni contundenti se usata a due mani.
-- **Pugnale:** Attacco con Arma da Mischia: +5 al tiro per colpire, portata 1,5 m o gittata 6/18 m, un bersaglio. Colpito: 5 (1d4 +3) danni perforanti e il bersaglio deve effettuare un tiro salvezza su Costituzione (CD 15); se lo fallisce subisce 10 (3d6) danni da veleno, mentre se lo supera, subisce la metà di quei danni.
+- **Attacchi Multipli - Azione:** Lo sgherro de [[Il Rana]] effettua tre attacchi in mischia: due con la morning star e uno con il pugnale.
+- **Morning Star:** Attacco con Arma da Mischia: +5 al tiro attacco, portata 1,5 m, un bersaglio. Colpito: 7 (1d8 +3) danni fisici contundenti o 8 (1d10 +3) danni fisici contundenti se usata a due mani.
+- **Pugnale:** Attacco con Arma da Mischia: +5 al tiro attacco, portata 1,5 m o gittata 6/18 m, un bersaglio. Colpito: 5 (1d4 +3) danni fisici perforanti e il bersaglio deve effettuare un Tiro Reazione di Forza (15); se lo fallisce subisce 10 (3d6) danni fisici da veleno, mentre se lo supera, subisce la metà di quei danni.
 
 ## Statistiche Daggerheart
 - **Rango:** Seguace
@@ -51,6 +51,6 @@ Pattugliano i cunicoli del covo.
 - **Punti Ferita:** 7
 - **Stress:** 3
 - **Soglie:** Minore 1-5, Maggiore 6-11, Grave 12+
-- **Attacchi:** Morning star (+2 vs Difficoltà, 1d8+2 danni contundenti); Pugnale avvelenato (+2 vs Difficoltà, 1d4+2 danni perforanti + veleno)
-- **Tratti:** Multiattacco
-- **Capacità:** Pugnale avvelenato (tiro salvezza su Costituzione CD 15, 3d6 danni da veleno).
+- **Attacchi:** Morning star (+2 vs Difficoltà, 1d8+2 danni fisici contundenti); Pugnale avvelenato (+2 vs Difficoltà, 1d4+2 danni fisici perforanti + veleno)
+- **Tratti:** Attacchi Multipli
+- **Capacità:** Pugnale avvelenato (Tiro Reazione di Forza (15), 3d6 danni fisici da veleno).

@@ -30,7 +30,7 @@ Stanza F. Questa stanza è il cuore del sotterraneo, in cui avviene l'incontro c
 
 ## Il Confronto Finale
 
-I personaggi dovranno sconfiggere [[Chiomabianca]]: finché rimarrà all'interno del pentagramma ogni danno inferto alla banshee viene dimezzato. Sulla parete sud è presente una testa di drago che può venire azionata dalla banshee una volta sola e che spruzzerà un cono di 15 m, infliggendo 3d6 danni da acido dimezzabili superando un tiro salvezza su Destrezza (CD 12).
+I personaggi dovranno sconfiggere [[Chiomabianca]]: finché rimarrà all'interno del pentagramma ogni danno inferto alla banshee viene dimezzato. Sulla parete sud è presente una testa di drago che può venire azionata dalla banshee una volta sola e che spruzzerà un cono di 15 m, infliggendo 3d6 danni magici da acido dimezzabili superando un Tiro Reazione di Agilità (12).
 
 Se un PG viene ridotto a 0 PF, nel suo turno successivo il suo spirito viene ingabbiato nella dimensione di [[Chiomabianca]], dove dimorerà nel lamento eterno e nella follia finché la banshee non viene sconfitta: (il corpo dello sventurato si accascia al suolo senza vita con una espressione di terrore sul volto).
 

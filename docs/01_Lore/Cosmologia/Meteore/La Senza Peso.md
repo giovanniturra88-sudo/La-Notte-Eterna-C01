@@ -17,10 +17,10 @@ Il randello di Ïskender risulta leggerissimo, come se fosse composto di pura ar
 La Senzapeso è un randello a distanza Mischia che infligge 2d8 danni magici. Ïskender possiede inoltre le seguenti proprietà magiche:
 
 - **Esilio nel Manico**: una volta per riposo lungo, quando colpisce una creatura con il randello, il portatore può tentare di imprigionarla all'interno del manico. La creatura affronta una Reazione di Presenza contro la Difficoltà stabilita dal GM. Se fallisce viene separata dalla scena all'interno della prigione dimensionale fino al termine del riposo lungo o finché Ïskender non la rilascia; un portatore può mantenere al massimo una creatura.
-- **Punizione Benedetta**: due volte per riposo lungo, dopo un colpo riuscito, il portatore può tirare 1d6 e applicare l'effetto corrispondente: 1, radiante, aggiunge 1d8 danni; 2, tonante, spinge il bersaglio fino a portata Prossima; 3, incandescente, aggiunge 1d6 danni da fuoco e accende oggetti infiammabili; 4, marchiante, il bersaglio marca 1 Stress; 5, accecante, il bersaglio subisce Svantaggio fino al proprio prossimo turno; 6, esiliante, il bersaglio apre la strada a una futura attivazione di Esilio nel Manico e la sua prossima Reazione contro quell'effetto soffre Svantaggio.
+- **Punizione Benedetta**: due volte per riposo lungo, dopo un colpo riuscito, il portatore può tirare 1d6 e applicare l'effetto corrispondente: 1, radiante, aggiunge 1d8 danni; 2, tonante, spinge il bersaglio fino a portata Prossima; 3, incandescente, aggiunge 1d6 danni magici da fuoco e accende oggetti infiammabili; 4, marchiante, il bersaglio marca 1 Stress; 5, accecante, il bersaglio subisce Svantaggio fino al proprio prossimo turno; 6, esiliante, il bersaglio apre la strada a una futura attivazione di Esilio nel Manico e la sua prossima Reazione contro quell'effetto soffre Svantaggio.
 
 ## Senziente
-Ïskender è un'arma magica senziente, dotata di vista, udito e scurovisione fino a portata Remota. Può parlare telepaticamente con il suo possessore.
+Ïskender è un'arma magica senziente, dotata di vista e udito fino a distanza Remota. Può parlare telepaticamente con il suo possessore.
 
 ## Personalità
 Possedendo quest'arma si godrebbe della compagnia di quest'angelo piuttosto spassoso, amante e curioso dell'arte di tutti i popoli e particolarmente sensibile a strane melodie metalliche che la maggior parte delle persone interpreterebbe come frastuono.

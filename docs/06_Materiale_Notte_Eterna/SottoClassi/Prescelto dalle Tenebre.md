@@ -19,7 +19,7 @@ Monaci assassini e sicari della Chiesa di [[Garod]], in grado di fondersi con le
 ---
 
 ### Fondazione
-**_Verme nell'Ombra & Colpo di Tenebra:_** Una volta per scena ottieni **Vantaggio** a un tiro di *Agilità* per nasconderti o muoverti in silenzio. Una volta per scena, quando colpisci da **Cloaked** o nascosto, puoi marcare **1 Stress** per aggiungere **1d6** danni necrotici.
+**_Verme nell'Ombra & Colpo di Tenebra:_** Una volta per scena ottieni **Vantaggio** a un tiro di *Agilità* per nasconderti o muoverti in silenzio. Una volta per scena, quando colpisci da **Cloaked** o nascosto, puoi marcare **1 Stress** per aggiungere **1d6** danni magici necrotici.
 
 ---
 

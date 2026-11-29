@@ -26,10 +26,10 @@ La "Casa delle Cose Assurde" è un imponente edificio a due piani costruito in l
 - Due figure sono precipitate da una stanza del secondo piano, spaccando la finestra dall'interno e rovinando al suolo. Si tratta del sindaco e della consorte.
 
 ## Indizi
-- Medicina CD 12 per individuare tagli da vetro sulle braccia e danni da caduta (ossa scomposte).
-- Medicina CD 16 per individuare marchi di morso e artigli lungo il corpo.
-- Percezione CD 18 rivelerà l'occasionale rumore forte e improvviso, quali lo sbattere di una porta, passi che corrono veloci, il trascinarsi di qualcosa.
-- Provare ad aprire la porta si rivelerà ancora inutile (un incantesimo ne blocca l'accesso). L'unico modo per accedere all'interno della casa-museo è attraverso la finestra rotta con una prova di Atletica CD 15.
+- Medicina Difficoltà 12 per individuare tagli da vetro sulle braccia e danni da caduta (ossa scomposte).
+- Medicina Difficoltà 16 per individuare marchi di morso e artigli lungo il corpo.
+- Percezione Difficoltà 18 rivelerà l'occasionale rumore forte e improvviso, quali lo sbattere di una porta, passi che corrono veloci, il trascinarsi di qualcosa.
+- Provare ad aprire la porta si rivelerà ancora inutile (un incantesimo ne blocca l'accesso). L'unico modo per accedere all'interno della casa-museo è attraverso la finestra rotta con una Tiro Forza (15).
 
 ## Ricompensa
 Ipsax sorveglierà gli avventurieri perché non sottraggano oggetti dai corpi del sindaco e della consorte, che comunque constano di un borsello con 4 monete d'oro e 12 d'argento, una collanina d'argento, una fede nuziale (sulla mano del sindaco).

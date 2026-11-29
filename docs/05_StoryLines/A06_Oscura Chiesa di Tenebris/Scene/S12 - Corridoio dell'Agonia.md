@@ -23,7 +23,7 @@ Superare l'illusione di un trauma passato.
 
 ## Cosa apprendono i PG
 - Questo corridoio, intriso della magia di Tenebris, rappresenta l'insidia più sinistra del sotterraneo.
-- Gli intrusi devono superare l'illusione di un trauma passato, effettuando con successo un tiro salvezza su Saggezza (CD 17) o subendo 12d6 danni psichici in caso di fallimento e la condizione spaventato finché non escono dal tempio.
+- Gli intrusi devono superare l'illusione di un trauma passato, effettuando con successo un Tiro Reazione di Istinto (17) o subendo 12d6 danni magici psichici in caso di fallimento e la condizione Terrorizzato finché non escono dal tempio.
 
 ## Indizi
 ### L'Illusione
@@ -31,7 +31,7 @@ L'illusione di un trauma passato mette alla prova i personaggi.
 
 ## Segreti
 ### La Condizione Spaventato
-In caso di fallimento, i personaggi subiscono la condizione spaventato finché non escono dal tempio.
+In caso di fallimento, i personaggi subiscono la condizione Terrorizzato finché non escono dal tempio.
 
 ## Atmosfera
 L'atmosfera è opprimente e terrificante.

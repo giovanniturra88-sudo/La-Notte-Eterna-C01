@@ -45,7 +45,7 @@ Sostiene gli avventurieri durante l'esplorazione.
 - Velocità 12 m
 - Tiri Salvezza: Forza +9, Costituzione +8
 - Abilità: Atletica +9, Sopravvivenza +6
-- Resistenza ai danni da freddo
-- Ira (3/giorno); Richiamo del Nord; Vento Glaciale (ricarica 5-6)
+- Resistenza ai danni magici da freddo
+- Ira (3/giorno); Richiamo del Nord; Vento Glaciale (una volta per scena)
 ## Citazione
 > "Il gelo è casa. La Regina non regnerà a lungo."

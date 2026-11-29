@@ -35,14 +35,14 @@ Con il passare del tempo, la sua prospettiva sulla gerarchia del [[Dominio delle
 ### S02 - Dominio delle Trame
 I personaggi possono unirsi alla rivolta dei vampiri o distruggere Morgan e i suoi sodali.
 ## Statistiche 5e
-- Stregone Vampiro (Umano Non Morto), Caotico Malvagio
+- Stregone Vampiro (Umano Non Morto), di indole malvagia e anarchica
 - CA 17 (costituzione vampirica)
 - Punti Ferita 95 (10d8+50)
 - Velocità 11 m
 - Tiri Salvezza: Carisma +9, Saggezza +4
 - Competenze: Arcano +6, Storia +6, Intimidire +9, Religione +6
 - Sfida 9 (5000 PE)
-- Incantatore di 10° livello (Carisma, CD 17, +9)
+- Incantatore di 10° livello (Carisma, Difficoltà 17, +9)
 - Rigenerazione 20 PF; Sensibilità alla Luce del Sole
 ## Citazione
 > "La decadenza della nostra corte è un tradimento del grande disegno."

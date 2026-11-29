@@ -21,8 +21,8 @@ Quando diventi un vampiro:
 
 - conservi Tratti, ascendenza e comunità precedenti;
 - ottieni visione nel buio fino a distanza Lontana;
-- il tuo attacco naturale di morso infligge `1d6` danni perforanti più `1d4` danni necrotici;
-- dopo aver inflitto danni necrotici con il morso, puoi cancellare 1 Stress.
+- il tuo attacco naturale di morso infligge `1d6` danni fisici perforanti più `1d4` danni magici necrotici;
+- dopo aver inflitto danni magici necrotici con il morso, puoi cancellare 1 Stress.
 
 ### Fame di Sangue
 
@@ -41,7 +41,7 @@ Una volta per riposo lungo devi nutrirti di sangue da una creatura consenziente,
 - **Argento:** Il primo attacco con argento che ti colpisce in una scena non può essere mitigato con effetti vampirici.
 - **Invito:** Non puoi entrare in una residenza privata senza un invito esplicito o coerentemente estorto narrativamente.
 - **Eterno Riposo:** Una volta ogni settimana devi completare almeno un riposo lungo in luogo sicuro e buio. Se fallisci, marca 1 Stress per ogni riposo successivo saltato finché non recuperi.
-- **Paletto nel cuore:** Un'arma perforante in legno può distruggerti soltanto mentre sei incapacitato o durante l'Eterno Riposo, come impresa narrativa significativa e non come effetto automatico in un comune combattimento.
+- **Paletto nel cuore:** Un'arma perforante in legno può distruggerti soltanto mentre sei inabile ad agire o durante l'Eterno Riposo, come impresa narrativa significativa e non come effetto automatico in un comune combattimento.
 
 ## Creare vampiri
 

@@ -46,7 +46,7 @@ Il druido attinge all'essenza primordiale della natura per trascenderne la mera 
 - Se gli avventurieri decidono di assecondare Fahrn, Alysara ed Eneli tenteranno di scappare e combattere.
 - Se i personaggi rifiutano la richiesta dell'archimandrita, la fossa si allarga ulteriormente e da essa emerge un [[Golem di Argilla Potenziato]] di taglia enorme che ingaggia gli avventurieri in una feroce battaglia.
 - Durante la lotta contro il golem di argilla potenziato, Alysara si lancerà in difesa della ragazza soccombendo sotto gli implacabili attacchi del mostro.
-- Se tra gli avventurieri è presente un guaritore, e se Alysara viene soccorsa entro 3 round dal momento in cui è caduta, gli avventurieri avranno l'opportunità di salvarla.
+- Se tra gli avventurieri è presente un guaritore, e se Alysara viene soccorsa entro 3 turni dal momento in cui è caduta, gli avventurieri avranno l'opportunità di salvarla.
 - Altrimenti, con le sue ultime parole la sacerdotessa-guerriera chiederà agli avventurieri di condurre Eneli al suo giusto destino presso il [[Tempio di Halthea]].
 
 ## Atmosfera

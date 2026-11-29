@@ -15,8 +15,8 @@ Gli hjilaki usano tutte le regole della trasformazione [[Vampiro]], con le segue
 
 ### Forma dell'Alto Vampiro
 
-- Il morso infligge `1d8` danni perforanti più `1d6` danni necrotici.
-- Dopo aver inflitto danni necrotici con il morso, l'hjilaki cancella 1 Stress o 1 Punto Ferita marcato.
+- Il morso infligge `1d8` danni fisici perforanti più `1d6` danni magici necrotici.
+- Dopo aver inflitto danni magici necrotici con il morso, l'hjilaki cancella 1 Stress o 1 Punto Ferita marcato.
 - Le prove fisiche o sociali nelle quali può sfruttare presenza soprannaturale, forza o fascino ottengono Vantaggio quando la fiction lo consente.
 - Può muoversi su pareti e soffitti senza prove, salvo superfici esplicitamente protette.
 - Può entrare in una residenza privata anche senza invito.

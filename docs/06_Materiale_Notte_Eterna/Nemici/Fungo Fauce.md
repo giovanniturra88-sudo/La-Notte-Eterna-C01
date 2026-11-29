@@ -13,7 +13,7 @@ status: Canonico
  * **Morsicone Spinoso:** **+3** | Ravvicinata | **1d10+4** Perforante; in caso di successo, il bersaglio è *Trattenuto* finché non supera un Tiro di Forza o il Fungo viene sconfitto.
 * **Tratti e Capacità:**
  * **Immobile / Agguato - Passiva:** Il Fungo è *Nascosto* finché non attacca. Quando attacca da *Nascosto*, ha vantaggio.
- * **Succo Gastrico - Passiva:** All’inizio di ciascun turno, una creatura *Trattenuta* dal Fungo marca 1 Stress e subisce 1d6 danni da acido.
+ * **Succo Gastrico - Passiva:** All’inizio di ciascun turno, una creatura *Trattenuta* dal Fungo marca 1 Stress e subisce 1d6 danni magici da acido.
 
 ```statblock
 layout: DaggerHeart Nemici
@@ -33,5 +33,5 @@ tratti:
   - name: "Immobile / Agguato"
     desc: "*- Passiva:* Il Fungo è *Nascosto* finché non attacca. Quando attacca da *Nascosto*, ha vantaggio."
   - name: "Succo Gastrico"
-    desc: "*- Passiva:* All’inizio di ciascun turno, una creatura *Trattenuta* dal Fungo marca 1 Stress e subisce 1d6 danni da acido."
+    desc: "*- Passiva:* All’inizio di ciascun turno, una creatura *Trattenuta* dal Fungo marca 1 Stress e subisce 1d6 danni magici da acido."
 ```

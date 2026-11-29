@@ -33,11 +33,11 @@ In questo luogo la sete e la fame, se non si è adeguatamente equipaggiati, rapp
 
 ### Allucinazioni da Viaggio
 
-Anche il cuore degli avventurieri viene assalito da una sorta di tristezza e di fiacchezza man mano che avanzano nel profondo delle terre desolate: per ogni giorno di cammino in queste terre desolate i personaggi potrebbero avere delle allucinazioni da viaggio. Ogni personaggio deve effettuare un tiro salvezza su Saggezza (CD 12) o subire l'effetto dell'incantesimo trama ipnotica: vedrà delle scie luminose che sembrano invitarlo a seguirle e anche se crederà di muoversi verso di loro, in realtà non muoverà un solo passo, risultando nella condizione incapacitato. L'illusione termina se la creatura subisce danni, se qualcun altro usa un'azione per scuoterla, destandola dallo stato confusionale o dopo 5 minuti.
+Anche il cuore degli avventurieri viene assalito da una sorta di tristezza e di fiacchezza man mano che avanzano nel profondo delle terre desolate: per ogni giorno di cammino in queste terre desolate i personaggi potrebbero avere delle allucinazioni da viaggio. Ogni personaggio deve effettuare un Tiro Reazione di Istinto (12) o subire l'effetto dell'incantesimo trama ipnotica: vedrà delle scie luminose che sembrano invitarlo a seguirle e anche se crederà di muoversi verso di loro, in realtà non muoverà un solo passo, risultando nella condizione incapacitato. L'illusione termina se la creatura subisce danni, se qualcun altro usa un'azione per scuoterla, destandola dallo stato confusionale o dopo 5 minuti.
 
 ### Sussurri Dissonanti
 
-Chi si avvicina a meno di cinque metri alle zone paludose e agli acquitrini putridi, udirà una serie di sussurri sinistri provenire dall'acqua, e dovrà effettuare un tiro salvezza su Saggezza (CD 10) per non subire gli effetti dell'incantesimo sussurri dissonanti (3d6 danni psichici e il personaggio deve allontanarsi di corsa dalla palude).
+Chi si avvicina a meno di cinque metri alle zone paludose e agli acquitrini putridi, udirà una serie di sussurri sinistri provenire dall'acqua, e dovrà effettuare un Tiro Reazione di Istinto (10) per non subire gli effetti dell'incantesimo sussurri dissonanti (3d6 danni magici psichici e il personaggio deve allontanarsi di corsa dalla palude).
 
 ### Incontri Casuali
 
@@ -58,7 +58,7 @@ Per ogni giorno di cammino il GM deve tirare sulla tabella sottostante.
 
 ### Nessun evento (1 e 8)
 
-La giornata prosegue senza intoppi e i personaggi viaggiano nelle terre brulle senza avvistare nulla di sospetto. Il viaggio tra desolazione e odori nauseanti potrebbe indurli un senso di profonda malinconia: dopo un giorno senza nessun evento, il tiro Saggezza per gli effetti delle allucinazioni da viaggio aumenta a CD 14.
+La giornata prosegue senza intoppi e i personaggi viaggiano nelle terre brulle senza avvistare nulla di sospetto. Il viaggio tra desolazione e odori nauseanti potrebbe indurli un senso di profonda malinconia: dopo un giorno senza nessun evento, il tiro Saggezza per gli effetti delle allucinazioni da viaggio aumenta a Difficoltà 14.
 
 ### Spettri (2)
 
@@ -74,11 +74,11 @@ Questo fantasma infesta le rovine della villa che abitò in vita. Si tratta dell
 
 ### Smarriti (5)
 
-Queste creature sono ciò che resta di alcuni messi imperiali morti di stenti a ridosso dell'imminente caduta di Gundazar. Sono infastiditi dai rumori forti, dalle canzoni o dagli strumenti musicali. Se sopravvivono allo scontro, gli avventurieri possono trovare avanzi putrefatti di cadaveri con qualche oggetto utile e monete sparse superando una prova di Indagare CD 13. Il GM può utilizzare la mappa "Gundazar – Terre Brulle".
+Queste creature sono ciò che resta di alcuni messi imperiali morti di stenti a ridosso dell'imminente caduta di Gundazar. Sono infastiditi dai rumori forti, dalle canzoni o dagli strumenti musicali. Se sopravvivono allo scontro, gli avventurieri possono trovare avanzi putrefatti di cadaveri con qualche oggetto utile e monete sparse superando una Tiro Conoscenza (13). Il GM può utilizzare la mappa "Gundazar – Terre Brulle".
 
 ### Elementale delle Spore (6)
 
-Mentre gli avventurieri avanzano con cautela attraverso fitti rovi, una calma naturale avvolge l'area. All'improvviso, un Elementale delle Spore emerge dai rovi, la sua forma silenziosa pulsa con una miriade di funghi tossici e spore (Percezione CD 15).
+Mentre gli avventurieri avanzano con cautela attraverso fitti rovi, una calma naturale avvolge l'area. All'improvviso, un Elementale delle Spore emerge dai rovi, la sua forma silenziosa pulsa con una miriade di funghi tossici e spore (Percezione Difficoltà 15).
 
 ### Perlustrazione (7)
 
@@ -94,12 +94,12 @@ Le terre che circondano Gundazar sono impregnate di una malvagità che può infe
 
 | 1d6 | Maledizione |
 |-----|------------|
-| 1 | Malore. Tiro salvezza su Costituzione CD 14 o il personaggio si sente stanco e vomita ogni 4 ore, subendo svantaggio a tutte le prove. Durata 1 giorno. |
-| 2 | Allucinazioni Uditive. Tiro salvezza su Saggezza CD 13 o il personaggio sente delle voci che lo chiamano, causandogli svantaggio a tutte le prove. Durata 4 ore. |
-| 3 | Avvelenato. Tiro salvezza su Costituzione CD 15 o il personaggio subisce la condizione avvelenato appena tocca l'oggetto maledetto. Durata 1d8 round. |
-| 4 | Indebolito. Tiro salvezza su Costituzione CD 15 o il personaggio viene pervaso da un profondo senso di stanchezza che comporta svantaggio a tutte le prove. Durata 4 ore. |
-| 5 | Colpo necrotico. Tiro salvezza su Destrezza CD 15 o il personaggio viene colpito da un guizzo di un'ombra che infligge 3d10 danni necrotici. |
-| 6 | Paralizzato. Questa maledizione va associata a un combattimento, se non c'è combattimento in corso tirare 1d5 per altro effetto. Tiro salvezza su Costituzione CD 15 o il personaggio resta paralizzato per 1d10 round, può ritentare il tiro al termine del suo turno successivo per terminare l'effetto in anticipo. |
+| 1 | Malore. Tiro Reazione di Forza (14) o il personaggio si sente stanco e vomita ogni 4 ore, subendo svantaggio a tutte le prove. Durata 1 giorno. |
+| 2 | Allucinazioni Uditive. Tiro Reazione di Istinto (13) o il personaggio sente delle voci che lo chiamano, causandogli svantaggio a tutte le prove. Durata 4 ore. |
+| 3 | Avvelenato. Tiro Reazione di Forza (15) o il personaggio subisce la condizione Avvelenato appena tocca l'oggetto maledetto. Durata 1d8 turni. |
+| 4 | Indebolito. Tiro Reazione di Forza (15) o il personaggio viene pervaso da un profondo senso di stanchezza che comporta svantaggio a tutte le prove. Durata 4 ore. |
+| 5 | Colpo necrotico. Tiro Reazione di Agilità (15) o il personaggio viene colpito da un guizzo di un'ombra che infligge 3d10 danni magici necrotici. |
+| 6 | Paralizzato. Questa maledizione va associata a un combattimento, se non c'è combattimento in corso tirare 1d5 per altro effetto. Tiro Reazione di Forza (15) o il personaggio resta Trattenuto per 1d10 turni, può ritentare il tiro al termine del suo turno successivo per terminare l'effetto in anticipo. |
 
 ## Ricompensa
 

@@ -20,7 +20,7 @@ aliases:
  * **Aura Elettrica - Passiva:** Quando una creatura inizia il proprio turno entro distanza Ravvicinata da Abaia, marca **1 Stress**.
  * **Presa della Coda - Reazione:** Quando il suo attacco con la coda ha successo, marcare **1 Stress** per rendere il bersaglio *Trattenuto* e *Vulnerabile* finché non supera un Tiro di Forza o Abaia subisce danni Gravi.
  * **Strillo Stordente - Azione:** **Marcare 1 Stress**; tutte le creature entro distanza Prossima effettuano un Tiro Reazione di Forza. Chi fallisce è *Vulnerabile* e non può usare reazioni fino alla fine del proprio prossimo turno.
- * **Invocare la Tempesta - Azione:** **Spendere 2 Paure**; tutte le creature entro distanza Lontana effettuano un Tiro Reazione di Agilità. Chi fallisce subisce **4d10+8** danni da fulmine; chi riesce ne subisce la metà. Fino all'inizio del prossimo turno di Abaia, l'area tempestosa rende ogni creatura che vi entra *Vulnerabile* fino alla fine del proprio prossimo turno.
+ * **Invocare la Tempesta - Azione:** **Spendere 2 Paure**; tutte le creature entro distanza Lontana effettuano un Tiro Reazione di Agilità. Chi fallisce subisce **4d10+8** danni magici da fulmine; chi riesce ne subisce la metà. Fino all'inizio del prossimo turno di Abaia, l'area tempestosa rende ogni creatura che vi entra *Vulnerabile* fino alla fine del proprio prossimo turno.
 
 ```statblock
 layout: DaggerHeart Nemici
@@ -51,5 +51,5 @@ capacita_speciali:
   - name: "Strillo Stordente"
     desc: "*- Azione:* **Marcare 1 Stress**; tutte le creature entro distanza Prossima effettuano un Tiro Reazione di Forza. Chi fallisce è *Vulnerabile* e non può usare reazioni fino alla fine del proprio prossimo turno."
   - name: "Invocare la Tempesta"
-    desc: "*- Azione:* **Spendere 2 Paure**; tutte le creature entro distanza Lontana effettuano un Tiro Reazione di Agilità. Chi fallisce subisce **4d10+8** danni da fulmine; chi riesce ne subisce la metà. Fino all'inizio del prossimo turno di Abaia, l'area tempestosa rende ogni creatura che vi entra *Vulnerabile* fino alla fine del proprio prossimo turno."
+    desc: "*- Azione:* **Spendere 2 Paure**; tutte le creature entro distanza Lontana effettuano un Tiro Reazione di Agilità. Chi fallisce subisce **4d10+8** danni magici da fulmine; chi riesce ne subisce la metà. Fino all'inizio del prossimo turno di Abaia, l'area tempestosa rende ogni creatura che vi entra *Vulnerabile* fino alla fine del proprio prossimo turno."
 ```

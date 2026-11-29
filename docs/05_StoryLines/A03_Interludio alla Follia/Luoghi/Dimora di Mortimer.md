@@ -9,7 +9,7 @@ La [[Dimora di Mortimer]] è una dimora eccentrica che nasconde una struttura ce
 
 Mentre i personaggi seguono il sentiero che conduce in cima alla collina, noteranno che la vegetazione qui sembra essere viva, nonostante il vento freddo che soffia nella zona: erba verde e alberi-fungo crescono nei pressi dell'abitazione.
 
-L'edificio è diviso in quattro sezioni principali: le due sezioni a nord (1 e 2) fanno parte della casa e sono coperte da un tetto cadente ma non del tutto rotto, mentre le zone a sud (3 e 4) sono zone circondate da mura e a cielo aperto. Al centro della struttura è presente una struttura in muratura, che non ha subito alcun danno esterno e non presenta porte né finestre o altra tipologia di accesso. Superare una prova di Arcano (CD 14) farà scoprire che la parte centrale è costruita come una grande 'chiave di violino' ed è permeata di magia.
+L'edificio è diviso in quattro sezioni principali: le due sezioni a nord (1 e 2) fanno parte della casa e sono coperte da un tetto cadente ma non del tutto rotto, mentre le zone a sud (3 e 4) sono zone circondate da mura e a cielo aperto. Al centro della struttura è presente una struttura in muratura, che non ha subito alcun danno esterno e non presenta porte né finestre o altra tipologia di accesso. Superare una Tiro Conoscenza (14) farà scoprire che la parte centrale è costruita come una grande 'chiave di violino' ed è permeata di magia.
 
 ## Atmosfera
 - Eccentrica

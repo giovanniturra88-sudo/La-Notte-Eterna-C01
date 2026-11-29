@@ -7,7 +7,7 @@ storyline:
 # Tumbrod il Serpente
 
 ## Descrizione
-Tumbrod è un orribile serpente marino, una mostruosità enorme di allineamento caotico neutrale. Un tempo fervente chierico di Glumdrung, perse la retta via, ripudiando la benevolenza del dio e facendo calare un'ombra sulla comunità di pescatori che era chiamato a proteggere. Per punizione Glumdrung trasformò Tumbrod in un orribile serpente marino e lo condannò al ruolo di custode di un santuario sommerso.
+Tumbrod è un orribile serpente marino, una mostruosità enorme di indole anarchica. Un tempo fervente chierico di Glumdrung, perse la retta via, ripudiando la benevolenza del dio e facendo calare un'ombra sulla comunità di pescatori che era chiamato a proteggere. Per punizione Glumdrung trasformò Tumbrod in un orribile serpente marino e lo condannò al ruolo di custode di un santuario sommerso.
 
 ## Aspetto
 Tumbrod è un enorme serpente marino dall'aspetto feroce.
@@ -44,19 +44,19 @@ Tumbrod attacca gli avventurieri dopo il naufragio.
 - **Abilità:** Percezione +6
 - **Immunità al danno:** Freddo, veleno
 - **Immunità alle condizioni:** Avvelenato
-- **Sensi:** Scurovisione 18 m, Percezione passiva 16
+- **Sensi:** vede nel buio (18 m), **Percepire:** 16
 - **Lingue:** Elementale
 
 ### Attacchi
-- **Schiacciamento Costrittivo:** +10 al tiro per colpire, portata 3 m, una creatura. Colpito: 21 (3d8 + 6) danni contundenti e il bersaglio è afferrato (CD 18 per sfuggire).
-- **Colpo di Coda:** +10 al tiro per colpire, portata 4,5 m, tutte le creature entro 3 m dal serpente marino. Colpito: 17 (2d10 + 6) danni contundenti.
-- **Morso Velenoso:** +10 al tiro per colpire, portata 3 m, una creatura. Colpito: 13 (2d6 + 6) danni perforanti più 14 (4d6) danni da veleno.
-- **Multiattacco:** Tumbrod effettua un attacco di schiacciamento costrittivo e un attacco di colpo di coda.
+- **Schiacciamento Costrittivo:** +10 al tiro attacco, portata 3 m, una creatura. Colpito: 21 (3d8 + 6) danni fisici contundenti e il bersaglio è afferrato (Difficoltà 18 per sfuggire).
+- **Colpo di Coda:** +10 al tiro attacco, portata 4,5 m, tutte le creature entro 3 m dal serpente marino. Colpito: 17 (2d10 + 6) danni fisici contundenti.
+- **Morso Velenoso:** +10 al tiro attacco, portata 3 m, una creatura. Colpito: 13 (2d6 + 6) danni fisici perforanti più 14 (4d6) danni fisici da veleno.
+- **Attacchi Multipli - Azione:** Tumbrod effettua un attacco di schiacciamento costrittivo e un attacco di colpo di coda.
 
 ### Capacità
 - **Natura Acquatica:** Tumbrod può respirare sia in aria che acqua.
 - **Bestia D'assedio:** Tumbrod infligge danni doppi alle strutture.
-- **Resistenza Leggendaria (3/giorno):** Se Tumbrod fallisce un tiro salvezza, può invece scegliere di superarlo.
+- **Resistenza Leggendaria (3/giorno):** Se Tumbrod fallisce un Tiro Reazione, può invece scegliere di superarlo.
 
 ### Azioni di Tana
 - **Impulso del Vortice:** Tumbrod provoca la formazione di un violento vortice in un raggio di 9 metri centrato su un punto che può vedere entro 36 metri.

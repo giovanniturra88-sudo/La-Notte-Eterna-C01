@@ -22,8 +22,8 @@ Se Nàmhaid vince, disintegra il diavolo e tutti i suoi averi, quindi offre al g
 - **Soglie di Danno:** 10/20.
 - **Punti Ferita:** 8. **Stress:** 5.
 - **Esperienza:** Duellante.
-- **Spada Corta d'Ombra — Mischia:** 2d10 danni necrotici.
-- **Pugnale Infido — Prossima:** 1d10 danni perforanti; il bersaglio che viene colpito effettua una reazione di Forza contro la Difficoltà del GM o marca 1 Stress.
+- **Spada Corta d'Ombra — Mischia:** 2d10 danni magici necrotici.
+- **Pugnale Infido — Prossima:** 1d10 danni fisici perforanti; il bersaglio che viene colpito effettua una reazione di Forza contro la Difficoltà del GM o marca 1 Stress.
 - **Muro d'Ombra — Passiva:** mentre combatte senza alleati, Kethù considera la prima area di luce dim essa o debole come copertura.
 - **Emanare Ombre — una volta per scena:** oscura un'area entro portata Vicina. Fino alla sua prossima apparizione, le creature al suo interno attaccano con Svantaggio; se cercano di individuarlo, effettuano una reazione di Istinto contro la Difficoltà del GM.
 
@@ -32,7 +32,7 @@ Se Nàmhaid vince, disintegra il diavolo e tutti i suoi averi, quindi offre al g
 - **Soglie di Danno:** 10/20.
 - **Punti Ferita:** 8. **Stress:** 5.
 - **Esperienza:** Celestiale.
-- **Spadone Angelico — Mischia:** 2d10 danni radianti.
+- **Spadone Angelico — Mischia:** 2d10 danni magici radianti.
 - **Armi Angeliche — Passiva:** tutti i danni inflitti dalle sue armi sono radianti.
 - **Tocco Curativo — due volte per scena:** una creatura a distanza Mischia libera 1 Punto Ferita oppure cancella 1 Stress.
 - **Aura di Gloria — una volta per scena:** gli alleati entro portata Vicina hanno Vantaggio sul proprio prossimo tiro d'azione.

@@ -7,7 +7,7 @@ storyline:
 # Guardia del Dolore
 
 ## Descrizione
-Non Morto Grande, Neutrale Malvagio.
+Non Morto Grande, di indole malvagia.
 Le [[Guardia del Dolore]] sono guerrieri klorss che combatterono contro nani ed elfi nella Guerra del Mithral e ora sorvegliano il [[Lago delle Lacrime a Venire]], nel cuore di [[Merwet]], sotto il comando della Principessa [[Ĭzafer]].
 Questi antichi guerrieri, ormai ridotti a spettri, cavalcano in sella a voranox eterei, mostruosità che li assistono nel loro compito di pattugliare e difendere l'accesso al lago.
 Si materializzano all'improvviso, lanciandosi in carica per attaccare chiunque osi avvicinarsi.
@@ -50,18 +50,18 @@ Sorvegliano l'accesso al [[Lago delle Lacrime a Venire]].
 - **Tiri Salvezza:** For +7, Des +6, Cos +6, Int +6, Sag +6, Car +7
 - **Abilità:** Intuizione +6, Percezione +6, Furtività +5
 - **Resistenze ai Danni:** Contundenti, perforanti e taglienti da attacchi non magici
-- **Immunità alle Condizioni:** Avvelenato, Malattia, Spaventato, Stordito
-- **Sensi:** Scurovisione 36 m, Percezione passiva 16
+- **Immunità alle Condizioni:** Avvelenato, Malattia, Terrorizzato, Stordito
+- **Sensi:** vede nel buio (36 m), **Percepire:** 16
 - **Linguaggi:** Abissale, Klorss
 - **Sfida:** 9 (5.000 PE)
 - **Armi Spettrali:** Gli attacchi delle [[Guardia del Dolore]] sono considerati magici.
 
 ### Azioni
-- **Multiattacco.** La [[Guardia del Dolore]] effettua tre attacchi: uno con la Lancia Spettrale e due con gli Artigli Spettrali. Se colpisce con entrambi gli attacchi di artiglio, può effettuare un attacco di morso come azione bonus.
-- **Lancia Spettrale.** Attacco con Arma da Mischia: +8 al colpire, gittata 1,5 metri, un bersaglio. Colpito: 18 (3d8 + 5) danni necrotici.
-- **Artigli Spettrali.** Attacco con Arma da Mischia: +8 al colpire, portata 1,5 m, un bersaglio. Colpito: 15 (2d8 + 5) danni necrotici.
-- **Morso Spettrale.** Attacco con Arma da Mischia: +8 al colpire, portata 1,5 m, un bersaglio. Colpito: 15 (2d12 + 5) danni necrotici.
-- **Ruggito Spettrale (Ricarica 1d6 round).** Il voranox spettrale emette un ruggito assordante in un cono di 9 m. Ogni creatura nell'area deve superare un tiro salvezza su Costituzione con CD 15 o subire 2d6 danni psichici e restare stordita fino alla fine del suo prossimo turno. Se il tiro salvezza della creatura ha successo o l'effetto ha termine per essa, la creatura è immune al Ruggito Spettrale del voranox per le successive 24 ore.
+- **Attacchi Multipli.** La [[Guardia del Dolore]] effettua tre attacchi: uno con la Lancia Spettrale e due con gli Artigli Spettrali. Se colpisce con entrambi gli attacchi di artiglio, può effettuare un attacco di morso senza spendere un'azione.
+- **Lancia Spettrale.** Attacco con Arma da Mischia: +8 al colpire, gittata 1,5 metri, un bersaglio. Colpito: 18 (3d8 + 5) danni magici necrotici.
+- **Artigli Spettrali.** Attacco con Arma da Mischia: +8 al colpire, portata 1,5 m, un bersaglio. Colpito: 15 (2d8 + 5) danni magici necrotici.
+- **Morso Spettrale.** Attacco con Arma da Mischia: +8 al colpire, portata 1,5 m, un bersaglio. Colpito: 15 (2d12 + 5) danni magici necrotici.
+- **Ruggito Spettrale (Ricarica 1d6 turni).** Il voranox spettrale emette un ruggito assordante in un cono di 9 m. Ogni creatura nell'area deve superare un Tiro Reazione di Forza con Difficoltà 15 o subire 2d6 danni magici psichici e restare stordita fino alla fine del suo prossimo turno. Se il Tiro Reazione della creatura ha successo o l'effetto ha termine per essa, la creatura è immune al Ruggito Spettrale del voranox per le successive 24 ore.
 
 ### Caratteristiche
 - FOR 16 (+3)

@@ -7,7 +7,7 @@ storyline:
 # Mal'akh Okel
 
 ## Descrizione
-Celestiale Medio, Neutrale Buono.
+Celestiale di taglia media, di indole buona.
 I [[Mal'akh Okel]] sono esseri celestiali del tutto simili a umani di altezza e bellezza statuaria.
 Sono dediti alla contemplazione, all'accoglienza e all'aiuto delle anime che indirizzano verso il dissolvimento nella Canzone di Nebvarasa.
 Con le loro ali luminose che sprizzano iridescenze di colori celesti e dorati, emanano un'aura di pace e serenità.
@@ -52,20 +52,20 @@ I [[Mal'akh Okel]] sono una delle minacce più temute dai viaggiatori nella [[Di
 - **Abilità:** Intuizione +5, Percezione +5
 - **Resistenze ai Danni:** Radianti; Contundenti, perforanti e taglienti da attacchi non magici
 - **Immunità alle Condizioni:** Avvelenato, Malattia
-- **Sensi:** Percezione passiva 16, Vista pura 18 m
+- **Sensi:** **Percepire:** 16, Vista pura 18 m
 - **Linguaggi:** Tutti, Telepatia 36 m
 - **Sfida:** 7 (2.900 PE)
-- **Armi Angeliche:** Gli attacchi con arma del [[Mal'akh Okel]] sono magici. Quando il [[Mal'akh Okel]] colpisce con qualsiasi arma, la sua arma infligge 2d8 danni radianti extra (già inclusi nell'attacco).
+- **Armi Angeliche:** Gli attacchi con arma del [[Mal'akh Okel]] sono magici. Quando il [[Mal'akh Okel]] colpisce con qualsiasi arma, la sua arma infligge 2d8 danni magici radianti extra (già inclusi nell'attacco).
 
 ### Incantesimi Innati
-L'abilità da incantatore innato del [[Mal'akh Okel]] è Carisma (tiro salvezza degli incantesimi CD 14). Il [[Mal'akh Okel]] può lanciare i seguenti incantesimi innati, che richiedono solo componenti verbali:
+L'abilità da incantatore innato del [[Mal'akh Okel]] è Carisma (Difficoltà del Tiro Incantesimo 14). Il [[Mal'akh Okel]] può lanciare i seguenti incantesimi innati, che richiedono solo componenti verbali:
 - A volontà: Individuazione del magico, Luce, Prestidigitazione.
-- **Resistenza alla Magia.** Il [[Mal'akh Okel]] ha vantaggio sui tiri salvezza contro incantesimi e altri effetti magici.
+- **Resistenza alla Magia.** Il [[Mal'akh Okel]] ha vantaggio sui Tiro Reazione contro incantesimi e altri effetti magici.
 
 ### Azioni
-- **Multiattacco.** Il [[Mal'akh Okel]] effettua due attacchi in mischia.
-- **Spada Radiosa.** Attacco con Arma da Mischia: +6 al tiro per colpire, portata 1,5 metri, un bersaglio. Colpito: 9 (1d8 + 5) danni taglienti più 9 (2d8) danni radianti.
-- **Lacrima Celeste (3/Giorno).** Il [[Mal'akh Okel]] effettua un attacco a distanza (+7 al tiro per colpire) scagliando una sua Lacrima Celeste contro un bersaglio che è in grado di vedere entro 18 metri. Se la Lacrima Celeste colpisce, il bersaglio deve effettuare un tiro salvezza su Saggezza CD 14. Se fallisce il tiro salvezza, perde 1 punto luce. Se il bersaglio termina i suoi punti luce, la sua anima si dissolve nella Canzone di Nebvarasa.
+- **Attacchi Multipli.** Il [[Mal'akh Okel]] effettua due attacchi in mischia.
+- **Spada Radiosa.** Attacco con Arma da Mischia: +6 al tiro attacco, portata 1,5 metri, un bersaglio. Colpito: 9 (1d8 + 5) danni fisici taglienti più 9 (2d8) danni magici radianti.
+- **Lacrima Celeste (3/Giorno).** Il [[Mal'akh Okel]] effettua un attacco a distanza (+7 al tiro attacco) scagliando una sua Lacrima Celeste contro un bersaglio che è in grado di vedere entro 18 metri. Se la Lacrima Celeste colpisce, il bersaglio deve effettuare un Tiro Reazione di Istinto (14). Se fallisce il Tiro Reazione, perde 1 punto luce. Se il bersaglio termina i suoi punti luce, la sua anima si dissolve nella Canzone di Nebvarasa.
 - **Scudo di Luce.** Quando una creatura entro 3 metri dal [[Mal'akh Okel]] è colpita da un attacco, l'angelo può spendere una reazione per assorbire i danni subiti dalla creatura nella loro interezza o in parte.
 
 ### Caratteristiche

@@ -34,7 +34,7 @@ Puoi marcare **uno Stress invece di spendere Concentrazione** per cambiare posiz
 ### Rango 1 & Rango 2
 
 #### Ancorato (Anchored)
-Guadagni un bonus di **+2 alle tue soglie di danno**. Finché sei in questa posizione, non puoi essere mosso contro la tua volontà o buttato prono.
+Guadagni un bonus di **+2 alle tue soglie di danno**. Finché sei in questa posizione, non puoi essere mosso contro la tua volontà o buttato a terra.
 
 #### Difensivo (Defensive)
 I tiri d'attacco contro di te da distanza di Mischia hanno **svantaggio**, a meno che l'attaccante non marchi uno Stress per annullare lo svantaggio.

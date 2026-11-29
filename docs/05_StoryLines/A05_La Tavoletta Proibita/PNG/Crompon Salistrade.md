@@ -81,19 +81,19 @@ Il suo amore per [[Erala]] lo rende vulnerabile a manipolazioni.
 - **Tiri Salvezza:** Des +5, Car +6
 - **Abilità:** Inganno +8*, Intuito +2, Persuasione +6, Storia +4, Rapidità di mano +7*
 - **Resistenze ai danni:** Fuoco
-- **Sensi:** Scurovisione 18 metri, Percezione passiva 10
+- **Sensi:** vede nel buio 18 metri, **Percepire:** 10
 - **Lingue:** Imperiale, Xaan, Elfico
 - **Grado sfida:** 2 (450 PE)
 - *Crompon raddoppia la sua competenza in queste abilità
 - **Presenza ispirante:** Ogni creatura alleata di [[Crompon Salistrade]] entro 3 m da lui può sommare un bonus di +2 alle sue prove. Le azioni che vanno contro il volere di [[Crompon Salistrade]] anche se fatte da alleati non godono di questo bonus.
-- **Incantatore:** [[Crompon Salistrade]] è un incantatore di 5° livello. La sua caratteristica da incantatore è Carisma (tiro salvezza degli incantesimi CD 14, +6 al tiro per colpire degli attacchi con incantesimo).
-  - Trucchetti (a volontà): colpo accurato, amicizia, messaggio
+- **Incantatore:** [[Crompon Salistrade]] è un incantatore di 5° livello. La sua caratteristica da incantatore è Carisma (Difficoltà del Tiro Incantesimo 14, +6 al tiro attacco degli attacchi con incantesimo).
+  - Effetti minori (a volontà): colpo accurato, amicizia, messaggio
   - 1° Livello (4 slot): eroismo, charme su persone, anacema, individuazione del magico, sussurri dissonanti
   - 2° Livello (3 slot): riscaldare il metallo, zona di verità
   - 3° Livello (2 slot): trama ipnotica
 - **Azioni:**
-  - Multiattacco. Se [[Crompon Salistrade]] impugna due spade corte può effettuare un secondo attacco utilizzando la sua azione bonus.
-  - Spada corta. Attacco con Arma in Mischia: +5 al tiro per colpire, portata 1,5 m, un bersaglio. Colpito: 6 (1d6 +3) danni taglienti.
+  - **Attacchi Multipli - Azione:** Se [[Crompon Salistrade]] impugna due spade corte può effettuare un secondo attacco senza spendere un'azione.
+  - Spada corta. Attacco con Arma in Mischia: +5 al tiro attacco, portata 1,5 m, un bersaglio. Colpito: 6 (1d6 +3) danni fisici taglienti.
 - **Attributi:** FOR 12 (+1), DES 16 (+3), COS 12 (+1), INT 14 (+2), SAG 10 (+0), CAR 18 (+4)
 
 ## Citazione
