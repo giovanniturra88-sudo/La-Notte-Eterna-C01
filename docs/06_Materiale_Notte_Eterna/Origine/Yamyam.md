@@ -5,8 +5,8 @@ tags:
  - wiloi
  - lore/azkabel
 type: Compagno
-creature_type: Elementale Piccolo (Arcano)
-owner_class: Qualsiasi sottoclasse con tratto di lancio
+tipo_creatura: Elementale Piccolo (Arcano)
+classe: Qualsiasi sottoclasse con tratto di lancio
 source: La Notte Eterna
 status: Da verificare
 ---
@@ -54,7 +54,7 @@ Gli yamyam sono estensioni dell'anima dei [[Wiloi]]. Sono la feature *Anima Geme
 
 * Qualsiasi danno subito dallo yamyam gli fa marcare 1 *Stress*. Quando marca l'ultimo esce dalla scena e torna al prossimo riposo lungo con 1 *Stress* cancellato.
 * **Legame d'Anima:** quando esce dalla scena, tu marchi 1 *Stress*.
-* Quando una mossa di riposo cancella *Stress* su di te, ne cancella altrettanto a lui.
+* Quando una mossa di interludio cancella *Stress* su di te, ne cancella altrettanto a lui.
 
 ---
 

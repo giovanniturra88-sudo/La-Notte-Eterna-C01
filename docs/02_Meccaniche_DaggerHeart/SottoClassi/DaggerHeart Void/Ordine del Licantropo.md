@@ -6,7 +6,7 @@ source: DaggerHeart Void
 Dominio:
   - "[[Sangue]]"
   - "[[Ossa]]"
-spellcast_trait: Forza
+tratto_incantatore: Forza
 ---
 
 # Ordine del Licantropo (Order of the Lycan)

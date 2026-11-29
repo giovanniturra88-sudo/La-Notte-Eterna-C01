@@ -5,7 +5,7 @@ classe:
 Dominio:
  - "[[Sangue]]"
  - "[[Splendore]]"
-spellcast_trait: Conoscenza
+tratto_incantatore: Conoscenza
 source: La Notte Eterna
 status: Da verificare
 location:

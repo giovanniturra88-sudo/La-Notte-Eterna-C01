@@ -6,7 +6,7 @@ classe:
 Dominio:
   - "[[Codice]]"
   - "[[Grazia]]"
-spellcast_trait: Presenza
+tratto_incantatore: Presenza
 ---
 
 # Oratore (Wordsmith)

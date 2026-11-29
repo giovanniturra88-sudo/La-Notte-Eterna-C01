@@ -6,7 +6,7 @@ classe:
 Dominio:
   - "[[Splendore]]"
   - "[[Valore]]"
-spellcast_trait: Forza
+tratto_incantatore: Forza
 ---
 
 # Sentinella Alata (Winged Sentinel)

@@ -6,7 +6,7 @@ classe:
 Dominio:
   - "[[Splendore]]"
   - "[[Codice]]"
-spellcast_trait: Conoscenza
+tratto_incantatore: Conoscenza
 ---
 
 # Scuola della Guerra (School of War)

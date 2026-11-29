@@ -3,7 +3,7 @@ type: Sottoclasse
 status: Da verificare
 classe:
  - "[[Druid]]"
-spellcast_trait: Istinto
+tratto_incantatore: Istinto
 Dominio:
  - "[[Saggezza]]"
  - "[[Arcano]]"

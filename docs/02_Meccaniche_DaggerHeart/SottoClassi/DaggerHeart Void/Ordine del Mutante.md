@@ -6,7 +6,7 @@ source: DaggerHeart Void
 Dominio:
   - "[[Sangue]]"
   - "[[Ossa]]"
-spellcast_trait: Agilità
+tratto_incantatore: Agilità
 ---
 
 # Ordine del Mutante (Order of the Mutant)

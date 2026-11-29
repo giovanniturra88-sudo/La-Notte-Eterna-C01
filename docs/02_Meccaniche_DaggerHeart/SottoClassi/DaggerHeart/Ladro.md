@@ -6,7 +6,7 @@ classe:
 Dominio:
   - "[[Grazia]]"
   - "[[Mezzanotte]]"
-spellcast_trait: Astuzia
+tratto_incantatore: Astuzia
 ---
 
 # Ladro (Syndicate)

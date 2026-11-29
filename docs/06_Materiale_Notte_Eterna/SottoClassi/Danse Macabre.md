@@ -2,7 +2,7 @@
 type: Sottoclasse
 classe:
  - "[[Bard]]"
-spellcast_trait: Presenza
+tratto_incantatore: Presenza
 Dominio:
  - "[[Terrore]]"
  - "[[Grazia]]"

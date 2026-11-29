@@ -6,7 +6,7 @@ classe:
 Dominio:
   - "[[Lama]]"
   - "[[Ossa]]"
-spellcast_trait:
+tratto_incantatore:
 ---
 
 # Chiamata dello Sterminatore (Call of the Slayer)

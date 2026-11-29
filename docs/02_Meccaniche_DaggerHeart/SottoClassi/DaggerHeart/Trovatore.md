@@ -6,7 +6,7 @@ classe:
 Dominio:
   - "[[Grazia]]"
   - "[[Codice]]"
-spellcast_trait: Presenza
+tratto_incantatore: Presenza
 ---
 
 # Trovatore (Troubadour)

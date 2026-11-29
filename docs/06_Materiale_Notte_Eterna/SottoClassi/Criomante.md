@@ -2,7 +2,7 @@
 type: Sottoclasse
 classe:
   - "[[Witch]]"
-spellcast_trait: Istinto
+tratto_incantatore: Istinto
 Dominio:
   - "[[Saggezza]]"
   - "[[Terrore]]"

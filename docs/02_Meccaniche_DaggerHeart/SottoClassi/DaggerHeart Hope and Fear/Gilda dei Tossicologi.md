@@ -6,7 +6,7 @@ source: DaggerHeart Hope and Fear
 Dominio:
   - "[[Lama]]"
   - "[[Mezzanotte]]"
-spellcast_trait:
+tratto_incantatore:
 ---
 
 # Gilda dei Tossicologi

@@ -5,7 +5,7 @@ classe:
 Dominio:
  - "[[Lama]]"
  - "[[Mezzanotte]]"
-spellcast_trait: Agilità
+tratto_incantatore: Agilità
 source: La Notte Eterna
 status: Da verificare
 location:

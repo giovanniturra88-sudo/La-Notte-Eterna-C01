@@ -5,7 +5,7 @@ classe:
 Dominio:
   - "[[Valore]]"
   - "[[Lama]]"
-spellcast_trait:
+tratto_incantatore:
 source: La Notte Eterna
 status: Da verificare
 location:

@@ -5,7 +5,7 @@ classe:
 Dominio:
  - "[[Valore]]"
  - "[[Ossa]]"
-spellcast_trait: Forza
+tratto_incantatore: Forza
 source: La Notte Eterna
 status: Da verificare
 location:

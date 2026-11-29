@@ -5,7 +5,7 @@ classe:
 Dominio:
  - "[[Mezzanotte]]"
  - "[[Grazia]]"
-spellcast_trait: Astuzia
+tratto_incantatore: Astuzia
 source: La Notte Eterna
 status: Da verificare
 location:

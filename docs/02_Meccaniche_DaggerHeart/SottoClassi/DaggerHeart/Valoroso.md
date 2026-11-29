@@ -6,7 +6,7 @@ classe:
 Dominio:
   - "[[Valore]]"
   - "[[Lama]]"
-spellcast_trait:
+tratto_incantatore:
 ---
 
 # Valoroso (Stalwart)

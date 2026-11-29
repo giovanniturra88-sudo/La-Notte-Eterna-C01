@@ -6,7 +6,7 @@ source: DaggerHeart Hope and Fear
 Dominio:
   - "[[Valore]]"
   - "[[Ossa]]"
-spellcast_trait:
+tratto_incantatore:
 ---
 # Colosso
 Sottoclasse del [[Brawler|Combattente]]

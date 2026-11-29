@@ -5,7 +5,7 @@ status: Da verificare
 Dominio:
   - "[[Mezzanotte]]"
   - "[[Saggezza]]"
-spellcast_trait: Istinto
+tratto_incantatore: Istinto
 ---
 
 # Il Cacciatore delle Ombre

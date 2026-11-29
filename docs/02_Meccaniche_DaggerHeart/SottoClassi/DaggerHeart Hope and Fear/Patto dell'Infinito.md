@@ -6,7 +6,7 @@ source: DaggerHeart Hope and Fear
 Dominio:
   - "[[Terrore]]"
   - "[[Grazia]]"
-spellcast_trait: Presenza
+tratto_incantatore: Presenza
 ---
 
 # Patto dell'Infinito

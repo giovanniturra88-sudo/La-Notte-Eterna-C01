@@ -2,7 +2,7 @@
 type: Sottoclasse
 classe:
   - "[[Wizard]]"
-spellcast_trait: Conoscenza
+tratto_incantatore: Conoscenza
 Dominio:
   - "[[Codice]]"
   - "[[Splendore]]"

@@ -2,7 +2,7 @@
 type: Sottoclasse
 classe:
  - "[[Sorcerer]]"
-spellcast_trait: Istinto
+tratto_incantatore: Istinto
 Dominio:
  - "[[Arcano]]"
  - "[[Mezzanotte]]"

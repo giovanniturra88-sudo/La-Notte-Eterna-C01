@@ -5,7 +5,7 @@ classe:
 Dominio:
   - "[[Terrore]]"
   - "[[Grazia]]"
-spellcast_trait: Presenza
+tratto_incantatore: Presenza
 source: La Notte Eterna
 status: Da verificare
 location:

@@ -5,7 +5,7 @@ classe:
 Dominio:
   - "[[Sangue]]"
   - "[[Ossa]]"
-spellcast_trait:
+tratto_incantatore:
   - Presenza
   - Istinto
 source: La Notte Eterna

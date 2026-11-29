@@ -6,7 +6,7 @@ classe:
 Dominio:
   - "[[Mezzanotte]]"
   - "[[Grazia]]"
-spellcast_trait: Astuzia
+tratto_incantatore: Astuzia
 ---
 
 # Ombra Notturna(Nightwalker)

@@ -2,7 +2,7 @@
 type: Sottoclasse
 classe:
  - "[[Seraph]]"
-spellcast_trait: Presenza
+tratto_incantatore: Presenza
 Dominio:
  - "[[Splendore]]"
  - "[[Valore]]"

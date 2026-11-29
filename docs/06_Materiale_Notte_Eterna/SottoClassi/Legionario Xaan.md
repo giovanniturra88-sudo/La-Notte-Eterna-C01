@@ -5,7 +5,7 @@ classe:
 Dominio:
   - "[[Lama]]"
   - "[[Ossa]]"
-spellcast_trait: Forza
+tratto_incantatore: Forza
 source: La Notte Eterna
 status: Da verificare
 location:
@@ -19,7 +19,7 @@ Mercenari d'élite delle accademie marziali dello Xanesh, famosi per la loro ver
 
 ### Fondazione
 **Addestramento Marziale:** Una volta per riposo lungo, quando dovresti marcare l'ultima casella di *Stress*, puoi marcarne una aggiuntiva temporanea; l'effetto termina al termine della scena.
-**_Recuperare Energie Migliorato:_** Una volta per riposo, quando una tua mossa di riposo cancella Punti Ferita o *Stress*, scegli un alleato: cancella 1 *Stress* anche su di lui.
+**_Recuperare Energie Migliorato:_** Una volta per riposo, quando una tua mossa di interludio cancella Punti Ferita o *Stress*, scegli un alleato: cancella 1 *Stress* anche su di lui.
 
 ---
 

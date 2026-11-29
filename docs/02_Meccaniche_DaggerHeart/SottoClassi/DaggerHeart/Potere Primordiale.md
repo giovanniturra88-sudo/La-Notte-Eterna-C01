@@ -6,7 +6,7 @@ classe:
 Dominio:
   - "[[Arcano]]"
   - "[[Mezzanotte]]"
-spellcast_trait: Istinto
+tratto_incantatore: Istinto
 ---
 
 # Potere Primordiale (Primal Origin)

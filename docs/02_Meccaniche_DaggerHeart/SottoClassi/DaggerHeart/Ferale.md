@@ -6,7 +6,7 @@ classe:
 Dominio:
   - "[[Ossa]]"
   - "[[Saggezza]]"
-spellcast_trait: Agilità
+tratto_incantatore: Agilità
 ---
 
 # Ferale (Beastbound)

@@ -2,7 +2,7 @@
 type: Sottoclasse
 classe:
  - "[[Ranger]]"
-spellcast_trait: Agilità
+tratto_incantatore: Agilità
 Dominio:
  - "[[Ossa]]"
  - "[[Saggezza]]"

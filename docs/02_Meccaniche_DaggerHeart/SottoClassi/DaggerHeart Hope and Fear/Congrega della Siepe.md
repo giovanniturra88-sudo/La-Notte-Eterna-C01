@@ -6,7 +6,7 @@ source: DaggerHeart Hope and Fear
 Dominio:
   - "[[Saggezza]]"
   - "[[Terrore]]"
-spellcast_trait: Istinto
+tratto_incantatore: Istinto
 ---
 
 # Congrega della Siepe

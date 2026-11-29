@@ -6,7 +6,7 @@ source: DaggerHeart Void
 Dominio:
   - "[[Sangue]]"
   - "[[Splendore]]"
-spellcast_trait: Conoscenza
+tratto_incantatore: Conoscenza
 ---
 
 # Necromante

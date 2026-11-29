@@ -5,7 +5,7 @@ classe:
 Dominio:
  - "[[Saggezza]]"
  - "[[Ossa]]"
-spellcast_trait: Istinto
+tratto_incantatore: Istinto
 source: La Notte Eterna
 status: Da verificare
 location:

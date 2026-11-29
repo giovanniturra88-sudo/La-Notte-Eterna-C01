@@ -6,7 +6,7 @@ classe:
 Dominio:
   - "[[Splendore]]"
   - "[[Valore]]"
-spellcast_trait: Forza
+tratto_incantatore: Forza
 ---
 # Emissario Divino (Divine Wielder)
 

@@ -6,7 +6,7 @@ classe:
 Dominio:
   - "[[Saggezza]]"
   - "[[Arcano]]"
-spellcast_trait: Istinto
+tratto_incantatore: Istinto
 ---
 
 # Custode degli Elementi (Warden of the Elements)
