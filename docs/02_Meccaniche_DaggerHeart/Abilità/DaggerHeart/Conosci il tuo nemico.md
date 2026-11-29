@@ -17,6 +17,6 @@ Quando osservi una creatura, puoi effettuare un **Tiro d'istinto** contro di ess
 
 - Le sue caratteristiche e Esperienze.
 
-In aggiunta, in caso di successo, puoi **contrassegnare uno Stress** per rimuovere una Paura dalla riserva della paura del GM.
+In aggiunta, in caso di successo, puoi **marcare uno Stress** per rimuovere una Paura dalla riserva della paura del GM.
 
 ![[KNOW THY ENEMY.png]]

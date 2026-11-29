@@ -15,5 +15,5 @@ type:
 
 ### EFFETTO
 
-**_Ricarica:_** Dopo aver effettuato un attacco, tira un d6. Se ottieni 1, devi contrassegnare uno Stress per ricaricare quest'arma prima di poterla utilizzare nuovamente.
+**_Ricarica:_** Dopo aver effettuato un attacco, tira un d6. Se ottieni 1, devi marcare uno Stress per ricaricare quest'arma prima di poterla utilizzare nuovamente.
 ---
