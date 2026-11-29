@@ -1,6 +1,6 @@
 ---
 type: Campagna
-sistema: DaggerHeart
+sistema: Daggerheart
 ambientazione:
  - "[[Neir]]"
  - "[[Mendulia's Rock]]"

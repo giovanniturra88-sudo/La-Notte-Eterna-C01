@@ -22,7 +22,9 @@ type: Indice
 - **Atto III**: [Da sviluppare]
 
 ## 🔗 Collegamenti Rapidi
-- **Indici**: [[Indice Luoghi]] · [[Indice NPC]] · [[Indice Artefatti]]
+- **Indici — Giocatore**: [[Indice Origine]] · [[Indice Comunità]] · [[Indice Classi]] · [[Indice SottoClassi]] · [[Indice Domini]]
+- **Indici — Equipaggiamento**: [[Indice Armi]] · [[Indice Armature]] · [[Indice Oggetti e Consumabili]]
+- **Indici — Master**: [[Indice Luoghi]] · [[Indice NPC]] · [[Indice Artefatti]]
 - **Lore**: [[Neir]] · [[Notte Eterna]]
 - **Materiale homebrew**: [[06_Materiale_Notte_Eterna]]
 - **Regole di casa**: [[Vampirismo]] · [[Teriantropia]] · [[Ispirazione Divina]]

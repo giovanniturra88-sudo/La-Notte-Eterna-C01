@@ -4,7 +4,7 @@ type: Indice
 
 # 🌑 Benvenuto nel Vault "La Notte Eterna"
 
-Questo vault Obsidian è dedicato alla campagna **La Notte Eterna**, giocata con il sistema **DaggerHeart**.
+Questo vault Obsidian è dedicato alla campagna **La Notte Eterna**, giocata con il sistema **Daggerheart**.
 
 ## 📖 Cosa Troverai Qui
 
@@ -25,7 +25,7 @@ Questo vault Obsidian è dedicato alla campagna **La Notte Eterna**, giocata con
 |---|---|
 | `00_Dashboard/` | Dashboard e indici |
 | `01_Lore/` | Ambientazione e lore |
-| `02_Meccaniche_Daggerheart/` | Regole ufficiali |
+| `02_Meccaniche_DaggerHeart/` | Regole ufficiali |
 | `03_Campagna/` | Documento di campagna e sessioni |
 | `06_Materiale_Notte_Eterna/` | Homebrew della campagna |
 

@@ -5,7 +5,7 @@ source: DaggerHeart
 ---
 
 # Origine
-La discendenza del personaggio (es. Karevi, Klorss, Nuno, Urakian, Wiloi, Yamyam). Conferisce tratti ancestrali, caratteristiche iniziali suggerite e domande di connessione e di background.
+La discendenza del personaggio (es. Karevi, Klorss, Nuno, Urakian, Wiloi, Yamyam). Conferisce i **Privilegi dell'Origine**, caratteristiche iniziali suggerite e domande di connessione e di background.
 
 ## Voci correlate
 - [[Comunità]]
