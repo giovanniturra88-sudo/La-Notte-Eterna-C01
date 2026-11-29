@@ -13,7 +13,7 @@ Quando passò a miglior vita la sua anima finì sotto le grinfie di [[Demien]], 
 La forma dell'elmo sembra demoniaca e una patina olografica ondulante lo rende interessante da osservare. Al tatto dà la sensazione di essere bagnato come se fosse stato immerso nell'acqua fino a un attimo prima.
 
 - **Protezione Ilarante:** il portatore è resistente ai danni magici psichici. Quando un attacco diretto contro di lui lo farebbe marcare Punti Ferita, può spendere 1 Speranza per ridurre di una soglia quel danno una volta per scena.
-- **Risata Incontenibile:** tre volte per scena il portatore può lasciare che Gwynplaine scateni una risata o ridere deliberatamente. Una creatura entro portata Vicina che possa sentirla effettua un Tiro Reazione di Presenza contro la Difficoltà stabilita dal GM. In caso di fallimento subisce Svantaggio alla sua prossima azione; un risultato con Paura può inoltre farle subire 1 Stress. L'effetto non si prolunga né richiede mantenimento.
+- **Risata Incontenibile:** tre volte per scena il portatore può lasciare che Gwynplaine scateni una risata o ridere deliberatamente. Una creatura entro distanza Ravvicinata che possa sentirla effettua un Tiro Reazione di Presenza contro la Difficoltà stabilita dal GM. In caso di fallimento subisce Svantaggio alla sua prossima azione; un risultato con Paura può inoltre farle subire 1 Stress. L'effetto non si prolunga né richiede mantenimento.
 
 ## Senziente
 

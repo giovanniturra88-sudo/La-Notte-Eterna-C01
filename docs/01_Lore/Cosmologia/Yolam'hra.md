@@ -5,7 +5,7 @@ status: Da verificare
 
 # Yolam'hra
 
-Yolam'hra è il piccolo pianeta natale dei [[06_Materiale_Notte_Eterna/Ancestry/Wiloi|Wiloi]], situato nella [[Dimensione della Materia]]: la sua estensione non supera quella della luna di [[Neir]]. I wiloi non sono originari di Neir: in un'era che loro stessi hanno ormai dimenticato vissero su Yolam'hra, dove insieme a loro abitavano le specie animali e vegetali native del pianeta e i Draghi della Luna, un'antica e saggia specie draconica.
+Yolam'hra è il piccolo pianeta natale dei [[06_Materiale_Notte_Eterna/Origine/Wiloi|Wiloi]], situato nella [[Dimensione della Materia]]: la sua estensione non supera quella della luna di [[Neir]]. I wiloi non sono originari di Neir: in un'era che loro stessi hanno ormai dimenticato vissero su Yolam'hra, dove insieme a loro abitavano le specie animali e vegetali native del pianeta e i Draghi della Luna, un'antica e saggia specie draconica.
 
 Su Yolam'hra, wiloi e draghi vivevano in una simbiosi perfetta: le città erano costruite a misura per entrambe le ascendenze ed erano sospese nel cielo. Non esisteva una vera struttura di comando: l'intelligenza di entrambi era tale da consentire loro di autogovernarsi in uno stato del tutto utopico, e si consideravano una sola ascendenza, gli *eatt'hra* (in lingua wiloi *hra* significa "drago" ed *eatt* "persona"). I draghi chiamavano i wiloi "fanciulli", per via delle loro vite così brevi; i wiloi chiamavano rispettosamente i draghi "anziani", perché da essi avevano appreso tutto ciò che c'era da apprendere. Una cosa però distingueva i fanciulli dagli anziani: la sete di sapere.
 

@@ -40,4 +40,4 @@ Su Neir si parlano una molteplicità di lingue diverse e non è sempre facile co
 - [[Società e Conto degli Anni]]
 - [[Pianure di Xanesh]]
 - [[Karevi]]
-- [[06_Materiale_Notte_Eterna/Ancestry/Wiloi|Wiloi]]
+- [[06_Materiale_Notte_Eterna/Origine/Wiloi|Wiloi]]

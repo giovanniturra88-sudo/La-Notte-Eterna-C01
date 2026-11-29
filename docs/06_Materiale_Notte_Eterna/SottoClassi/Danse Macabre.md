@@ -20,7 +20,7 @@ La musica proibita non è scritta su nessun spartito accademico, ma viene sussur
 ---
 
 ### Fondazione
-**_Melodia dell'Oltretomba:_** Una volta per scena ottieni **Vantaggio** a una prova di *Presenza* per interagire con spiriti, defunti o non morti. Inoltre, quando usi una carta del dominio **Terrore** o **Grazia**, puoi spendere **1 Speranza**: un nemico entro **Vicina** marca 1 *Stress* e subisce **Svantaggio** al prossimo attacco.
+**_Melodia dell'Oltretomba:_** Una volta per scena ottieni **Vantaggio** a una prova di *Presenza* per interagire con spiriti, defunti o non morti. Inoltre, quando usi una carta del dominio **Terrore** o **Grazia**, puoi spendere **1 Speranza**: un nemico entro **Ravvicinata** marca 1 *Stress* e subisce **Svantaggio** al prossimo attacco.
 
 ---
 

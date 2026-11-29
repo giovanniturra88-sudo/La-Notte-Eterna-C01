@@ -29,7 +29,7 @@ Guerriero nativo delle gelide tundre delle Valli dei Giganti, temprato dal gelo 
 ---
 
 ### Maestria
-**_Vento Glaciale:_** Una volta per riposo lungo, puoi spendere **2 Speranze** per esalare un soffio di gelo verso nemici a portata **Vicina**. Ogni nemico nell'area subisce **1d8** danni magici da freddo ed è **Vulnerabile** fino alla tua prossima azione.
+**_Vento Glaciale:_** Una volta per riposo lungo, puoi spendere **2 Speranze** per esalare un soffio di gelo verso nemici a distanza Ravvicinata. Ogni nemico nell'area subisce **1d8** danni magici da freddo ed è **Vulnerabile** fino alla tua prossima azione.
 
 ---
 

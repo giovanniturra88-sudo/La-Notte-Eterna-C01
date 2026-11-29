@@ -34,7 +34,7 @@ Maghi spadaccini e studiosi del Fuoco Segreto, in grado di unire la scherma all'
 * Una volta per scena, finché non indossi armatura pesante, puoi ottenere **Vantaggio** a un Tiro Reazione.
 * Una volta per riposo lungo, quando inizia uno scontro, puoi spendere **1 Speranza** per agire prima di un avversario scelto dal GM.
 **_Arcano del Tempo:_** Imparando a riavvolgere brevi istanti di tempo:
-* Una volta per riposo lungo, quando tu o un alleato entro portata **Vicina** subite un attacco devastante o fallite un tiro decisivo, puoi marcare **1 Stress** e usare **1 Speranza** per annullare l'esito negativo appena avvenuto, costringendo il tiro a essere effettuato nuovamente o annullando l'azione del nemico.
+* Una volta per riposo lungo, quando tu o un alleato entro distanza Ravvicinata subite un attacco devastante o fallite un tiro decisivo, puoi marcare **1 Stress** e usare **1 Speranza** per annullare l'esito negativo appena avvenuto, costringendo il tiro a essere effettuato nuovamente o annullando l'azione del nemico.
 
 ---
 

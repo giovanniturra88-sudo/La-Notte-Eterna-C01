@@ -23,7 +23,7 @@ Nyami-mia è una creatura mitica e venerata, guardiana dei grandi corsi d'acqua 
 
 ### Mosse
 - **Forma delle Acque: si muove senza impedimenti attraverso acqua e zone allagate; fuori dall'acqua i suoi effetti che controllano il campo restano disponibili ma costano 1 Stress.**
-- **Maelstrom Abissale - Azione: attacca ogni bersaglio in un'area Vicina, poi trascina ciascun bersaglio colpito verso il centro dell'area.**
+- **Maelstrom Abissale - Azione: attacca ogni bersaglio in un'area Ravvicinata, poi trascina ciascun bersaglio colpito verso il centro dell'area.**
 - **Onda Protettiva - Reazione: quando Nyami-mia o un alleato Vicino subirebbe danni, marca 1 Stress per ridurre di un grado le conseguenze.**
 - **Piena della Memoria - Paura: spendi 2 Paure; una zona diventa allagata e Pericolosa fino alla fine della scena, e Nyami-mia ottiene un attacco extra contro chi prova ad abbandonarla.**
 

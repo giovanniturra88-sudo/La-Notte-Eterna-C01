@@ -28,4 +28,4 @@ type: Indice
 - **Regole di casa**: [[Vampirismo]] · [[Teriantropia]] · [[Ispirazione Divina]]
 
 ## 🧩 Template
-- [[Template Ancestry]] · [[Template Avversario]] · [[Template Scena]]
+- [[Template Origine]] · [[Template Avversario]] · [[Template Scena]]

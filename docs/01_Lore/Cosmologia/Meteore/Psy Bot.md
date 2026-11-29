@@ -25,14 +25,14 @@ Quando il suo portatore sostiene una prova importante, Psy Bot può fornire Vant
 ## Sviluppo
 Il GM può far avanzare Psy Bot dopo una prova decisiva o un evento emotivamente importante. Ogni fase sostituisce o integra quella precedente senza recuperare usi spesi.
 
-- **Fase 1 — Malfunzionante:** Psy Bot è minuscolo e potrebbe mancargli un arto. I suoi cannoni non funzionano, ma su comando può autodistruggersi. Le creature entro portata Vicina effettuano una reazione di Agilità contro la Difficoltà del GM: se falliscono subiscono 3d10 danni magici da fuoco; se riescono dimezzano i danni. P.B. si ripara solo dopo un intervento straordinario.
+- **Fase 1 — Malfunzionante:** Psy Bot è minuscolo e potrebbe mancargli un arto. I suoi cannoni non funzionano, ma su comando può autodistruggersi. Le creature entro distanza Ravvicinata effettuano una reazione di Agilità contro la Difficoltà del GM: se falliscono subiscono 3d10 danni magici da fuoco; se riescono dimezzano i danni. P.B. si ripara solo dopo un intervento straordinario.
 - **Fase 2 — Riparato:** una volta per scena può attivare **Dardo di Fuoco** contro un bersaglio entro distanza Lontana, infliggendo 1d10 danni. Il colpo richiede una Prova di Tratto del portatore o del costrutto, con Difficoltà stabilita dal GM.
 - **Fase 3 — Cannoni:** Psy Bot può librarsi a portata Prossima e planare fino a terra. Le sue braccia diventano cannoni; durante un uso di Dardo di Fuoco può colpire due bersagli distinti, dividendo fra loro 1d10 danni totali.
 - **Fase 4 — Ali:** una volta per scena può volare fino a portata Remota per attraversare l'area corrente. La gittata di Dardo di Fuoco diventa Remota e il danno 2d10.
 - **Fase 5 — Spada:** Psy Bot può trasformarsi in una spada per una scena. Il portatore infligge 1d8 danni aggiuntivi con un attacco riuscito con Speranza, ma Psy Bot non può contemporaneamente usare Dardo di Fuoco e altre trasformazioni.
 - **Fase 6 — Mira raffinata:** il portatore di P.B. ottiene Vantaggio sul proprio primo Dardo di Fuoco della scena.
 - **Fase 7 — Armatura:** Psy Bot può diventare un'armatura e concedere una casella Armatura temporanea al portatore. La casella viene recuperata solo al riposo, o quando P.B. abbandona questa forma.
-- **Fase 8 — Pantera:** Psy Bot diventa un costrutto di taglia media. In forma di pantera può spostarsi senza rumore e, una volta per scena, balzare su un bersaglio entro portata Vicina. Il bersaglio subisce 1d8 danni e reagisce con Forza: se fallisce cade a terra e marca 1 Stress, altrimenti mantiene l'equilibrio.
+- **Fase 8 — Pantera:** Psy Bot diventa un costrutto di taglia media. In forma di pantera può spostarsi senza rumore e, una volta per scena, balzare su un bersaglio entro distanza Ravvicinata. Il bersaglio subisce 1d8 danni e reagisce con Forza: se fallisce cade a terra e marca 1 Stress, altrimenti mantiene l'equilibrio.
 - **Fase 9 — Volo condiviso:** mentre è Armatura, Psy Bot consente al portatore di compiere un volo controllato una volta per riposo breve, muovendosi fino a distanza Lontana prima di tornare a terra.
 - **Fase 10 — Voranox:** Psy Bot può assumere la forma di un Voranox robotico per una scena. In questa forma le sue Soglie diventano 8/14 e dispone di 5 Punti Ferita; Dardo di Fuoco infligge 3d10. Non può usare questa forma finché non completa un riposo lungo.
 

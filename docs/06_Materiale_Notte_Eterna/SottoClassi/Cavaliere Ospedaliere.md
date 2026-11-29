@@ -35,7 +35,7 @@ Chierici e guaritori devoti del Viandante Misericordioso [[Fadranstaff]], pronti
 
 ### Maestria
 **_Aura del Martirio:_** Il tuo legame di protezione verso i compagni spinge il tuo corpo a farsi scudo per gli altri.
-Una volta per riposo lungo, quando un compagno entro **Vicina** sta per marcare Punti Ferita, puoi marcare **1 Stress** e subire il colpo al suo posto, applicando normalmente la tua Armatura. Riduci di uno i Punti Ferita che marchi; l'alleato cancella **1 Stress**.
+Una volta per riposo lungo, quando un compagno entro **Ravvicinata** sta per marcare Punti Ferita, puoi marcare **1 Stress** e subire il colpo al suo posto, applicando normalmente la tua Armatura. Riduci di uno i Punti Ferita che marchi; l'alleato cancella **1 Stress**.
 
 ---
 

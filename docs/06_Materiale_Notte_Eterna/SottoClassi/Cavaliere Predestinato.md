@@ -19,7 +19,7 @@ Paladini consacrati al dio scomparso [[Laon]] e alla sua Fiamma Perenne, guidati
 ---
 
 ### Fondazione
-**_Marchio di Laon:_** Puoi spendere **2 Speranze** per imprimere una sagoma fiammeggiante su un avversario entro portata **Vicina**.I tuoi attacchi contro il bersaglio marchiato infliggono **+1d6 danni magici Radiosi** extra. Il marchio persiste finché il bersaglio non viene sconfitto o la scena termina.
+**_Marchio di Laon:_** Puoi spendere **2 Speranze** per imprimere una sagoma fiammeggiante su un avversario entro distanza Ravvicinata.I tuoi attacchi contro il bersaglio marchiato infliggono **+1d6 danni magici Radiosi** extra. Il marchio persiste finché il bersaglio non viene sconfitto o la scena termina.
 
 ---
 
@@ -33,7 +33,7 @@ Paladini consacrati al dio scomparso [[Laon]] e alla sua Fiamma Perenne, guidati
 **_Araldo dell'Ultima Luce:_** Una volta per riposo lungo, puoi spendere **3 Speranze** per manifestare la forma divina di un campione alato di [[Laon]] fino alla fine della scena.
 Durante la trasformazione:
 * Durante il movimento puoi volare.
-* Emani una luce sacra accecante: i non morti e le creature dell'oscurità a portata **Vicina** subiscono **Svantaggio** a tutti i tiri effettuati contro di te o i tuoi compagni.
+* Emani una luce sacra accecante: i non morti e le creature dell'oscurità a distanza Ravvicinata subiscono **Svantaggio** a tutti i tiri effettuati contro di te o i tuoi compagni.
 * Una volta nella scena trasformata, il *Marchio di Laon* infligge **1d8** danni invece di 1d6.
 ---
 ## Domande di Sfondo

@@ -35,7 +35,7 @@ Il bersaglio è temporaneamente **vulnerabile**. Se l’attacco infligge almeno 
 ### Araldo di Lanie
 Riesci a fondere completamente la tua anima con il frammento di stella che custodisci. Una volta per riposo lungo, puoi spendere **2 Speranze** per assumere la forma spettrale di un Araldo di [[Lanie]] fino alla fine della scena:
 - Durante ogni movimento puoi considerarti in grado di volare.
-- Emani luce argentata che illumina chiaramente fino a portata **Vicina** e soffusa fino a portata **Lontana**.
+- Emani luce argentata che illumina chiaramente fino a distanza Ravvicinata e soffusa fino a portata **Lontana**.
 - Una volta durante la trasformazione, puoi ridurre di una soglia il danno subito oppure ottenere **Vantaggio** a un tiro che usa *Istinto*.
 ---
 

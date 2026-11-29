@@ -4,8 +4,11 @@ type: Indice
 
 # Domini delle Classi
 
-Ogni classe concede l'accesso a due domini fra [[Codice]], [[Grazia]], [[Arcano]], [[Saggezza]], [[Lama]], [[Valore]], [[Ossa]], [[Mezzanotte]], [[Splendore]], [[Terrore]] e [[Sangue]].
-I PG acquisiscono due carte di dominio di livello 1 alla creazione del personaggio e una carta di dominio aggiuntiva a livello o inferiore ogni volta che salgono di livello.
+**Domini ufficiali.** Il Set Base comprende **nove domini**: [[Arcano]], [[Codice]], [[Grazia]], [[Lama]], [[Mezzanotte]], [[Ossa]], [[Saggezza]], [[Splendore]], [[Valore]]. Il decimo dominio, **[[Terrore]]** (EN *Dread*), arriva con l'espansione *Hope & Fear* ed è incluso nell'SRD 2.0. Il dominio **[[Sangue]]** appartiene invece a materiale di terze parti (*DaggerHeart Void*), non ufficiale: usarlo solo se il tavolo lo adotta esplicitamente.
+
+Ogni classe del Set Base concede l'accesso a **due** di questi domini (v. la voce di ogni [[Indice Classi|classe]]).
+
+I PG acquisiscono due carte di dominio di livello 1 alla creazione del personaggio e una carta di dominio aggiuntiva di livello pari o inferiore ogni volta che salgono di livello.
 # Carte del Dominio
 Ogni carta di dominio fornisce una o più funzionalità che il PG può utilizzare durante le avventure. Alcune carte di dominio forniscono mosse che si possono fare, come un attacco unico o un incantesimo. Altre offrono effetti passivi, nuove capacità durante l'interludio o le interazioni sociali, o benefici una tantum.
 ## Anatomia delle Carte del Dominio
@@ -18,7 +21,7 @@ Ogni carta di dominio include sei elementi:
 - **Funzionalità.** Il testo nella parte inferiore della carta descrive le sue funzionalità, comprese eventuali regole speciali che devi seguire quando usi quella carta.
 ## Dotazione & Riserva
 
-Il tuo **dotazione** è l'insieme delle carte di dominio attive che il tuo PG può usare durante il gioco. Puoi avere fino a 5 carte di dominio nella tua dotazione contemporaneamente. Una volta che hai acquisito sei o più carte di dominio, devi sceglierne cinque da tenere nella tua dotazione; le altre stanno nella tua **riserva.** Le carte della riserva sono inattive e non influenzano il gioco.
+La tua **dotazione** è l'insieme delle carte di dominio attive che il tuo PG può usare durante il gioco. Puoi avere fino a 5 carte di dominio nella tua dotazione contemporaneamente. Una volta che hai acquisito sei o più carte di dominio, devi sceglierne cinque da tenere nella tua dotazione; le altre stanno nella tua **riserva.** Le carte della riserva sono inattive e non influenzano il gioco.
 
 > _**Nota:** Le carte della tua sottoclasse, antenato e comunità non contano per la tua dotazione o riserva e sono sempre attive e disponibili._
 
@@ -26,7 +29,7 @@ All'inizio di un riposo, prima di usare le mosse di interludio, puoi liberamente
 
 Per spostare una carta dalla tua riserva alla tua dotazione in qualsiasi altro momento, devi marcare una quantità di Stress uguale al **Costo di Richiamo** della carta nella riserva (posizionato in alto a destra della carta accanto al simbolo del fulmine). Se la tua dotazione è già piena, devi anche spostare una carta dalla tua dotazione alla riserva per fare spazio, anche se puoi farlo senza costo.
 
-Quando ottieni una nuova carta di dominio al livello successivo, puoi immediatamente spostarla nel tuo loadout gratuitamente. Se la tua dotazione è già piena, devi anche spostare una carta dalla tua dotazione alla riserva per fare spazio.
+Quando ottieni una nuova carta di dominio al livello successivo, puoi immediatamente spostarla nella tua dotazione gratuitamente. Se la tua dotazione è già piena, devi anche spostare una carta dalla tua dotazione alla riserva per fare spazio.
 
 ## Limiti d'Uso
 

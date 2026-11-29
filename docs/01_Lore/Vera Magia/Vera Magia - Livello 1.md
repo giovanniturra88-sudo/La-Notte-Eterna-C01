@@ -14,9 +14,9 @@ status: Da adattare
 * **Costo:** 1 Speranza
 * **Tiro:** Incantesimo (Istinto o Conoscenza)
 * **Durata:** Scena / Finché mantieni l'effetto
-* **Gittata:** Personale (Vicina)
+* **Gittata:** Personale (Ravvicinata)
 
-Dal tuo corpo fuoriescono vapori verdastri e miasmi di morte. Quando un avversario entra nell'area a portata Vicina o vi inizia il proprio turno, effettua un Tiro Reazione di Forza contro la Difficoltà impostata dal GM. Con un fallimento subisce `1d8` danni magici necrotici ed è **Avvelenato** fino alla fine del proprio turno successivo.
+Dal tuo corpo fuoriescono vapori verdastri e miasmi di morte. Quando un avversario entra nell'area a distanza Ravvicinata o vi inizia il proprio turno, effettua un Tiro Reazione di Forza contro la Difficoltà impostata dal GM. Con un fallimento subisce `1d8` danni magici necrotici ed è **Avvelenato** fino alla fine del proprio turno successivo.
 
 ---
 

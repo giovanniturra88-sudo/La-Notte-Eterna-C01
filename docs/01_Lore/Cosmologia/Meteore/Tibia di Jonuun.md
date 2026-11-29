@@ -18,7 +18,7 @@ Il portatore può scagliare un globo di energia cromatica gelida fino a distanza
 Su un attacco riuscito con Speranza, oppure quando il GM consente un colpo decisivo, il portatore sceglie uno dei seguenti effetti. Lo stesso effetto non può essere scelto una seconda volta nella medesima scena.
 
 - **Morsa Gelida:** il bersaglio effettua una reazione di Forza contro la Difficoltà del GM. Se fallisce resta Trattenuto fino al proprio prossimo momento di rilievo o finché una creatura gli concede supporto; se riesce, viene comunque rallentato, subendo Svantaggio alla prossima azione di movimento.
-- **Devastazione:** un bersaglio non enorme effettua una reazione di Forza. Se fallisce viene spinto di una fascia di portata a scelta del GM, cade a terra e marca 1 Stress; se riesce viene soltanto spinto di una distanza narrativa minore.
+- **Devastazione:** un bersaglio non enorme effettua una reazione di Forza. Se fallisce viene spinto di una fascia di distanza a scelta del GM, cade a terra e marca 1 Stress; se riesce viene soltanto spinto di una distanza narrativa minore.
 - **Spuntoni di Ghiaccio:** una reazione di Agilità contro la Difficoltà del GM determina l'esito. Se fallisce il bersaglio subisce 2d8 danni magici da freddo; se riesce dimezza i danni. Il terreno nella sua posizione rimane pericoloso fino alla fine della scena.
 
 Se il portatore usa tutti gli effetti disponibili senza effettuare un riposo, la tibia si avvolge di foschia: al successivo attacco con Paura il GM può renderla scivolosa, causando Svantaggio. Il calore intenso, la pazienza del possessore o un riposo lungo dissolvono questa complicazione.

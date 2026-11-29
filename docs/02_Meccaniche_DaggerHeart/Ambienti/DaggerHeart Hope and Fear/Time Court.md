@@ -13,7 +13,7 @@ type:
 
 ### CARATTERISTICHE
 
-**_Fuori dal Tempo - Passiva:** Il processo si svolge in una dimensione tascabile che esiste al di là dell'influenza degli altri reami. Mentre si trovano qui, i PG non possono usare le loro caratteristiche e capacità. Ogni giocatore deve mettere le proprie carte Dominio nel proprio vault. _Cosa altro risiede in questa dimensione tascabile oltre all'aula? Quali poteri mantengono la barriera universale che protegge questo luogo?_
+**_Fuori dal Tempo - Passiva:** Il processo si svolge in una dimensione tascabile che esiste al di là dell'influenza degli altri reami. Mentre si trovano qui, i PG non possono usare le loro caratteristiche e capacità. Ogni giocatore deve mettere le proprie carte Dominio nella propria riserva. _Cosa altro risiede in questa dimensione tascabile oltre all'aula? Quali poteri mantengono la barriera universale che protegge questo luogo?_
 
 **_Processo con Giuria - Passiva:** Alla fine del dibattimento, una giuria vota se assolvere o condannare il gruppo. Quando la corte viene dichiarata in seduta, fai presentare all'accusa il suo caso contro i PG e avvia un Conto alla Rovescia (9). Scorre quando un PG effettua un tiro d'azione. Quando scatta, i PG e il GM tirano i loro Dadi di Giudizio. Se il risultato totale del gruppo è pari o superiore a quello del GM, la giuria li assolve. _Quali PG vengono messi sotto processo? Di cosa sono accusati? Quali potenziali penalità comporterebbe una sentenza di colpevolezza?_
 

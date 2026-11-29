@@ -19,9 +19,9 @@ Un personaggio può spendere punti per una benedizione coerente con la sfera del
 | Costo | Benedizione |
 | --- | --- |
 | 1 | Prima di un tiro d'azione o di reazione, ottieni **Vantaggio**. |
-| 2 | Riduci di una soglia i Punti Ferita marcati da un singolo effetto, oppure fai cancellare 2 *Stress* a te o a un alleato entro **Vicina**. |
+| 2 | Riduci di una soglia i Punti Ferita marcati da un singolo effetto, oppure fai cancellare 2 *Stress* a te o a un alleato entro **Ravvicinata**. |
 | 3 | Per la durata della scena, un'arma o un'azione diventa un veicolo riconoscibile del culto: una volta aggiungi **1d6** danni coerenti, rendi un bersaglio **Vulnerabile** oppure imponi **Svantaggio** a un Tiro Reazione. |
-| 4 | Per una scena assumi un aspetto minore del campione della divinità. Una volta puoi annullare una condizione temporanea, ridurre di una soglia un danno o spostare un alleato di una fascia di portata. |
+| 4 | Per una scena assumi un aspetto minore del campione della divinità. Una volta puoi annullare una condizione temporanea, ridurre di una soglia un danno o spostare un alleato di una fascia di distanza. |
 | 5 | Con il consenso del GM, sostieni una conversione, un'abiura o una prova di comando. Il bersaglio effettua un Tiro Reazione di *Istinto*; il fallimento produce una conseguenza narrativa coerente, mai il controllo permanente di un personaggio. |
 | 6 | Richiedi un **miracolo di campagna** attraverso un rituale di scena. Salvezza di una comunità, creazione o distruzione di una reliquia e gravi interventi sul territorio richiedono il consenso del GM e generano almeno **2 Paure** come conseguenza futura. |
 

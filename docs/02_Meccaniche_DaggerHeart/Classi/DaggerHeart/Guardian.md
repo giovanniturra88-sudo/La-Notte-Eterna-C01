@@ -20,13 +20,17 @@ I guardiani sono formidabili difensori, pronti a lanciarsi nel pericolo per asso
 # Speranza
 
 ## Caratteristica Speranza
-**_Difensore di Prima Linea:_** Spendi 3 Speranze per liberare/ripristinare 2 Caselle Armatura marcati.
+**_Compagni d'Arme:_** Quando un alleato entro distanza Ravvicinata subisce danni, puoi marcare una Casella Armatura per ridurne la gravità di una soglia.
 
 # Sottoclassi
 Scegli tra la sottoclasse [[Valoroso]] o [[Vendicatore]].
 
 # Caratteristiche di Classe
-**_Inarrestabile (Unstoppable):_** Una volta per riposo lungo, puoi attivare l'Inarrestabilità piazzando un Dado Inarrestabile (d4 al livello 1, d6 al livello 5) sulla tua scheda col valore 1 rivolto verso l'alto. Ogni volta che effettui un tiro di danno che infligge almeno 1 PF a un bersaglio, aumenta il valore del dado di uno. Ottieni resistenza ai danni fisici e benefici passivi.
+**_Imperturbabile (Undaunted):_** Guadagni un bonus permanente di **+3 alle tue soglie di danno**.
+
+**_Baluardo in Prima Linea (Frontline Tank):_** Spendi 3 Speranze per cancellare 2 Caselle Armatura.
+
+**_Inarrestabile (Unstoppable):_** Una volta per riposo lungo, puoi diventare Inarrestabile e guadagnare un **Dado Inarrestabile** (d4 al livello 1, d6 al livello 5). Posizionalo sulla scheda con il valore 1 rivolto verso l'alto. Dopo aver effettuato un tiro di danno che infligge almeno 1 PF a un bersaglio, aumenta il valore del dado di uno. Quando il valore supererebbe il massimo o la scena termina, rimuovi il dado e esci dallo stato Inarrestabile. Finché sei Inarrestabile ottieni i benefici indicati dal privilegio.
 
 # Domande di Sfondo
 _Rispondi a una qualsiasi delle seguenti domande di background._

@@ -9,7 +9,7 @@ Non importa quanto velocemente vi avviciniate al punto di schianto di questa met
 Queste ali vi sono state donate da Artaria, un angelo al servizio di [[Fadranstaff]] che fu catturata dalle legioni di [[Garod]] e torturata senza pietà. Prima di morire, Artaria è riuscita a fuggire e a lanciarsi dai cieli cadendo come meteora.
 
 ## Dona il Volo
-Le ali rispondono soltanto a chi le ha ricevute direttamente da Artaria o ha ereditato da lei, nel corso della campagna, una promessa esplicita di misericordia. Una volta per scena, il portatore può spendere 1 Speranza per dispiegarle fino al termine della scena. Finché vola, può attraversare dislivelli e ostacoli aperti senza effettuare Prove di Tratto aggiuntive e può spostarsi normalmente fra le distanze Mischia, Prossima, Vicina e Lontana. Il GM stabilisce quali coperture o confini impediscono comunque il movimento.
+Le ali rispondono soltanto a chi le ha ricevute direttamente da Artaria o ha ereditato da lei, nel corso della campagna, una promessa esplicita di misericordia. Una volta per scena, il portatore può spendere 1 Speranza per dispiegarle fino al termine della scena. Finché vola, può attraversare dislivelli e ostacoli aperti senza effettuare Prove di Tratto aggiuntive e può spostarsi normalmente fra le distanze Mischia, Prossima, Ravvicinata e Lontana. Il GM stabilisce quali coperture o confini impediscono comunque il movimento.
 
 ## Grazia del Martire
 Una volta per riposo lungo, quando il portatore protegge una creatura indifesa o porta soccorso a un ferito, ottiene Vantaggio alla Prova di Tratto che compie per farlo. Con Speranza, può inoltre cancellare 1 Stress da quella creatura.

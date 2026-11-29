@@ -11,7 +11,7 @@ Il dio del fuoco e i demoni suoi servitori ritengono che la Guerra Celeste sia u
 
 - **Bastione Ardente:** finché lo scudo è impugnato, il portatore è resistente ai danni magici da fuoco e può spendere 1 Speranza per marcare una Casella Armatura invece di subire direttamente la conseguenza di un attacco infuocato.
 - **Intercettare le Fiamme:** quando un avversario infligge danni magici da fuoco a un bersaglio entro portata Prossima, il portatore può subire 1 Stress per diventare il bersaglio. Effettua la normale reazione contro l'attacco, applicando la resistenza dello scudo.
-- **Spiriti del Rogo:** quando il portatore evita un attacco in mischia o un effetto offensivo a distanza entro portata Vicina, può spendere 1 Speranza. Lo scudo sprigiona fino a tre spiriti fiammeggianti, ciascuno contro un bersaglio diverso entro distanza Lontana, infliggendo 1d6 danni magici da fuoco. È utilizzabile una volta per scena.
+- **Spiriti del Rogo:** quando il portatore evita un attacco in mischia o un effetto offensivo a distanza entro distanza Ravvicinata, può spendere 1 Speranza. Lo scudo sprigiona fino a tre spiriti fiammeggianti, ciascuno contro un bersaglio diverso entro distanza Lontana, infliggendo 1d6 danni magici da fuoco. È utilizzabile una volta per scena.
 
 ## Riparare lo Scudo
 

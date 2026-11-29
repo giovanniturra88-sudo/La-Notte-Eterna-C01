@@ -20,14 +20,14 @@ I maghi acquisiscono e affinano poteri magici immensi attraverso lo studio accad
 # Speranza
 
 ## Caratteristica Speranza
-**_Non Stavolta:_** Spendi 3 Speranze per costringere un nemico entro distanza Lontana a ripetere un tiro attacco o di danno.
+**_Non Questa Volta:_** Spendi 3 Speranze per costringere un nemico entro distanza Lontana a ripetere un tiro attacco o di danno.
 
 # Sottoclassi
 Scegli tra la sottoclasse [[Scuola della Conoscenza]] o [[Scuola della Guerra]].
 
 # Caratteristiche di Classe
 **_Prestidigitazione:_** Puoi eseguire piccoli effetti magici innocui e sottili a piacimento (cambiare colore a un oggetto, accendere una candela, riparare un piccolo oggetto).
-**_Strani Schemi (Strange Patterns):_** Scegli un numero tra 1 e 12. Quando lanci quel numero su un Dado Dualità, ottieni 1 Sferzata di Speranza o rimuovi 1 Stress. Puoi cambiare il numero durante un riposo lungo.
+**_Segni Misteriosi (Strange Patterns):_** Scegli un numero tra 1 e 12. Quando lanci quel numero su un Dado Dualità, ottieni 1 Sferzata di Speranza o rimuovi 1 Stress. Puoi cambiare il numero durante un riposo lungo.
 
 # Domande di Sfondo
 _Rispondi a una qualsiasi delle seguenti domande di background._

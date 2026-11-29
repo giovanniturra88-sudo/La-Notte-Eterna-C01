@@ -52,7 +52,7 @@ Segni una creatura con il potere decadente della luna. Il bersaglio effettua un 
 * **Durata:** 1 Scena
 * **Gittata:** Personale (Aura Prossima)
 
-Mentre ti muovi, i tuoi passi scuotono il suolo. Ogni creatura a terra entro gittata **Vicina** durante il tuo movimento deve superare un Tiro Reazione di Forza o cadere a terra.
+Mentre ti muovi, i tuoi passi scuotono il suolo. Ogni creatura a terra entro distanza Ravvicinata durante il tuo movimento deve superare un Tiro Reazione di Forza o cadere a terra.
 
 ---
 

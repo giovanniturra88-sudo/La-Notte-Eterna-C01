@@ -44,7 +44,7 @@ Tocchi un'arma da mischia non magica. L'arma emana una fioca luce e il tuo pross
 * **Durata:** fino al termine della scena
 * **Gittata:** Personale
 
-La tua pelle si ricopre di sigilli luminosi. Una volta per turno, un attacco contro di te subisce Svantaggio. Quando un nemico a portata Vicina ti colpisce con un attacco fisico, puoi spendere 1 Stress per infliggergli `1d6` danni magici di ritorsione.
+La tua pelle si ricopre di sigilli luminosi. Una volta per turno, un attacco contro di te subisce Svantaggio. Quando un nemico a distanza Ravvicinata ti colpisce con un attacco fisico, puoi spendere 1 Stress per infliggergli `1d6` danni magici di ritorsione.
 
 ---
 

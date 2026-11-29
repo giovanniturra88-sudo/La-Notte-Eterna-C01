@@ -41,7 +41,7 @@ Puoi usare questa capacità una volta per tiro. Non puoi applicarla a una capaci
 ---
 
 ### Maestria
-**_Tutt'uno con la Fiamma:_** Una volta per riposo lungo, quando tu o un alleato entro portata **Vicina** fallite un Tiro Reazione contro magia o trappola, puoi spendere **2 Speranze** per scegliere uno dei seguenti effetti:
+**_Tutt'uno con la Fiamma:_** Una volta per riposo lungo, quando tu o un alleato entro distanza Ravvicinata fallite un Tiro Reazione contro magia o trappola, puoi spendere **2 Speranze** per scegliere uno dei seguenti effetti:
 
 - Il bersaglio ripete il Tiro Reazione e mantiene il nuovo esito.
 - Il bersaglio riduce di uno il numero di Punti Ferita o caselle di Stress che dovrebbe marcare a causa dell'effetto.

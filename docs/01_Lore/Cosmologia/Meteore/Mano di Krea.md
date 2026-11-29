@@ -13,7 +13,7 @@ Cadendo su [[Neir]] come meteora, la mano di [[Krea]] si è frammentata in 5 par
 
 Ogni Dito fornisce inoltre il seguente potere. I primi utilizzi elencati si rinnovano dopo un riposo breve, gli ultimi dopo un riposo lungo.
 
-1. **Dito del Tormento**: una volta per riposo lungo, crea tentacoli d'ombra entro portata Vicina; gli avversari coinvolti effettuano una Reazione di Agilità contro la Difficoltà del GM o subiscono **d8 danni magici** e restano tratti verso il punto d'origine. Due volte per riposo breve, permette di interrompere un incantesimo in corso.
+1. **Dito del Tormento**: una volta per riposo lungo, crea tentacoli d'ombra entro distanza Ravvicinata; gli avversari coinvolti effettuano una Reazione di Agilità contro la Difficoltà del GM o subiscono **d8 danni magici** e restano tratti verso il punto d'origine. Due volte per riposo breve, permette di interrompere un incantesimo in corso.
 2. **Dito della Non Vita**: una volta per riposo lungo, anima o comanda cadaveri e spettri non superiori al rango narrativo del portatore per il resto della scena.
 3. **Dito dell'Illusione**: una volta per scena, crea una falsa scena o immagine fino a distanza Lontana. Chi tenta di sfondare l'illusione con una Reazione tira con Svantaggio finché non la riconosce.
 4. **Dito del Tempo**: una volta per riposo lungo, consente di osservare un luogo noto o di attraversare una soglia ombrosa, spostandosi fino a distanza Lontana senza attraversare lo spazio intermedio. Il GM decide le conseguenze legate a luoghi protetti.

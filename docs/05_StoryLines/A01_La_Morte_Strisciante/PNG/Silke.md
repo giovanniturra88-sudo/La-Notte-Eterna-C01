@@ -18,7 +18,7 @@ luoghi:
 
 ## Ruolo
 
-[[Silke]] è l'antagonista principale de [[La Morte Strisciante]]: necromante [[02_Meccaniche_DaggerHeart/Ancestry/DaggerHeart/Klorss]], coordinatrice della rete criminale dei [[Bassifondi]] e avversaria Solo di rango 1.
+[[Silke]] è l'antagonista principale de [[La Morte Strisciante]]: necromante [[02_Meccaniche_DaggerHeart/Origine/DaggerHeart/Klorss]], coordinatrice della rete criminale dei [[Bassifondi]] e avversaria Solo di rango 1.
 
 ## Descrizione
 

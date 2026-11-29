@@ -23,8 +23,8 @@ Edeber è un ranger impavido che ha dedicato la sua vita a mappare le infide Ter
 
 ### Mosse
 - **Passo Senza Traccia: mentre si trova in un ambiente selvaggio, Edeber agisce come se fosse nascosto finché non attacca o non cambia zona.**
-- **Tiratore Errante - Azione: effettua l'attacco da Arco, poi si sposta fino a Vicino senza provocare reazioni.**
-- **Schivata Prodigiosa - Reazione: quando viene colpito, marca 1 Stress per dimezzare le conseguenze del colpo e muoversi in una zona Vicina.**
+- **Tiratore Errante - Azione: effettua l'attacco da Arco, poi si sposta fino a distanza Ravvicinata senza provocare reazioni.**
+- **Schivata Prodigiosa - Reazione: quando viene colpito, marca 1 Stress per dimezzare le conseguenze del colpo e muoversi in una zona Ravvicinata.**
 - **Landa Senza Sentieri - Paura: spendi 1 Paura; altera il terreno tra due aree: chi lo attraversa deve affrontare una Prova di Agilità o marcare 1 Stress.**
 
 ## Storia, leggenda e uso narrativo

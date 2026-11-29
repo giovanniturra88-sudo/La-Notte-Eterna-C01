@@ -23,7 +23,7 @@ status: Da verificare
 
 ### Mosse
 - **Carica Sacra: la prima volta in scena che Öduin si muove da Lontano a Mischia, l'attacco successivo infligge una conseguenza aggiuntiva.**
-- **Onda Solare - Azione: attacca ogni nemico in un'area Vicina; chi non viene colpito è costretto a scegliere tra marcare 1 Stress e arretrare.**
+- **Onda Solare - Azione: attacca ogni nemico in un'area Ravvicinata; chi non viene colpito è costretto a scegliere tra marcare 1 Stress e arretrare.**
 - **Incrociare le Lame - Reazione: quando intercetta un attacco in Mischia, marca 1 Stress per imporre svantaggio; se fallisce, l'attaccante subisce 1 Stress.**
 - **Fuoco della Vetta - Paura: spendi 2 Paure; accendi un'aura che protegge gli alleati Vicini da una condizione e consente loro di recuperare 1 Stress.**
 

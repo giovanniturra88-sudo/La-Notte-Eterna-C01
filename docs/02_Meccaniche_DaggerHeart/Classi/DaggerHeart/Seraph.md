@@ -21,13 +21,13 @@ I serafini sono guerrieri celesti imbevuti di potere divino, scelti dalle divini
 # Speranza
 
 ## Caratteristica Speranza
-**_Supporto Vitale:_** Spendi 3 Speranze per curare 1 Punto Ferita a un alleato entro distanza Ravvicinata.
+**_Proteggere la Vita:_** Spendi 3 Speranze per annullare la perdita di un Punto Ferita subita da un alleato entro distanza Ravvicinata.
 
 # Sottoclassi
-Scegli tra la sottoclasse [[Campione Divino]] o [[Sentinella Alata]].
+Scegli tra la sottoclasse [[Emissario Divino]] o [[Sentinella Alata]].
 
 # Caratteristiche di Classe
-**_Dadi della Preghiera (Prayer Dice):_** All'inizio di ogni sessione, lancia d4 pari al tratto da Incantatore della tua sottoclasse. Puoi spendere questi dadi per ridurre il danno subito, aggiungere il valore a un tiro d'azione dopo il lancio o ottenere Speranza pari al risultato.
+**_Dado Preghiera:_** All'inizio di ogni sessione, lancia d4 pari al tratto da Incantatore della tua sottoclasse. Puoi spendere questi dadi per ridurre il danno subito, aggiungere il valore a un tiro d'azione dopo il lancio o ottenere Speranza pari al risultato.
 
 # Domande di Sfondo
 _Rispondi a una qualsiasi delle seguenti domande di background._

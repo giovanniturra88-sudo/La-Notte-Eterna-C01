@@ -6,7 +6,7 @@ Il mercato degli schiavi dista appena un centinaio di metri dal Cancello. Ogni a
 
 | ascendenza                            | Impiego                                               | Costo  |
 | -------------------------------- | ----------------------------------------------------- | ------ |
-| Maschio/Femmina [[06_Materiale_Notte_Eterna/Ancestry/Urakian|Urakian]]      | Riserva di Sangue, Lavoratore, Gladiatore             | 500 mo |
+| Maschio/Femmina [[06_Materiale_Notte_Eterna/Origine/Urakian|Urakian]]      | Riserva di Sangue, Lavoratore, Gladiatore             | 500 mo |
 | Maschio/Femmina [[Elfi di Dor|elfo]]   | Riserva di Sangue, Schiavo dedito al piacere sessuale | 150 mo |
 | Maschio/Femmina [[Halfling]]     | Riserva di Sangue, Animale da compagnia, Servo        | 75 mo  |
 | Maschio/Femmina [[Gnomi]]        | Riserva di Sangue, Animale da compagnia, Servo        | 75 mo  |

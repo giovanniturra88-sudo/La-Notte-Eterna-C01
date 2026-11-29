@@ -20,7 +20,7 @@ I membri della prestigiosa Gilda del Gonfalone Azzurro di Mendulia's Rock sono m
 ## Caratteristiche di Fondazione
 
 ### Legge della Marea
-All'inizio di ogni scontro ottieni 2 **Gettoni Marea**. Quando tu o un alleato entro **Vicina** ottenete un tiro con Paura, aggiungine 1, fino a un massimo di 4; i gettoni si azzerano a fine scena. Puoi spendere 2 gettoni prima di un tiro per ottenere **Vantaggio** al tiro.
+All'inizio di ogni scontro ottieni 2 **Gettoni Marea**. Quando tu o un alleato entro **Ravvicinata** ottenete un tiro con Paura, aggiungine 1, fino a un massimo di 4; i gettoni si azzerano a fine scena. Puoi spendere 2 gettoni prima di un tiro per ottenere **Vantaggio** al tiro.
 
 ## Caratteristiche di Specializzazione
 
@@ -33,7 +33,7 @@ Una volta per scena, quando sconfiggi un nemico rilevante o di taglia imponente,
 ## Caratteristiche di Maestria
 
 ### Capitano del Gonfalone Azzurro
-Una volta per scena, quando un alleato entro **Vicina** sta per marcare Punti Ferita, puoi spendere **2 Gettoni Marea** oppure **1 Speranza** e **1 Stress**: ti frapponi, applichi normalmente la tua Armatura e riduci di una soglia i Punti Ferita che marchi.
+Una volta per scena, quando un alleato entro **Ravvicinata** sta per marcare Punti Ferita, puoi spendere **2 Gettoni Marea** oppure **1 Speranza** e **1 Stress**: ti frapponi, applichi normalmente la tua Armatura e riduci di una soglia i Punti Ferita che marchi.
 
 ---
 

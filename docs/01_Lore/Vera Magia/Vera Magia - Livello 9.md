@@ -49,7 +49,7 @@ Disperdi in aria la leggendaria polvere di Yolamhra. Scegli qualsiasi numero di 
 * **Dominio / Tipo:** Incantesimo (Vera Magia)
 * **Requisiti:** Livello 9 | Costo: 3 Speranze
 * **Tempo di Esecuzione:** 1 ora
-* **Gittata:** Vicina (fino a 4 alleati)
+* **Distanza:** Ravvicinata (fino a 4 alleati)
 * **Durata:** Fino a 1 Ora (nel passato)
 
 Proietti lo spirito tuo e dei tuoi compagni nel passato verso un'epoca legata a un relitto/oggetto in tuo possesso. I vostri corpi materiali entrano in stasi profonda.

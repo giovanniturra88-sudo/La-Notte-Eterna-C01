@@ -49,19 +49,19 @@ Una nota non deve essere marcata `Canonico` finché contiene regole incompatibil
 | Paura | fear | Risorsa del GM. |
 | Stress | stress points | `punto Stress` solo dove serve indicare una quantità. |
 | Punti Ferita | hit dice, punti vita | Usare solo per capacità che interagiscono effettivamente con i Punti Ferita di Daggerheart. |
-| Caselle Armatura | Classe Armatura, CA | Da preferire quando si descrive protezione dalle conseguenze di un colpo. |
+| Caselle Armatura | Classe Armatura, CA | Caselle offerte dal Punteggio di Armatura: si marcano per ridurre la gravità del danno. **Attenzione:** la «CA» di D&D corrisponde all'**Evasione** (difesa passiva) o al **Punteggio di Armatura**, secondo il contesto — non a «Caselle Armatura». |
 | Tiro Reazione | tiro salvezza, TS | Specificare il Tratto richiesto. |
 | Prova di Tratto | prova di caratteristica | Specificare quando il tiro è legato a una caratteristica di Daggerheart. |
-| Tratto da incantatore | bonus di incantesimo, caratteristica da incantesimo | Il Tratto dipende dalla capacità usata. |
-| Ascendenza | razza | Il termine può comparire nelle citazioni o nel nome storico di una classificazione. |
+| Tratto da Incantatore | bonus di incantesimo, caratteristica da incantesimo | Il Tratto dipende dalla capacità usata. |
+| Origine | razza, ascendenza, Ancestry | Termine ufficiale del Manuale Base 1.2 e delle carte ITA («Privilegi dell'Origine»). La vecchia forma `Ancestry` è stata normalizzata il 29/11/2026. |
 | Comunità | background razziale | Usare per origine sociale e culturale. |
 | Avversario | mostro, creatura da combattimento | `Creatura` resta valido nella prosa di ambientazione. |
 | GM o Master | Dungeon Master, DM | Scegliere `GM` nelle schede meccaniche e `Master` nel testo gestionale. |
 
 ### Tempo, distanze e azioni
 
-- Le abilità nuove usano la terminologia di portata di Daggerheart: Mischia, Prossima, Vicina, Lontana, Remota.
-- `Prossima`, `Ravvicinata` e `Remota` sono termini residui da normalizzare rispettivamente nella portata Daggerheart appropriata; non vanno usati in nuove schede.
+- Le abilità nuove usano la terminologia di **distanza** di Daggerheart: **Mischia, Prossima, Ravvicinata, Lontana, Remota** (più «Fuori Portata» per ciò che è oltre la Remota).
+- `Vicina`, `Molto Vicina` e `Molto Lontana` sono **forme obsolete** da normalizzare rispettivamente in **Ravvicinata**, **Prossima** e **Remota**; non vanno usate in nuove schede. (Nota storica: fino al 29/11/2026 questa nota indicava per errore `Prossima`/`Ravvicinata`/`Remota` come residui da normalizzare.)
 - Durate come turno, scena, riposo breve e riposo lungo devono essere esplicite.
 - La notazione in minuti o ore resta valida quando descrive un rituale o un tempo narrativo.
 - `Competenza`, `slot`, `azione bonus`, `Classe Armatura` e bonificatori numerici ereditati non sono canone meccanico Daggerheart.

@@ -22,9 +22,9 @@ Miuru è stato il grande unificatore delle tribù mortali prima dell'avvento del
 - **Attacco — Lancia del Primo Re:** +5 | Mischia | 4d8+8 fisici
 
 ### Mosse
-- **Presenza Regale: gli alleati a portata Vicina recuperano 1 Stress quando Miuru diventa bersaglio di un attacco.**
+- **Presenza Regale: gli alleati a distanza Ravvicinata recuperano 1 Stress quando Miuru diventa bersaglio di un attacco.**
 - **Ispirazione del Sovrano - Azione: permette a un alleato Vicino di muoversi e compiere subito un'azione senza consumare lo Spotlight, una volta per scena.**
-- **Guardia Imperiale - Reazione: quando un alleato sarebbe colpito entro portata Vicina, Miuru marca 2 Stress e scambia posto con lui, subendo l'attacco.**
+- **Guardia Imperiale - Reazione: quando un alleato sarebbe colpito entro distanza Ravvicinata, Miuru marca 2 Stress e scambia posto con lui, subendo l'attacco.**
 - **Grido di Conquista - Paura: spendi 2 Paure; tutti i nemici Prossimi marcano 1 Stress e Miuru sceglie un alleato che effettua subito l'attacco base.**
 
 ## Storia, leggenda e uso narrativo

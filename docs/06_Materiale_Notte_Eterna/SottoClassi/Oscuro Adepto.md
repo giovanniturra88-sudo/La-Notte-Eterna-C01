@@ -24,7 +24,7 @@ Chierici e cultisti devoti del semidio [[Tenebris]], che stringono patti inferna
 ---
 
 ### Specializzazione
-**_In Catene:_** Spendi **1 Speranza** per evocare catene d'acciaio incandescente contro un nemico entro portata **Vicina**. Fai un tiro contro la difficoltà dell'avversario: se riesce, subisce la condizione **Trattenuto** finché non spende un'azione per liberarsi o la scena termina.
+**_In Catene:_** Spendi **1 Speranza** per evocare catene d'acciaio incandescente contro un nemico entro distanza Ravvicinata. Fai un tiro contro la difficoltà dell'avversario: se riesce, subisce la condizione **Trattenuto** finché non spende un'azione per liberarsi o la scena termina.
 **_Aguzzino Competente:_** Ottieni **Vantaggio** a tutti i tiri d'azione di _Presenza_ o _Intimidire_ effettuati per minacciare, interrogare o instillare paura nei tuoi interlocutori.
 
 ---

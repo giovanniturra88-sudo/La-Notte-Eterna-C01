@@ -26,14 +26,14 @@ Eleganti ranger o guerrieri elfi dediti alla rinascita del Reame di Dor, maestri
 ---
 
 ### Specializzazione
-**_Veloce come il Vento:_** Una volta per scena puoi coprire una fascia di portata in più con un movimento, ad esempio da **Vicina** a **Lontana**.
+**_Veloce come il Vento:_** Una volta per scena puoi coprire una fascia di distanza in più con un movimento, ad esempio da **Ravvicinata** a **Lontana**.
 
 **_Raffica d'Argento:_** Quando attacchi con l'arco puoi marcare **1 Stress** per bersagliare con lo stesso tiro d'attacco una seconda creatura entro portata.
 
 ---
 
 ### Maestria
-**_Campione degli Elfi:_** Una volta per scena, mentre impugni due armi a una mano e disimpegni o copri almeno una fascia di portata, puoi marcare **1 Stress**: effettui un attacco gratuito durante il movimento; se colpisci aggiungi **1d6** danni.
+**_Campione degli Elfi:_** Una volta per scena, mentre impugni due armi a una mano e disimpegni o copri almeno una fascia di distanza, puoi marcare **1 Stress**: effettui un attacco gratuito durante il movimento; se colpisci aggiungi **1d6** danni.
 
 ---
 

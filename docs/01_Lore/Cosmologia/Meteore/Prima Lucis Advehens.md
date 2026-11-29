@@ -17,7 +17,7 @@ Gli attacchi a distanza con Prima Lucis hanno distanza Lontana. Quando il portat
 Chi viene colpito dalla pistola resta avvolto da una luce fioca per il resto della scena. In tale luce, non può nascondersi e le illusioni che ne occultano la presenza terminano. Un successo con Speranza rende visibile anche ciò che si trovava a portata Prossima.
 
 ## Simulacro del Sole
-All'interno dell'arma risiede una sfera di brillante luce dorata, simulacro del sole che fu. L'arma genera luce solare fino a portata Vicina e penombra per un'ulteriore portata Vicina.
+All'interno dell'arma risiede una sfera di brillante luce dorata, simulacro del sole che fu. L'arma genera luce solare fino a distanza Ravvicinata e penombra per un'ulteriore distanza Ravvicinata.
 
 ## Raggio di Sole
 Una volta per riposo lungo, il portatore può incanalare la sfera e tracciare una linea fino a distanza Lontana. Ogni creatura nella linea effettua una reazione di Agilità contro la Difficoltà del GM. Chi fallisce subisce 2d12 danni magici radianti e, se supera una Soglia di Danno, marca 1 Stress; chi riesce subisce la metà dei danni e non marca Stress. Non morti e immondi effettuano la reazione con Svantaggio.
@@ -31,7 +31,7 @@ Solo nelle notti di luna piena, quando il potere di [[Laon]] è al suo apogeo, i
 Quando un personaggio entra in possesso dell'arma è costantemente ricercato dal [[Dominio delle Trame]]. Ogni volta che la pistola viene usata in pubblico o si attiva Richiamo del Sole, il GM può spendere 1 Paura per aggiungere una squadra di guerrieri vampiro impegnati a recuperarne la Prima Lucis: un imminente ingombro narrativo, non un numero fisso di nemici.
 
 ## Ultima Luce
-Il portatore può afferrare la sfera luminosa, marcare 3 Stress e strappare il cuore dalla Prima Lucis. La saetta risultante raggiunge un punto entro portata Remota; ogni creatura entro portata Vicina da esso effettua una reazione di Forza contro la Difficoltà del GM.
+Il portatore può afferrare la sfera luminosa, marcare 3 Stress e strappare il cuore dalla Prima Lucis. La saetta risultante raggiunge un punto entro portata Remota; ogni creatura entro distanza Ravvicinata da esso effettua una reazione di Forza contro la Difficoltà del GM.
 
 Chi fallisce subisce 4d12 danni magici radianti, marca 1 Stress aggiuntivo e non vede fino al prossimo riposo. Chi riesce dimezza i danni e non subisce l'accecamento. Non morti e immondi reagiscono con Svantaggio. L'esplosione genera luce solare fino a portata Remota. Dopo l'uso, la pistola si sgretola e la sfera non esiste più.
 

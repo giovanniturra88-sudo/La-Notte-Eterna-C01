@@ -10,7 +10,7 @@ Arma in dotazione agli ufficiali dell'esercito di [[Glumdrung]]. Caduta su [[Nei
 ## Arma Magica
 Il primo attacco riuscito con il tridente in ogni scena infligge `+1d6` danni da acqua o contundenti.
 ## Nato nel Mare
-Il tridente permette di nuotare a portata Vicina, respirare sott'acqua e vedere nell'oscurità acquatica.
+Il tridente permette di nuotare a distanza Ravvicinata, respirare sott'acqua e vedere nell'oscurità acquatica.
 ## Comunicare con gli Abissi
 Una volta per riposo breve, il tridente permette di comunicare con una creatura marina come se condividesse un linguaggio.
 ## Scuotere i Mari

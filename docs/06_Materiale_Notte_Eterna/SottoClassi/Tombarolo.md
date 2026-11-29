@@ -29,7 +29,7 @@ Ladri specializzati nell'esplorazione e nel saccheggio di antiche necropoli, cap
 ---
 
 ### Maestria
-**_Ultimo Trucco:_** Una volta per riposo lungo puoi far esplodere il servitore. Effettua un tiro di *Astuzia* contro la Difficoltà di ogni avversario entro **Vicina**: in caso di successo subisce **1d8** danni magici e diventa **Vulnerabile** fino alla tua prossima azione. Se il servitore è stato distrutto, puoi usare invece un cadavere entro **Vicina**.
+**_Ultimo Trucco:_** Una volta per riposo lungo puoi far esplodere il servitore. Effettua un tiro di *Astuzia* contro la Difficoltà di ogni avversario entro **Ravvicinata**: in caso di successo subisce **1d8** danni magici e diventa **Vulnerabile** fino alla tua prossima azione. Se il servitore è stato distrutto, puoi usare invece un cadavere entro **Ravvicinata**.
 
 ---
 

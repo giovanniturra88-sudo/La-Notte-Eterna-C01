@@ -42,7 +42,7 @@ I template si trovano in `04_Risorse/Templates/`:
 
 | Template | Uso |
 |---|---|
-| `Template Ancestry.md` | Creazione di una nuova Ancestry |
+| `Template Origine.md` | Creazione di una nuova Origine |
 | `Template Avversario.md` | Creazione di un nemico/avversario |
 | `Template Scena.md` | Creazione di una scena di gioco |
 

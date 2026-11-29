@@ -25,7 +25,7 @@ Mercenari d'élite delle accademie marziali dello Xanesh, famosi per la loro ver
 
 ### Specializzazione
 **_Quello che Serve, Quando Serve:_** Al termine di un riposo lungo scegli un ambito tattico in cui non sei addestrato. Una volta per scena, fino al riposo lungo successivo, ottieni **Vantaggio** a una prova legata a quell'ambito.
-**_Scatto Impetuoso:_** Quando spendi Speranza per attivare una capacità di attacco o difesa marziale, puoi anche riposizionarti immediatamente coprendo una distanza fino a portata **Vicina** senza spendere altro e senza provocare Attacco d’Opportunità.
+**_Scatto Impetuoso:_** Quando spendi Speranza per attivare una capacità di attacco o difesa marziale, puoi anche riposizionarti immediatamente coprendo una distanza fino a distanza Ravvicinata senza spendere altro e senza provocare Attacco d’Opportunità.
 
 ---
 
