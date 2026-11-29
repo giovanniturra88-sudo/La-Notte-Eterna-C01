@@ -19,12 +19,12 @@ Stregoni con una sintonia viscerale verso un elemento naturale (Acido, Veleno, F
 
 ### Fondazione
 **Sintonia Elementale:** una volta per scena puoi spendere 1 *Speranza* per ottenere **Vantaggio** a un tiro che descrive il tuo elemento come elemento favorevole.
-**_Schermo Elementale:_** Scegli un elemento. Una volta per scena, quando subisci danni, puoi marcare **1 Stress** per ridurre di uno i Punti Ferita segnati. Se l'attaccante è in **Mischia**, segna **1d6** danni dell'elemento scelto.
+**_Schermo Elementale:_** Scegli un elemento. Una volta per scena, quando subisci danni, puoi marcare **1 Stress** per ridurre di uno i Punti Ferita marcati. Se l'attaccante è in **Mischia**, marca **1d6** danni dell'elemento scelto.
 
 ---
 
 ### Specializzazione
-**_Fusione Elementale:_** Una volta per scena, contro danni del tuo elemento puoi marcare 1 *Stress* per ridurre di una soglia i Punti Ferita segnati. Una volta per scena, quando colpisci con quell'elemento, il bersaglio marca **1 Stress**.
+**_Fusione Elementale:_** Una volta per scena, contro danni del tuo elemento puoi marcare 1 *Stress* per ridurre di una soglia i Punti Ferita marcati. Una volta per scena, quando colpisci con quell'elemento, il bersaglio marca **1 Stress**.
 
 ---
 

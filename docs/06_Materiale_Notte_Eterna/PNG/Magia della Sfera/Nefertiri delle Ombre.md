@@ -19,13 +19,13 @@ Nefertiri delle Ombre è una dei Cinque Signori dell'Armata dell'Apocalisse: gen
 - **Soglie di Danno:** 8/17
 - **Punti Ferita:** 8
 - **Stress:** 5
-- **Attacco — Lama d'Ombra:** +4 | Molto Vicino | 3d8+5 magici
+- **Attacco — Lama d'Ombra:** +4 | Prossima | 3d8+5 magici
 
 ### Mosse
-- **Abitare le Ombre: quando una zona diventa oscura, Nefertiri può muoversi immediatamente in qualunque punto Molto Vicino senza essere bersagliata.**
-- **Bomba di Tenebra - Azione: crea oscurità in un'area Molto Vicina fino alla fine della scena; i PG che vi restano segnano 1 Stress per vedere oltre portata Mischia.**
+- **Abitare le Ombre: quando una zona diventa oscura, Nefertiri può muoversi immediatamente in qualunque punto Prossima senza essere bersagliata.**
+- **Bomba di Tenebra - Azione: crea oscurità in un'area Prossima fino alla fine della scena; i PG che vi restano marcano 1 Stress per vedere oltre distanza Mischia.**
 - **Schivata Incorporea - Reazione: quando subirebbe danni, marca 1 Stress per ridurre le conseguenze e riapparire in un'area Vicina.**
-- **Marcia dei Caduti - Paura: spendi 2 Paura; un gruppo di non morti entra in una zona a scelta del GM e Nefertiri compie subito un movimento.**
+- **Marcia dei Caduti - Paura: spendi 2 Paure; un gruppo di non morti entra in una zona a scelta del GM e Nefertiri compie subito un movimento.**
 
 ## Storia, leggenda e uso narrativo
 

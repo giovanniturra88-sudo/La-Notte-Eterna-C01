@@ -26,7 +26,7 @@ I ranger sono cacciatori provetti e maestri della sopravvivenza nelle terre selv
 Scegli tra la sottoclasse [[Ferale]] o [[Esploratore]].
 
 # Caratteristiche di Classe
-**_Priorità del Ranger (Ranger's Focus):_** Spendi 1 Speranza ed effettua un attacco contro un bersaglio. In caso di successo, infliggi danno normale e rendi temporaneamente il bersaglio la tua Priorità. Ottieni vantaggi letali contro la tua Priorità, costringendolo a marcare Stress quando subisce danno.
+**_Focus del Ranger (Ranger's Focus):_** Spendi 1 Speranza ed effettua un attacco contro un bersaglio. In caso di successo, infliggi danno normale e rendi temporaneamente il bersaglio il tuo Focus. Ottieni vantaggi letali contro il tuo Focus, costringendolo a marcare Stress quando subisce danno.
 
 # Domande di Sfondo
 _Rispondi a una qualsiasi delle seguenti domande di background._

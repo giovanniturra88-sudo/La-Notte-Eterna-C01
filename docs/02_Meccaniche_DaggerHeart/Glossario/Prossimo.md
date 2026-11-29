@@ -6,7 +6,7 @@ source: DaggerHeart
 
 # Prossimo
 
-Banda di portata Prossima (~1,5-3 m; Very Close): la distanza di uno o due passi, appena oltre il contatto diretto.
+Banda di distanza Prossima (~1,5-3 m; Very Close): la distanza di uno o due passi, appena oltre il contatto diretto.
 
 ## Voci correlate
 - [[Ravvicinato]]

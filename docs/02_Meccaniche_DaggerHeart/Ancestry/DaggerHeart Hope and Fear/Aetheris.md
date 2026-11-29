@@ -11,7 +11,7 @@ source: DaggerHeart Hope and Fear
 
 ## Tratti Ancestrali (Meccaniche Daggerheart)
 
-- **Aura Sacra (Hallowed Aura)**: Una volta per riposo lungo, quando un alleato entro portata Ravvicinata subisce un dado di *Paura*, puoi cambiarlo in un dado di *Speranza*.
+- **Aura Sacra (Hallowed Aura)**: Una volta per riposo lungo, quando un alleato entro distanza Ravvicinata subisce un dado di *Paura*, puoi cambiarlo in un dado di *Speranza*.
   
 - **Ali Celestiali (Celestial Wings)**: Possiedi ali che ti permettono di volare. Una volta per scena mentre voli, puoi spendere 1 *Speranza* invece di marcare una Casella Armatura.
 

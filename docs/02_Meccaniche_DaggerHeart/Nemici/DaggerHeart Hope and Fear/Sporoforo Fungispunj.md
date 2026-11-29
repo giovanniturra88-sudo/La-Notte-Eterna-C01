@@ -1,14 +1,14 @@
 ---
 type:
   - "[[Creatura]]"
-  - "[[Capo]]"
+  - "[[Condottiero]]"
 aliases:
  - "Fungispunj Sporophore"
 ---
 
 ## Sporoforo Fungispunj
 * **Descrizione:** Una creatura fungo gigante che può comandare i morti.
-* **Rango:** 2 (Capo)
+* **Rango:** 2 (Condottiero)
 * **Difficoltà:** 16
 * **Soglie di Danno:** 12/24
 * **Punti Ferita:** 6 | **Stress:** 5
@@ -16,17 +16,17 @@ aliases:
 * **Attacchi:**
  * **Pugno Spugnoso:** +2 | Prossima | 2d8+4 fisico
 * **Tratti e Capacità:**
- * **Nuvola di Spore Neurotossiche - Azione:** Segnare uno Stress per far sprigionare allo Sporoforo una nuvola di spore su tutti i bersagli entro portata Ravvicinata. Ogni PG deve superare un Tiro di Reazione di Agilità o diventare *Avvelenato* finché non spende una Speranza per rimuovere la condizione. Mentre è *Avvelenato*, un bersaglio deve tirare un d6 prima di effettuare un tiro di azione. Con un risultato di 4 o inferiore, deve segnare uno Stress.
- * **Rianimatore - Azione:** Spendere una Paura per far sprigionare allo Sporoforo una nuvola di spore psiciche su un cadavere entro portata Prossima. Il cadavere rimuove tutti i PF e lo Stress, poi si rianima sotto il controllo psicico dello Sporoforo. Quando lo Sporoforo viene messo a fuoco, puoi anche mettere a fuoco tutti i cadaveri che controlla.
- * **Colonia - Azione:** Segnare qualsiasi numero di Stress per far evocare allo Sporoforo lo stesso numero di Sporeling Fungispunj entro portata Ravvicinata.
- * **Fusione Mentale - Reazione:** Tutti i Fungispunj possono comunicare telepaticamente tra loro. Quando lo Sporoforo sta per essere costretto a segnare Stress da un attacco, può far segnare agli alleati Fungispunj nella scena quello Stress al suo posto, distribuito tra gli alleati come preferisce.
+ * **Nuvola di Spore Neurotossiche - Azione:** Marcare uno Stress per far sprigionare allo Sporoforo una nuvola di spore su tutti i bersagli entro distanza Ravvicinata. Ogni PG deve superare un Tiro Reazione di Agilità o diventare *Avvelenato* finché non spende una Speranza per rimuovere la condizione. Mentre è *Avvelenato*, un bersaglio deve tirare un d6 prima di effettuare un tiro di azione. Con un risultato di 4 o inferiore, deve marcare uno Stress.
+ * **Rianimatore - Azione:** Spendere una Paura per far sprigionare allo Sporoforo una nuvola di spore psiciche su un cadavere entro distanza Prossima. Il cadavere rimuove tutti i PF e lo Stress, poi si rianima sotto il controllo psicico dello Sporoforo. Quando lo Sporoforo diventa protagonista, puoi anche rendere protagonisti tutti i cadaveri che controlla.
+ * **Colonia - Azione:** Marcare qualsiasi numero di Stress per far evocare allo Sporoforo lo stesso numero di Sporeling Fungispunj entro distanza Ravvicinata.
+ * **Fusione Mentale - Reazione:** Tutti i Fungispunj possono comunicare telepaticamente tra loro. Quando lo Sporoforo sta per essere costretto a marcare Stress da un attacco, può far marcare agli alleati Fungispunj nella scena quello Stress al suo posto, distribuito tra gli alleati come preferisce.
 
 ```statblock
 layout: DaggerHeart Nemici
 name: "Sporoforo Fungispunj"
 description: "Una creatura fungo gigante che può comandare i morti."
 tier: "2"
-ruolo: "Capo"
+ruolo: "Condottiero"
 difficolta: "16"
 hp: "6"
 stress: "5"
@@ -37,11 +37,11 @@ attacchi:
     desc: "**+2** | Prossima | **2d8+4** fisico"
 capacita_speciali:
   - name: "Nuvola di Spore Neurotossiche"
-    desc: "*- Azione:* Segnare uno Stress per far sprigionare allo Sporoforo una nuvola di spore su tutti i bersagli entro portata Ravvicinata. Ogni PG deve superare un Tiro di Reazione di Agilità o diventare *Avvelenato* finché non spende una Speranza per rimuovere la condizione. Mentre è *Avvelenato*, un bersaglio deve tirare un d6 prima di effettuare un tiro di azione. Con un risultato di 4 o inferiore, deve segnare uno Stress."
+    desc: "*- Azione:* Marcare uno Stress per far sprigionare allo Sporoforo una nuvola di spore su tutti i bersagli entro distanza Ravvicinata. Ogni PG deve superare un Tiro Reazione di Agilità o diventare *Avvelenato* finché non spende una Speranza per rimuovere la condizione. Mentre è *Avvelenato*, un bersaglio deve tirare un d6 prima di effettuare un tiro di azione. Con un risultato di 4 o inferiore, deve marcare uno Stress."
   - name: "Rianimatore"
-    desc: "*- Azione:* Spendere una Paura per far sprigionare allo Sporoforo una nuvola di spore psiciche su un cadavere entro portata Prossima. Il cadavere rimuove tutti i PF e lo Stress, poi si rianima sotto il controllo psicico dello Sporoforo. Quando lo Sporoforo viene messo a fuoco, puoi anche mettere a fuoco tutti i cadaveri che controlla."
+    desc: "*- Azione:* Spendere una Paura per far sprigionare allo Sporoforo una nuvola di spore psiciche su un cadavere entro distanza Prossima. Il cadavere rimuove tutti i PF e lo Stress, poi si rianima sotto il controllo psicico dello Sporoforo. Quando lo Sporoforo diventa protagonista, puoi anche rendere protagonisti tutti i cadaveri che controlla."
   - name: "Colonia"
-    desc: "*- Azione:* Segnare qualsiasi numero di Stress per far evocare allo Sporoforo lo stesso numero di Sporeling Fungispunj entro portata Ravvicinata."
+    desc: "*- Azione:* Marcare qualsiasi numero di Stress per far evocare allo Sporoforo lo stesso numero di Sporeling Fungispunj entro distanza Ravvicinata."
   - name: "Fusione Mentale"
-    desc: "*- Reazione:* Tutti i Fungispunj possono comunicare telepaticamente tra loro. Quando lo Sporoforo sta per essere costretto a segnare Stress da un attacco, può far segnare agli alleati Fungispunj nella scena quello Stress al suo posto, distribuito tra gli alleati come preferisce."
+    desc: "*- Reazione:* Tutti i Fungispunj possono comunicare telepaticamente tra loro. Quando lo Sporoforo sta per essere costretto a marcare Stress da un attacco, può far marcare agli alleati Fungispunj nella scena quello Stress al suo posto, distribuito tra gli alleati come preferisce."
 ```

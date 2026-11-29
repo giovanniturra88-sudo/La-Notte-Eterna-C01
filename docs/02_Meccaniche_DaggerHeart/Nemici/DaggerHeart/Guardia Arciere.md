@@ -1,12 +1,12 @@
 ---
 type:
   - "[[Creatura]]"
-  - "[[a Distanza]]"
+  - "[[Tiratore]]"
 ---
 
 ## Guardia Arciere
 * **Descrizione:** Una guardia alta che porta un arco lungo e una faretra con frecce dei colori della colonia.
-* **Rango:** 1 (a Distanza)
+* **Rango:** 1 (Tiratore)
 * **Difficoltà:** 10
 * **Soglie di Danno:** 4/8
 * **Punti Ferita:** 3 | **Stress:** 2
@@ -14,14 +14,14 @@ type:
 * **Attacchi:**
  * **Arco Lungo:** +1 | Lontana | 1d8+3 fisico
 * **Tratti e Capacità:**
- * **Colpo Zoppicante - Azione:** Effettua un attacco contro un bersaglio entro portata Lontana. In caso di successo, **segnare uno Stress** per infliggere **1d12+3** danni fisici. Se il bersaglio segna PF da questo attacco, ha svantaggio sui Tiri di Agilità fino a quando non ripristina almeno 1 PF.
+ * **Colpo Zoppicante - Azione:** Effettua un attacco contro un bersaglio entro distanza Lontana. In caso di successo, **marcare uno Stress** per infliggere **1d12+3** danni fisici. Se il bersaglio marca PF da questo attacco, ha svantaggio sui Tiri di Agilità fino a quando non ripristina almeno 1 PF.
 
 ```statblock
 layout: DaggerHeart Nemici
 name: "Guardia Arciere"
 description: "Una guardia alta che porta un arco lungo e una faretra con frecce dei colori della colonia."
 tier: "1"
-ruolo: "a Distanza"
+ruolo: "Tiratore"
 difficolta: "10"
 hp: "3"
 stress: "2"
@@ -32,5 +32,5 @@ attacchi:
     desc: "**+1** | Lontana | **1d8+3** fisico"
 capacita_speciali:
   - name: "Colpo Zoppicante"
-    desc: "*- Azione:* Effettua un attacco contro un bersaglio entro portata Lontana. In caso di successo, segnare uno Stress per infliggere 1d12+3 danni fisici. Se il bersaglio segna PF da questo attacco, ha svantaggio sui Tiri di Agilità fino a quando non ripristina almeno 1 PF."
+    desc: "*- Azione:* Effettua un attacco contro un bersaglio entro distanza Lontana. In caso di successo, marcare uno Stress per infliggere 1d12+3 danni fisici. Se il bersaglio marca PF da questo attacco, ha svantaggio sui Tiri di Agilità fino a quando non ripristina almeno 1 PF."
 ```

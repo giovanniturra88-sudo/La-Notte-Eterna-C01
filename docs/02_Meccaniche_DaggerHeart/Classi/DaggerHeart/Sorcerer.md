@@ -3,7 +3,7 @@ type: Classe
 source: DaggerHeart
 ---
 
-Hai scelto il percorso del Stregone.
+Hai scelto il percorso dello Stregone.
 
 Gli stregoni nascono con un talento magico innato, un potere grezzo che scorre nelle loro vene e che imparano a incanalare ed estendere in modi imprevedibili.
 
@@ -26,8 +26,8 @@ Gli stregoni nascono con un talento magico innato, un potere grezzo che scorre n
 Scegli tra la sottoclasse [[Potere Elementale]] o [[Potere Primordiale]].
 
 # Caratteristiche di Classe
-**_Senso Arcano (Arcane Sense):_** Puoi percepire la presenza di oggetti e creature magiche entro portata Ravvicinata.
-**_Illusione Minore (Minor Illusion):_** Effettua un Tiro Incantesimo (10). In caso di successo, crei un'illusione visiva non più grande di te entro portata Ravvicinata.
+**_Senso Arcano (Arcane Sense):_** Puoi percepire la presenza di oggetti e creature magiche entro distanza Ravvicinata.
+**_Illusione Minore (Minor Illusion):_** Effettua un Tiro Incantesimo (10). In caso di successo, crei un'illusione visiva non più grande di te entro distanza Ravvicinata.
 **_Incanalare Potere Grezzo (Channel Raw Power):_** Una volta per riposo lungo, puoi mettere una carta dominio dal loadout nella vault per ottenere Speranza pari al livello della carta o raddoppiare il livello della carta come bonus al danno di una magia.
 
 # Domande di Sfondo

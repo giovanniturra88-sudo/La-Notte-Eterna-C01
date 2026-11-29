@@ -20,14 +20,14 @@ Gli Evocatori sono incantatori occulti che aprono varchi planari per evocare e c
 # Speranza
 
 ## Caratteristica Speranza
-**_Aiuto degli Spiriti:_** Spendi 3 Speranze per evocare l'aiuto dell'oltretomba. Distribuisci 2 Speranze tra uno o più altri PG a portata Lontana e tu rimuovi 1 Stress.
+**_Aiuto degli Spiriti:_** Spendi 3 Speranze per evocare l'aiuto dell'oltretomba. Distribuisci 2 Speranze tra uno o più altri PG a distanza Lontana e tu rimuovi 1 Stress.
 
 # Sottoclassi
 Scegli tra la sottoclasse [[Necromante]] o [[Teurga]].
 
 # Caratteristiche di Classe
 **_Evoca Entità (Summon Entity):_** Puoi evocare entità ultraterrene (Spiriti del Destino o creature della tua sottoclasse). Marca uno Stress per evocare un numero di entità pari al tuo rango e posizionale sui cerchi di evocazione (massimo totale di entità attive pari al tuo livello).
-**_Primo Cerchio - Spirito del Destino (Fate Spirit):_** Quando un nemico entro portata Prossima mette a segno un attacco, puoi comandare uno Spirito del Destino di costringerlo a ripetere il tiro. Lo Spirito poi svanisce.
+**_Primo Cerchio - Spirito del Destino (Fate Spirit):_** Quando un nemico entro distanza Prossima mette a segno un attacco, puoi comandare uno Spirito del Destino di costringerlo a ripetere il tiro. Lo Spirito poi svanisce.
 
 # Domande di Sfondo
 _Rispondi a una qualsiasi delle seguenti domande di background._

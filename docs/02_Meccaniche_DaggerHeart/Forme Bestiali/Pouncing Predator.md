@@ -15,6 +15,6 @@ tier: 2
 
 ### CARATTERISTICHE
 
-**_Scatto:_** **Spendi una Speranza** per spostarti fino a portata Lontana senza tirare.
+**_Scatto:_** **Spendi una Speranza** per spostarti fino a distanza Lontana senza tirare.
 
-**_Atterramento:_** **Segna uno Stress** per spostarti in portata di mischia di un bersaglio ed effettuare un tiro di attacco contro di esso. In caso di successo, ottieni un bonus di +2 alla tua Competenza per questo attacco e il bersaglio deve segnare uno Stress.
+**_Atterramento:_** **Marca uno Stress** per spostarti in portata di mischia di un bersaglio ed effettuare un tiro attacco contro di esso. In caso di successo, ottieni un bonus di +2 alla tua Competenza per questo attacco e il bersaglio deve marcare uno Stress.

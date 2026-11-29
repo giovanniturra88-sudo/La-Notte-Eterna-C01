@@ -14,6 +14,6 @@ ruolo: "primaria"
 
 ### Zanna del Drago
 
-**_Infernale: Con un attacco riuscito, il bersaglio segna 1 PF e non può recuperare PF fino alla fine del suo prossimo turno_**
+**_Infernale: Con un attacco riuscito, il bersaglio marca 1 PF e non può recuperare PF fino alla fine del suo prossimo turno_**
 
 ---

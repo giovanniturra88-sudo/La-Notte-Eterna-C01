@@ -15,5 +15,5 @@ type:
 
 ### EFFETTO
 
-**_Deviazione:_** Quando vieni attaccato, puoi segnare una Casella Armatura per ottenere un bonus alla tua Evasione pari al tuo Punteggio di Armatura disponibile contro l'attacco.
+**_Deviazione:_** Quando vieni attaccato, puoi marcare una Casella Armatura per ottenere un bonus alla tua Evasione pari al tuo Punteggio di Armatura disponibile contro l'attacco.
 ---

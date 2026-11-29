@@ -6,7 +6,7 @@ source: DaggerHeart
 
 # Lontano
 
-Banda di portata Lontana (~9-30 m; Far): distanza per armi a gittata, incantesimi e attacchi a distanza.
+Banda di distanza Lontana (~9-30 m; Far): distanza per armi a gittata, incantesimi e attacchi a distanza.
 
 ## Voci correlate
 - [[Ravvicinato]]

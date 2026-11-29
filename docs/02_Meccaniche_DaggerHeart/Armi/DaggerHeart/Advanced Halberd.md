@@ -1,5 +1,5 @@
 ---
-alias: ["Alabarda Avanzata"]
+alias: ["Alabarda Superiore"]
 categoria: equipaggiamento
 danno: d10+8
 gittata: ravvicinato

@@ -15,5 +15,5 @@ type:
 
 ### EFFETTO
 
-**_Veloce:_** Quando esegui un attacco, puoi segnare uno Stress per scegliere come bersaglio un'altra creatura entro portata.
+**_Veloce:_** Quando esegui un attacco, puoi marcare uno Stress per scegliere come bersaglio un'altra creatura entro portata.
 ---

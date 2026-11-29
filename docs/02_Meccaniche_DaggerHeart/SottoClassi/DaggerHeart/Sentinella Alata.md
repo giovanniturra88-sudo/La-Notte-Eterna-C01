@@ -14,14 +14,14 @@ spellcast_trait: Forza
 *Sottoclasse della classe:* [[Seraph]]
 *Tratto da Incantatore:* **Forza (Strength)**
 
-## Descrizione e Priorità
+## Descrizione e Focus
 Prendere il volo e scagliare colpi devastanti dall'alto.
 
 ## Caratteristica di Fondazione (Foundation)
 **Ali di Luce (Wings of Light):**
 Puoi volare. Mentre voli, puoi compiere le seguenti azioni:
 * Marcare uno Stress per afferrare e trasportare un'altra creatura consenziente della tua taglia o inferiore.
-* Spendere una Speranza per infliggere **1d8** danni extra in un attacco andato a segno.
+* Spendere una Speranza per infliggere **1d8** danni extra in un attacco andato a marco.
 
 ## Caratteristica di Specializzazione (Specialization)
 **Viso Etereo (Ethereal Visage):**

@@ -4,7 +4,7 @@ status: Canonico
 ---
 ## Vaïkas
 * **Descrizione:** Insettoide predatore dalle lunghe zampe affilate come lame, agile arrampicatore di pareti rocciose.
-* **Rango:** 2 (Furtivo)
+* **Rango:** 2 (Sicario)
 * **Difficoltà:** 14
 * **Soglie di Danno:** 8/14
 * **Punti Ferita:** 4 | **Stress:** 3
@@ -20,7 +20,7 @@ layout: DaggerHeart Nemici
 name: "Vaïkas"
 description: "Insettoide predatore dalle lunghe zampe affilate come lame, agile arrampicatore di pareti rocciose."
 tier: "2"
-ruolo: "Furtivo"
+ruolo: "Sicario"
 difficolta: "14"
 hp: "4"
 stress: "3"

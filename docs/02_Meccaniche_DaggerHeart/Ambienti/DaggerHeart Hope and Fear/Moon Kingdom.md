@@ -7,7 +7,7 @@ type:
 
 **_Rango 4 Esplorazione.** _Le misteriose, luminose e isolate rovine di un regno lunare da lungo tempo perduto, che echeggiano di magia dimenticata e antica tecnologia._
 
-- **Impulsi:** Sfumare la linea tra sogno e realtà, lasciare che la coscienza fluisca e rifluisca come la marea, sussurrare echi di antico splendore
+- **Impeti:** Sfumare la linea tra sogno e realtà, lasciare che la coscienza fluisca e rifluisca come la marea, sussurrare echi di antico splendore
 - **Difficoltà:** 20
 - **Avversari Potenziali:** Criptofalene, Yufo, Spirito della Regina della Luna (Archi-Necromante), Costrutti, Guardiani della Volta
 
@@ -25,4 +25,4 @@ type:
 
  _Che aspetto ha questa macchina, e come funziona? Cosa imparano i PG sulla storia del Regno della Luna?_
 
-**_La Tomba della Regina della Luna - Reazione:** L'ultima sovrana del Regno della Luna è stata conservata in una bara di selenite nelle profondità della cittadella. Su un tiro con Paura per investigare sulla sua camera, la sua ombra minacciosa si risveglia e attacca il gruppo. Evoca lo Spirito della Regina della Luna (Archi-Necromante) accanto alla sua bara e mettila immediatamente sotto i riflettori. _Chi l'ha sepolta qui, e perché? Può essere resuscitata, o distruggere il suo spirito è l'unica strada da percorrere?_
+**_La Tomba della Regina della Luna - Reazione:** L'ultima sovrana del Regno della Luna è stata conservata in una bara di selenite nelle profondità della cittadella. Su un tiro con Paura per investigare sulla sua camera, la sua ombra minacciosa si risveglia e attacca il gruppo. Evoca lo Spirito della Regina della Luna (Archi-Necromante) accanto alla sua bara e mettila immediatamente protagonista. _Chi l'ha sepolta qui, e perché? Può essere resuscitata, o distruggere il suo spirito è l'unica strada da percorrere?_

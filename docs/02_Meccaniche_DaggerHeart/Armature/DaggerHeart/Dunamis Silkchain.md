@@ -14,4 +14,4 @@ alias: ["Silkchain di Dunamis"]
 
 ### TRATTO DELL'ARMATURA
 
-**_Rallentamento Temporale:_** Segna uno Slot dell'Armatura per lanciare un d4 e aggiungere il risultato come bonus alla tua Evasione contro un attacco in arrivo.
+**_Rallentamento Temporale:_** Marca uno Slot dell'Armatura per lanciare un d4 e aggiungere il risultato come bonus alla tua Evasione contro un attacco in arrivo.

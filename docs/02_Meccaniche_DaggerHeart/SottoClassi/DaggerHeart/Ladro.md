@@ -14,7 +14,7 @@ spellcast_trait: Astuzia
 *Sottoclasse della classe:* [[Rogue]]
 *Tratto da Incantatore:* **Astuzia (Finesse)**
 
-## Descrizione e Priorità
+## Descrizione e Focus
 Sfruttare una fitta rete sotterranea di alleati, contatti e spie in ogni angolo del mondo.
 
 ## Caratteristica di Fondazione (Foundation)

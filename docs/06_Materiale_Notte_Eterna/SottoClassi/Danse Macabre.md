@@ -34,7 +34,7 @@ La musica proibita non è scritta su nessun spartito accademico, ma viene sussur
 ---
 
 ### Maestria
-**_Alzati e Cammina:_** Una volta per riposo lungo, dopo un **Successo con Speranza** che sconfigge un nemico, puoi spendere **3 Speranze**: si rialza come uno scheletro minion fino alla fine della scena. Puoi mantenerne attivi al massimo due; una volta per scena uno può distruggersi per ridurre di uno i Punti Ferita che segni.
+**_Alzati e Cammina:_** Una volta per riposo lungo, dopo un **Successo con Speranza** che sconfigge un nemico, puoi spendere **3 Speranze**: si rialza come uno scheletro minion fino alla fine della scena. Puoi mantenerne attivi al massimo due; una volta per scena uno può distruggersi per ridurre di uno i Punti Ferita che marchi.
 
 ---
 

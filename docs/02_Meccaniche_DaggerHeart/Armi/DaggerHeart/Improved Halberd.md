@@ -1,5 +1,5 @@
 ---
-alias: ["Alabarda Migliorata"]
+alias: ["Alabarda Perfezionata"]
 categoria: equipaggiamento
 danno: d10+5
 gittata: "prossimo"

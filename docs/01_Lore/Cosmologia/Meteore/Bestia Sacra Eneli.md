@@ -27,7 +27,7 @@ Tra queste fazioni emerge una quarta parte, quella degli avventurieri, che potre
 ## Miracolo della Doppia Natura
 Il salvataggio iniziale è un evento narrativo irripetibile: tutti i personaggi sconfitti tornano con 1 Punto Ferita e 1 Stress cancellato. Non annulla conseguenze, ferite narrative o costi stabiliti dalla loro morte e non deve essere usato come scorciatoia abituale.
 
-Successivamente Eneli può proteggere una volta per riposo lungo una creatura a portata Molto Vicina che sta per essere sconfitta. La creatura effettua un Tiro di Reazione di Presenza contro la Difficoltà del GM: con successo resta a 1 Punto Ferita; con Paura o fallimento conserva la sconfitta, ma il gruppo riceve da Eneli un vantaggio narrativo o una via di fuga. Ogni uso fa percepire a Eneli un frammento della propria natura distruttiva.
+Successivamente Eneli può proteggere una volta per riposo lungo una creatura a portata Prossima che sta per essere sconfitta. La creatura effettua un Tiro Reazione di Presenza contro la Difficoltà del GM: con successo resta a 1 Punto Ferita; con Paura o fallimento conserva la sconfitta, ma il gruppo riceve da Eneli un vantaggio narrativo o una via di fuga. Ogni uso fa percepire a Eneli un frammento della propria natura distruttiva.
 
 ## Presenza di Eneli
 Eneli è un personaggio del GM, non un oggetto controllato dal gruppo. Nelle scene di conflitto il GM può spendere 1 Paura per farle liberare `3d10` danni sacri o infernali contro un bersaglio entro portata Vicina; le parti della sua natura in conflitto determinano l'effetto. Se il gruppo la tradisce, la sfrutta o la consegna a una fazione, il GM riceve una mossa narrativa e le opzioni di protezione diventano meno sicure.

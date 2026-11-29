@@ -14,7 +14,7 @@ spellcast_trait: Conoscenza
 *Sottoclasse della classe:* [[Wizard]]
 *Tratto da Incantatore:* **Conoscenza (Knowledge)**
 
-## Descrizione e Priorità
+## Descrizione e Focus
 Combattere nelle prime linee della battaglia, amplificando la potenza distruttiva degli incantesimi con la propria armatura.
 
 ## Caratteristica di Fondazione (Foundation)

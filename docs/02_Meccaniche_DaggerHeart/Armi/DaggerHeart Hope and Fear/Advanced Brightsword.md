@@ -12,7 +12,7 @@ tier: 1
 ruolo: "primaria"
 ---
 
-### Brightsword Avanzata
+### Brightsword Superiore
 
 
 ---

@@ -1,12 +1,12 @@
 ---
 type:
   - "[[Creatura]]"
-  - "[[Furtivo]]"
+  - "[[Sicario]]"
 ---
 
 ## Ladro Mascherato
 * **Descrizione:** Un furbo ladro con abilità acrobatiche e un talento per il teatro.
-* **Rango:** 2 (Furtivo)
+* **Rango:** 2 (Sicario)
 * **Difficoltà:** 14
 * **Soglie di Danno:** 8/17
 * **Punti Ferita:** 4 | **Stress:** 5
@@ -14,15 +14,15 @@ type:
 * **Attacchi:**
  * **Spada alla Schiena:** +3 | Ravvicinata | 2d8+3 fisico
 * **Tratti e Capacità:**
- * **Mani Veloci - Azione:** Effettua un attacco contro un bersaglio in portata Ravvicinata. In caso di successo, infliggi **1d8+2** danni fisici e il Ladro ruba un oggetto o un consumabile dall'inventario del bersaglio.
- * **Piano di Fuga - Azione:** **Segnare uno Stress** per rivelare una trappola invischiata da qualche parte sul campo di battaglia dal Ladro. Tutti i bersagli in portata Prossima alla trappola devono superare un Tiro di Reazione di Agilità (13) oppure essere tirati a terra e sospesi in posizione invertita. Un bersaglio è _Incatenato_ e _Vulnerabile_ finché non si libera, terminando entrambe le condizioni, con un successo su un Tiro di Astuzia o Forza (13).
+ * **Mani Veloci - Azione:** Effettua un attacco contro un bersaglio a distanza Ravvicinata. In caso di successo, infliggi **1d8+2** danni fisici e il Ladro ruba un oggetto o un consumabile dall'inventario del bersaglio.
+ * **Piano di Fuga - Azione:** **Marcare uno Stress** per rivelare una trappola invischiata da qualche parte sul campo di battaglia dal Ladro. Tutti i bersagli a distanza Prossima alla trappola devono superare un Tiro Reazione di Agilità (13) oppure essere tirati a terra e sospesi in posizione invertita. Un bersaglio è _Incatenato_ e _Vulnerabile_ finché non si libera, terminando entrambe le condizioni, con un successo su un Tiro di Astuzia o Forza (13).
 
 ```statblock
 layout: DaggerHeart Nemici
 name: "Ladro Mascherato"
 description: "Un furbo ladro con abilità acrobatiche e un talento per il teatro."
 tier: "2"
-ruolo: "Furtivo"
+ruolo: "Sicario"
 difficolta: "14"
 hp: "4"
 stress: "5"
@@ -33,7 +33,7 @@ attacchi:
     desc: "**+3** | Ravvicinata | **2d8+3** fisico"
 capacita_speciali:
   - name: "Mani Veloci"
-    desc: "*- Azione:* Effettua un attacco contro un bersaglio in portata Ravvicinata. In caso di successo, infliggi 1d8+2 danni fisici e il Ladro ruba un oggetto o un consumabile dall'inventario del bersaglio."
+    desc: "*- Azione:* Effettua un attacco contro un bersaglio a distanza Ravvicinata. In caso di successo, infliggi 1d8+2 danni fisici e il Ladro ruba un oggetto o un consumabile dall'inventario del bersaglio."
   - name: "Piano di Fuga"
-    desc: "*- Azione:* Segnare uno Stress per rivelare una trappola invischiata da qualche parte sul campo di battaglia dal Ladro. Tutti i bersagli in portata Prossima alla trappola devono superare un Tiro di Reazione di Agilità (13) oppure essere tirati a terra e sospesi in posizione invertita. Un bersaglio è Incatenato e Vulnerabile finché non si libera, terminando entrambe le condizioni, con un successo su un Tiro di Astuzia o Forza (13)."
+    desc: "*- Azione:* Marcare uno Stress per rivelare una trappola invischiata da qualche parte sul campo di battaglia dal Ladro. Tutti i bersagli a distanza Prossima alla trappola devono superare un Tiro Reazione di Agilità (13) oppure essere tirati a terra e sospesi in posizione invertita. Un bersaglio è Incatenato e Vulnerabile finché non si libera, terminando entrambe le condizioni, con un successo su un Tiro di Astuzia o Forza (13)."
 ```

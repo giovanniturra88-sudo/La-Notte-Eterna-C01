@@ -22,10 +22,10 @@ Luaar è un possente sciamano ed elemento di congiunzione tra le forze della nat
 - **Attacco — Dardo di Fulmine:** +4 | Lontana | 3d8+4 magici
 
 ### Mosse
-- **Aura di Tempesta: chi inizia il turno Vicino a Luaar sceglie se segnare 1 Stress o subire una posizione sfavorevole fino alla fine del turno.**
+- **Aura di Tempesta: chi inizia il turno Vicino a Luaar sceglie se marcare 1 Stress o subire una posizione sfavorevole fino alla fine del turno.**
 - **Invocare il Lampo - Azione: compie l'attacco contro una linea fino a Lontana; chi viene colpito perde 1 Speranza e subisce danno.**
 - **Scudo di Vento - Reazione: quando un attacco a distanza lo bersaglia, marca 1 Stress per imporre svantaggio a quel tiro.**
-- **Cielo Nero - Paura: spendi 2 Paura; oscura il campo fino alla fine della scena e consenti a Luaar di apparire a Vicino da ogni nemico nascosto dalla tempesta.**
+- **Cielo Nero - Paura: spendi 2 Paure; oscura il campo fino alla fine della scena e consenti a Luaar di apparire a Vicino da ogni nemico nascosto dalla tempesta.**
 
 ## Storia, leggenda e uso narrativo
 

@@ -25,7 +25,7 @@ Durante un riposo, puoi pulire i Punti Ferita solo se hai accesso ai resti di un
 *Senza accesso a materiale di creature recentemente decedute, il tuo corpo non guarisce e continua a portare le ferite.*
 
 ### Non Muore Mai (Won't Stay Dead)
-Quando scegli la morte "Risk It All" e fallisci, puoi segnare permanentemente 1 Punto Ferita per riuscire invece. Quando lo fai, usi ancora il valore del Dado Speranza per pulire Punti Ferita e Stress. Quando segni permanentemente il tuo ultimo Punto Ferita, oltrepassi il velo della morte.
+Quando scegli la morte "Risk It All" e fallisci, puoi marcare permanentemente 1 Punto Ferita per riuscire invece. Quando lo fai, usi ancora il valore del Dado Speranza per pulire Punti Ferita e Stress. Quando marchi permanentemente il tuo ultimo Punto Ferita, oltrepassi il velo della morte.
 
 ---
 
@@ -42,5 +42,5 @@ I Risvegliati devono trovare materiali da creature recentemente decedute per man
 
 - I Risvegliati dipendono dai materiali dei morti per guarire i Punti Ferita durante i riposi.
 - La meccanica "Non Muore Mai" permette di resistere alla morte ma con costi progressivi.
-- Il ritorno definitivo oltre il velo della morte avviene solo quando l'ultimo Punto Ferita è permanentemente segnato.
+- Il ritorno definitivo oltre il velo della morte avviene solo quando l'ultimo Punto Ferita è permanentemente marcato.
 - La decomposizione e la necessità di manutenzione del corpo offrono opportunità narrative significative.

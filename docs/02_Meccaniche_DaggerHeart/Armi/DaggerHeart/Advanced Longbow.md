@@ -1,5 +1,5 @@
 ---
-alias: ["Arco Lungo Avanzato"]
+alias: ["Arco Lungo Superiore"]
 categoria: equipaggiamento
 danno: d8+9
 gittata: "remoto"

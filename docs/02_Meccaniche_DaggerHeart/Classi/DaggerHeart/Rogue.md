@@ -3,7 +3,7 @@ type: Classe
 source: DaggerHeart
 ---
 
-Hai scelto il percorso del Ladro.
+Hai scelto il percorso del Fuorilegge.
 
 I ladri sono maestri dell'ombra, del sotterfugio e del crimine. Si muovono nell'oscurità colpendo i punti deboli dei nemici con attacchi furtivi devastanti.
 

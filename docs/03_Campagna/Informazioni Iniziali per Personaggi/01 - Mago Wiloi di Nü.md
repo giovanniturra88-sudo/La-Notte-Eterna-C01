@@ -62,7 +62,7 @@ Daragoss è il porto commerciale e militare della nazione. Ospita l'**Universit�
 - La Scuola della Conoscenza ti rende particolarmente efficace con preparazione, Esperienze e studio sistematico.
 - La tua **Foundation** ti concede **Preparato** e **Adepto**:
   - puoi portare una carta dominio aggiuntiva del livello appropriato;
-  - usando un'Esperienza puoi segnare Stress invece di spendere Speranza e raddoppiare il modificatore.
+  - usando un'Esperienza puoi marcare Stress invece di spendere Speranza e raddoppiare il modificatore.
 - Hai accesso ai domini **Codice** e **Splendore**.
 
 Come wiloi puoi avere o meno uno **yamyam**, frammento dell'anima materializzato. Nella tua cultura è normale vedere yamyam curiosi aggirarsi tra studenti, laboratori e sale di studio.

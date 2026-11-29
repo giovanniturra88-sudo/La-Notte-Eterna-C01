@@ -1,5 +1,5 @@
 ---
-alias: ["Lama Ritornante Avanzata"]
+alias: ["Lama Ritornante Superiore"]
 categoria: arma
 danno: d8+6
 gittata: ravvicinato

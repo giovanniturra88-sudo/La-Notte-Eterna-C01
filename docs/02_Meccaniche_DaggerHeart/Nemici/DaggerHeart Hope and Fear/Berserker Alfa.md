@@ -1,14 +1,14 @@
 ---
 type:
   - "[[Creatura]]"
-  - "[[Capo]]"
+  - "[[Condottiero]]"
 aliases:
  - "Berserker Alpha"
 ---
 
 ## Berserker Alfa
 * **Descrizione:** Un comandante veterano che beve elisir magici per trasformarsi in una bestia e guidare i compagni di branco in una caccia.
-* **Rango:** 2 (Capo)
+* **Rango:** 2 (Condottiero)
 * **Difficoltà:** 14
 * **Soglie di Danno:** 13/26
 * **Punti Ferita:** 6 | **Stress:** 4
@@ -16,16 +16,16 @@ aliases:
 * **Attacchi:**
  * **Denti e Artigli:** +3 | Ravvicinata | 2d10+2 fisico
 * **Tratti e Capacità:**
- * **Furia del Branco - Passiva:** L'Alfa guadagna un bonus di +1 ai tiri d'attacco per ogni alleato entro portata Prossima del bersaglio del suo attacco.
- * **Ululare alla Luna - Azione:** Una volta per scena, spendere una Paura per far rimuovere a ogni alleato entro portata Ravvicinata dell'Alfa un PF e uno Stress.
- * **Furia del Berserker - Reazione:** La prima volta in una scena in cui l'Alfa segna l'ultimo Stress, guadagna un bonus di +6 ai tiri di danno.
+ * **Furia del Branco - Passiva:** L'Alfa guadagna un bonus di +1 ai tiri d'attacco per ogni alleato entro distanza Prossima del bersaglio del suo attacco.
+ * **Ululare alla Luna - Azione:** Una volta per scena, spendere una Paura per far rimuovere a ogni alleato entro distanza Ravvicinata dell'Alfa un PF e uno Stress.
+ * **Furia del Berserker - Reazione:** La prima volta in una scena in cui l'Alfa marca l'ultimo Stress, guadagna un bonus di +6 ai tiri di danno.
 
 ```statblock
 layout: DaggerHeart Nemici
 name: "Berserker Alfa"
 description: "Un comandante veterano che beve elisir magici per trasformarsi in una bestia e guidare i compagni di branco in una caccia."
 tier: "2"
-ruolo: "Capo"
+ruolo: "Condottiero"
 difficolta: "14"
 hp: "6"
 stress: "4"
@@ -36,10 +36,10 @@ attacchi:
     desc: "**+3** | Ravvicinata | **2d10+2** fisico"
 tratti:
   - name: "Furia del Branco"
-    desc: "*- Passiva:* L'Alfa guadagna un bonus di +1 ai tiri d'attacco per ogni alleato entro portata Prossima del bersaglio del suo attacco."
+    desc: "*- Passiva:* L'Alfa guadagna un bonus di +1 ai tiri d'attacco per ogni alleato entro distanza Prossima del bersaglio del suo attacco."
 capacita_speciali:
   - name: "Ululare alla Luna"
-    desc: "*- Azione:* Una volta per scena, spendere una Paura per far rimuovere a ogni alleato entro portata Ravvicinata dell'Alfa un PF e uno Stress."
+    desc: "*- Azione:* Una volta per scena, spendere una Paura per far rimuovere a ogni alleato entro distanza Ravvicinata dell'Alfa un PF e uno Stress."
   - name: "Furia del Berserker"
-    desc: "*- Reazione:* La prima volta in una scena in cui l'Alfa segna l'ultimo Stress, guadagna un bonus di +6 ai tiri di danno."
+    desc: "*- Reazione:* La prima volta in una scena in cui l'Alfa marca l'ultimo Stress, guadagna un bonus di +6 ai tiri di danno."
 ```

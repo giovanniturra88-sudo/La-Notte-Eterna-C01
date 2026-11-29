@@ -14,4 +14,4 @@ alias: ["Mantello di Monett"]
 
 ### TRATTO DELL'ARMATURA
 
-**_Magia:_** Non puoi segnare alcuno Slot dell'Armatura per ridurre i danni fisici.
+**_Magia:_** Non puoi marcare alcuno Slot dell'Armatura per ridurre i danni fisici.

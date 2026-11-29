@@ -16,8 +16,8 @@ aliases:
 * **Attacchi:**
  * **Pinze:** +0 | Ravvicinata | 2d8+2 fisico
 * **Tratti e Capacità:**
- * **Orda (2d4+1) - Passiva:** Quando gli Scarabei hanno segnato metà o più dei loro PF, il loro attacco standard infligge 2d4+1 danni fisici.
- * **Omofago - Azione:** Segnare un PF per far infossare 5 Scarabei sotto la pelle di un PG entro portata Ravvicinata, costringendolo a segnare uno Stress e *Infettandolo*. Mentre è *Infettato*, il bersaglio subisce 6 danni fisici diretti ogni volta che tira con Paura. Questa condizione viene rimossa quando il PG rimuove un PF o uno Stress.
+ * **Orda (2d4+1) - Passiva:** Quando gli Scarabei hanno marcato metà o più dei loro PF, il loro attacco standard infligge 2d4+1 danni fisici.
+ * **Omofago - Azione:** Marcare un PF per far infossare 5 Scarabei sotto la pelle di un PG entro distanza Ravvicinata, costringendolo a marcare uno Stress e *Infettandolo*. Mentre è *Infettato*, il bersaglio subisce 6 danni fisici diretti ogni volta che tira con Paura. Questa condizione viene rimossa quando il PG rimuove un PF o uno Stress.
  * **Slancio - Reazione:** Quando gli Scarabei effettuano un attacco riuscito contro un PG, guadagni una Paura.
 
 ```statblock
@@ -36,10 +36,10 @@ attacchi:
     desc: "**+0** | Ravvicinata | **2d8+2** fisico"
 tratti:
   - name: "Orda (2d4+1)"
-    desc: "*- Passiva:* Quando gli Scarabei hanno segnato metà o più dei loro PF, il loro attacco standard infligge 2d4+1 danni fisici."
+    desc: "*- Passiva:* Quando gli Scarabei hanno marcato metà o più dei loro PF, il loro attacco standard infligge 2d4+1 danni fisici."
 capacita_speciali:
   - name: "Omofago"
-    desc: "*- Azione:* Segnare un PF per far infossare 5 Scarabei sotto la pelle di un PG entro portata Ravvicinata, costringendolo a segnare uno Stress e *Infettandolo*. Mentre è *Infettato*, il bersaglio subisce 6 danni fisici diretti ogni volta che tira con Paura. Questa condizione viene rimossa quando il PG rimuove un PF o uno Stress."
+    desc: "*- Azione:* Marcare un PF per far infossare 5 Scarabei sotto la pelle di un PG entro distanza Ravvicinata, costringendolo a marcare uno Stress e *Infettandolo*. Mentre è *Infettato*, il bersaglio subisce 6 danni fisici diretti ogni volta che tira con Paura. Questa condizione viene rimossa quando il PG rimuove un PF o uno Stress."
   - name: "Slancio"
     desc: "*- Reazione:* Quando gli Scarabei effettuano un attacco riuscito contro un PG, guadagni una Paura."
 ```

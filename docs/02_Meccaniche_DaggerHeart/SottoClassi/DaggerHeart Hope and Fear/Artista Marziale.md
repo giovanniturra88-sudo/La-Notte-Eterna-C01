@@ -37,20 +37,20 @@ Puoi marcare **uno Stress invece di spendere Concentrazione** per cambiare posiz
 Guadagni un bonus di **+2 alle tue soglie di danno**. Finché sei in questa posizione, non puoi essere mosso contro la tua volontà o buttato prono.
 
 #### Difensivo (Defensive)
-I tiri d'attacco contro di te da portata di Mischia hanno **svantaggio**, a meno che l'attaccante non marchi uno Stress per annullare lo svantaggio.
+I tiri d'attacco contro di te da distanza di Mischia hanno **svantaggio**, a meno che l'attaccante non marchi uno Stress per annullare lo svantaggio.
 
 #### Dall'Altro Mondo (Otherworldly)
-Su un attacco andato a segno, puoi scegliere di infliggere **danni fisici o magici** (utilizzando la stessa riserva di dadi).
+Su un attacco andato a marco, puoi scegliere di infliggere **danni fisici o magici** (utilizzando la stessa riserva di dadi).
 
 ---
 
 ### Rango 3
 
 #### Lotta (Grappling)
-Su un attacco andato a segno a portata di Mischia, puoi spendere Concentrazione o marcare uno Stress per **Trattenere** (Restrain) temporaneamente il bersaglio o scaraventarlo fino a portata Ravvicinata.
+Su un attacco andato a segno a distanza di Mischia, puoi spendere Concentrazione o marcare uno Stress per **Trattenere** (Restrain) temporaneamente il bersaglio o scaraventarlo fino a distanza Ravvicinata.
 
 #### Temibile (Scary)
-Su un attacco andato a segno, costringi il bersaglio a marcare **uno Stress**.
+Su un attacco andato a marco, costringi il bersaglio a marcare **uno Stress**.
 
 #### Stabile (Stable)
 Puoi spendere un gettone Concentrazione invece di marcare una Casella Armatura per ridurre i danni subiti.
@@ -72,4 +72,4 @@ Quando ottieni un 1 su un dado di danno, puoi considerarlo come **il valore mass
 Spendi Concentrazione prima di effettuare un tiro d'attacco per guadagnare un bonus di **+1 alla tua Competenza** per quell'attacco.
 
 #### Isolante (Isolating)
-Ottieni **vantaggio** sui tiri d'attacco quando non ci sono altre creature entro portata Prossima da te o dal tuo bersaglio.
+Ottieni **vantaggio** sui tiri d'attacco quando non ci sono altre creature entro distanza Prossima da te o dal tuo bersaglio.

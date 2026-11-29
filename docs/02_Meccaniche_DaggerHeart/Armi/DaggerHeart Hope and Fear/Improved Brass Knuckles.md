@@ -12,7 +12,7 @@ tier: 2
 ruolo: "secondaria"
 ---
 
-### Nocche di Ottone Migliorate
+### Nocche di Ottone Perfezionate
 
 **_Paio: +3 ai danni dell'arma primaria contro bersagli entro gittata di Mischia_**
 

@@ -7,7 +7,7 @@ type:
 
 **_Evento di Rango 1.**_ _Un'imboscata è pronta a cogliere di sorpresa un gruppo ignaro._
 
-- **Impulsi:** Sopraffare, disperdere, circondare
+- **Impeti:** Sopraffare, disperdere, circondare
 - **Difficoltà:** Speciale (vedi "Forza Relativa")
 - **Avversari Potenziali:** Qualsiasi
 

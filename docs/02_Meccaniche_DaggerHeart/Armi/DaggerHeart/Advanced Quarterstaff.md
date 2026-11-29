@@ -1,5 +1,5 @@
 ---
-alias: ["Bastone Avanzato"]
+alias: ["Bastone Superiore"]
 categoria: equipaggiamento
 danno: d10+9
 gittata: mischia

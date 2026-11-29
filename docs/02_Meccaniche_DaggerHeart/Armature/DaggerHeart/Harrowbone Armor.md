@@ -14,4 +14,4 @@ alias: ["Armatura delle Ossa Strazianti"]
 
 ### TRATTO DELL'ARMATURA
 
-**_Resiliente:_** Prima di segnare il tuo ultimo Slot dell'Armatura, tira un d6. Con un risultato di 6, riduci la gravità del danno di una soglia senza segnare uno Slot dell'Armatura.
+**_Resiliente:_** Prima di marcare il tuo ultimo Slot dell'Armatura, tira un d6. Con un risultato di 6, riduci la gravità del danno di una soglia senza marcare uno Slot dell'Armatura.

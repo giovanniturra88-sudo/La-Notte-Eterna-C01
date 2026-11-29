@@ -1,14 +1,14 @@
 ---
 type:
   - "[[Creatura]]"
-  - "[[Standard]]"
+  - "[[Base]]"
 aliases:
  - "Berserker Initiate"
 ---
 
 ## Berserker Iniziato
 * **Descrizione:** Un guerriero furioso che beve miscugli ritualistici per potenziare la propria forma con aspetti di una bestia predatrice.
-* **Rango:** 2 (Standard)
+* **Rango:** 2 (Base)
 * **Difficoltà:** 13
 * **Soglie di Danno:** 9/18
 * **Punti Ferita:** 4 | **Stress:** 3
@@ -16,15 +16,15 @@ aliases:
 * **Attacchi:**
  * **Denti e Artigli:** +1 | Ravvicinata | 2d10 fisico
 * **Tratti e Capacità:**
- * **Furia del Branco - Passiva:** L'Iniziato guadagna un bonus di +1 ai tiri d'attacco per ogni alleato entro portata Prossima del bersaglio del suo attacco.
- * **Furia del Berserker - Reazione:** La prima volta in una scena in cui l'Iniziato segna l'ultimo Stress, guadagna un bonus di +4 ai tiri di danno.
+ * **Furia del Branco - Passiva:** L'Iniziato guadagna un bonus di +1 ai tiri d'attacco per ogni alleato entro distanza Prossima del bersaglio del suo attacco.
+ * **Furia del Berserker - Reazione:** La prima volta in una scena in cui l'Iniziato marca l'ultimo Stress, guadagna un bonus di +4 ai tiri di danno.
 
 ```statblock
 layout: DaggerHeart Nemici
 name: "Berserker Iniziato"
 description: "Un guerriero furioso che beve miscugli ritualistici per potenziare la propria forma con aspetti di una bestia predatrice."
 tier: "2"
-ruolo: "Standard"
+ruolo: "Base"
 difficolta: "13"
 hp: "4"
 stress: "3"
@@ -35,8 +35,8 @@ attacchi:
     desc: "**+1** | Ravvicinata | **2d10** fisico"
 tratti:
   - name: "Furia del Branco"
-    desc: "*- Passiva:* L'Iniziato guadagna un bonus di +1 ai tiri d'attacco per ogni alleato entro portata Prossima del bersaglio del suo attacco."
+    desc: "*- Passiva:* L'Iniziato guadagna un bonus di +1 ai tiri d'attacco per ogni alleato entro distanza Prossima del bersaglio del suo attacco."
 capacita_speciali:
   - name: "Furia del Berserker"
-    desc: "*- Reazione:* La prima volta in una scena in cui l'Iniziato segna l'ultimo Stress, guadagna un bonus di +4 ai tiri di danno."
+    desc: "*- Reazione:* La prima volta in una scena in cui l'Iniziato marca l'ultimo Stress, guadagna un bonus di +4 ai tiri di danno."
 ```

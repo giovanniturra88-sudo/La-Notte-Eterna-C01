@@ -2,11 +2,11 @@
 type: 
   - "[[Armatura]]"
 original_name: "Improved Mage Robes"
-alias: ["Vesti del Mago Migliorate"]
+alias: ["Vesti del Mago Perfezionate"]
 tier: 2
 ---
 
-# Vesti del Mago Migliorate
+# Vesti del Mago Perfezionate
 
 **Livello 2–4** _Armatura_
 

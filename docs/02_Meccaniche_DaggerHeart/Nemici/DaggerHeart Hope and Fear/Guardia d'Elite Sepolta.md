@@ -1,14 +1,14 @@
 ---
 type:
   - "[[Creatura]]"
-  - "[[Standard]]"
+  - "[[Base]]"
 aliases:
  - "Entombed Elite Guard"
 ---
 
 ## Guardia d'Elite Sepolta
 * **Descrizione:** Un soldato non-morto d'élite, sepolto con la sua imperatrice per difendere la tomba da furti e profanazioni.
-* **Rango:** 2 (Standard)
+* **Rango:** 2 (Base)
 * **Difficoltà:** 15
 * **Soglie di Danno:** 9/18
 * **Punti Ferita:** 4 | **Stress:** 3
@@ -16,15 +16,15 @@ aliases:
 * **Attacchi:**
  * **Lama Ricurva:** +2 | Ravvicinata | 2d10+2 fisico
 * **Tratti e Capacità:**
- * **Formazione di Battaglia - Passiva:** La Guardia guadagna un bonus di +1 alla sua Difficoltà per ogni alleato entro portata Prossima.
- * **Lancia - Azione:** Effettua un attacco contro un bersaglio entro portata Remota. In caso di successo, infliggi 2d6+2 danni fisici.
+ * **Formazione di Battaglia - Passiva:** La Guardia guadagna un bonus di +1 alla sua Difficoltà per ogni alleato entro distanza Prossima.
+ * **Lancia - Azione:** Effettua un attacco contro un bersaglio entro distanza Remota. In caso di successo, infliggi 2d6+2 danni fisici.
 
 ```statblock
 layout: DaggerHeart Nemici
 name: "Guardia d'Elite Sepolta"
 description: "Un soldato non-morto d'élite, sepolto con la sua imperatrice per difendere la tomba da furti e profanazioni."
 tier: "2"
-ruolo: "Standard"
+ruolo: "Base"
 difficolta: "15"
 hp: "4"
 stress: "3"
@@ -35,8 +35,8 @@ attacchi:
     desc: "**+2** | Ravvicinata | **2d10+2** fisico"
 tratti:
   - name: "Formazione di Battaglia"
-    desc: "*- Passiva:* La Guardia guadagna un bonus di +1 alla sua Difficoltà per ogni alleato entro portata Prossima."
+    desc: "*- Passiva:* La Guardia guadagna un bonus di +1 alla sua Difficoltà per ogni alleato entro distanza Prossima."
 capacita_speciali:
   - name: "Lancia"
-    desc: "*- Azione:* Effettua un attacco contro un bersaglio entro portata Remota. In caso di successo, infliggi 2d6+2 danni fisici."
+    desc: "*- Azione:* Effettua un attacco contro un bersaglio entro distanza Remota. In caso di successo, infliggi 2d6+2 danni fisici."
 ```

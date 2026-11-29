@@ -1,5 +1,5 @@
 ---
-alias: ["Scudo Rotondo Avanzato"]
+alias: ["Scudo Rotondo Superiore"]
 categoria: scudo
 danno: d4+4
 gittata: mischia

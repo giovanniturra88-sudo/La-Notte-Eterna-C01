@@ -1,5 +1,5 @@
 ---
-alias: ["Arco Corto Migliorato"]
+alias: ["Arco Corto Perfezionato"]
 categoria: equipaggiamento
 danno: d6+6
 gittata: lontano

@@ -14,4 +14,4 @@ alias: ["Runes di Fortificazione"]
 
 ### TRATTO DELL'ARMATURA
 
-**_Doloroso:_** Ogni volta che segni uno Slot dell'Armatura, devi segnare un punto di Stress.
+**_Doloroso:_** Ogni volta che marchi uno Slot dell'Armatura, devi marcare un punto di Stress.

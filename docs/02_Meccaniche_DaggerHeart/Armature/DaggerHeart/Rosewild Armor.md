@@ -14,4 +14,4 @@ alias: ["Armatura Rosewild"]
 
 ### TRATTO DELL'ARMATURA
 
-**_Speranzoso:_** Quando saresti dovuto spendere una Speranza, puoi invece segnare uno Slot dell'Armatura.
+**_Speranzoso:_** Quando saresti dovuto spendere una Speranza, puoi invece marcare uno Slot dell'Armatura.

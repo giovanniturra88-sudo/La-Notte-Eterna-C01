@@ -1,5 +1,5 @@
 ---
-alias: ["Rapiere Migliorata"]
+alias: ["Rapiere Perfezionata"]
 categoria: equipaggiamento
 danno: d8+3
 gittata: mischia
@@ -15,5 +15,5 @@ type:
 
 ### EFFETTO
 
-**_Veloce:_** Quando esegui un attacco, puoi segnare uno Stress per colpire un'altra creatura entro portata.
+**_Veloce:_** Quando esegui un attacco, puoi marcare uno Stress per colpire un'altra creatura entro portata.
 ---

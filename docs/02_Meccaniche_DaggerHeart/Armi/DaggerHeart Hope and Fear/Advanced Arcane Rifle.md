@@ -12,7 +12,7 @@ tier: 1
 ruolo: "primaria"
 ---
 
-### Fucile Arcano Avanzato
+### Fucile Arcano Superiore
 
 **_Mira: Il tuo attacco ha svantaggio se il bersaglio è entro gittata Prossima da te_**
 

@@ -22,7 +22,7 @@ Esploratori e ranger fondati da [[Edeber l'Esploratore]], in grado di muoversi i
 ### Fondazione
 **_Passo Lungo & Felpato:_** la tua andatura è rapida e quasi impalpabile.
 * Ottieni permanentemente un **bonus di +1 al tuo punteggio di Evasione (Evasion)**
-* Una volta per scena puoi coprire una distanza maggiore, ad esempio da **Molto Vicina** a **Lontana**, con un solo movimento.
+* Una volta per scena puoi coprire una distanza maggiore, ad esempio da **Prossima** a **Lontana**, con un solo movimento.
 * Una volta per scena ottieni **Vantaggio** a un tiro di *Agilità* effettuato mentre ti sposti o cerchi di non far sentire la tua presenza.
 
 ---

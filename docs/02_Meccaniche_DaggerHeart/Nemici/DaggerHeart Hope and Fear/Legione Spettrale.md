@@ -16,9 +16,9 @@ aliases:
 * **Attacchi:**
  * **Armamenti Spettrali:** +2 | Ravvicinata | 4d6+10 magico
 * **Tratti e Capacità:**
- * **Orda (2d6+5) - Passiva:** Quando la Legione ha segnato metà o più dei suoi PF, il suo attacco standard infligge 2d6+5 danni magici.
+ * **Orda (2d6+5) - Passiva:** Quando la Legione ha marcato metà o più dei suoi PF, il suo attacco standard infligge 2d6+5 danni magici.
  * **Necroplasmica - Passiva:** La Legione ha immunità ai danni fisici e subisce il doppio dei danni magici.
- * **Atto Finale - Reazione:** Quando la Legione viene sconfitta, effettua un attacco standard contro tutti i bersagli entro portata Ravvicinata prima di essere dissipata.
+ * **Atto Finale - Reazione:** Quando la Legione viene sconfitta, effettua un attacco standard contro tutti i bersagli entro distanza Ravvicinata prima di essere dissipata.
 
 ```statblock
 layout: DaggerHeart Nemici
@@ -36,10 +36,10 @@ attacchi:
     desc: "**+2** | Ravvicinata | **4d6+10** magico"
 tratti:
   - name: "Orda (2d6+5)"
-    desc: "*- Passiva:* Quando la Legione ha segnato metà o più dei suoi PF, il suo attacco standard infligge 2d6+5 danni magici."
+    desc: "*- Passiva:* Quando la Legione ha marcato metà o più dei suoi PF, il suo attacco standard infligge 2d6+5 danni magici."
   - name: "Necroplasmica"
     desc: "*- Passiva:* La Legione ha immunità ai danni fisici e subisce il doppio dei danni magici."
 capacita_speciali:
   - name: "Atto Finale"
-    desc: "*- Reazione:* Quando la Legione viene sconfitta, effettua un attacco standard contro tutti i bersagli entro portata Ravvicinata prima di essere dissipata."
+    desc: "*- Reazione:* Quando la Legione viene sconfitta, effettua un attacco standard contro tutti i bersagli entro distanza Ravvicinata prima di essere dissipata."
 ```

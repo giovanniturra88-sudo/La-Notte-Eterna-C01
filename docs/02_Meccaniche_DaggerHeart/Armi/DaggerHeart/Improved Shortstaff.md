@@ -1,5 +1,5 @@
 ---
-alias: ["Bastone Corto Migliorato"]
+alias: ["Bastone Corto Perfezionato"]
 categoria: equipaggiamento
 danno: d8+4
 gittata: ravvicinato

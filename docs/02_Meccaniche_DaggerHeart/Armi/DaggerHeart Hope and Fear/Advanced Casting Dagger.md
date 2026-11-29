@@ -12,7 +12,7 @@ tier: 1
 ruolo: "primaria"
 ---
 
-### Pugnale di Lancio Avanzato
+### Pugnale di Lancio Superiore
 
 **_Versatile: Questa arma può anche essere usata con queste statistiche—Istinto, Mischia, d8+6_**
 

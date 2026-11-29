@@ -1,12 +1,12 @@
 ---
 type:
   - "[[Creatura]]"
-  - "[[Furtivo]]"
+  - "[[Sicario]]"
 ---
 
 ## Ombra della Lama Seghettata
 * **Descrizione:** Un vigliacco agile che porta un pugnale feroce e utilizza la magia dell'ombra per isolare le vittime.
-* **Rango:** 1 (Furtivo)
+* **Rango:** 1 (Sicario)
 * **Difficoltà:** 12
 * **Soglie di Danno:** 4/8
 * **Punti Ferita:** 3 | **Stress:** 3
@@ -22,7 +22,7 @@ layout: DaggerHeart Nemici
 name: "Ombra della Lama Seghettata"
 description: "Un vigliacco agile che porta un pugnale feroce e utilizza la magia dell'ombra per isolare le vittime."
 tier: "1"
-ruolo: "Furtivo"
+ruolo: "Sicario"
 difficolta: "12"
 hp: "3"
 stress: "3"

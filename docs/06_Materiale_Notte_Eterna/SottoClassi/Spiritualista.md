@@ -24,13 +24,13 @@ Necromanti e medium sopravvissuti a potenti ed empi esperimenti necromantici, in
 ---
 
 ### Specializzazione
-**_Unione con i Morti:_** Una volta per scena puoi spendere **2 Punti Spirito**: fino alla tua prossima azione attraversi ostacoli narrativi e, se subisci danni fisici, riduci di una soglia i Punti Ferita segnati.
+**_Unione con i Morti:_** Una volta per scena puoi spendere **2 Punti Spirito**: fino alla tua prossima azione attraversi ostacoli narrativi e, se subisci danni fisici, riduci di una soglia i Punti Ferita marcati.
 **_Medium:_** Ottieni l'Esperienza **Spiriti Guida +2**. Una volta per scena puoi ottenere **Vantaggio** a un tiro di *Conoscenza*.
 
 ---
 
 ### Maestria
-**_Le Braccia dei Morti:_** Una volta per scena, quando stai per segnare Punti Ferita, puoi spendere **1 Punto Spirito** per ridurre di uno i Punti Ferita segnati oppure evitare 2 *Stress*.
+**_Le Braccia dei Morti:_** Una volta per scena, quando stai per marcare Punti Ferita, puoi spendere **1 Punto Spirito** per ridurre di uno i Punti Ferita marcati oppure evitare 2 *Stress*.
 
 ---
 

@@ -1,26 +1,26 @@
 ---
 type:
   - "[[Creatura]]"
-  - "[[Furtivo]]"
+  - "[[Sicario]]"
 ---
 
 ## Piccola Melma Rossa
 * **Descrizione:** Una piccola montagna mobile di slime rosso traslucido in fiamme.
-* **Rango:** 1 (Furtivo)
+* **Rango:** 1 (Sicario)
 * **Difficoltà:** 11
 * **Soglie di Danno:** Nessuna
 * **Punti Ferita:** 2 | **Stress:** 1
 * **Attacchi:**
  * **Appendice Melma:** -1 | Ravvicinata | 1d4+2 magico
 * **Tratti e Capacità:**
- * **Bruciante - Reazione:** Quando una creatura in portata Ravvicinata infligge danni alla Melma, essa subisce **1d6** danni magici diretti.
+ * **Bruciante - Reazione:** Quando una creatura a distanza Ravvicinata infligge danni alla Melma, essa subisce **1d6** danni magici diretti.
 
 ```statblock
 layout: DaggerHeart Nemici
 name: "Piccola Melma Rossa"
 description: "Una piccola montagna mobile di slime rosso traslucido in fiamme."
 tier: "1"
-ruolo: "Furtivo"
+ruolo: "Sicario"
 difficolta: "11"
 hp: "2"
 stress: "1"
@@ -30,5 +30,5 @@ attacchi:
     desc: "**-1** | Ravvicinata | **1d4+2** magico"
 capacita_speciali:
   - name: "Bruciante"
-    desc: "*- Reazione:* Quando una creatura in portata Ravvicinata infligge danni alla Melma, essa subisce 1d6 danni magici diretti."
+    desc: "*- Reazione:* Quando una creatura a distanza Ravvicinata infligge danni alla Melma, essa subisce 1d6 danni magici diretti."
 ```

@@ -50,7 +50,7 @@ Il GM può sostituire il tempo astratto con una scena di addestramento quando è
 
 ### Attivazione
 
-Salvo diversa indicazione, usa il Tratto da incantatore indicato dalla capacità e contrasta il tiro con l'Evasione del bersaglio o con la Difficoltà impostata dal GM. Nei Tiri di Reazione richiesti a un avversario, la Difficoltà è impostata dal GM, normalmente 12-15 in base al livello e alla gravità dell'effetto.
+Salvo diversa indicazione, usa il Tratto da incantatore indicato dalla capacità e contrasta il tiro con l'Evasione del bersaglio o con la Difficoltà impostata dal GM. Nei Tiri Reazione richiesti a un avversario, la Difficoltà è impostata dal GM, normalmente 12-15 in base al livello e alla gravità dell'effetto.
 
 Le capacità di Vera Magia hanno il costo seguente:
 

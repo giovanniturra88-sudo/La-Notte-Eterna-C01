@@ -1,5 +1,5 @@
 ---
-alias: ["Scettro Migliorato"]
+alias: ["Scettro Perfezionato"]
 categoria: arma
 danno: d6+3
 gittata: lontano

@@ -8,7 +8,7 @@ Tipologia Carta: "[[Abilità]]"
 Titolo Inglese: Twilight toll
 ---
 
-Scegli un bersaglio entro portata Lontana. Quando riesci in un tiro d'azione contro di lui che non comporta fare un tiro danni, piazza un gettone su questa carta. Quando infliggi danni a questo bersaglio, spendi un numero qualsiasi di gettoni per aggiungere un **d12** per ogni gettone speso al tuo tiro danni. Puoi tenere Tassa del Crepuscolo su una sola creatura alla volta.
+Scegli un bersaglio entro distanza Lontana. Quando riesci in un tiro d'azione contro di lui che non comporta fare un tiro danni, piazza un gettone su questa carta. Quando infliggi danni a questo bersaglio, spendi un numero qualsiasi di gettoni per aggiungere un **d12** per ogni gettone speso al tuo tiro danni. Puoi tenere Tassa del Crepuscolo su una sola creatura alla volta.
 
 Quando scegli un nuovo bersaglio o riposi, rimuovi tutti i gettoni non spesi.
 

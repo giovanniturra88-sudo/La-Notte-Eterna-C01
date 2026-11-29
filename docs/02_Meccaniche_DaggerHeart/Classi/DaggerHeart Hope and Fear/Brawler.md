@@ -20,7 +20,7 @@ I combattenti sono esperti del combattimento corpo a corpo senz'armi. Trasforman
 # Speranza
 
 ## Caratteristica Speranza
-**_Faccia a Faccia (Square Up):_** Spendi 3 Speranze per intimidire un bersaglio entro portata Ravvicinata, rendendolo temporaneamente Vulnerabile.
+**_Faccia a Faccia (Square Up):_** Spendi 3 Speranze per intimidire un bersaglio entro distanza Ravvicinata, rendendolo temporaneamente Vulnerabile.
 
 # Sottoclassi
 Scegli tra la sottoclasse [[Colosso]] o [[Artista Marziale]].

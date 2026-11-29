@@ -2,10 +2,10 @@
 type: 
   - "[[Armatura]]"
 original_name: "Advanced Full Plate Armor"
-alias: ["Armatura Completa Avanzata"]
+alias: ["Armatura Completa Superiore"]
 ---
 
-# Armatura Completa Avanzata
+# Armatura Completa Superiore
 
 **_Grado 3_** _Armatura_
 

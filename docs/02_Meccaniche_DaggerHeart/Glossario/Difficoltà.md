@@ -10,7 +10,7 @@ Il numero soglia dei tiri Daggerheart: un tiro riesce se il totale dei Dadi Dual
 
 ## Voci correlate
 - [[Dadi Dualità]]
-- [[Tiro di Reazione]]
+- [[Tiro Reazione]]
 
 ## Citata da
 ```dataview

@@ -1,5 +1,5 @@
 ---
-alias: ["Anelli Luminosi Migliorati"]
+alias: ["Anelli Luminosi Perfezionati"]
 categoria: equipaggiamento
 danno: d10+5
 gittata: "prossimo"

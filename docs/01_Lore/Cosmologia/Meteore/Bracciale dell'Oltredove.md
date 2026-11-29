@@ -13,4 +13,4 @@ Il Bracciale dell'Oltredove risulta bagnato al tocco come se fosse stato immerso
 
 Il portatore può usare il bracciale una volta per riposo breve per vedere nel piano astrale fino al termine della scena. Una volta per riposo lungo può inoltre proiettare la propria anima nel piano astrale; durante la proiezione il corpo resta inerme e il ritorno richiede un Tiro di Presenza contro la Difficoltà impostata dal GM.
 
-Ogni volta che il portatore completa un riposo lungo, effettua un Tiro di Reazione di Presenza. Con un fallimento non cancella Stress da quel riposo e subisce un incubo che offre al GM una pista narrativa o un vantaggio di Paura.
+Ogni volta che il portatore completa un riposo lungo, effettua un Tiro Reazione di Presenza. Con un fallimento non cancella Stress da quel riposo e subisce un incubo che offre al GM una pista narrativa o un vantaggio di Paura.

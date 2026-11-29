@@ -14,7 +14,7 @@ spellcast_trait: Conoscenza
 *Sottoclasse della classe:* [[Wizard]]
 *Tratto da Incantatore:* **Conoscenza (Knowledge)**
 
-## Descrizione e Priorità
+## Descrizione e Focus
 Esplorare e catalogare l'antico sapere del mondo, manipolando le pergamene e le memorie.
 
 ## Caratteristica di Fondazione (Foundation)

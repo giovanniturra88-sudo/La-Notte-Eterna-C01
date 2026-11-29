@@ -22,7 +22,7 @@ Assumere una nuova forma non consente inoltre di avere o usare immediatamente tu
 ## Caratteristiche della Trasformazione
 
 ### Cambia Forma (Change Shape)
-Durante un riposo, puoi usare un movimento di tempo libero per scambiare la tua stirpe attuale con un'altra. Quando lo fai, descrivi come cambia la tua apparenza.
+Durante un riposo, puoi usare un mossa di interludio per scambiare la tua stirpe attuale con un'altra. Quando lo fai, descrivi come cambia la tua apparenza.
 
 ### Solo in Superficie (Only Skin Deep)
-Ottieni il beneficio di una sola delle caratteristiche della tua stirpe scelta, che selezioni quando scegli la stirpe. Puoi usare un movimento di tempo libero per scegliere una caratteristica diversa da quella stirpe.
+Ottieni il beneficio di una sola delle caratteristiche della tua stirpe scelta, che selezioni quando scegli la stirpe. Puoi usare un mossa di interludio per scegliere una caratteristica diversa da quella stirpe.

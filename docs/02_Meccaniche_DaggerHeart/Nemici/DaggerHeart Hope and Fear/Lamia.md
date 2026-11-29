@@ -1,12 +1,12 @@
 ---
 type:
   - "[[Creatura]]"
-  - "[[Furtivo]]"
+  - "[[Sicario]]"
 ---
 
 ## Lamia
 * **Descrizione:** Un mostro umanoide con coda di serpente che insegue la notte per assorbire l'energia vitale delle persone addormentate.
-* **Rango:** 3 (Furtivo)
+* **Rango:** 3 (Sicario)
 * **Difficoltà:** 17
 * **Soglie di Danno:** 18/35
 * **Punti Ferita:** 6 | **Stress:** 5
@@ -14,8 +14,8 @@ type:
 * **Attacchi:**
  * **Pugnale Curvo:** +3 | Ravvicinata | 3d8+4 fisico
 * **Tratti e Capacità:**
- * **Costrizione - Azione:** Segnare uno Stress per far avvolgere alla Lamia la sua coda attorno a un PG entro portata Ravvicinata e stringere. Il bersaglio deve superare un Tiro di Reazione di Astuzia o diventare *Costritto* finché la Lamia non si muove o subisce danni Maggiori o superiori. Mentre è *Costritto*, il bersaglio è *Trattenuto* e deve segnare uno Stress quando la Lamia viene messa a fuoco.
- * **Dreno di Vita - Azione:** Segnare uno Stress per costringere un bersaglio *Vulnerabile* o *Trattenuto* entro portata Ravvicinata a segnare 1d4-1 PF. La Lamia rimuove poi un numero uguale di PF.
+ * **Costrizione - Azione:** Marcare uno Stress per far avvolgere alla Lamia la sua coda attorno a un PG entro distanza Ravvicinata e stringere. Il bersaglio deve superare un Tiro Reazione di Astuzia o diventare *Costritto* finché la Lamia non si muove o subisce danni Maggiori o superiori. Mentre è *Costritto*, il bersaglio è *Trattenuto* e deve marcare uno Stress quando la Lamia diventa protagonista.
+ * **Dreno di Vita - Azione:** Marcare uno Stress per costringere un bersaglio *Vulnerabile* o *Trattenuto* entro distanza Ravvicinata a marcare 1d4-1 PF. La Lamia rimuove poi un numero uguale di PF.
  * **Tossina del Sonno - Reazione:** Quando la Lamia effettua un attacco standard riuscito contro un PG, puoi spendere una Paura per renderlo *Vulnerabile* finché non supera un Tiro di Istinto (19).
 
 ```statblock
@@ -23,7 +23,7 @@ layout: DaggerHeart Nemici
 name: "Lamia"
 description: "Un mostro umanoide con coda di serpente che insegue la notte per assorbire l'energia vitale delle persone addormentate."
 tier: "3"
-ruolo: "Furtivo"
+ruolo: "Sicario"
 difficolta: "17"
 hp: "6"
 stress: "5"
@@ -34,9 +34,9 @@ attacchi:
     desc: "**+3** | Ravvicinata | **3d8+4** fisico"
 tratti:
   - name: "Costrizione"
-    desc: "*- Azione:* Segnare uno Stress per far avvolgere alla Lamia la sua coda attorno a un PG entro portata Ravvicinata e stringere. Il bersaglio deve superare un Tiro di Reazione di Astuzia o diventare *Costritto* finché la Lamia non si muove o subisce danni Maggiori o superiori. Mentre è *Costritto*, il bersaglio è *Trattenuto* e deve segnare uno Stress quando la Lamia viene messa a fuoco."
+    desc: "*- Azione:* Marcare uno Stress per far avvolgere alla Lamia la sua coda attorno a un PG entro distanza Ravvicinata e stringere. Il bersaglio deve superare un Tiro Reazione di Astuzia o diventare *Costritto* finché la Lamia non si muove o subisce danni Maggiori o superiori. Mentre è *Costritto*, il bersaglio è *Trattenuto* e deve marcare uno Stress quando la Lamia diventa protagonista."
   - name: "Dreno di Vita"
-    desc: "*- Azione:* Segnare uno Stress per costringere un bersaglio *Vulnerabile* o *Trattenuto* entro portata Ravvicinata a segnare 1d4-1 PF. La Lamia rimuove poi un numero uguale di PF."
+    desc: "*- Azione:* Marcare uno Stress per costringere un bersaglio *Vulnerabile* o *Trattenuto* entro distanza Ravvicinata a marcare 1d4-1 PF. La Lamia rimuove poi un numero uguale di PF."
   - name: "Tossina del Sonno"
     desc: "*- Reazione:* Quando la Lamia effettua un attacco standard riuscito contro un PG, puoi spendere una Paura per renderlo *Vulnerabile* finché non supera un Tiro di Istinto (19)."
 ```

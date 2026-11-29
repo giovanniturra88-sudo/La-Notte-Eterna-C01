@@ -14,7 +14,7 @@ spellcast_trait:
 *Sottoclasse della classe:* [[Guardian]]
 *Tratto da Incantatore:* **Nessuno (No Spellcast)**
 
-## Descrizione e Priorità
+## Descrizione e Focus
 Annichilire chiunque osi attaccare te o ferire i tuoi protetti.
 
 ## Caratteristica di Fondazione (Foundation)
@@ -22,11 +22,11 @@ Annichilire chiunque osi attaccare te o ferire i tuoi protetti.
 Ottieni uno slot di Stress aggiuntivo permanente alla creazione del personaggio.
 
 **Vendetta (Revenge):**
-Quando un avversario entro portata di Mischia ha successo in un attacco contro di te, puoi marcare 2 Stress per costringere l'attaccante a marcare un Punto Ferita.
+Quando un avversario entro distanza di Mischia ha successo in un attacco contro di te, puoi marcare 2 Stress per costringere l'attaccante a marcare un Punto Ferita.
 
 ## Caratteristica di Specializzazione (Specialization)
 **Atto di Rappresaglia (Act of Reprisal):**
-Quando un avversario danneggia un alleato entro portata di Mischia, guadagni un bonus di +1 alla tua Competenza per il tuo prossimo attacco andato a segno contro quell'avversario.
+Quando un avversario danneggia un alleato entro distanza di Mischia, guadagni un bonus di +1 alla tua Competenza per il tuo prossimo attacco andato a segno contro quell'avversario.
 
 ## Caratteristica di Maestria (Mastery)
 **Nemesi (Nemesis):**

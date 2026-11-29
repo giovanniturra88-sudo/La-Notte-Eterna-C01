@@ -195,7 +195,7 @@ La sua sconfitta interrompe la caccia di Garod.
 
 ## Prescelti dalle Tenebre
 ### Ruolo
-Minion
+Seguace
 ### Tipo
 Assassini di Garod · Karevi
 ### Comportamento

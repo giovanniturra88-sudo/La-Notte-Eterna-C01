@@ -22,10 +22,10 @@ Elkad'dan è uno dei più dotti ed eruditi incantatori sopravvissuti alle devast
 - **Attacco — Sfera Arcanica:** +4 | Lontana | 3d10+5 magici
 
 ### Mosse
-- **Vista delle Rune: vede attraverso illusioni non divine e individua gli effetti magici entro portata Lontana.**
-- **Evocare le Rune - Azione: bersaglia un'area Molto Vicina; ogni PG presente sceglie se subire l'attacco o segnare 1 Stress e perdere il proprio posizionamento favorevole.**
+- **Vista delle Rune: vede attraverso illusioni non divine e individua gli effetti magici entro distanza Lontana.**
+- **Evocare le Rune - Azione: bersaglia un'area Prossima; ogni PG presente sceglie se subire l'attacco o marcare 1 Stress e perdere il proprio posizionamento favorevole.**
 - **Controincantesimo Runico - Reazione: quando una capacità magica colpisce un bersaglio Vicino, marca 2 Stress per annullarne una conseguenza narrativa, non l'intero tiro.**
-- **Cielo Frantumato - Paura: spendi 2 Paura; ripeti l'attacco Sfera Arcanica contro due bersagli e crea una runa persistente che rende l'area Pericolosa fino alla fine della scena.**
+- **Cielo Frantumato - Paura: spendi 2 Paure; ripeti l'attacco Sfera Arcanica contro due bersagli e crea una runa persistente che rende l'area Pericolosa fino alla fine della scena.**
 
 ## Storia, leggenda e uso narrativo
 

@@ -1,5 +1,5 @@
 ---
-alias: ["Lancia Avanzata"]
+alias: ["Lancia Superiore"]
 categoria: equipaggiamento
 danno: 1d8+9
 gittata: "prossimo"

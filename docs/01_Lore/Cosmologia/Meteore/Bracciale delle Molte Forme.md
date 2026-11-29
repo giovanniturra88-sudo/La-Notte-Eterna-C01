@@ -6,7 +6,7 @@ type: Artefatto
 
 *Artefatto (Bracciale), Molto raro, legato alle forme conosciute*
 
-Questo bracciale in ferro dalla foggia piuttosto semplice ha il potere di trasformare chi lo indossa in una creatura conosciuta dal portatore. La forma può essere assunta fino a tre volte per riposo lungo e dura fino alla fine della scena, finché il portatore non la interrompe o finché non segna il massimo Stress. Riassumere la vera forma non consuma un uso.
+Questo bracciale in ferro dalla foggia piuttosto semplice ha il potere di trasformare chi lo indossa in una creatura conosciuta dal portatore. La forma può essere assunta fino a tre volte per riposo lungo e dura fino alla fine della scena, finché il portatore non la interrompe o finché non marca il massimo Stress. Riassumere la vera forma non consuma un uso.
 
 ## Proprietà della Trasformazione
 - Il portatore mantiene i propri Tratti, Punti Ferita, Stress, Esperienze e capacità personali. La trasformazione non fornisce valori di un Avversario né nuove capacità offensive.

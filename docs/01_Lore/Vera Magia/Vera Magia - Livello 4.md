@@ -15,9 +15,9 @@ status: Da adattare
 * **Costo:** 2 Speranze
 * **Tiro:** Incantesimo (il Tratto indicato dalla capacità originale)
 * **Durata:** Istantaneo
-* **Gittata:** Molto Lontana
+* **Gittata:** Remota
 
-Scagli fino a 3 dardi di energia pura su uno o più bersagli. Effettua un tiro per ogni bersaglio; con successo, assegna a ciascuno un dardo che infligge `2d8+2` danni magici. Se più dardi colpiscono lo stesso bersaglio, infliggi anche `1d8` danni alle creature entro portata Molto Vicina, dimezzati da un Tiro di Reazione di Agilità riuscito.
+Scagli fino a 3 dardi di energia pura su uno o più bersagli. Effettua un tiro per ogni bersaglio; con successo, assegna a ciascuno un dardo che infligge `2d8+2` danni magici. Se più dardi colpiscono lo stesso bersaglio, infliggi anche `1d8` danni alle creature entro portata Prossima, dimezzati da un Tiro Reazione di Agilità riuscito.
 
 ---
 
@@ -26,9 +26,9 @@ Scagli fino a 3 dardi di energia pura su uno o più bersagli. Effettua un tiro p
 * **Costo:** 2 Speranze
 * **Tiro:** Incantesimo (Istinto o Presenza)
 * **Durata:** fino al termine della scena
-* **Gittata:** Molto Vicina
+* **Gittata:** Prossima
 
-Evochi un'imponente sfera di energia lunare. Chiunque si trovi nell'area al momento dell'evocazione effettua un Tiro di Reazione di Forza: con un fallimento viene spinto all'esterno e subisce `3d10+3` danni magici; con successo subisce metà danno senza essere spinto. Le creature che iniziano il turno entro portata Molto Vicina dalla sfera subiscono `2d8+2` danni radiosi o necrotici in base alla fase lunare.
+Evochi un'imponente sfera di energia lunare. Chiunque si trovi nell'area al momento dell'evocazione effettua un Tiro Reazione di Forza: con un fallimento viene spinto all'esterno e subisce `3d10+3` danni magici; con successo subisce metà danno senza essere spinto. Le creature che iniziano il turno entro portata Prossima dalla sfera subiscono `2d8+2` danni radiosi o necrotici in base alla fase lunare.
 
 ---
 
@@ -39,7 +39,7 @@ Evochi un'imponente sfera di energia lunare. Chiunque si trovi nell'area al mome
 * **Durata:** fino al termine della scena
 * **Gittata:** Linea Retta fino a Lontano
 
-Proietti una linea fiammeggiante fino a portata Lontana. Le creature travolte effettuano un Tiro di Reazione di Agilità: con un fallimento subiscono `4d8` danni da fuoco, dimezzati con successo. Come azione nei turni successivi puoi riorientare il raggio, ma l'effetto termina dopo la scena o se perdi il contatto visivo con l'area.
+Proietti una linea fiammeggiante fino a distanza Lontana. Le creature travolte effettuano un Tiro Reazione di Agilità: con un fallimento subiscono `4d8` danni da fuoco, dimezzati con successo. Come azione nei turni successivi puoi riorientare il raggio, ma l'effetto termina dopo la scena o se perdi il contatto visivo con l'area.
 
 ---
 
@@ -48,9 +48,9 @@ Proietti una linea fiammeggiante fino a portata Lontana. Le creature travolte ef
 * **Costo:** 2 Speranze
 * **Tiro:** Incantesimo (Presenza o Conoscenza)
 * **Durata:** fino al termine della scena
-* **Gittata:** Molto Lontana
+* **Gittata:** Remota
 
-Crea un globo violaceo opaco. Le creature al suo interno effettuano un Tiro di Reazione di Conoscenza: con un fallimento subiscono `2d8` danni psichici e sono **Stordite** fino alla fine del proprio turno successivo. Puoi muovere la sfera fino a portata Molto Vicina nel tuo turno; subire danni pone fine all'effetto.
+Crea un globo violaceo opaco. Le creature al suo interno effettuano un Tiro Reazione di Conoscenza: con un fallimento subiscono `2d8` danni psichici e sono **Stordite** fino alla fine del proprio turno successivo. Puoi muovere la sfera fino a portata Prossima nel tuo turno; subire danni pone fine all'effetto.
 
 ---
 

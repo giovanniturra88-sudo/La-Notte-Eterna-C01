@@ -64,7 +64,7 @@ Gli yamyam sono estensioni dell'anima dei [[Wiloi]]. Sono la feature *Anima Geme
 | :--- | :--- | :--- |
 | 🪽 **Purezza** | *Tocco Curativo* | Spendi 2 *Speranze*: una creatura toccata cancella 1 Punto Ferita o 2 *Stress*. |
 | 🛡️ **Protezione** | *Scudo Arcano* | Una volta per scena, quando un alleato entro Vicina sta per marcare Punti Ferita, spendi 1 *Speranza*: ne marca 1 in meno. |
-| 🗡️ **Furia** | *Tocco Mortale* | Quando il *Proiettile Arcano* va a segno, spendi 1 *Speranza* per aggiungere 1d8 danni necrotici. |
+| 🗡️ **Furia** | *Tocco Mortale* | Quando il *Proiettile Arcano* va a marco, spendi 1 *Speranza* per aggiungere 1d8 danni necrotici. |
 
 ---
 
@@ -78,11 +78,11 @@ A ogni aumento di livello del possessore scegli un'opzione per lo yamyam:
 * **Corazzato:** quando subisce danni puoi marcare una tua casella di Armatura al posto del suo *Stress*.
 * **Feroce:** dado di danno o portata +1 passo (d6→d8, Vicina→Lontana).
 * **Resistente:** una volta per riposo lungo, lo yamyam ottiene una casella temporanea di *Stress* fino alla fine della scena.
-* **Legato:** una volta per riposo lungo, quando stai per segnare Punti Ferita, lo yamyam può marcare una sua casella di *Stress*: tira un d6; con 4 o più, riduci di uno i Punti Ferita che segni.
+* **Legato:** una volta per riposo lungo, quando stai per marcare Punti Ferita, lo yamyam può marcare una sua casella di *Stress*: tira un d6; con 4 o più, riduci di uno i Punti Ferita che marchi.
 * **Consapevole:** una volta per scena, quando lo yamyam sarebbe colpito, il suo possessore può marcare 1 Stress affinché l'attacco subisca Svantaggio.
 * **Una sola per Aspetto** (dal tuo Aspetto):
   * 🪽 *Purezza:* **Preghiera Gentile**: una volta per riposo lungo gli alleati entro Vicina cancellano 1 *Stress*.
-  * 🛡️ *Protezione:* **Barriera Arcana**: una volta per riposo lungo, spendi 2 *Speranze*: fino a tre alleati entro **Vicina** possono ridurre di uno i Punti Ferita segnati dal prossimo attacco subito in questa scena.
+  * 🛡️ *Protezione:* **Barriera Arcana**: una volta per riposo lungo, spendi 2 *Speranze*: fino a tre alleati entro **Vicina** possono ridurre di uno i Punti Ferita marcati dal prossimo attacco subito in questa scena.
   * 🗡️ *Furia:* **Mietitore Arcano**: quando usi *Tocco Mortale* puoi marcare 1 *Stress* per colpire anche una seconda creatura entro portata con lo stesso tiro.
 
 ---

@@ -1,5 +1,5 @@
 ---
-alias: ["Ascia da Battaglia Migliorata"]
+alias: ["Ascia da Battaglia Perfezionata"]
 categoria: equipaggiamento
 danno: d10+6
 gittata: mischia

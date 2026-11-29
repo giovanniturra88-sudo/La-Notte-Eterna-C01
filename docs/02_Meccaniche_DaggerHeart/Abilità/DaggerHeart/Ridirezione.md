@@ -6,6 +6,6 @@ Costo di Richiamo: 1
 Tipologia Carta: "[[Abilità]]"
 Titolo Inglese: Redirect
 ---
-Quando un attacco contro di te effettuato da oltre la portata di mischia fallisce, tira un numero di **d6** pari alla tua Abilità. Se uno qualsiasi dei dadi esce 6, puoi **segnare uno Stress** per deviare l'attacco e colpire un avversario nella portata Prossima invece.
+Quando un attacco contro di te effettuato da oltre la portata di mischia fallisce, tira un numero di **d6** pari alla tua Abilità. Se uno qualsiasi dei dadi esce 6, puoi **marcare uno Stress** per deviare l'attacco e colpire un avversario nella distanza Prossima invece.
 
 ![[REDIRECT.png]]

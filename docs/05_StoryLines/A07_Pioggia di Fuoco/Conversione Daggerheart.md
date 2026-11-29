@@ -325,7 +325,7 @@ Pressione costante.
 ---
 ## Ragno del Gelo
 ### Ruolo
-Minion
+Seguace
 ### Tipo
 Aracnide
 ### Comportamento

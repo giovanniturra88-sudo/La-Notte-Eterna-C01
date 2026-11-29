@@ -12,8 +12,8 @@ tier: 2
 ruolo: "primaria"
 ---
 
-### Zanna del Demone Avanzata
+### Zanna del Demone Superiore
 
-**_Incendiario: −1 ad Agilità; con un attacco riuscito, tutte le creature entro gittata Prossima del bersaglio devono segnare un Punto Ferita_**
+**_Incendiario: −1 ad Agilità; con un attacco riuscito, tutte le creature entro gittata Prossima del bersaglio devono marcare un Punto Ferita_**
 
 ---

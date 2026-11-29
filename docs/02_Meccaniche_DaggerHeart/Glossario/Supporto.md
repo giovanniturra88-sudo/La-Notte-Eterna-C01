@@ -6,7 +6,7 @@ source: DaggerHeart
 
 # Supporto
 
-Ruolo: avversario che potenzia alleati, cura o crea complicazioni tattiche invece di attaccare direttamente.
+Ruolo (Support, 1 Punto Battaglia): avversario che potenzia gli alleati, cura o crea complicazioni tattiche invece di attaccare direttamente.
 
 ## Voci correlate
 - [[Ruolo]]

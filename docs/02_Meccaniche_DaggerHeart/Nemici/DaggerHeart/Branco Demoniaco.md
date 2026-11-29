@@ -14,8 +14,8 @@ type:
 * **Attacchi:**
  * **Artigli e Zanne:** +0 | Ravvicinata | 2d8+2 fisico
 * **Tratti e Capacità:**
- * **Orda (2d4+1) - Passiva:** Quando il Branco ha segnato metà o più dei propri PF, il suo attacco standard infligge **2d4+1** danni fisici.
- * **Urlo del Terrore - Azione:** **Segnare uno Stress** per far perdere a tutti i bersagli entro portata Prossima una Speranza. Se un bersaglio non è in grado di perdere una Speranza, deve invece segnare 2 Stress.
+ * **Orda (2d4+1) - Passiva:** Quando il Branco ha marcato metà o più dei propri PF, il suo attacco standard infligge **2d4+1** danni fisici.
+ * **Urlo del Terrore - Azione:** **Marcare uno Stress** per far perdere a tutti i bersagli entro distanza Prossima una Speranza. Se un bersaglio non è in grado di perdere una Speranza, deve invece marcare 2 Stress.
  * **Impeto - Reazione:** Quando il Branco effettua un attacco riuscito contro un PG, guadagni una Paura.
 
 ```statblock
@@ -34,10 +34,10 @@ attacchi:
     desc: "**+0** | Ravvicinata | **2d8+2** fisico"
 tratti:
   - name: "Orda (2d4+1)"
-    desc: "*- Passiva:* Quando il Branco ha segnato metà o più dei propri PF, il suo attacco standard infligge 2d4+1 danni fisici."
+    desc: "*- Passiva:* Quando il Branco ha marcato metà o più dei propri PF, il suo attacco standard infligge 2d4+1 danni fisici."
 capacita_speciali:
   - name: "Urlo del Terrore"
-    desc: "*- Azione:* Segnare uno Stress per far perdere a tutti i bersagli entro portata Prossima una Speranza. Se un bersaglio non è in grado di perdere una Speranza, deve invece segnare 2 Stress."
+    desc: "*- Azione:* Marcare uno Stress per far perdere a tutti i bersagli entro distanza Prossima una Speranza. Se un bersaglio non è in grado di perdere una Speranza, deve invece marcare 2 Stress."
   - name: "Impeto"
     desc: "*- Reazione:* Quando il Branco effettua un attacco riuscito contro un PG, guadagni una Paura."
 ```

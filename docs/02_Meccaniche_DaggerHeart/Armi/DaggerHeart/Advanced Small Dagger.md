@@ -1,5 +1,5 @@
 ---
-alias: ["Daga Piccola Avanzata"]
+alias: ["Daga Piccola Superiore"]
 categoria: arma
 danno: d8+4
 gittata: mischia

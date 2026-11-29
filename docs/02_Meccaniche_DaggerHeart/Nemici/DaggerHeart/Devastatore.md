@@ -1,12 +1,12 @@
 ---
 type:
   - "[[Creatura]]"
-  - "[[Standard]]"
+  - "[[Base]]"
 ---
 
 ## Devastatore
 * **Descrizione:** Un combattente agile armato di giavellotti.
-* **Rango:** 1 (Standard)
+* **Rango:** 1 (Base)
 * **Difficoltà:** 12
 * **Soglie di Danno:** 5/9
 * **Punti Ferita:** 3 | **Stress:** 3
@@ -14,15 +14,15 @@ type:
 * **Attacchi:**
  * **Giavellotto:** +1 | Ravvicinata | 1d6+2 fisico
 * **Tratti e Capacità:**
- * **Mantieni Distanza - Passiva:** Dopo aver effettuato un attacco standard, il Devastatore può muoversi ovunque entro portata Lontana.
- * **Ritirata - Reazione:** Quando una creatura entra in portata Ravvicinata per effettuare un attacco, puoi **segnare uno Stress** prima del tiro d'attacco per muoverti ovunque entro portata Ravvicinata ed effettuare un attacco contro quella creatura. In caso di successo, infliggi **1d10+2** danni fisici.
+ * **Mantieni Distanza - Passiva:** Dopo aver effettuato un attacco standard, il Devastatore può muoversi ovunque entro distanza Lontana.
+ * **Ritirata - Reazione:** Quando una creatura entra a distanza Ravvicinata per effettuare un attacco, puoi **marcare uno Stress** prima del tiro d'attacco per muoverti ovunque entro distanza Ravvicinata ed effettuare un attacco contro quella creatura. In caso di successo, infliggi **1d10+2** danni fisici.
 
 ```statblock
 layout: DaggerHeart Nemici
 name: "Devastatore"
 description: "Un combattente agile armato di giavellotti."
 tier: "1"
-ruolo: "Standard"
+ruolo: "Base"
 difficolta: "12"
 hp: "3"
 stress: "3"
@@ -33,8 +33,8 @@ attacchi:
     desc: "**+1** | Ravvicinata | **1d6+2** fisico"
 tratti:
   - name: "Mantieni Distanza"
-    desc: "*- Passiva:* Dopo aver effettuato un attacco standard, il Devastatore può muoversi ovunque entro portata Lontana."
+    desc: "*- Passiva:* Dopo aver effettuato un attacco standard, il Devastatore può muoversi ovunque entro distanza Lontana."
 capacita_speciali:
   - name: "Ritirata"
-    desc: "*- Reazione:* Quando una creatura entra in portata Ravvicinata per effettuare un attacco, puoi segnare uno Stress prima del tiro d'attacco per muoverti ovunque entro portata Ravvicinata ed effettuare un attacco contro quella creatura. In caso di successo, infliggi 1d10+2 danni fisici."
+    desc: "*- Reazione:* Quando una creatura entra a distanza Ravvicinata per effettuare un attacco, puoi marcare uno Stress prima del tiro d'attacco per muoverti ovunque entro distanza Ravvicinata ed effettuare un attacco contro quella creatura. In caso di successo, infliggi 1d10+2 danni fisici."
 ```

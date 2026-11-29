@@ -1,12 +1,12 @@
 ---
 type:
   - "[[Creatura]]"
-  - "[[Solo]]"
+  - "[[Solitario]]"
 ---
 
 ## Agglomerato di Carcasse Zombie
 * **Descrizione:** Un'orda di cadaveri che si muovono come uno solo, con arti della grandezza del torso e pugni grandi quanto un halfling adulto.
-* **Rango:** 1 (Solo)
+* **Rango:** 1 (Solitario)
 * **Difficoltà:** 13
 * **Soglie di Danno:** 8/15
 * **Punti Ferita:** 10 | **Stress:** 3
@@ -14,17 +14,17 @@ type:
 * **Attacchi:**
  * **Troppe Braccia:** +4 | Prossima | 1d20 fisico
 * **Tratti e Capacità:**
- * **Distruttibile - Passiva:** Quando l'Agglomerato subisce danni Maggiori o superiori, segna un PF in più.
- * **Arti Sferzanti - Passiva:** Quando l'Agglomerato effettua un attacco standard, può attaccare tutti i bersagli entro portata Prossima.
+ * **Distruttibile - Passiva:** Quando l'Agglomerato subisce danni Maggiori o superiori, marca un PF in più.
+ * **Arti Sferzanti - Passiva:** Quando l'Agglomerato effettua un attacco standard, può attaccare tutti i bersagli entro distanza Prossima.
  * **Un Altro per la Pila - Azione:** Quando l'Agglomerato si trova a Prossima da un cadavere, può incorporarlo in sé, rimuovendo un PF e uno Stress.
- * **Urla Tormentate - Azione:** **Segnare uno Stress** per far sì che tutti i PG entro portata Lontana facciano un Tiro di Reazione di Presenza (13). I bersagli che falliscono perdono una Speranza e tu guadagni una Paura per ognuno. I bersagli che riescono devono segnare uno Stress.
+ * **Urla Tormentate - Azione:** **Marcare uno Stress** per far sì che tutti i PG entro distanza Lontana facciano un Tiro Reazione di Presenza (13). I bersagli che falliscono perdono una Speranza e tu guadagni una Paura per ognuno. I bersagli che riescono devono marcare uno Stress.
 
 ```statblock
 layout: DaggerHeart Nemici
 name: "Agglomerato di Carcasse Zombie"
 description: "Un'orda di cadaveri che si muovono come uno solo, con arti della grandezza del torso e pugni grandi quanto un halfling adulto."
 tier: "1"
-ruolo: "Solo"
+ruolo: "Solitario"
 difficolta: "13"
 hp: "10"
 stress: "3"
@@ -35,11 +35,11 @@ attacchi:
     desc: "**+4** | Prossima | **1d20** fisico"
 capacita_speciali:
   - name: "Distruttibile"
-    desc: "*- Passiva:* Quando l'Agglomerato subisce danni Maggiori o superiori, segna un PF in più."
+    desc: "*- Passiva:* Quando l'Agglomerato subisce danni Maggiori o superiori, marca un PF in più."
   - name: "Arti Sferzanti"
-    desc: "*- Passiva:* Quando l'Agglomerato effettua un attacco standard, può attaccare tutti i bersagli entro portata Prossima."
+    desc: "*- Passiva:* Quando l'Agglomerato effettua un attacco standard, può attaccare tutti i bersagli entro distanza Prossima."
   - name: "Un Altro per la Pila"
     desc: "*- Azione:* Quando l'Agglomerato si trova a Prossima da un cadavere, può incorporarlo in sé, rimuovendo un PF e uno Stress."
   - name: "Urla Tormentate"
-    desc: "*- Azione:* Segnare uno Stress per far sì che tutti i PG entro portata Lontana facciano un Tiro di Reazione di Presenza (13). I bersagli che falliscono perdono una Speranza e tu guadagni una Paura per ognuno. I bersagli che riescono devono segnare uno Stress."
+    desc: "*- Azione:* Marcare uno Stress per far sì che tutti i PG entro distanza Lontana facciano un Tiro Reazione di Presenza (13). I bersagli che falliscono perdono una Speranza e tu guadagni una Paura per ognuno. I bersagli che riescono devono marcare uno Stress."
 ```

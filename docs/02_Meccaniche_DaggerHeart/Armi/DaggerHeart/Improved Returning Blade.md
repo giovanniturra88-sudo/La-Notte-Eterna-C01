@@ -1,5 +1,5 @@
 ---
-alias: ["Lama Ritornante Migliorata"]
+alias: ["Lama Ritornante Perfezionata"]
 categoria: arma
 danno: d8+3
 gittata: ravvicinato

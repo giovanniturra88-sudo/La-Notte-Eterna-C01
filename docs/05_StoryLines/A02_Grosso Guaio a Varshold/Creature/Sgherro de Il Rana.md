@@ -46,7 +46,7 @@ Pattugliano i cunicoli del covo.
 - **Pugnale:** Attacco con Arma da Mischia: +5 al tiro per colpire, portata 1,5 m o gittata 6/18 m, un bersaglio. Colpito: 5 (1d4 +3) danni perforanti e il bersaglio deve effettuare un tiro salvezza su Costituzione (CD 15); se lo fallisce subisce 10 (3d6) danni da veleno, mentre se lo supera, subisce la metà di quei danni.
 
 ## Statistiche Daggerheart
-- **Rango:** Minion
+- **Rango:** Seguace
 - **Difficoltà:** 13
 - **Punti Ferita:** 7
 - **Stress:** 3

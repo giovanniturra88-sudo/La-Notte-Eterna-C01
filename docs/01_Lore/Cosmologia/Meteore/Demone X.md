@@ -15,7 +15,7 @@ Il bracciale è in realtà un artefatto magico di grande potere che il demone ut
 Ti avvicini al cratere fumante, attirato dal bagliore ultraterreno visibile da lontano. Dalla terra bruciata si erge una figura grottesca con occhi che brillano debolmente. L'aria crepita di strana energia mentre esiti, con la spada sguainata, pronto a combattere o fuggire. Il demone che hai di fronte si rivolge a te in abissale, una lingua che hai imparato per dura necessità. *"Chi sei?"* chiede, la sua voce tremante nella quiete della notte. Si volta a osservarti con espressione sbalordita e inquieta, cercando risposte sul tuo viso altrettanto perplesso.
 
 ## Statblock — Demone X
-* **Rango:** 2 (Solo)
+* **Rango:** 2 (Solitario)
 * **Difficoltà:** 14
 * **Soglie di Danno:** 10/20
 * **Punti Ferita:** 7 | **Stress:** 4

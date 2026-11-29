@@ -15,5 +15,5 @@ type:
 
 ### EFFETTO
 
-**_Rimbalzo:_** Segna 1 o più Stress per colpire un numero di bersagli pari a quello segnato, entro la gittata dell'attacco.
+**_Rimbalzo:_** Marca 1 o più Stress per colpire un numero di bersagli pari a quello marcato, entro la gittata dell'attacco.
 ---

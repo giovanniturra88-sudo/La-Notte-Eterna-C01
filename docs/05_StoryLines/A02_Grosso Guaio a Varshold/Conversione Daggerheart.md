@@ -174,7 +174,7 @@ La sua caduta priva [[Il Rana]] del suo braccio destro.
 
 ## Buttafuori
 ### Ruolo
-Minion
+Seguace
 ### Tipo
 Umanoide · Mezzorco
 ### Comportamento
@@ -190,7 +190,7 @@ Pressione costante.
 
 ## Sgherro de Il Rana
 ### Ruolo
-Minion
+Seguace
 ### Tipo
 Umanoide · Umano
 ### Comportamento

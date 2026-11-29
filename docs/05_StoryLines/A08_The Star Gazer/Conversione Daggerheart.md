@@ -187,7 +187,7 @@ La sua sconfitta pone fine alla pestilenza e libera i prigionieri.
 
 ## Saltimbanchi Corrotti
 ### Ruolo
-Minion
+Seguace
 ### Tipo
 Umani · Non-morti
 ### Comportamento

@@ -20,7 +20,7 @@ I maghi acquisiscono e affinano poteri magici immensi attraverso lo studio accad
 # Speranza
 
 ## Caratteristica Speranza
-**_Non Stavolta:_** Spendi 3 Speranze per costringere un nemico entro portata Lontana a ripetere un tiro di attacco o di danno.
+**_Non Stavolta:_** Spendi 3 Speranze per costringere un nemico entro distanza Lontana a ripetere un tiro attacco o di danno.
 
 # Sottoclassi
 Scegli tra la sottoclasse [[Scuola della Conoscenza]] o [[Scuola della Guerra]].

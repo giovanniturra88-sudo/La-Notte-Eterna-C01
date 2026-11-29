@@ -1,5 +1,5 @@
 ---
-alias: ["Frusta Migliorata"]
+alias: ["Frusta Perfezionata"]
 categoria: equipaggiamento
 danno: d6+2
 gittata: "prossimo"
@@ -15,5 +15,5 @@ type:
 
 ### EFFETTO
 
-**_Sbalorditivo:_** Segna un livello di Stress per scoccare la frusta e costringere tutti gli avversari entro portata Vicinissima a tornare a portata Prossima.
+**_Snervante:_** Marcate uno Stress per schioccare la frusta e costringere tutti gli avversari in Mischia ad allontanarsi a distanza Ravvicinata.
 ---

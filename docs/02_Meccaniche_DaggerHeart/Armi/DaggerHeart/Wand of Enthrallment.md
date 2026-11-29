@@ -15,5 +15,5 @@ type:
 
 ### EFFETTO
 
-**_Persuasivo:_** Prima di effettuare un Tiro di Presenza, puoi segnare uno Stress per ottenere un bonus di +2 al risultato.
+**_Persuasivo:_** Prima di effettuare un Tiro di Presenza, puoi marcare uno Stress per ottenere un bonus di +2 al risultato.
 ---

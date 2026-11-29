@@ -13,8 +13,8 @@ type:
 * **Attacchi:**
  * **Morso:** -1 | Ravvicinata | 1d10+2 fisico
 * **Tratti e Capacità:**
- * **Orda (1d4+2) - Passiva:** Quando i Zombie hanno segnato metà o più dei loro PF, il loro attacco standard infligge **1d4+2** danni fisici invece.
- * **Sovrastima - Reazione:** Quando i Zombie segnano PF da un attacco entro portata Ravvicinata, puoi **segnare uno Stress** per effettuare un attacco standard contro l'aggressore.
+ * **Orda (1d4+2) - Passiva:** Quando i Zombie hanno marcato metà o più dei loro PF, il loro attacco standard infligge **1d4+2** danni fisici invece.
+ * **Sovrastima - Reazione:** Quando i Zombie marcano PF da un attacco entro distanza Ravvicinata, puoi **marcare uno Stress** per effettuare un attacco standard contro l'aggressore.
 
 ```statblock
 layout: DaggerHeart Nemici
@@ -31,8 +31,8 @@ attacchi:
     desc: "**-1** | Ravvicinata | **1d10+2** fisico"
 tratti:
   - name: "Orda (1d4+2)"
-    desc: "*- Passiva:* Quando i Zombie hanno segnato metà o più dei loro PF, il loro attacco standard infligge 1d4+2 danni fisici invece."
+    desc: "*- Passiva:* Quando i Zombie hanno marcato metà o più dei loro PF, il loro attacco standard infligge 1d4+2 danni fisici invece."
 capacita_speciali:
   - name: "Sovrastima"
-    desc: "*- Reazione:* Quando i Zombie segnano PF da un attacco entro portata Ravvicinata, puoi segnare uno Stress per effettuare un attacco standard contro l'aggressore."
+    desc: "*- Reazione:* Quando i Zombie marcano PF da un attacco entro distanza Ravvicinata, puoi marcare uno Stress per effettuare un attacco standard contro l'aggressore."
 ```

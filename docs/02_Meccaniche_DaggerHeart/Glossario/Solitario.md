@@ -4,9 +4,9 @@ type:
 source: DaggerHeart
 ---
 
-# Sociale
+# Solitario
 
-Ruolo: avversario che agisce tramite influenza, inganno e negoziazione piuttosto che con la forza.
+Ruolo (Solo, 5 Punti Battaglia): avversario che rappresenta una sfida formidabile per un intero gruppo, con o senza supporto.
 
 ## Voci correlate
 - [[Ruolo]]

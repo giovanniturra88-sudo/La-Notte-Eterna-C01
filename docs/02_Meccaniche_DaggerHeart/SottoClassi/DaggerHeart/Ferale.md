@@ -14,7 +14,7 @@ spellcast_trait: Agilità
 *Sottoclasse della classe:* [[Ranger]]
 *Tratto da Incantatore:* **Agilità (Agility)**
 
-## Descrizione e Priorità
+## Descrizione e Focus
 Combattere in perfetta simbiosi con un fedele compagno animale.
 
 ## Caratteristica di Fondazione (Foundation)
@@ -33,4 +33,4 @@ Quando un avversario effettua un attacco contro di te mentre si trova entro la p
 Scegli due opzioni di avanzamento aggiuntive per il tuo compagno animale dalla sua scheda.
 
 **Amico Leale (Loyal Friend):**
-Una volta per riposo lungo, quando il danno di un attacco sta per marcare l'ultimo Stress del tuo compagno o il tuo ultimo Punto Ferita, e vi trovate entro portata Ravvicinata l'uno dall'altro, uno di voi può scattare al fianco dell'altro e subire quel danno al suo posto.
+Una volta per riposo lungo, quando il danno di un attacco sta per marcare l'ultimo Stress del tuo compagno o il tuo ultimo Punto Ferita, e vi trovate entro distanza Ravvicinata l'uno dall'altro, uno di voi può scattare al fianco dell'altro e subire quel danno al suo posto.

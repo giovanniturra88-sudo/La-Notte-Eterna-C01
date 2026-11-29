@@ -1,12 +1,12 @@
 ---
 type:
   - "[[Creatura]]"
-  - "[[Sociale]]"
+  - "[[Controparte]]"
 ---
 
 ## Monarca
 * **Descrizione:** Il sovrano governante di una nazione, avvolto nel privilegio della tradizione e che esercita un potere senza eguali nel proprio dominio.
-* **Rango:** 3 (Sociale)
+* **Rango:** 3 (Controparte)
 * **Difficoltà:** 16
 * **Soglie di Danno:** 16/32
 * **Punti Ferita:** 6 | **Stress:** 5
@@ -15,15 +15,15 @@ type:
  * **Mazza da Guerra:** +0 | Ravvicinata | 3d6+3 fisico
 * **Tratti e Capacità:**
  * **Eseguiteli! - Azione:** **Spendere una Paura** per un PG nel gruppo per far sì che il gruppo venga condannato per crimini reali o immaginari. Un PG che supera un Tiro di Presenza può chiedere un processo in combattimento o un'altra forma speciale di giudizio.
- * **Corte Reale - Azione:** Una volta per scena, **Segnare uno Stress** per evocare sei Servitori di Rango 3, che appaiono in portata Ravvicinata per far rispettare la volontà del Monarca.
- * **Casus Belli - Reazione: Conto alla rovescia (8):** **Spendere una Paura** per attivare dopo che il desiderio di guerra del Monarca è stato rivelato per la prima volta. Quando scatta, il Monarca ha una ragione per radunare la nazione in guerra e il sostegno per agire su questa ragione. Guadagni **1d4** Paura.
+ * **Corte Reale - Azione:** Una volta per scena, **Marcare uno Stress** per evocare sei Servitori di Rango 3, che appaiono a distanza Ravvicinata per far rispettare la volontà del Monarca.
+ * **Casus Belli - Reazione: Conto alla Rovescia (8):** **Spendere una Paura** per attivare dopo che il desiderio di guerra del Monarca è stato rivelato per la prima volta. Quando scatta, il Monarca ha una ragione per radunare la nazione in guerra e il sostegno per agire su questa ragione. Guadagni **1d4** Paura.
 
 ```statblock
 layout: DaggerHeart Nemici
 name: "Monarca"
 description: "Il sovrano governante di una nazione, avvolto nel privilegio della tradizione e che esercita un potere senza eguali nel proprio dominio."
 tier: "3"
-ruolo: "Sociale"
+ruolo: "Controparte"
 difficolta: "16"
 hp: "6"
 stress: "5"
@@ -36,7 +36,7 @@ capacita_speciali:
   - name: "Eseguiteli!"
     desc: "*- Azione:* Spendere una Paura per un PG nel gruppo per far sì che il gruppo venga condannato per crimini reali o immaginari. Un PG che supera un Tiro di Presenza può chiedere un processo in combattimento o un'altra forma speciale di giudizio."
   - name: "Corte Reale"
-    desc: "*- Azione:* Una volta per scena, Segnare uno Stress per evocare sei Servitori di Rango 3, che appaiono in portata Ravvicinata per far rispettare la volontà del Monarca."
+    desc: "*- Azione:* Una volta per scena, Marcare uno Stress per evocare sei Servitori di Rango 3, che appaiono a distanza Ravvicinata per far rispettare la volontà del Monarca."
   - name: "Casus Belli"
-    desc: "*- Reazione: Conto alla rovescia (8):* Spendere una Paura per attivare dopo che il desiderio di guerra del Monarca è stato rivelato per la prima volta. Quando scatta, il Monarca ha una ragione per radunare la nazione in guerra e il sostegno per agire su questa ragione. Guadagni 1d4 Paura."
+    desc: "*- Reazione: Conto alla Rovescia (8):* Spendere una Paura per attivare dopo che il desiderio di guerra del Monarca è stato rivelato per la prima volta. Quando scatta, il Monarca ha una ragione per radunare la nazione in guerra e il sostegno per agire su questa ragione. Guadagni 1d4 Paura."
 ```

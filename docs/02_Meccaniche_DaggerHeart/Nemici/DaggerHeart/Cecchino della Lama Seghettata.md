@@ -1,12 +1,12 @@
 ---
 type:
   - "[[Creatura]]"
-  - "[[a Distanza]]"
+  - "[[Tiratore]]"
 ---
 
 ## Cecchino della Lama Seghettata
 * **Descrizione:** Un bandito agile che colpisce dal riparo con un arco corto.
-* **Rango:** 1 (a Distanza)
+* **Rango:** 1 (Tiratore)
 * **Difficoltà:** 13
 * **Soglie di Danno:** 4/7
 * **Punti Ferita:** 3 | **Stress:** 2
@@ -21,7 +21,7 @@ layout: DaggerHeart Nemici
 name: "Cecchino della Lama Seghettata"
 description: "Un bandito agile che colpisce dal riparo con un arco corto."
 tier: "1"
-ruolo: "a Distanza"
+ruolo: "Tiratore"
 difficolta: "13"
 hp: "3"
 stress: "2"

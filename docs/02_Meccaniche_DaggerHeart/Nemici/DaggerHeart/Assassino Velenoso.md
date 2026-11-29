@@ -1,12 +1,12 @@
 ---
 type:
   - "[[Creatura]]"
-  - "[[Furtivo]]"
+  - "[[Sicario]]"
 ---
 
 ## Assassino Velenoso
 * **Descrizione:** Un vigliacco astuto esperto sia nel veleno che nell'imboscata.
-* **Rango:** 2 (Furtivo)
+* **Rango:** 2 (Sicario)
 * **Difficoltà:** 14
 * **Soglie di Danno:** 8/16
 * **Punti Ferita:** 4 | **Stress:** 4
@@ -14,16 +14,16 @@ type:
 * **Attacchi:**
  * **Daga Lanciata Avvelenata:** +3 | Ravvicinata | 2d8+1 fisico
 * **Tratti e Capacità:**
- * **Veleno di Grindletooth - Passiva:** I bersagli che segnano PF dagli attacchi dell'Assassino sono _Vulnerabili_ fino a quando non eliminano il segno.
+ * **Veleno di Grindletooth - Passiva:** I bersagli che marcano PF dagli attacchi dell'Assassino sono _Vulnerabili_ fino a quando non eliminano il segno.
  * **Fuori dal Niente - Passiva:** L'Assassino ha vantaggio sugli attacchi se è _Nascosto_.
- * **Fumigazione - Azione:** Lascia cadere una bomba fumogena che riempie l'aria entro portata Ravvicinata di fumo, rendendo _Confusi_ tutti i bersagli in quell'area. I bersagli _Confusi_ subiscono svantaggio sul loro prossimo tiro d'azione, poi eliminano questa condizione.
+ * **Fumigazione - Azione:** Lascia cadere una bomba fumogena che riempie l'aria entro distanza Ravvicinata di fumo, rendendo _Confusi_ tutti i bersagli in quell'area. I bersagli _Confusi_ subiscono svantaggio sul loro prossimo tiro d'azione, poi eliminano questa condizione.
 
 ```statblock
 layout: DaggerHeart Nemici
 name: "Assassino Velenoso"
 description: "Un vigliacco astuto esperto sia nel veleno che nell'imboscata."
 tier: "2"
-ruolo: "Furtivo"
+ruolo: "Sicario"
 difficolta: "14"
 hp: "4"
 stress: "4"
@@ -34,10 +34,10 @@ attacchi:
     desc: "**+3** | Ravvicinata | **2d8+1** fisico"
 tratti:
   - name: "Veleno di Grindletooth"
-    desc: "*- Passiva:* I bersagli che segnano PF dagli attacchi dell'Assassino sono Vulnerabili fino a quando non eliminano il segno."
+    desc: "*- Passiva:* I bersagli che marcano PF dagli attacchi dell'Assassino sono Vulnerabili fino a quando non eliminano il segno."
   - name: "Fuori dal Niente"
     desc: "*- Passiva:* L'Assassino ha vantaggio sugli attacchi se è Nascosto."
 capacita_speciali:
   - name: "Fumigazione"
-    desc: "*- Azione:* Lascia cadere una bomba fumogena che riempie l'aria entro portata Ravvicinata di fumo, rendendo Confusi tutti i bersagli in quell'area. I bersagli Confusi subiscono svantaggio sul loro prossimo tiro d'azione, poi eliminano questa condizione."
+    desc: "*- Azione:* Lascia cadere una bomba fumogena che riempie l'aria entro distanza Ravvicinata di fumo, rendendo Confusi tutti i bersagli in quell'area. I bersagli Confusi subiscono svantaggio sul loro prossimo tiro d'azione, poi eliminano questa condizione."
 ```

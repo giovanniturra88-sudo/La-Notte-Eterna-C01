@@ -1,5 +1,5 @@
 ---
-alias: ["Balestrino Avanzato"]
+alias: ["Balestrino Superiore"]
 categoria: equipaggiamento
 danno: d6+5
 gittata: lontano

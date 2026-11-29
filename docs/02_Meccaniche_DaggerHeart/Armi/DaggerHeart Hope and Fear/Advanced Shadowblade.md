@@ -12,7 +12,7 @@ tier: 1
 ruolo: "primaria"
 ---
 
-### Lama dell'Ombra Avanzata
+### Lama dell'Ombra Superiore
 
 **_Ultraterreno: Con un attacco riuscito, puoi infliggere danni fisici o magici_**
 

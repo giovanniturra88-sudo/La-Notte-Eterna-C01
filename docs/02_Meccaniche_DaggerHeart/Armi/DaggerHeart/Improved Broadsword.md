@@ -1,5 +1,5 @@
 ---
-alias: ["Spada Larga Migliorata"]
+alias: ["Spada Larga Perfezionata"]
 categoria: arma
 danno: d8+3
 gittata: mischia

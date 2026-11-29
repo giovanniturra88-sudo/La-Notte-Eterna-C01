@@ -14,6 +14,6 @@ ruolo: "primaria"
 
 ### Arco da Caccia di Cristallo
 
-**_Rimbalzo: Segna qualsiasi numero di Stress per colpire altrettante creature aggiuntive in gittata dell'attacco_**
+**_Rimbalzo: Marca qualsiasi numero di Stress per colpire altrettante creature aggiuntive in gittata dell'attacco_**
 
 ---

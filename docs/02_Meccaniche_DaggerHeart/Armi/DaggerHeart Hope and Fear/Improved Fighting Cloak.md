@@ -12,7 +12,7 @@ tier: 2
 ruolo: "secondaria"
 ---
 
-### Mantello da Combattimento Migliorato
+### Mantello da Combattimento Perfezionato
 
 **_Imbottito: +3 alle soglie di danno_**
 

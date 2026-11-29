@@ -13,4 +13,4 @@ tier: 4
 - **Soglie di Danno:** 14 / 38
 - **Punteggio di Armatura:** 6
 
-> Maledetto: Quando segni Punti Ferita da un attacco, tira un d4. Con risultato 4, l'attaccante deve segnare egual numero di Stress.
+> Maledetto: Quando marchi Punti Ferita da un attacco, tira un d4. Con risultato 4, l'attaccante deve marcare egual numero di Stress.

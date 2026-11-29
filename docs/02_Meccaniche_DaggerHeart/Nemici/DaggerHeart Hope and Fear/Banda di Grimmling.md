@@ -16,8 +16,8 @@ aliases:
 * **Attacchi:**
  * **Forbici del Sarto:** +1 | Ravvicinata | 1d8+2 fisico
 * **Tratti e Capacità:**
- * **Orda (1d4+1) - Passiva:** Quando la Banda ha segnato metà o più dei suoi PF, il suo attacco standard infligge 1d4+1 danni fisici.
- * **Codardo - Reazione:** Quando la Banda segna il suo ultimo Stress o un Capo alleato viene sconfitto, tira un d6. Su un risultato di 2 o inferiore, la Banda fugge dalla scena.
+ * **Orda (1d4+1) - Passiva:** Quando la Banda ha marcato metà o più dei suoi PF, il suo attacco standard infligge 1d4+1 danni fisici.
+ * **Codardo - Reazione:** Quando la Banda marca il suo ultimo Stress o un Capo alleato viene sconfitto, tira un d6. Su un risultato di 2 o inferiore, la Banda fugge dalla scena.
 
 ```statblock
 layout: DaggerHeart Nemici
@@ -35,8 +35,8 @@ attacchi:
     desc: "**+1** | Ravvicinata | **1d8+2** fisico"
 tratti:
   - name: "Orda (1d4+1)"
-    desc: "*- Passiva:* Quando la Banda ha segnato metà o più dei suoi PF, il suo attacco standard infligge 1d4+1 danni fisici."
+    desc: "*- Passiva:* Quando la Banda ha marcato metà o più dei suoi PF, il suo attacco standard infligge 1d4+1 danni fisici."
 capacita_speciali:
   - name: "Codardo"
-    desc: "*- Reazione:* Quando la Banda segna il suo ultimo Stress o un Capo alleato viene sconfitto, tira un d6. Su un risultato di 2 o inferiore, la Banda fugge dalla scena."
+    desc: "*- Reazione:* Quando la Banda marca il suo ultimo Stress o un Capo alleato viene sconfitto, tira un d6. Su un risultato di 2 o inferiore, la Banda fugge dalla scena."
 ```

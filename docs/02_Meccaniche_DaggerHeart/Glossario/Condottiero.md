@@ -4,12 +4,13 @@ type:
 source: DaggerHeart
 ---
 
-# Solo
+# Condottiero
 
-Ruolo (Solo): avversario progettato per combattere da solo contro l'intero gruppo; statistiche al vertice del rango.
+Ruolo (Leader, 3 Punti Battaglia): avversario che comanda ed evoca altri avversari.
 
 ## Voci correlate
 - [[Ruolo]]
+- [[Orda]]
 
 ## Citata da
 ```dataview

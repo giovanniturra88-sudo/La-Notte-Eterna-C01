@@ -15,5 +15,5 @@ type:
 
 ### EFFETTO
 
-**_Rapida:_** Quando esegui un attacco, puoi segnare un punto di Stress per colpire un'altra creatura entro la gittata.
+**_Rapida:_** Quando esegui un attacco, puoi marcare un punto di Stress per colpire un'altra creatura entro la gittata.
 ---

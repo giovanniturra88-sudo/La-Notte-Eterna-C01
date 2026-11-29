@@ -14,4 +14,4 @@ alias: ["Armatura di Squame di Drago"]
 
 ### TRATTO DELL'ARMATURA
 
-**_Impermeabile:_** Una volta al riposo breve, quando saresti costretto a segnare il tuo ultimo Punto Ferita, puoi invece segnare un punto di Stress.
+**_Impermeabile:_** Una volta al riposo breve, quando saresti costretto a marcare il tuo ultimo Punto Ferita, puoi invece marcare un punto di Stress.

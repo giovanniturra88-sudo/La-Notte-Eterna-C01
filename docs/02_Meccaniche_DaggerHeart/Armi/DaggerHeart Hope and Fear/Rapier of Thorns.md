@@ -14,6 +14,6 @@ ruolo: "primaria"
 
 ### Stocco di Spine
 
-**_Spinato: Quando fallisci un attacco, il bersaglio segna comunque metà della tua Competenza come Stress_**
+**_Spinato: Quando fallisci un attacco, il bersaglio marca comunque metà della tua Competenza come Stress_**
 
 ---

@@ -1,12 +1,12 @@
 ---
 type:
   - "[[Creatura]]"
-  - "[[Picchiatore]]"
+  - "[[Bruto]]"
 ---
 
 ## Pirata Resiliente
 * **Descrizione:** Un pirata massiccio e tatuato con pugni della grandezza di un melone.
-* **Rango:** 1 (Picchiatore)
+* **Rango:** 1 (Bruto)
 * **Difficoltà:** 13
 * **Soglie di Danno:** 8/15
 * **Punti Ferita:** 5 | **Stress:** 3
@@ -14,15 +14,15 @@ type:
 * **Attacchi:**
  * **Pugni Giganti:** +1 | Ravvicinata | 2d6 fisico
 * **Tratti e Capacità:**
- * **Schianto - Passiva:** Quando il Resiliente segna 2 o meno PF da un attacco in portata Ravvicinata, l'attaccante deve segnare uno Stress.
- * **Svuota il Ponte - Azione:** Effettua un attacco contro un bersaglio in portata Prossima. In caso di successo, **Segnare uno Stress** per spostarti in portata Ravvicinata del bersaglio, infliggendo **3d4** danni fisici e spingendo il bersaglio indietro a portata Ravvicinata.
+ * **Schianto - Passiva:** Quando il Resiliente marca 2 o meno PF da un attacco a distanza Ravvicinata, l'attaccante deve marcare uno Stress.
+ * **Svuota il Ponte - Azione:** Effettua un attacco contro un bersaglio a distanza Prossima. In caso di successo, **Marcare uno Stress** per spostarti a distanza Ravvicinata del bersaglio, infliggendo **3d4** danni fisici e spingendo il bersaglio indietro a distanza Ravvicinata.
 
 ```statblock
 layout: DaggerHeart Nemici
 name: "Pirata Resiliente"
 description: "Un pirata massiccio e tatuato con pugni della grandezza di un melone."
 tier: "1"
-ruolo: "Picchiatore"
+ruolo: "Bruto"
 difficolta: "13"
 hp: "5"
 stress: "3"
@@ -33,8 +33,8 @@ attacchi:
     desc: "**+1** | Ravvicinata | **2d6** fisico"
 tratti:
   - name: "Schianto"
-    desc: "*- Passiva:* Quando il Resiliente segna 2 o meno PF da un attacco in portata Ravvicinata, l'attaccante deve segnare uno Stress."
+    desc: "*- Passiva:* Quando il Resiliente marca 2 o meno PF da un attacco a distanza Ravvicinata, l'attaccante deve marcare uno Stress."
 capacita_speciali:
   - name: "Svuota il Ponte"
-    desc: "*- Azione:* Effettua un attacco contro un bersaglio in portata Prossima. In caso di successo, Segnare uno Stress per spostarti in portata Ravvicinata del bersaglio, infliggendo 3d4 danni fisici e spingendo il bersaglio indietro a portata Ravvicinata."
+    desc: "*- Azione:* Effettua un attacco contro un bersaglio a distanza Prossima. In caso di successo, Marcare uno Stress per spostarti a distanza Ravvicinata del bersaglio, infliggendo 3d4 danni fisici e spingendo il bersaglio indietro a distanza Ravvicinata."
 ```

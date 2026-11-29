@@ -7,6 +7,6 @@ Tipologia Carta: "[[Incantesimo]]"
 Titolo Inglese: Shadowbind
 ---
 
-Effettua un **Tiro Incantesimo** contro tutti i nemici entro portata Prossima. I bersagli contro cui riesci a colpire vengono temporaneamente _Trattenuti_, poiché la loro ombra li lega sul posto.
+Effettua un **Tiro Incantesimo** contro tutti i nemici entro distanza Prossima. I bersagli contro cui riesci a colpire vengono temporaneamente _Trattenuti_, poiché la loro ombra li lega sul posto.
 
 ![[SHADOWBIND.png]]

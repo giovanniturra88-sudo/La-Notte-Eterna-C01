@@ -1,12 +1,12 @@
 ---
 type:
   - "[[Creatura]]"
-  - "[[Standard]]"
+  - "[[Base]]"
 ---
 
 ## Unicorn
 * **Descrizione:** Un avatar celeste del bene, in forma di un cavallo preternaturalmente bello, con una lunga corna a spirale che emerge dalla sua testa.
-* **Rango:** 3 (Standard)
+* **Rango:** 3 (Base)
 * **Difficoltà:** 17
 * **Soglie di Danno:** 19/36
 * **Punti Ferita:** 7 | **Stress:** 5
@@ -15,16 +15,16 @@ type:
  * **Zoccolo e Corno:** +3 | Ravvicinata | 3d10+3 magico
 * **Tratti e Capacità:**
  * **Lancia Celeste - Passiva:** L'attacco standard dell'Unicorn infligge il doppio dei danni a una creatura che gli ha inflitto danni.
- * **Tocco Guaritore - Azione:** L'Unicorn tocca il suo corno a un alleato entro portata Ravvicinata e incanala in lui energia curativa. Segnare un numero qualsiasi di Stress per rimuovere un numero uguale di PF dell'alleato.
- * **Aura Protettiva - Azione:** Segnare uno Stress per far evocare all'Unicorn un'aura magica scintillante. Finché l'aura è attiva, i tiri d'attacco effettuati contro l'Unicorn o un alleato entro portata Prossima vengono effettuati con svantaggio. Questo effetto dura finché l'Unicorn subisce danni.
- * **Teletrasporto - Azione:** Segnare uno Stress per far teletrasportare l'Unicorn fino a portata Remota. L'Unicorn può portare con sé fino a tre alleati entro portata Prossima.
+ * **Tocco Guaritore - Azione:** L'Unicorn tocca il suo corno a un alleato entro distanza Ravvicinata e incanala in lui energia curativa. Marcare un numero qualsiasi di Stress per rimuovere un numero uguale di PF dell'alleato.
+ * **Aura Protettiva - Azione:** Marcare uno Stress per far evocare all'Unicorn un'aura magica scintillante. Finché l'aura è attiva, i tiri d'attacco effettuati contro l'Unicorn o un alleato entro distanza Prossima vengono effettuati con svantaggio. Questo effetto dura finché l'Unicorn subisce danni.
+ * **Teletrasporto - Azione:** Marcare uno Stress per far teletrasportare l'Unicorn fino a distanza Remota. L'Unicorn può portare con sé fino a tre alleati entro distanza Prossima.
 
 ```statblock
 layout: DaggerHeart Nemici
 name: "Unicorn"
 description: "Un avatar celeste del bene, in forma di un cavallo preternaturalmente bello, con una lunga corna a spirale che emerge dalla sua testa."
 tier: "3"
-ruolo: "Standard"
+ruolo: "Base"
 difficolta: "17"
 hp: "7"
 stress: "5"
@@ -38,9 +38,9 @@ tratti:
     desc: "*- Passiva:* L'attacco standard dell'Unicorn infligge il doppio dei danni a una creatura che gli ha inflitto danni."
 capacita_speciali:
   - name: "Tocco Guaritore"
-    desc: "*- Azione:* L'Unicorn tocca il suo corno a un alleato entro portata Ravvicinata e incanala in lui energia curativa. Segnare un numero qualsiasi di Stress per rimuovere un numero uguale di PF dell'alleato."
+    desc: "*- Azione:* L'Unicorn tocca il suo corno a un alleato entro distanza Ravvicinata e incanala in lui energia curativa. Marcare un numero qualsiasi di Stress per rimuovere un numero uguale di PF dell'alleato."
   - name: "Aura Protettiva"
-    desc: "*- Azione:* Segnare uno Stress per far evocare all'Unicorn un'aura magica scintillante. Finché l'aura è attiva, i tiri d'attacco effettuati contro l'Unicorn o un alleato entro portata Prossima vengono effettuati con svantaggio. Questo effetto dura finché l'Unicorn subisce danni."
+    desc: "*- Azione:* Marcare uno Stress per far evocare all'Unicorn un'aura magica scintillante. Finché l'aura è attiva, i tiri d'attacco effettuati contro l'Unicorn o un alleato entro distanza Prossima vengono effettuati con svantaggio. Questo effetto dura finché l'Unicorn subisce danni."
   - name: "Teletrasporto"
-    desc: "*- Azione:* Segnare uno Stress per far teletrasportare l'Unicorn fino a portata Remota. L'Unicorn può portare con sé fino a tre alleati entro portata Prossima."
+    desc: "*- Azione:* Marcare uno Stress per far teletrasportare l'Unicorn fino a distanza Remota. L'Unicorn può portare con sé fino a tre alleati entro distanza Prossima."
 ```

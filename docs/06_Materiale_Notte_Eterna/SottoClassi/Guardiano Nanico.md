@@ -26,12 +26,12 @@ Ranger nani specializzati nel depistaggio non letale e nell'uso di illusioni mon
 
 ### Specializzazione
 **_Guardiano Illusorio:_** Quando sei bersaglio di un attacco in mischia, puoi marcare **1 Stress** per creare un'illusione istantanea di te stesso, imponendo **Svantaggio** al tiro d'attacco del nemico.
-**_Frecce del Sonno:_** Spendi **1 Speranza** (su colpo riuscito) e scocca una freccia soporifera: se colpisci il bersaglio, il bersaglio è temporaneamente Trattenuto e ha svantaggio all’attacco successivo. Non funziona su avversari Solo e Leader.
+**_Frecce del Sonno:_** Spendi **1 Speranza** (su colpo riuscito) e scocca una freccia soporifera: se colpisci il bersaglio, il bersaglio è temporaneamente Trattenuto e ha svantaggio all’attacco successivo. Non funziona su avversari Solitari e Condottieri.
 
 ---
 
 ### Maestria
-**_Via da Qui:_** Una volta per riposo lungo, spendendo **2 Speranze**, puoi forzare un avversario entro **Lontano**. Se non è Solo/Leader esce dalla scena (il Master può farlo rientrare spendendo **1 Paura**). Se è Solo/Leader è spinto a **Molto Lontano** e ha svantaggio al prossimo attacco.
+**_Via da Qui:_** Una volta per riposo lungo, spendendo **2 Speranze**, puoi forzare un avversario entro **Lontano**. Se non è Solitario/Condottiero esce dalla scena (il Master può farlo rientrare spendendo **1 Paura**). Se è Solitario/Condottiero è spinto a **Remota** e ha svantaggio al prossimo attacco.
 
 ---
 

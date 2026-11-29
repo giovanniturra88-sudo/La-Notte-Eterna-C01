@@ -17,7 +17,7 @@ status: Da adattare
 * **Durata:** Permanenza / Giorni
 * **Gittata:** Vasta Area / Intera Mappa di Gioco
 
-Trasforma un'ampia regione in un cataclisma brullo di geyser e lava. Il terreno diventa difficile e pericoloso: chiunque vi inizi il turno effettua un Tiro di Reazione di Agilità. Con un fallimento subisce `3d8+3` danni da fuoco.
+Trasforma un'ampia regione in un cataclisma brullo di geyser e lava. Il terreno diventa difficile e pericoloso: chiunque vi inizi il turno effettua un Tiro Reazione di Agilità. Con un fallimento subisce `3d8+3` danni da fuoco.
 Se il rito viene ripetuto nello stesso luogo nei giorni successivi:
 - **Dopo 1 settimana:** Si aprono crateri vulcanici e il danno sale a `4d10`.
 - **Dopo 1 mese:** Il danno sale a `5d10` e l'area diventa permanentemente il cuore di un vulcano attivo.
@@ -31,7 +31,7 @@ Se il rito viene ripetuto nello stesso luogo nei giorni successivi:
 * **Durata:** Fino al prossimo Riposo Lungo
 * **Gittata:** Personale
 
-Carichi di energia primordiale un cuore organico. Ingerendolo, riduci di una casella il primo Stress o Punto Ferita segnato in scena da acido, freddo, fulmine o fuoco. Inoltre, una volta per turno, un attacco riuscito infligge `+1d8` danni extra dell'elemento scelto.
+Carichi di energia primordiale un cuore organico. Ingerendolo, riduci di una casella il primo Stress o Punto Ferita marcato in scena da acido, freddo, fulmine o fuoco. Inoltre, una volta per turno, un attacco riuscito infligge `+1d8` danni extra dell'elemento scelto.
 
 ---
 
@@ -42,20 +42,20 @@ Carichi di energia primordiale un cuore organico. Ingerendolo, riduci di una cas
 * **Durata:** fino al termine della scena
 * **Gittata:** Lontana
 
-Imponi un marchio argentato che rivela la creatura anche se invisibile. Il primo attacco di ciascun turno contro la creatura marchiata ottiene Vantaggio e infligge `+1d8` danni radiosi. Alla fine del turno, la creatura effettua un Tiro di Reazione di Istinto; con un fallimento subisce `1d8` danni radiosi e `1d8` danni necrotici. Se viene sconfitta, puoi trasferire il marchio su un nuovo bersaglio spendendo 1 Speranza.
+Imponi un marchio argentato che rivela la creatura anche se invisibile. Il primo attacco di ciascun turno contro la creatura marchiata ottiene Vantaggio e infligge `+1d8` danni radiosi. Alla fine del turno, la creatura effettua un Tiro Reazione di Istinto; con un fallimento subisce `1d8` danni radiosi e `1d8` danni necrotici. Se viene sconfitta, puoi trasferire il marchio su un nuovo bersaglio spendendo 1 Speranza.
 
 ### Reale Miraggio di Sagister
 * **Dominio / Tipo:** Incantesimo (Vera Magia)
 * **Requisiti:** Livello 6 | Costo: 2 Speranze
 * **Tempo di Esecuzione:** 1 ora
-* **Gittata:** Incantatore (Molto Vicina / Cubo)
+* **Gittata:** Incantatore (Prossima / Cubo)
 * **Durata:** Fino al prossimo Riposo Lungo (Estendibile)
 
-Delimiti un'area fino a portata Molto Vicina disponendo i reagenti ai vertici e posizionandoti al centro. Un qualsiasi numero di oggetti, creature ed elementi del terreno a tua scelta diventa invisibile nell'area, mentre un'illusione totale visiva, sonora, termica e olfattiva copre l'intera zona.
+Delimiti un'area fino a portata Prossima disponendo i reagenti ai vertici e posizionandoti al centro. Un qualsiasi numero di oggetti, creature ed elementi del terreno a tua scelta diventa invisibile nell'area, mentre un'illusione totale visiva, sonora, termica e olfattiva copre l'intera zona.
 
 * **Controllo dell'Illusione:** Finché riesci a vedere l'area, puoi usare la tua azione per modificarne i dettagli.
 * **Limiti dell'Illusione:** L'illusione non ha consistenza tattile. Interagire fisicamente con un elemento finto rivela la sua natura illusoria. Gli elementi reali resi invisibili rimangono comunque tangibili e solidi.
-* **Terreno Pericoloso Finto:** Se una creatura interagisce con un rischio illusorio che non esiste nella realtà, deve superare un **Tiro di Reazione di Conoscenza o Istinto (Difficoltà impostata dal GM)** o subire **3d10+3 Danni Psichici** e scoprire la natura dell'illusione.
+* **Terreno Pericoloso Finto:** Se una creatura interagisce con un rischio illusorio che non esiste nella realtà, deve superare un **Tiro Reazione di Conoscenza o Istinto (Difficoltà impostata dal GM)** o subire **3d10+3 Danni Psichici** e scoprire la natura dell'illusione.
 * **Terreno Pericoloso Reale Nascosto:** Se un rischio reale viene nascosto dall'illusione, chi vi entra subisce gli effetti del terreno con **Svantaggio** alla prova per evitarlo.
 * **Indagare l'Illusione:** Una creatura può usare la propria azione per esaminare il miraggio con una prova di Conoscenza o Istinto contro la Difficoltà impostata dal GM. In caso di successo, vede attraverso l'illusione, ma le cose rese invisibili rimangono tali per lei.
 * **Estensione:** Prima che la capacità magica termini, puoi spendere 1 Speranza e consumare un'altra pergamena per prolungare la durata di un ulteriore giorno.

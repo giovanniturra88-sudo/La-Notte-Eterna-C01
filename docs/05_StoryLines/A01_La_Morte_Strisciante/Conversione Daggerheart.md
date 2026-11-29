@@ -155,7 +155,7 @@ La caduta di Silke interrompe la rete criminale e gli esperimenti nelle fogne.
 
 ## Zakara
 ### Ruolo
-Antagonista Sociale
+Antagonista Controparte
 ### Tipo
 Guerriera · Investigatrice · Traditrice
 ### Comportamento
@@ -174,7 +174,7 @@ La sua esposizione distrugge una parte del potere occulto che protegge la necrom
 
 ## Grualk
 ### Ruolo
-Antagonista Sociale
+Antagonista Controparte
 ### Tipo
 Furfante · Contrabbandiere · Sopravvissuto
 ### Comportamento
@@ -198,7 +198,7 @@ I personaggi ottengono informazioni sulla rete criminale e sulla Sezione LVI.
 
 ## Zombie
 ### Ruolo
-Minion
+Seguace
 ### Tipo
 Non Morto
 ### Comportamento

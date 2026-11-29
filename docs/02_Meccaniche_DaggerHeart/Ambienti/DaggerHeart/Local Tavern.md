@@ -7,20 +7,20 @@ type:
 
 **_Sociale di Rango 1.**_ _Una taverna vivace che funge da centro sociale per la sua città._
 
-- **Impulsi:** Offrire opportunità agli avventurieri, alimentare la comunità
+- **Impeti:** Offrire opportunità agli avventurieri, alimentare la comunità
 - **Difficoltà:** 10
 - **Avversari Potenziali:** Guardie (Guardia con Lama, Capo delle Guardie), Mercenari (Devastatore, Mercenario, Lama Incantata, Maestro delle Armi), Mercante
 
 ### CARATTERISTICHE
 
-**_Cosa Si Dice in Città? - Passiva:_** Un PG può chiedere al barista, al personale o agli avventori informazioni su eventi locali, voci e potenziali lavori con un Tiro di Presenza. Con un successo, possono scegliere due dei dettagli seguenti da apprendere — o tre se ottengono un successo critico. Con un fallimento, possono sceglierne uno e segnare uno Stress mentre l'avventore si dilunga su qualcosa di irrilevante. _Chi possiede che tipo di informazioni? Quali pettegolezzi iniziano a spargere i locali sui PG?_
+**_Cosa Si Dice in Città? - Passiva:_** Un PG può chiedere al barista, al personale o agli avventori informazioni su eventi locali, voci e potenziali lavori con un Tiro di Presenza. Con un successo, possono scegliere due dei dettagli seguenti da apprendere — o tre se ottengono un successo critico. Con un fallimento, possono sceglierne uno e marcare uno Stress mentre l'avventore si dilunga su qualcosa di irrilevante. _Chi possiede che tipo di informazioni? Quali pettegolezzi iniziano a spargere i locali sui PG?_
 
 - Una voce affascinante legata al background di un PG
 - Un lavoro promettente per il gruppo, che coinvolge una minaccia o una situazione nelle vicinanze
 - Un folklore locale che ha a che fare con qualcosa che hanno visto
 - Pettegolezzi di città che alludono a un problema della comunità
 
-**_Canta per la Cena - Passiva:_** Un PG può esibirsi una volta per gli ospiti effettuando un Tiro di Presenza. Con un successo, guadagnano **1d4** manciate d'oro (**2d4** se ottengono un successo critico). Con un fallimento, segnano uno Stress. _Che pezzo esegui? Cosa significa quel pezzo per te? Quand'è l'ultima volta che l'hai eseguito davanti a un pubblico?_
+**_Canta per la Cena - Passiva:_** Un PG può esibirsi una volta per gli ospiti effettuando un Tiro di Presenza. Con un successo, guadagnano **1d4** manciate d'oro (**2d4** se ottengono un successo critico). Con un fallimento, marcano uno Stress. _Che pezzo esegui? Cosa significa quel pezzo per te? Quand'è l'ultima volta che l'hai eseguito davanti a un pubblico?_
 
 **_Misterioso Sconosciuto - Azione:_** Rivela uno sconosciuto che nasconde la propria identità, acquattato in un angolo in ombra. _Cosa vuole? Che impressione ha dei PG? Quali tic o accessori ha?_
 

@@ -14,7 +14,7 @@ spellcast_trait: Istinto
 *Sottoclasse della classe:* [[Sorcerer]]
 *Tratto da Incantatore:* **Istinto (Instinct)**
 
-## Descrizione e Priorità
+## Descrizione e Focus
 Incanalare il potere grezzo degli elementi naturali.
 
 ## Caratteristica di Fondazione (Foundation)

@@ -1,12 +1,12 @@
 ---
 type:
   - "[[Creatura]]"
-  - "[[Sociale]]"
+  - "[[Controparte]]"
 ---
 
 ## Spia
 * **Descrizione:** Un agente d'informazione esperto con un dono per trovarsi al posto giusto per spiare i segreti.
-* **Rango:** 2 (Sociale)
+* **Rango:** 2 (Controparte)
 * **Difficoltà:** 15
 * **Soglie di Danno:** 8/17
 * **Punti Ferita:** 4 | **Stress:** 3
@@ -15,14 +15,14 @@ type:
  * **Pugnale:** -2 | Ravvicinata | 2d6+3 fisico
 * **Tratti e Capacità:**
  * **Raccogliere Segreti - Azione:** **Spendere uno Stress** per descrivere come la Spia sa un segreto su un PG nella scena.
- * **Osservatore Silenzioso - Reazione:** Quando un PG o un gruppo discute qualcosa di sensibile, puoi **Segnare uno Stress** per rivelare che la Spia è presente nella scena, osservandoli. Se la Spia lascia la scena per riportare le sue scoperte, guadagni **1d4** Stress.
+ * **Osservatore Silenzioso - Reazione:** Quando un PG o un gruppo discute qualcosa di sensibile, puoi **Marcare uno Stress** per rivelare che la Spia è presente nella scena, osservandoli. Se la Spia lascia la scena per riportare le sue scoperte, guadagni **1d4** Stress.
 
 ```statblock
 layout: DaggerHeart Nemici
 name: "Spia"
 description: "Un agente d'informazione esperto con un dono per trovarsi al posto giusto per spiare i segreti."
 tier: "2"
-ruolo: "Sociale"
+ruolo: "Controparte"
 difficolta: "15"
 hp: "4"
 stress: "3"
@@ -35,5 +35,5 @@ capacita_speciali:
   - name: "Raccogliere Segreti"
     desc: "*- Azione:* Spendere uno Stress per descrivere come la Spia sa un segreto su un PG nella scena."
   - name: "Osservatore Silenzioso"
-    desc: "*- Reazione:* Quando un PG o un gruppo discute qualcosa di sensibile, puoi Segnare uno Stress per rivelare che la Spia è presente nella scena, osservandoli. Se la Spia lascia la scena per riportare le sue scoperte, guadagni 1d4 Stress."
+    desc: "*- Reazione:* Quando un PG o un gruppo discute qualcosa di sensibile, puoi Marcare uno Stress per rivelare che la Spia è presente nella scena, osservandoli. Se la Spia lascia la scena per riportare le sue scoperte, guadagni 1d4 Stress."
 ```

@@ -14,4 +14,4 @@ alias: ["Armatura Fluttuante di Runetan"]
 
 ### TRATTO DELL'ARMATURA
 
-**_Spostamento:_** Quando un attacco ti prende di mira, puoi segnare uno Slot dell'Armatura per infliggere svantaggio al tiro di attacco contro di te.
+**_Spostamento:_** Quando un attacco ti prende di mira, puoi marcare uno Slot dell'Armatura per infliggere svantaggio al tiro attacco contro di te.

@@ -1,5 +1,5 @@
 ---
-alias: ["Manopole Arcane Migliorate"]
+alias: ["Manopole Arcane Perfezionate"]
 categoria: equipaggiamento
 danno: 1d10+6
 gittata: mischia

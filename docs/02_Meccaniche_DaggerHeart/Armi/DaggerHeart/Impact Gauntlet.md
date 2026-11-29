@@ -15,5 +15,5 @@ type:
 
 ### EFFETTO
 
-**_Concussivo:_** Quando un tuo attacco va a segno, puoi spendere una Speranza per spingere il bersaglio fino alla portata Lontana.
+**_Concussivo:_** Quando un tuo attacco va a segno, puoi spendere una Speranza per spingere il bersaglio fino alla distanza Lontana.
 ---

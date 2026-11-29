@@ -13,4 +13,4 @@ tier: 2
 - **Soglie di Danno:** 9 / 20
 - **Punteggio di Armatura:** 4
 
-> Arrampicata: +1 Schivata; puoi camminare sui muri facilmente come sul terreno.
+> Arrampicata: +1 all'Evasione; puoi camminare sui muri facilmente come sul terreno.

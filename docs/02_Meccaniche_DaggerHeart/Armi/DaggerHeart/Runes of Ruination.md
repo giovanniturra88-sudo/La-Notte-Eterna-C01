@@ -15,5 +15,5 @@ type:
 
 ### EFFETTO
 
-**_Doloroso:_** Ogni volta che colpisci con un attacco riuscito, devi segnare uno Stress.
+**_Doloroso:_** Ogni volta che colpisci con un attacco riuscito, devi marcare uno Stress.
 ---

@@ -16,8 +16,8 @@ aliases:
 * **Attacchi:**
  * **Picchiare e Artigliare:** +0 | Ravvicinata | 2d6+2 magico
 * **Tratti e Capacità:**
- * **Orda (1d6+1) - Passiva:** Quando il Branco ha segnato metà o più dei suoi PF, il suo attacco standard infligge 1d6+1 danni magici.
- * **Cacofonia Folle - Azione:** Segnare uno Stress per costringere ogni PG entro portata Prossima a effettuare un Tiro di Reazione d'Istinto. I bersagli che falliscono devono spendere una Speranza o diventare *Vulnerabili* finché non infliggono danni al Branco o il Branco non viene sconfitto.
+ * **Orda (1d6+1) - Passiva:** Quando il Branco ha marcato metà o più dei suoi PF, il suo attacco standard infligge 1d6+1 danni magici.
+ * **Cacofonia Folle - Azione:** Marcare uno Stress per costringere ogni PG entro distanza Prossima a effettuare un Tiro Reazione d'Istinto. I bersagli che falliscono devono spendere una Speranza o diventare *Vulnerabili* finché non infliggono danni al Branco o il Branco non viene sconfitto.
 
 ```statblock
 layout: DaggerHeart Nemici
@@ -35,8 +35,8 @@ attacchi:
     desc: "**+0** | Ravvicinata | **2d6+2** magico"
 tratti:
   - name: "Orda (1d6+1)"
-    desc: "*- Passiva:* Quando il Branco ha segnato metà o più dei suoi PF, il suo attacco standard infligge 1d6+1 danni magici."
+    desc: "*- Passiva:* Quando il Branco ha marcato metà o più dei suoi PF, il suo attacco standard infligge 1d6+1 danni magici."
 capacita_speciali:
   - name: "Cacofonia Folle"
-    desc: "*- Azione:* Segnare uno Stress per costringere ogni PG entro portata Prossima a effettuare un Tiro di Reazione d'Istinto. I bersagli che falliscono devono spendere una Speranza o diventare *Vulnerabili* finché non infliggono danni al Branco o il Branco non viene sconfitto."
+    desc: "*- Azione:* Marcare uno Stress per costringere ogni PG entro distanza Prossima a effettuare un Tiro Reazione d'Istinto. I bersagli che falliscono devono spendere una Speranza o diventare *Vulnerabili* finché non infliggono danni al Branco o il Branco non viene sconfitto."
 ```

@@ -1,5 +1,5 @@
 ---
-alias: ["Pugnale Avanzato"]
+alias: ["Pugnale Superiore"]
 categoria: equipaggiamento
 danno: d8+7
 gittata: mischia

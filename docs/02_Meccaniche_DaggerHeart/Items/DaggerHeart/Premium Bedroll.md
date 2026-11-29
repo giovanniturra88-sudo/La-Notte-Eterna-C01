@@ -7,4 +7,4 @@ type:
 
 **_Item_**
 
-Durante il tempo libero, elimini automaticamente uno Stress.
+Durante l'interludio, elimini automaticamente uno Stress.

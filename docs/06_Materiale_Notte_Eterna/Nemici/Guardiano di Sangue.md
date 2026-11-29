@@ -13,7 +13,7 @@ status: Canonico
  * **Lama Ematica:** **+4** | Ravvicinata | **3d8+7** Tagliente
  * **Esplosione Ematica:** **+3** | Area Ravvicinata | **2d10** Necrotico
 * **Tratti e Capacità:**
- * **Legame di Sangue - Reazione:** Quando un PG entro portata Prossima segna un PF, il Guardiano può segnare 1 Stress per rimuovere 1 PF da sé stesso.
+ * **Legame di Sangue - Reazione:** Quando un PG entro distanza Prossima marca un PF, il Guardiano può marcare 1 Stress per rimuovere 1 PF da sé stesso.
  * **Inviolabile - Passiva:** Il Guardiano ha vantaggio sulle prove per resistere a paura, sonno e veleno.
 
 ```statblock
@@ -34,7 +34,7 @@ attacchi:
     desc: "**+3** | Area Ravvicinata | **2d10** Necrotico"
 tratti:
   - name: "Legame di Sangue"
-    desc: "*- Reazione:* Quando un PG entro portata Prossima segna un PF, il Guardiano può segnare 1 Stress per rimuovere 1 PF da sé stesso."
+    desc: "*- Reazione:* Quando un PG entro distanza Prossima marca un PF, il Guardiano può marcare 1 Stress per rimuovere 1 PF da sé stesso."
   - name: "Inviolabile"
     desc: "*- Passiva:* Il Guardiano ha vantaggio sulle prove per resistere a paura, sonno e veleno."
 ```

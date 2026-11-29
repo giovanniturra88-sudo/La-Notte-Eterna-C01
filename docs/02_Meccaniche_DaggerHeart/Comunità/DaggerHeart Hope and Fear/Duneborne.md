@@ -12,4 +12,4 @@ _I Duneborne sono spesso adattabili, centrati, collaborativi, devoti, allegri e 
 
 ### TRATTO DI COMUNITÀ
 
-**_Oasi:_** Durante un riposo breve, tu o un alleato potete rigirare un dado usato per un movimento di tempo libero e tenere il risultato più alto.
+**_Oasi:_** Durante un riposo breve, tu o un alleato potete rigirare un dado usato per un mossa di interludio e tenere il risultato più alto.

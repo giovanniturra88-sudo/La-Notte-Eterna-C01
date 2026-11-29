@@ -1,12 +1,12 @@
 ---
 type:
   - "[[Creatura]]"
-  - "[[Capo]]"
+  - "[[Condottiero]]"
 ---
 
 ## Tenente della Lama Seghettata
 * **Descrizione:** Un bandito esperto con armature di qualità e una voce forte e occhi astuti.
-* **Rango:** 1 (Capo)
+* **Rango:** 1 (Condottiero)
 * **Difficoltà:** 13
 * **Soglie di Danno:** 7/14
 * **Punti Ferita:** 6 | **Stress:** 3
@@ -14,17 +14,17 @@ type:
 * **Attacchi:**
  * **Giavellotto:** +2 | Ravvicinata | 1d8+3 fisico
 * **Tratti e Capacità:**
- * **Tattico - Azione:** Quando metti a fuoco il Tenente, **Segnare uno Stress** per mettere a fuoco anche due alleati in portata Ravvicinata.
- * **Altri Come Lui - Azione:** Evoca tre Servitori della Lama Seghettata, che appaiono in portata Lontana.
- * **Colpo di Grazia - Azione:** **Spendere una Paura** per effettuare un attacco contro un bersaglio _Vulnerabile_ in portata Ravvicinata. In caso di successo, infliggi **2d6+12** danni fisici e il bersaglio deve segnare uno Stress.
- * **Impulso - Reazione:** Quando il Tenente effettua un attacco riuscito contro un PG, guadagni una Paura.
+ * **Tattico - Azione:** Quando rendi protagonista il Tenente, **Marcare uno Stress** per rendere protagonisti anche due alleati a distanza Ravvicinata.
+ * **Altri Come Lui - Azione:** Evoca tre Servitori della Lama Seghettata, che appaiono a distanza Lontana.
+ * **Colpo di Grazia - Azione:** **Spendere una Paura** per effettuare un attacco contro un bersaglio _Vulnerabile_ a distanza Ravvicinata. In caso di successo, infliggi **2d6+12** danni fisici e il bersaglio deve marcare uno Stress.
+ * **Slancio - Reazione:** Quando il Tenente effettua un attacco riuscito contro un PG, guadagni una Paura.
 
 ```statblock
 layout: DaggerHeart Nemici
 name: "Tenente della Lama Seghettata"
 description: "Un bandito esperto con armature di qualità e una voce forte e occhi astuti."
 tier: "1"
-ruolo: "Capo"
+ruolo: "Condottiero"
 difficolta: "13"
 hp: "6"
 stress: "3"
@@ -35,11 +35,11 @@ attacchi:
     desc: "**+2** | Ravvicinata | **1d8+3** fisico"
 capacita_speciali:
   - name: "Tattico"
-    desc: "*- Azione:* Quando metti a fuoco il Tenente, Segnare uno Stress per mettere a fuoco anche due alleati in portata Ravvicinata."
+    desc: "*- Azione:* Quando rendi protagonista il Tenente, Marcare uno Stress per rendere protagonisti anche due alleati a distanza Ravvicinata."
   - name: "Altri Come Lui"
-    desc: "*- Azione:* Evoca tre Servitori della Lama Seghettata, che appaiono in portata Lontana."
+    desc: "*- Azione:* Evoca tre Servitori della Lama Seghettata, che appaiono a distanza Lontana."
   - name: "Colpo di Grazia"
-    desc: "*- Azione:* Spendere una Paura per effettuare un attacco contro un bersaglio Vulnerabile in portata Ravvicinata. In caso di successo, infliggi 2d6+12 danni fisici e il bersaglio deve segnare uno Stress."
+    desc: "*- Azione:* Spendere una Paura per effettuare un attacco contro un bersaglio Vulnerabile a distanza Ravvicinata. In caso di successo, infliggi 2d6+12 danni fisici e il bersaglio deve marcare uno Stress."
   - name: "Impulso"
     desc: "*- Reazione:* Quando il Tenente effettua un attacco riuscito contro un PG, guadagni una Paura."
 ```

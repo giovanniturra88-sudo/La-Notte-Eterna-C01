@@ -1,5 +1,5 @@
 ---
-alias: ["Ascia Sacra Migliorata"]
+alias: ["Ascia Sacra Perfezionata"]
 categoria: equipaggiamento
 danno: d8+4
 gittata: mischia

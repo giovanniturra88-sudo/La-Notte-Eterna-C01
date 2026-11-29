@@ -26,13 +26,13 @@ Paladini risorti per volere di [[Krea]], che non seguono la via del bene o del m
 ---
 
 ### Specializzazione
-**_Aura dell'Oltretomba:_** Emani un'aura spettrale entro portata **Molto Vicina**. Tutte le creature invisibili o incorporee che entrano nell'area perdono l'incorporeità e diventano visibili a tutti finché vi rimangono.
-**_Cupo Raccolto:_** Una volta per scena, quando un attacco necrotico fa segnare danni Severi, puoi marcare **1 Stress** per ridurre di uno i Punti Ferita che hai segnato dall'ultimo attacco subito.
+**_Aura dell'Oltretomba:_** Emani un'aura spettrale entro portata **Prossima**. Tutte le creature invisibili o incorporee che entrano nell'area perdono l'incorporeità e diventano visibili a tutti finché vi rimangono.
+**_Cupo Raccolto:_** Una volta per scena, quando un attacco necrotico fa marcare danni Severi, puoi marcare **1 Stress** per ridurre di uno i Punti Ferita che hai marcato dall'ultimo attacco subito.
 
 ---
 
 ### Maestria
-**_Avatar della Dama Nera:_** Una volta per riposo lungo puoi spendere **3 Speranze** per assumere la forma scheletrica di [[Krea]] fino alla fine della scena. Puoi volare; una volta durante la trasformazione riduci di una soglia i danni necrotici subiti. Fino a due volte nella scena, quando metti a segno un attacco, cancella **1 Stress**.
+**_Avatar della Dama Nera:_** Una volta per riposo lungo puoi spendere **3 Speranze** per assumere la forma scheletrica di [[Krea]] fino alla fine della scena. Puoi volare; una volta durante la trasformazione riduci di una soglia i danni necrotici subiti. Fino a due volte nella scena, quando metti a marco un attacco, cancella **1 Stress**.
 
 ---
 

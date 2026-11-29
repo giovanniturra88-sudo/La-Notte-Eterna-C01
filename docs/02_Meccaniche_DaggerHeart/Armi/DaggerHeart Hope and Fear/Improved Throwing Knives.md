@@ -12,8 +12,8 @@ tier: 2
 ruolo: "secondaria"
 ---
 
-### Coltelli Lanciabili Migliorati
+### Coltelli Lanciabili Perfezionati
 
-**_Riserva: Puoi lanciare questa arma entro gittata Ravvicinata effettuando un tiro di attacco usando Astuzia_**
+**_Riserva: Puoi lanciare questa arma entro gittata Ravvicinata effettuando un tiro attacco usando Astuzia_**
 
 ---

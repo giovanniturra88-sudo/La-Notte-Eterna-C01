@@ -12,8 +12,8 @@ tier: 3
 ruolo: "primaria"
 ---
 
-### Spada Bastarda Migliorata
+### Spada Bastarda Perfezionata
 
-**_Pesante: Con un successo critico, il bersaglio segna anche uno Stress_**
+**_Pesante: Con un successo critico, il bersaglio marca anche uno Stress_**
 
 ---

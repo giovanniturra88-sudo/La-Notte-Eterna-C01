@@ -12,7 +12,7 @@ tier: 2
 ruolo: "secondaria"
 ---
 
-### Scudo a Rune Migliorato
+### Scudo a Rune Perfezionato
 
 **_Protettivo: +2 al Punteggio di Armatura_**
 

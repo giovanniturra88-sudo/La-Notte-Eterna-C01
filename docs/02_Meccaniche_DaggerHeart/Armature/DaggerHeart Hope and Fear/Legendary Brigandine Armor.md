@@ -13,4 +13,4 @@ tier: 4
 - **Soglie di Danno:** 13 / 35
 - **Punteggio di Armatura:** 6
 
-> Fodera: Segna uno Stress per negare danno Minore.
+> Fodera: Marca uno Stress per negare danno Minore.

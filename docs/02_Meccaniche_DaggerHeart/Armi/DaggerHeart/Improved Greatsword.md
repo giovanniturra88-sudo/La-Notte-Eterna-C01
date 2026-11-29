@@ -1,5 +1,5 @@
 ---
-alias: ["Spadone Migliorato"]
+alias: ["Spadone Perfezionato"]
 categoria: equipaggiamento
 danno: d10+6
 gittata: mischia
@@ -15,5 +15,5 @@ type:
 
 ### EFFETTO
 
-**_Massiccio:_** -1 all'Evasione; in caso di attacco andato a segno, lancia un dado di danno aggiuntivo e scarta il risultato più basso.
+**_Massiccio:_** -1 all'Evasione; in caso di attacco andato a marco, lancia un dado di danno aggiuntivo e scarta il risultato più basso.
 ---

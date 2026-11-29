@@ -22,10 +22,10 @@ Indipendentemente dall'apparenza, tutti i vampiri possiedono abilità potenziate
 ## Caratteristiche della Trasformazione
 
 ### Zanne (Fangs)
-Effettua un attacco usando un tratto a tua scelta per mordere un bersaglio entro portata Mischia. In caso di successo, infliggi **d6 danni fisici** usando la tua Competenza.
+Effettua un attacco usando un tratto a tua scelta per mordere un bersaglio entro distanza Mischia. In caso di successo, infliggi **d6 danni fisici** usando la tua Competenza.
 
 ### Nutrirsi (Feed)
-Dopo un attacco "Zanne" di successo contro una creatura che può sanguinare, puoi marcare uno Stress per nutrirsi. Piazza un numero di gettoni su questa carta uguale al numero di Punti Ferita **che la creatura segna**. Puoi tenere fino a **6 gettoni** alla volta.
+Dopo un attacco "Zanne" di successo contro una creatura che può sanguinare, puoi marcare uno Stress per nutrirsi. Piazza un numero di gettoni su questa carta uguale al numero di Punti Ferita **che la creatura marca**. Puoi tenere fino a **6 gettoni** alla volta.
 
 Prima di effettuare un tiro d'azione, puoi spendere un gettone per rendere il tuo Dado Paura un **d20**. Quando fai un riposo lungo, rimuovi un gettone.
 

@@ -6,11 +6,36 @@ source: DaggerHeart
 
 # Ruolo
 
-Il ruolo tattico di un avversario (Minion, Standard, Furtivo, Orda, Supporto, Sociale, Picchiatore, Leader, Solo) usato per pianificare gli scontri e il costo in Punti Battaglia.
+Il ruolo tattico di un avversario (Bruto, Orda, Condottiero, Seguace, Tiratore, Sicario, Controparte, Solitario, Avversario Base, Supporto) usato per pianificare gli scontri e il costo in Punti Battaglia.
+
+## Costi in Punti Battaglia
+
+| Ruolo | EN | Costo |
+|---|---|---|
+| Seguace | Minion | 1 per ogni gruppo pari alla dimensione del gruppo |
+| Controparte | Social | 1 |
+| Supporto | Support | 1 |
+| Orda | Horde | 2 |
+| Tiratore | Ranged | 2 |
+| Sicario | Skulk | 2 |
+| Avversario Base | Standard | 2 |
+| Condottiero | Leader | 3 |
+| Bruto | Bruiser | 4 |
+| Solitario | Solo | 5 |
+
+Il budget di partenza è **(3 × il numero di PG in combattimento) + 2** Punti Battaglia.
 
 ## Voci correlate
-- [[Minion]]
-- [[Solo]]
+- [[Seguace]]
+- [[Controparte]]
+- [[Supporto]]
+- [[Orda]]
+- [[Tiratore]]
+- [[Sicario]]
+- [[Base]]
+- [[Condottiero]]
+- [[Bruto]]
+- [[Solitario]]
 
 ## Citata da
 ```dataview

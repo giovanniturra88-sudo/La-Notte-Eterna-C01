@@ -1,5 +1,5 @@
 ---
-alias: ["Bastone Maggiore Avanzato"]
+alias: ["Bastone Maggiore Superiore"]
 categoria: equipaggiamento
 danno: d6+6
 gittata: "remoto"

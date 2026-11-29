@@ -1,5 +1,5 @@
 ---
-alias: ["Spadone Avanzato"]
+alias: ["Spadone Superiore"]
 categoria: equipaggiamento
 danno: d10+9
 gittata: mischia

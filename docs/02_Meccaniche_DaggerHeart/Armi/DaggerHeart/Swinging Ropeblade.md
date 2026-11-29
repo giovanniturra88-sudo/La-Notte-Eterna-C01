@@ -15,5 +15,5 @@ type:
 
 ### EFFETTO
 
-**_Aggancio:_** Se il tuo attacco colpisce, puoi spendere una Speranza per Immobilizzare il bersaglio o trascinarlo nella tua portata di Mischia.
+**_Aggancio:_** Se il tuo attacco colpisce, puoi spendere una Speranza per Immobilizzare il bersaglio o trascinarlo nella tua distanza di Mischia.
 ---

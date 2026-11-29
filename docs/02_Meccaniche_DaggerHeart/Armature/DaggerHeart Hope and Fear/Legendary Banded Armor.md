@@ -13,4 +13,4 @@ tier: 4
 - **Soglie di Danno:** 17 / 43
 - **Punteggio di Armatura:** 7
 
-> Massiccio: −1 a Schivata; quando subisci danno Grave, devi segnare uno Stress.
+> Massiccio: −1 all'Evasione; quando subisci danno Grave, devi marcare uno Stress.

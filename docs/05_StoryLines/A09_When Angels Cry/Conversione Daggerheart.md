@@ -181,7 +181,7 @@ Una volta distrutte, le [[Guardia del Dolore]] si condensano in una "Vera Lacrim
 
 ## Anima Struggente
 ### Ruolo
-Minion
+Seguace
 ### Tipo
 Non Morto · Fantasma
 ### Comportamento

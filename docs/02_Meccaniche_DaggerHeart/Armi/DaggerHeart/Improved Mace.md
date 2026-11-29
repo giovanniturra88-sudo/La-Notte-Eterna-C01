@@ -1,5 +1,5 @@
 ---
-alias: ["Mazza Migliorata"]
+alias: ["Mazza Perfezionata"]
 categoria: equipaggiamento
 danno: d8+4
 gittata: mischia

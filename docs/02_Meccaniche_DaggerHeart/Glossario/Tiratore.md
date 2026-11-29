@@ -4,12 +4,13 @@ type:
 source: DaggerHeart
 ---
 
-# Standard
+# Tiratore
 
-Ruolo: avversario nella media, con statistiche nella norma del rango.
+Ruolo (Ranged, 2 Punti Battaglia): avversario fragile negli scontri ravvicinati ma capace di attaccare a distanza infliggendo danni elevati.
 
 ## Voci correlate
 - [[Ruolo]]
+- [[Lontano]]
 
 ## Citata da
 ```dataview

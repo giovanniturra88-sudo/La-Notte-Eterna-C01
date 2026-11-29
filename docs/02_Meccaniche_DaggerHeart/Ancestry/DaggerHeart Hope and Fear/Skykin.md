@@ -11,8 +11,8 @@ source: DaggerHeart Hope and Fear
 
 ## Tratti Ancestrali (Meccaniche Daggerheart)
 
-- **Forza del Temporale (Gale Force)**: Marca uno Stress per evocare una raffica di vento che trasporta te o un alleato entro portata Ravvicinata fino a portata Molto Lontana. Inoltre, puoi sempre controllare la velocità con cui cadi.
-- **Occhio del Temporale (Eye of the Storm)**: Spendi 2 Speranze per concedere a te o a un alleato entro portata Mischia un bonus di +1 all'Evasione finché subisci danno Grave o finché usi di nuovo questa caratteristica.
+- **Forza del Temporale (Gale Force)**: Marca uno Stress per evocare una raffica di vento che trasporta te o un alleato entro distanza Ravvicinata fino a portata Remota. Inoltre, puoi sempre controllare la velocità con cui cadi.
+- **Occhio del Temporale (Eye of the Storm)**: Spendi 2 Speranze per concedere a te o a un alleato entro distanza Mischia un bonus di +1 all'Evasione finché subisci danno Grave o finché usi di nuovo questa caratteristica.
 
 ## Integrazione in La Notte Eterna
 - **Presenza nel Mondo**: Gli Skykin sono visti come figure enigmatiche — a volte alleati, a volte nemici. La loro natura mutevole e difficile da afferrare li rende perfetti per spionaggio ed evasioni. Le fazioni che li comprendono sanno quanto sia preziosa la loro lealtà.

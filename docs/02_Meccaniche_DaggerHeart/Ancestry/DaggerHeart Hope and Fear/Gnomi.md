@@ -12,7 +12,7 @@ source: DaggerHeart Hope and Fear
 ## Tratti Ancestrali (Meccaniche Daggerheart)
 
 - **Dita Agili (Nimble Fingers)**: Quando effettui un Tiro di Destrezza (Finesse Roll), puoi spendere 2 Speranze per rigirare il tuo Dado Speranza.
-- **Passo Scintillante (Flicker Step)**: Una volta per scena, puoi teleportarti a un punto che puoi vedere entro portata Lontana.
+- **Passo Scintillante (Flicker Step)**: Una volta per scena, puoi teleportarti a un punto che puoi vedere entro distanza Lontana.
 
 ## Integrazione in La Notte Eterna
 - **Presenza nel Mondo**: Gli Gnomi sono figure onnipresenti ma sottovalutate — spesso visti come semplici artigiani o messaggeri, ma la loro capacità di teleportazione li rende preziosi per operazioni delicate. Le fazioni più astute li cercano attivamente come agenti.

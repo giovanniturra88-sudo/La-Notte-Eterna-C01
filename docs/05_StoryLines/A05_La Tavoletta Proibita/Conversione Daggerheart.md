@@ -175,7 +175,7 @@ Liberato dall'influsso di Marut, Alastro cessa di rubare energia vitale.
 
 ## Crompon Salistrade
 ### Ruolo
-Antagonista Sociale
+Antagonista Controparte
 ### Tipo
 Reggente · Incantatore · Politico
 ### Comportamento
@@ -197,7 +197,7 @@ La sua corruzione viene smascherata o coperta, a seconda delle scelte dei person
 
 ## Stolkra Camperk
 ### Ruolo
-Antagonista Sociale
+Antagonista Controparte
 ### Tipo
 Proprietaria Terriera · Tiranna · Ambiziosa
 ### Comportamento
@@ -220,7 +220,7 @@ La sua ambizione viene frustrata o la famiglia Camperk viene screditata.
 
 ## Smarrito
 ### Ruolo
-Minion
+Seguace
 ### Tipo
 Non Morto
 ### Comportamento
@@ -237,7 +237,7 @@ Gli smarriti servono a consumare risorse e aumentare la tensione.
 
 ## Scheletro
 ### Ruolo
-Minion
+Seguace
 ### Tipo
 Non Morto
 ### Comportamento
@@ -254,7 +254,7 @@ Gli scheletri servono a consumare risorse e aumentare la tensione.
 
 ## Melma Grigia
 ### Ruolo
-Minion
+Seguace
 ### Tipo
 Abominio
 ### Comportamento

@@ -23,10 +23,10 @@ La Teurgia permette al Summoner di canalizzare il divino e la luce, evocando ang
 Puoi evocare un *Angelo Custode* (Guardian Angel) nel tuo **Secondo Cerchio** di evocazione.
 
 #### Presenza Angelica (Angelic Presence)
-Finché il tuo *Angelo Custode* è attivo, tu e tutti gli alleati entro portata Ravvicinata (Close) ottenete un bonus di **+1** al vostro **Punteggio di Armatura** (Armor Score).
+Finché il tuo *Angelo Custode* è attivo, tu e tutti gli alleati entro distanza Ravvicinata (Close) ottenete un bonus di **+1** al vostro **Punteggio di Armatura** (Armor Score).
 
 #### Colpo della Speranza (Hopeful Strike)
-Quando tu o un alleato entro portata Ravvicinata dal tuo *Angelo Custode* ottenete un successo su un Tiro d'Azione con Speranza, puoi scegliere di spendere **1 Speranza** per far eliminare **1 Stress** a quel personaggio.
+Quando tu o un alleato entro distanza Ravvicinata dal tuo *Angelo Custode* ottenete un successo su un Tiro d'Azione con Speranza, puoi scegliere di spendere **1 Speranza** per far eliminare **1 Stress** a quel personaggio.
 
 ---
 
@@ -36,10 +36,10 @@ Quando tu o un alleato entro portata Ravvicinata dal tuo *Angelo Custode* ottene
 Puoi evocare un *Arcangelo* (Archangel) nel tuo **Terzo Cerchio** di evocazione.
 
 #### Comandante Divino (Divine Commander)
-Puoi **spendere 1 Speranza** per ordinare al tuo *Arcangelo* di volare verso un alleato entro portata Lontana (Far) e ridurre di **1d8** il danno in arrivo su di lui.
+Puoi **spendere 1 Speranza** per ordinare al tuo *Arcangelo* di volare verso un alleato entro distanza Lontana (Far) e ridurre di **1d8** il danno in arrivo su di lui.
 
 #### Aiuto Celeste (Heavenly Help)
-Il tuo *Arcangelo* può aiutare un alleato entro portata Lontana su un Tiro d'Azione, senza che tu debba spendere Speranza per farlo.
+Il tuo *Arcangelo* può aiutare un alleato entro distanza Lontana su un Tiro d'Azione, senza che tu debba spendere Speranza per farlo.
 
 ---
 

@@ -15,6 +15,6 @@ Mentre indossa il mantello, il personaggio può attraversare creature e oggetti 
 Se conclude una scena all'interno di un oggetto solido, subisce **d10 danni magici** e viene espulso nello spazio libero più vicino. Mentre indossa il mantello non può mangiare né bere.
 
 ## Prezzo dell'Inconsistenza
-Alla fine di ogni terza scena consecutiva passata indossando il mantello, il portatore effettua un Tiro di Reazione di Forza contro la Difficoltà del GM. Con Speranza può continuare a indossarlo; con Paura il mantello si impossessa della sua forma materiale e il personaggio diventa un PNG sotto il controllo del GM fino alla rimozione della maledizione.
+Alla fine di ogni terza scena consecutiva passata indossando il mantello, il portatore effettua un Tiro Reazione di Forza contro la Difficoltà del GM. Con Speranza può continuare a indossarlo; con Paura il mantello si impossessa della sua forma materiale e il personaggio diventa un PNG sotto il controllo del GM fino alla rimozione della maledizione.
 
 Il mantello allora può essere rimosso soltanto compiendo un rituale di purificazione, distruggendo o placando la volontà che lo anima. Il successo richiede una Prova o una serie di Prove stabilite dal GM e una perdita significativa o una verità rivelata.

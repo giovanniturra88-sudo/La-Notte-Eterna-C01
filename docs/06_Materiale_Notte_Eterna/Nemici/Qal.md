@@ -4,7 +4,7 @@ status: Canonico
 ---
 ## Qal
 * **Descrizione:** Demone volatile d'ombra e piume scure che nidifica nelle rovine abbandonate.
-* **Rango:** 1 (Furtivo)
+* **Rango:** 1 (Sicario)
 * **Difficoltà:** 12
 * **Soglie di Danno:** 5/8
 * **Punti Ferita:** 3 | **Stress:** 2
@@ -19,7 +19,7 @@ layout: DaggerHeart Nemici
 name: "Qal"
 description: "Demone volatile d'ombra e piume scure che nidifica nelle rovine abbandonate."
 tier: "1"
-ruolo: "Furtivo"
+ruolo: "Sicario"
 difficolta: "12"
 hp: "3"
 stress: "2"

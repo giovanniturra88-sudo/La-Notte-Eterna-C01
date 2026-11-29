@@ -1,12 +1,12 @@
 ---
 type:
   - "[[Creatura]]"
-  - "[[Standard]]"
+  - "[[Base]]"
 ---
 
 ## Mechanorb
 * **Descrizione:** Una sfera a orologeria fluttuante, con arti telescopici, proveniente da un regno di macchine e metallo.
-* **Rango:** 1 (Standard)
+* **Rango:** 1 (Base)
 * **Difficoltà:** 12
 * **Soglie di Danno:** 5/10
 * **Punti Ferita:** 4 | **Stress:** 3
@@ -14,7 +14,7 @@ type:
 * **Attacchi:**
  * **Ago:** +1 | Ravvicinata | 1d10+1 fisico
 * **Tratti e Capacità:**
- * **Mente Collettiva - Passiva:** Il Mechanorb guadagna un bonus di +1 alla sua Difficoltà per ogni altro Mechanorb entro portata Ravvicinata.
+ * **Mente Collettiva - Passiva:** Il Mechanorb guadagna un bonus di +1 alla sua Difficoltà per ogni altro Mechanorb entro distanza Ravvicinata.
  * **Tattiche Adattive - Passiva: Riserva.** Quando il Mechanorb fallisce un tiro d'attacco, aggiungi un gettone alla Riserva del Mechanorb. Tutti i Mechanorb nella scena guadagnano un bonus ai tiri d'attacco pari al numero di gettoni nella Riserva del Mechanorb. Rimuovi tutti i gettoni quando un qualsiasi Mechanorb subisce danni Gravi o viene sconfitto.
 
 ```statblock
@@ -22,7 +22,7 @@ layout: DaggerHeart Nemici
 name: "Mechanorb"
 description: "Una sfera a orologeria fluttuante, con arti telescopici, proveniente da un regno di macchine e metallo."
 tier: "1"
-ruolo: "Standard"
+ruolo: "Base"
 difficolta: "12"
 hp: "4"
 stress: "3"
@@ -33,7 +33,7 @@ attacchi:
     desc: "**+1** | Ravvicinata | **1d10+1** fisico"
 tratti:
   - name: "Mente Collettiva"
-    desc: "*- Passiva:* Il Mechanorb guadagna un bonus di +1 alla sua Difficoltà per ogni altro Mechanorb entro portata Ravvicinata."
+    desc: "*- Passiva:* Il Mechanorb guadagna un bonus di +1 alla sua Difficoltà per ogni altro Mechanorb entro distanza Ravvicinata."
   - name: "Tattiche Adattive"
     desc: "*- Passiva: Riserva.* Quando il Mechanorb fallisce un tiro d'attacco, aggiungi un gettone alla Riserva del Mechanorb. Tutti i Mechanorb nella scena guadagnano un bonus ai tiri d'attacco pari al numero di gettoni nella Riserva del Mechanorb. Rimuovi tutti i gettoni quando un qualsiasi Mechanorb subisce danni Gravi o viene sconfitto."
 ```

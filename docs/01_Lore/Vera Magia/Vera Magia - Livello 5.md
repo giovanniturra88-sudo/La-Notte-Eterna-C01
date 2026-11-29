@@ -15,9 +15,9 @@ status: Da adattare
 * **Costo:** 2 Speranze
 * **Tiro:** Incantesimo contro Evasione
 * **Durata:** Istantaneo
-* **Gittata:** Molto Lontana
+* **Gittata:** Remota
 
-Un'unica imponente lancia di pura energia arcana trafigge un bersaglio: con successo infliggi `4d10+4` danni magici. L'esplosione risultante investe le creature entro portata Molto Vicina; esse effettuano un Tiro di Reazione di Forza per evitare di essere spinte e subiscono `2d8` danni magici, dimezzati se riescono.
+Un'unica imponente lancia di pura energia arcana trafigge un bersaglio: con successo infliggi `4d10+4` danni magici. L'esplosione risultante investe le creature entro portata Prossima; esse effettuano un Tiro Reazione di Forza per evitare di essere spinte e subiscono `2d8` danni magici, dimezzati se riescono.
 
 ---
 
@@ -26,10 +26,10 @@ Un'unica imponente lancia di pura energia arcana trafigge un bersaglio: con succ
 * **Costo:** 2 Speranze
 * **Tiro:** Incantesimo contro Evasione
 * **Durata:** fino al termine della scena
-* **Gittata:** Molto Vicina
+* **Gittata:** Prossima
 
 Crea una frusta d'energia arcana che infligge `2d10` danni magici. Nei turni successivi puoi usarla senza ritirare il costo iniziale:
-- **Afferrare o scagliare:** Dopo un tiro riuscito, trascina o spingi una creatura di una portata Molto Vicina e infliggi `2d8` danni magici.
+- **Afferrare o scagliare:** Dopo un tiro riuscito, trascina o spingi una creatura di una portata Prossima e infliggi `2d8` danni magici.
 - **Bloccare:** La creatura viene **Trattenuta** fino alla fine del proprio turno successivo e subisce `2d8` danni magici.
 - **Scarica Arcana:** Consumi la frusta per un colpo finale che infligge `4d10+4` danni magici.
 
@@ -38,11 +38,11 @@ Crea una frusta d'energia arcana che infligge `2d10` danni magici. Nei turni suc
 ### Fulmine Istantaneo di Fahrn
 * **Livello:** 5
 * **Costo:** 2 Speranze
-* **Tiro Incantesimo:** Automatico / Tiro di Reazione del Bersaglio
+* **Tiro Incantesimo:** Automatico / Tiro Reazione del Bersaglio
 * **Durata:** Istantaneo
-* **Gittata:** Molto Lontana (entro il raggio visivo/mappa)
+* **Gittata:** Remota (entro il raggio visivo/mappa)
 
-Schioccando le dita guidi un fulmine dal cielo su un bersaglio che conosci. Il bersaglio deve effettuare un Tiro di Reazione di Forza: subisce `4d10+3` danni magici da fulmine (metà se supera la prova).
+Schioccando le dita guidi un fulmine dal cielo su un bersaglio che conosci. Il bersaglio deve effettuare un Tiro Reazione di Forza: subisce `4d10+3` danni magici da fulmine (metà se supera la prova).
 
 ---
 
@@ -53,7 +53,7 @@ Schioccando le dita guidi un fulmine dal cielo su un bersaglio che conosci. Il b
 * **Durata:** 1 Scena
 * **Gittata:** Mischia / Personale
 
-Fornisce a te o a un alleato visioni del futuro immediato. Per la scena, il bersaglio ottiene Vantaggio ai Tiri di Reazione. Una volta, quando un attacco lo manca, può spostarsi di una portata Molto Vicina senza provocare attacchi.
+Fornisce a te o a un alleato visioni del futuro immediato. Per la scena, il bersaglio ottiene Vantaggio ai Tiri Reazione. Una volta, quando un attacco lo manca, può spostarsi di una portata Prossima senza provocare attacchi.
 
 ---
 

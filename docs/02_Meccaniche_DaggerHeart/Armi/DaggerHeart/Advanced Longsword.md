@@ -1,5 +1,5 @@
 ---
-alias: ["Spada Lunga Avanzata"]
+alias: ["Spada Lunga Superiore"]
 categoria: equipaggiamento
 danno: d10+9
 gittata: mischia

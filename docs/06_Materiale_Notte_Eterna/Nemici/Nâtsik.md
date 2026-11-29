@@ -4,7 +4,7 @@ status: Canonico
 ---
 ## Nâtsik
 * **Descrizione:** Creatura rettiliana anfibia che caccia nelle paludi e lungo i fiumi sommersi di Neir.
-* **Rango:** 2 (Furtivo)
+* **Rango:** 2 (Sicario)
 * **Difficoltà:** 13
 * **Soglie di Danno:** 7/14
 * **Punti Ferita:** 4 | **Stress:** 3
@@ -19,7 +19,7 @@ layout: DaggerHeart Nemici
 name: "Nâtsik"
 description: "Creatura rettiliana anfibia che caccia nelle paludi e lungo i fiumi sommersi di Neir."
 tier: "2"
-ruolo: "Furtivo"
+ruolo: "Sicario"
 difficolta: "13"
 hp: "4"
 stress: "3"

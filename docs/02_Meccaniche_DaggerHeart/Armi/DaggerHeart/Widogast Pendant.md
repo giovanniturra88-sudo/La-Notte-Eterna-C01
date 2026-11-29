@@ -15,5 +15,5 @@ type:
 
 ### EFFETTO
 
-**_Flessione del Tempo:_** Puoi scegliere il bersaglio del tuo attacco dopo aver effettuato il tiro di attacco.
+**_Flessione del Tempo:_** Puoi scegliere il bersaglio del tuo attacco dopo aver effettuato il tiro attacco.
 ---

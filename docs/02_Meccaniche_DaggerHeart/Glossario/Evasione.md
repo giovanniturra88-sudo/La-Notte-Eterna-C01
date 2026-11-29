@@ -6,7 +6,7 @@ source: DaggerHeart
 
 # Evasione
 
-La difesa passiva di un personaggio (analoga alla CA di D&D): il valore che gli attaccanti devono battere con un tiro di attacco.
+La difesa passiva di un personaggio (analoga alla CA di D&D): il valore che gli attaccanti devono battere con un tiro attacco.
 
 ## Voci correlate
 - [[Armatura]]

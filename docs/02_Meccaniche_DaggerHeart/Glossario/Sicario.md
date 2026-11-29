@@ -4,9 +4,9 @@ type:
 source: DaggerHeart
 ---
 
-# Furtivo
+# Sicario
 
-Ruolo (Skulk): avversario agile che colpisce e si sposta, spesso elusivo.
+Ruolo (Skulk, 2 Punti Battaglia): avversario che manovra e sfrutta le opportunità per tendere imboscate.
 
 ## Voci correlate
 - [[Ruolo]]

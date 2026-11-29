@@ -14,6 +14,6 @@ ruolo: "primaria"
 
 ### Pistola a Rune Leggendaria
 
-**_Ricarica: Dopo un attacco, tira un d6. Con un risultato di 1, devi segnare uno Stress per ricaricare_**
+**_Ricarica: Dopo un attacco, tira un d6. Con un risultato di 1, devi marcare uno Stress per ricaricare_**
 
 ---

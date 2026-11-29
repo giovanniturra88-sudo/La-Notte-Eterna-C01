@@ -14,4 +14,4 @@ alias: ["Armatura di Opale Veritas"]
 
 ### TRATTO DELL'ARMATURA
 
-**_Ricerca della Verità:_** Questa armatura si illumina quando un'altra creatura entro portata Ravvicinata pronuncia una menzogna.
+**_Ricerca della Verità:_** Questa armatura si illumina quando un'altra creatura entro distanza Ravvicinata pronuncia una menzogna.

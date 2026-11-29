@@ -4,4 +4,4 @@ type: "[[Consumabile]]"
 
 # Polvere Esplosiva
 
-Segna uno Stress ed elimina un Punto Ferita.
+Marca uno Stress ed elimina un Punto Ferita.

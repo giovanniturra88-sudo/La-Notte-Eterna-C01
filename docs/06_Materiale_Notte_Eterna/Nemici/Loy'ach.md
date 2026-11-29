@@ -12,7 +12,7 @@ status: Canonico
 * **Attacchi:**
  * **Morso delle Ombre:** **+3** | Ravvicinata | **2d8+5** Necrotico
 * **Tratti e Capacità:**
- * **Inseguitore Implacabile - Passiva:** Il Loy’ach individua automaticamente una creatura ferita che conosce entro portata Lontana e ha vantaggio sui tiri per seguirne le tracce.
+ * **Inseguitore Implacabile - Passiva:** Il Loy’ach individua automaticamente una creatura ferita che conosce entro distanza Lontana e ha vantaggio sui tiri per seguirne le tracce.
 
 ```statblock
 layout: DaggerHeart Nemici
@@ -30,5 +30,5 @@ attacchi:
     desc: "**+3** | Ravvicinata | **2d8+5** Necrotico"
 tratti:
   - name: "Inseguitore Implacabile"
-    desc: "*- Passiva:* Il Loy’ach individua automaticamente una creatura ferita che conosce entro portata Lontana e ha vantaggio sui tiri per seguirne le tracce."
+    desc: "*- Passiva:* Il Loy’ach individua automaticamente una creatura ferita che conosce entro distanza Lontana e ha vantaggio sui tiri per seguirne le tracce."
 ```

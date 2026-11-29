@@ -15,4 +15,4 @@ tier: 4
 
 ### CARATTERISTICHE
 
-**_Caratteristiche Ibride:_** Per trasformarti in questa creatura, **segna 2 Stress aggiuntivi.** Scegli tre opzioni di Forma Bestiale qualsiasi dai Rango 1-3. Scegli un totale di cinque vantaggi e tre caratteristiche da quelle opzioni.
+**_Caratteristiche Ibride:_** Per trasformarti in questa creatura, **marca 2 Stress aggiuntivi.** Scegli tre opzioni di Forma Bestiale qualsiasi dai Rango 1-3. Scegli un totale di cinque vantaggi e tre caratteristiche da quelle opzioni.

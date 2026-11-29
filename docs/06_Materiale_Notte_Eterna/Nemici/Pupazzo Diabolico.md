@@ -4,7 +4,7 @@ status: Canonico
 ---
 ## Pupazzo Diabolico
 * **Descrizione:** Costrutto animato da una maligna entità spirituale, apparentemente un giocattolo innocuo.
-* **Rango:** 1 (Furtivo)
+* **Rango:** 1 (Sicario)
 * **Difficoltà:** 13
 * **Soglie di Danno:** 4/8
 * **Punti Ferita:** 3 | **Stress:** 3
@@ -19,7 +19,7 @@ layout: DaggerHeart Nemici
 name: "Pupazzo Diabolico"
 description: "Costrutto animato da una maligna entità spirituale, apparentemente un giocattolo innocuo."
 tier: "1"
-ruolo: "Furtivo"
+ruolo: "Sicario"
 difficolta: "13"
 hp: "3"
 stress: "3"

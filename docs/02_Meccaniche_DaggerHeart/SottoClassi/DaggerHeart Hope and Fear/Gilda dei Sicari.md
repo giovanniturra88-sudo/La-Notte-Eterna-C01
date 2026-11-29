@@ -19,7 +19,7 @@ La Gilda degli Esecutori raccoglie quegli assassini che dedicano se stessi alla 
 ## Caratteristiche di Fondazione (Rango 1)
 
 ### Primo Colpo (First Strike)
-La prima volta in una scena che metti a segno un attacco con successo, infliggi **danni raddoppiati** (raddoppia il totale del danno prima di confrontarlo con le soglie del bersaglio).
+La prima volta in una scena che metti a marco un attacco con successo, infliggi **danni raddoppiati** (raddoppia il totale del danno prima di confrontarlo con le soglie del bersaglio).
 
 ### Agguato (Ambush)
 La tua caratteristica di classe _Marchiato per la Morte_ (Marked for Death) utilizza d6 invece di d4 per i dadi di danno extra.

@@ -14,6 +14,6 @@ ruolo: "primaria"
 
 ### Scettro del Gigante
 
-**_Schiacciante: Con un successo critico, il bersaglio viene atterrato e segna uno Stress_**
+**_Schiacciante: Con un successo critico, il bersaglio viene atterrato e marca uno Stress_**
 
 ---

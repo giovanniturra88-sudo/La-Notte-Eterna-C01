@@ -14,6 +14,6 @@ ruolo: "primaria"
 
 ### Bastone dell'Arco
 
-**_Rimbalzo: Segna qualsiasi numero di Stress per colpire altrettante creature aggiuntive in gittata_**
+**_Rimbalzo: Marca qualsiasi numero di Stress per colpire altrettante creature aggiuntive in gittata_**
 
 ---

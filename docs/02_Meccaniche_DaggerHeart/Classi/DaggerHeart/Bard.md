@@ -21,7 +21,7 @@ I bardi sono i maestri della captazione e del fascino in tutti i regni. Esperti 
 # Speranza
 
 ## Caratteristica Speranza
-**_Fare Scena:_** Spendi 3 Speranze per Distrarre temporaneamente un bersaglio entro portata Ravvicinata, infliggendogli una penalità di -2 alla sua Difficoltà.
+**_Fare Scena:_** Spendi 3 Speranze per Distrarre temporaneamente un bersaglio entro distanza Ravvicinata, infliggendogli una penalità di -2 alla sua Difficoltà.
 
 # Sottoclassi
 Scegli tra la sottoclasse del [[Trovatore]] o del [[Oratore]] (o [[06_Materiale_Notte_Eterna/SottoClassi/Danse Macabre|Danse Macabre]] da [[La Notte Eterna]]).

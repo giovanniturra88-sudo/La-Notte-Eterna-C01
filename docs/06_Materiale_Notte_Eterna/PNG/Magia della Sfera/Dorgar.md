@@ -23,9 +23,9 @@ Dorgar è il Principe di Valle Nuvolosa, il campione che nell'anno 6487 E.S. aff
 
 ### Mosse
 - **Granito Inamovibile: non può essere spostato contro la sua volontà mentre è in piedi.**
-- **Impatto Sismico - Azione: crea un pericolo in un'area Molto Vicina. Ogni PG nella zona sceglie se subire l'attacco standard o marcare 1 Stress e finire Vulnerabile fino al proprio prossimo turno.**
+- **Impatto Sismico - Azione: crea un pericolo in un'area Prossima. Ogni PG nella zona sceglie se subire l'attacco standard o marcare 1 Stress e finire Vulnerabile fino al proprio prossimo turno.**
 - **Proteggere l'Alleato - Reazione: quando un alleato entro portata Vicina verrebbe colpito, Dorgar si interpone e subisce i danni al suo posto.**
-- **Frattura della Montagna - Paura: spendi 2 Paura; l'attacco colpisce tutti i bersagli Vicini e lascia l'area Difficile fino alla fine della scena.**
+- **Frattura della Montagna - Paura: spendi 2 Paure; l'attacco colpisce tutti i bersagli Vicini e lascia l'area Difficile fino alla fine della scena.**
 
 ## Storia, leggenda e uso narrativo
 

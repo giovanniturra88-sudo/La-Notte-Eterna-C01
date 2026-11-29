@@ -1,27 +1,27 @@
 ---
 type:
   - "[[Creatura]]"
-  - "[[Minion]]"
+  - "[[Seguace]]"
 ---
 
 ## Zombie Marcio
 * **Descrizione:** Un cadavere in decomposizione che si muove verso la preda.
-* **Rango:** 1 (Minion)
+* **Rango:** 1 (Seguace)
 * **Difficoltà:** 8
 * **Soglie di Danno:** Nessuna
 * **Punti Ferita:** 1 | **Stress:** 1
 * **Attacchi:**
  * **Morso:** -3 | Ravvicinata | 2 fisico
 * **Tratti e Capacità:**
- * **Minion (3) - Passiva:** Lo Zombie è sconfitto quando subisce qualsiasi danno. Per ogni 3 danni che un PG infligge allo Zombie, sconfiggi un Minion aggiuntivo in portata dell'attacco che avrebbe avuto successo.
- * **Attacco di Gruppo - Azione:** **Spendere una Paura** per scegliere un bersaglio e mettere a fuoco tutti gli Zombie Marcio in portata Ravvicinata. Quei Minion si muovono in portata Ravvicinata del bersaglio ed effettuano un solo tiro d'attacco condiviso. In caso di successo, infliggono 2 danni fisici ciascuno. Combina i danni.
+ * **Seguace (3) - Passiva:** Lo Zombie è sconfitto quando subisce qualsiasi danno. Per ogni 3 danni che un PG infligge allo Zombie, sconfiggi un Seguace aggiuntivo in portata dell'attacco che avrebbe avuto successo.
+ * **Attacco di Gruppo - Azione:** **Spendere una Paura** per scegliere un bersaglio e rendere protagonisti tutti gli Zombie Marcio a distanza Ravvicinata. Quei Seguaci si muovono a distanza Ravvicinata del bersaglio ed effettuano un solo tiro d'attacco condiviso. In caso di successo, infliggono 2 danni fisici ciascuno. Combina i danni.
 
 ```statblock
 layout: DaggerHeart Nemici
 name: "Zombie Marcio"
 description: "Un cadavere in decomposizione che si muove verso la preda."
 tier: "1"
-ruolo: "Minion"
+ruolo: "Seguace"
 difficolta: "8"
 hp: "1"
 stress: "1"
@@ -30,9 +30,9 @@ attacchi:
   - name: "Morso"
     desc: "**-3** | Ravvicinata | **2** fisico"
 tratti:
-  - name: "Minion (3)"
-    desc: "*- Passiva:* Lo Zombie è sconfitto quando subisce qualsiasi danno. Per ogni 3 danni che un PG infligge allo Zombie, sconfiggi un Minion aggiuntivo in portata dell'attacco che avrebbe avuto successo."
+  - name: "Seguace (3)"
+    desc: "*- Passiva:* Lo Zombie è sconfitto quando subisce qualsiasi danno. Per ogni 3 danni che un PG infligge allo Zombie, sconfiggi un Seguace aggiuntivo in portata dell'attacco che avrebbe avuto successo."
 capacita_speciali:
   - name: "Attacco di Gruppo"
-    desc: "*- Azione:* Spendere una Paura per scegliere un bersaglio e mettere a fuoco tutti gli Zombie Marcio in portata Ravvicinata. Quei Minion si muovono in portata Ravvicinata del bersaglio ed effettuano un solo tiro d'attacco condiviso. In caso di successo, infliggono 2 danni fisici ciascuno. Combina i danni."
+    desc: "*- Azione:* Spendere una Paura per scegliere un bersaglio e rendere protagonisti tutti gli Zombie Marcio a distanza Ravvicinata. Quei Seguaci si muovono a distanza Ravvicinata del bersaglio ed effettuano un solo tiro d'attacco condiviso. In caso di successo, infliggono 2 danni fisici ciascuno. Combina i danni."
 ```

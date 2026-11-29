@@ -22,7 +22,7 @@ Questa trasformazione adatta [[Vampire]] per una campagna nella quale la luce so
 
 ### Creazione e contagio
 
-Una creatura viva che subisce un morso consenziente o nel corso di un sacrificio può rifiutarlo con un Tiro di Reazione di *Presenza*. In caso di fallimento riceve un Contrassegno del Contagio. Un rituale purificatore o la distruzione del creatore entro il riposo lungo successivo elimina il contrassegno; altrimenti il personaggio applica questa trasformazione dopo una scena di morte e rinascita decisa dal GM.
+Una creatura viva che subisce un morso consenziente o nel corso di un sacrificio può rifiutarlo con un Tiro Reazione di *Presenza*. In caso di fallimento riceve un Contrassegno del Contagio. Un rituale purificatore o la distruzione del creatore entro il riposo lungo successivo elimina il contrassegno; altrimenti il personaggio applica questa trasformazione dopo una scena di morte e rinascita decisa dal GM.
 
 ### Zanne e nutrimento
 

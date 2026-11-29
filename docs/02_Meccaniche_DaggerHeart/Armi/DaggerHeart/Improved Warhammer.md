@@ -1,5 +1,5 @@
 ---
-alias: ["Martello da Guerra Migliorato"]
+alias: ["Martello da Guerra Perfezionato"]
 categoria: equipaggiamento
 danno: d12+6
 gittata: mischia

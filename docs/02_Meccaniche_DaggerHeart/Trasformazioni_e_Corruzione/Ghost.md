@@ -27,7 +27,7 @@ Alcuni fantasmi tornano per vendetta, altri per salvare un caro, e altri per inc
 Lavora con il GM per decidere quale scopo o desiderio ti tiene vincolato al Piano Mortale. Quando lo soddisfi, oltrepassi il velo della morte.
 
 ### Etereo (Ephemeral)
-Il tuo corpo ondeggia tra corporeità e incipienza. Sei **resistente** ai danni fisici, subisci danni magici doppi, e puoi segnare 2 Stress per momentaneamente attraversare un oggetto solido.
+Il tuo corpo ondeggia tra corporeità e incipienza. Sei **resistente** ai danni fisici, subisci danni magici doppi, e puoi marcare 2 Stress per momentaneamente attraversare un oggetto solido.
 
 I Fantasmi sono specificamente suscettibili agli effetti della magia.
 

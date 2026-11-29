@@ -7,9 +7,9 @@ Tipologia Carta: "[[Incantesimo]]"
 Titolo Inglese: Force of Nature
 ---
 
-**Segna uno Stress** per trasformarti in un potente spirito naturale, ottenendo i seguenti vantaggi:
+**Marca uno Stress** per trasformarti in un potente spirito naturale, ottenendo i seguenti vantaggi:
 - Quando riesci in un Lancio d'Attacco o di Magia, ottieni un bonus di +10 al Lancio del Danno.
-- Quando infliggi danni sufficienti per sconfiggere una creatura entro Portata Ravvicinata, la assorbi e svuoti uno Casella Armatura.
+- Quando infliggi danni sufficienti per sconfiggere una creatura entro Distanza Ravvicinata, la assorbi e svuoti uno Casella Armatura.
 - Non puoi essere _Trattenuto_.
 Prima di effettuare un Lancio d'Azione, devi **spendere una Speranza**. Se non puoi farlo, torni alla tua forma normale.
 

@@ -1,5 +1,5 @@
 ---
-alias: ["Frusta Avanzata"]
+alias: ["Frusta Superiore"]
 categoria: equipaggiamento
 danno: d6+4
 gittata: "prossimo"
@@ -15,5 +15,5 @@ type:
 
 ### EFFETTO
 
-**_Sbalorditivo:_** Segna una casella dello Stress per far scrocchiare la frusta e costringere tutti gli avversari entro portata Vicinissima a tornare a Portata Ravvicinata.
+**_Snervante:_** Marcate uno Stress per schioccare la frusta e costringere tutti gli avversari in Mischia ad allontanarsi a distanza Ravvicinata.
 ---

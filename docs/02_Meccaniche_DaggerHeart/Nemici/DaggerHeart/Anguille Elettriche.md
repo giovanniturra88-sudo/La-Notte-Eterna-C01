@@ -13,8 +13,8 @@ type:
 * **Attacchi:**
  * **Morso Paralizzante:** +0 | Ravvicinata | 2d6+4 fisico
 * **Tratti e Capacità:**
- * **Orda (2d4+1) - Passiva:** Quando le Anguille hanno segnato metà o più dei loro PF, il loro attacco standard infligge **2d4+1** danni fisici.
- * **Scossa Paralizzante - Azione:** **Segnare uno Stress** per effettuare un attacco standard contro tutti i bersagli entro portata Prossima. Guadagni una Paura per ogni bersaglio che segna PF.
+ * **Orda (2d4+1) - Passiva:** Quando le Anguille hanno marcato metà o più dei loro PF, il loro attacco standard infligge **2d4+1** danni fisici.
+ * **Scossa Paralizzante - Azione:** **Marcare uno Stress** per effettuare un attacco standard contro tutti i bersagli entro distanza Prossima. Guadagni una Paura per ogni bersaglio che marca PF.
 
 ```statblock
 layout: DaggerHeart Nemici
@@ -31,8 +31,8 @@ attacchi:
     desc: "**+0** | Ravvicinata | **2d6+4** fisico"
 tratti:
   - name: "Orda (2d4+1)"
-    desc: "*- Passiva:* Quando le Anguille hanno segnato metà o più dei loro PF, il loro attacco standard infligge 2d4+1 danni fisici."
+    desc: "*- Passiva:* Quando le Anguille hanno marcato metà o più dei loro PF, il loro attacco standard infligge 2d4+1 danni fisici."
 capacita_speciali:
   - name: "Scossa Paralizzante"
-    desc: "*- Azione:* Segnare uno Stress per effettuare un attacco standard contro tutti i bersagli entro portata Prossima. Guadagni una Paura per ogni bersaglio che segna PF."
+    desc: "*- Azione:* Marcare uno Stress per effettuare un attacco standard contro tutti i bersagli entro distanza Prossima. Guadagni una Paura per ogni bersaglio che marca PF."
 ```

@@ -1,12 +1,12 @@
 ---
 type:
   - "[[Creatura]]"
-  - "[[Furtivo]]"
+  - "[[Sicario]]"
 ---
 
 ## Lupo Mannaro
 * **Descrizione:** Un grande lupo con denti minacciosi, raramente visto da solo.
-* **Rango:** 1 (Furtivo)
+* **Rango:** 1 (Sicario)
 * **Difficoltà:** 12
 * **Soglie di Danno:** 5/9
 * **Punti Ferita:** 4 | **Stress:** 3
@@ -14,15 +14,15 @@ type:
 * **Attacchi:**
  * **Artigli:** +2 | Ravvicinata | 1d6+2 fisico
 * **Tratti e Capacità:**
- * **Tattiche di Branco - Passiva:** Se il Lupo effettua un attacco standard riuscito e un altro Lupo Mannaro si trova in portata Ravvicinata dal bersaglio, infliggi **1d6+5** danni fisici invece dei danni standard e guadagni una Paura.
- * **Colpo Zoppicante - Azione:** **Segnare uno Stress** per effettuare un attacco contro un bersaglio in portata Ravvicinata. In caso di successo, infliggi **3d4+10** danni fisici diretti e rendi il bersaglio _Vulnerabile_ fino a quando non elimina almeno 1 PF.
+ * **Tattiche di Branco - Passiva:** Se il Lupo effettua un attacco standard riuscito e un altro Lupo Mannaro si trova a distanza Ravvicinata dal bersaglio, infliggi **1d6+5** danni fisici invece dei danni standard e guadagni una Paura.
+ * **Colpo Zoppicante - Azione:** **Marcare uno Stress** per effettuare un attacco contro un bersaglio a distanza Ravvicinata. In caso di successo, infliggi **3d4+10** danni fisici diretti e rendi il bersaglio _Vulnerabile_ fino a quando non elimina almeno 1 PF.
 
 ```statblock
 layout: DaggerHeart Nemici
 name: "Lupo Mannaro"
 description: "Un grande lupo con denti minacciosi, raramente visto da solo."
 tier: "1"
-ruolo: "Furtivo"
+ruolo: "Sicario"
 difficolta: "12"
 hp: "4"
 stress: "3"
@@ -33,8 +33,8 @@ attacchi:
     desc: "**+2** | Ravvicinata | **1d6+2** fisico"
 tratti:
   - name: "Tattiche di Branco"
-    desc: "*- Passiva:* Se il Lupo effettua un attacco standard riuscito e un altro Lupo Mannaro si trova in portata Ravvicinata dal bersaglio, infliggi 1d6+5 danni fisici invece dei danni standard e guadagni una Paura."
+    desc: "*- Passiva:* Se il Lupo effettua un attacco standard riuscito e un altro Lupo Mannaro si trova a distanza Ravvicinata dal bersaglio, infliggi 1d6+5 danni fisici invece dei danni standard e guadagni una Paura."
 capacita_speciali:
   - name: "Colpo Zoppicante"
-    desc: "*- Azione:* Segnare uno Stress per effettuare un attacco contro un bersaglio in portata Ravvicinata. In caso di successo, infliggi 3d4+10 danni fisici diretti e rendi il bersaglio Vulnerabile fino a quando non elimina almeno 1 PF."
+    desc: "*- Azione:* Marcare uno Stress per effettuare un attacco contro un bersaglio a distanza Ravvicinata. In caso di successo, infliggi 3d4+10 danni fisici diretti e rendi il bersaglio Vulnerabile fino a quando non elimina almeno 1 PF."
 ```

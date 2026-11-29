@@ -1,14 +1,14 @@
 ---
 type:
   - "[[Creatura]]"
-  - "[[Standard]]"
+  - "[[Base]]"
 aliases:
  - "Phantom"
 ---
 
 ## Fantasma
 * **Descrizione:** L'eco di un'anima perduta, sotto forma di un'ombra ectoplasmica.
-* **Rango:** 1 (Standard)
+* **Rango:** 1 (Base)
 * **Difficoltà:** 11
 * **Soglie di Danno:** Nessuna
 * **Punti Ferita:** 2 | **Stress:** 1
@@ -17,15 +17,15 @@ aliases:
  * **Tocco Gelante:** -1 | Ravvicinata | 1d6+2 magico
 * **Tratti e Capacità:**
  * **Incorporeo - Passiva:** Il Fantasma ha resistenza ai danni fisici e può muoversi attraverso oggetti solidi.
- * **Aura di Paura - Passiva:** Un PG che viene messo a fuoco entro portata Prossima del Fantasma deve superare un Tiro di Reazione di Presenza (10) o segnare uno Stress.
- * **Infestazione Persistente - Reazione: Conto alla rovescia (1d6).** Quando il Fantasma viene sconfitto, puoi spendere una Paura per attivare il conto alla rovescia. Si riduce quando un PG tira con Paura. Quando scatta, rimuovi i PF del Fantasma e mettilo immediatamente a fuoco.
+ * **Aura di Paura - Passiva:** Un PG che diventa protagonista entro distanza Prossima del Fantasma deve superare un Tiro Reazione di Presenza (10) o marcare uno Stress.
+ * **Infestazione Persistente - Reazione: Conto alla Rovescia (1d6).** Quando il Fantasma viene sconfitto, puoi spendere una Paura per attivare il conto alla rovescia. Si riduce quando un PG tira con Paura. Quando scatta, rimuovi i PF del Fantasma e renderlo immediatamente protagonista.
 
 ```statblock
 layout: DaggerHeart Nemici
 name: "Fantasma"
 description: "L'eco di un'anima perduta, sotto forma di un'ombra ectoplasmica."
 tier: "1"
-ruolo: "Standard"
+ruolo: "Base"
 difficolta: "11"
 hp: "2"
 stress: "1"
@@ -38,8 +38,8 @@ tratti:
   - name: "Incorporeo"
     desc: "*- Passiva:* Il Fantasma ha resistenza ai danni fisici e può muoversi attraverso oggetti solidi."
   - name: "Aura di Paura"
-    desc: "*- Passiva:* Un PG che viene messo a fuoco entro portata Prossima del Fantasma deve superare un Tiro di Reazione di Presenza (10) o segnare uno Stress."
+    desc: "*- Passiva:* Un PG che diventa protagonista entro distanza Prossima del Fantasma deve superare un Tiro Reazione di Presenza (10) o marcare uno Stress."
 capacita_speciali:
   - name: "Infestazione Persistente"
-    desc: "*- Reazione: Conto alla rovescia (1d6).* Quando il Fantasma viene sconfitto, puoi spendere una Paura per attivare il conto alla rovescia. Si riduce quando un PG tira con Paura. Quando scatta, rimuovi i PF del Fantasma e mettilo immediatamente a fuoco."
+    desc: "*- Reazione: Conto alla Rovescia (1d6).* Quando il Fantasma viene sconfitto, puoi spendere una Paura per attivare il conto alla rovescia. Si riduce quando un PG tira con Paura. Quando scatta, rimuovi i PF del Fantasma e renderlo immediatamente protagonista."
 ```

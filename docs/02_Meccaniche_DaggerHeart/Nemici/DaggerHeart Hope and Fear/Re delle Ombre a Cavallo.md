@@ -16,11 +16,11 @@ aliases:
 * **Attacchi:**
  * **Lancia Maledetta:** +4 | Ravvicinata | 3d10+6 magico
 * **Tratti e Capacità:**
- * **Montatura Maledetta - Passiva:** Mentre il Re delle Ombre è sulla sua montatura, guadagna un bonus di +2 alla sua Difficoltà. Quando il Re delle Ombre subisce danni Gravi, viene sbalzato dalla montatura. Se il Re delle Ombre è senza montatura, la sua montatura scompare finché non segni uno Stress per evocarla di nuovo.
+ * **Montatura Maledetta - Passiva:** Mentre il Re delle Ombre è sulla sua montatura, guadagna un bonus di +2 alla sua Difficoltà. Quando il Re delle Ombre subisce danni Gravi, viene sbalzato dalla montatura. Se il Re delle Ombre è senza montatura, la sua montatura scompare finché non marchi uno Stress per evocarla di nuovo.
  * **Luce e Ombra - Passiva:** Il Re delle Ombre ha vantaggio sui tiri d'attacco mentre è in ombra o al buio e svantaggio sui tiri d'attacco mentre è in luce intensa.
  * **Cacciatore di Reliquie - Passiva:** Il Re delle Ombre ha vantaggio sui tiri d'attacco contro PG che hanno equipaggiato armi o armature magiche.
- * **Canto Infernale - Azione:** Spendere 2 Paura per far scatenare alla montatura del Re delle Ombre un urlo gelido che rimbomba sul campo di battaglia. Ogni PG entro portata Lontana deve effettuare un Tiro di Reazione di Presenza (18). I bersagli che riescono devono segnare uno Stress. I bersagli che falliscono devono segnare uno Stress e perdere una Speranza. Se un PG non può perdere una Speranza, guadagni 2 Paura.
- * **Sostegno Aereo - Reazione:** Tre volte per scena, puoi spendere una Paura per far rifare a un alleato entro portata Lontana un attacco fallito con vantaggio.
+ * **Canto Infernale - Azione:** Spendere 2 Paure per far scatenare alla montatura del Re delle Ombre un urlo gelido che rimbomba sul campo di battaglia. Ogni PG entro distanza Lontana deve effettuare un Tiro Reazione di Presenza (18). I bersagli che riescono devono marcare uno Stress. I bersagli che falliscono devono marcare uno Stress e perdere una Speranza. Se un PG non può perdere una Speranza, guadagni 2 Paure.
+ * **Sostegno Aereo - Reazione:** Tre volte per scena, puoi spendere una Paura per far rifare a un alleato entro distanza Lontana un attacco fallito con vantaggio.
 
 ```statblock
 layout: DaggerHeart Nemici
@@ -38,14 +38,14 @@ attacchi:
     desc: "**+4** | Ravvicinata | **3d10+6** magico"
 tratti:
   - name: "Montatura Maledetta"
-    desc: "*- Passiva:* Mentre il Re delle Ombre è sulla sua montatura, guadagna un bonus di +2 alla sua Difficoltà. Quando il Re delle Ombre subisce danni Gravi, viene sbalzato dalla montatura. Se il Re delle Ombre è senza montatura, la sua montatura scompare finché non segni uno Stress per evocarla di nuovo."
+    desc: "*- Passiva:* Mentre il Re delle Ombre è sulla sua montatura, guadagna un bonus di +2 alla sua Difficoltà. Quando il Re delle Ombre subisce danni Gravi, viene sbalzato dalla montatura. Se il Re delle Ombre è senza montatura, la sua montatura scompare finché non marchi uno Stress per evocarla di nuovo."
   - name: "Luce e Ombra"
     desc: "*- Passiva:* Il Re delle Ombre ha vantaggio sui tiri d'attacco mentre è in ombra o al buio e svantaggio sui tiri d'attacco mentre è in luce intensa."
   - name: "Cacciatore di Reliquie"
     desc: "*- Passiva:* Il Re delle Ombre ha vantaggio sui tiri d'attacco contro PG che hanno equipaggiato armi o armature magiche."
 capacita_speciali:
   - name: "Canto Infernale"
-    desc: "*- Azione:* Spendere 2 Paura per far scatenare alla montatura del Re delle Ombre un urlo gelido che rimbomba sul campo di battaglia. Ogni PG entro portata Lontana deve effettuare un Tiro di Reazione di Presenza (18). I bersagli che riescono devono segnare uno Stress. I bersagli che falliscono devono segnare uno Stress e perdere una Speranza. Se un PG non può perdere una Speranza, guadagni 2 Paura."
+    desc: "*- Azione:* Spendere 2 Paure per far scatenare alla montatura del Re delle Ombre un urlo gelido che rimbomba sul campo di battaglia. Ogni PG entro distanza Lontana deve effettuare un Tiro Reazione di Presenza (18). I bersagli che riescono devono marcare uno Stress. I bersagli che falliscono devono marcare uno Stress e perdere una Speranza. Se un PG non può perdere una Speranza, guadagni 2 Paure."
   - name: "Sostegno Aereo"
-    desc: "*- Reazione:* Tre volte per scena, puoi spendere una Paura per far rifare a un alleato entro portata Lontana un attacco fallito con vantaggio."
+    desc: "*- Reazione:* Tre volte per scena, puoi spendere una Paura per far rifare a un alleato entro distanza Lontana un attacco fallito con vantaggio."
 ```

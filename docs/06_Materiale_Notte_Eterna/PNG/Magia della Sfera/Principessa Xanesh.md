@@ -22,10 +22,10 @@ Tragica e maestosa figura reale, la Principessa Xanesh governa le sterminate pia
 - **Attacco — Lancia del Dominio:** +4 | Lontana | 3d8+5 magici
 
 ### Mosse
-- **Presenza Sovrana: una volta per scena, un PNG ostile entro portata Lontana esita; rimuove un'azione minore dal prossimo turno invece di cambiare permanentemente le sue motivazioni.**
-- **Sguardo di Dominio - Azione: un bersaglio Vicino sceglie se segnare 2 Stress o obbedire a un ordine limitato fino alla fine del suo prossimo turno.**
+- **Presenza Sovrana: una volta per scena, un PNG ostile entro distanza Lontana esita; rimuove un'azione minore dal prossimo turno invece di cambiare permanentemente le sue motivazioni.**
+- **Sguardo di Dominio - Azione: un bersaglio Vicino sceglie se marcare 2 Stress o obbedire a un ordine limitato fino alla fine del suo prossimo turno.**
 - **Deviazione Telecinetica - Reazione: quando viene bersagliata, marca 1 Stress per respingere l'attaccante di una zona o ridirigere una conseguenza narrativa.**
-- **Trono dell'Ombra - Paura: spendi 2 Paura; il Titano d'Ombra sovrappone una minaccia ambientale alla scena e Xanesh guadagna 1 uso extra di Sguardo di Dominio.**
+- **Trono dell'Ombra - Paura: spendi 2 Paure; il Titano d'Ombra sovrappone una minaccia ambientale alla scena e Xanesh guadagna 1 uso extra di Sguardo di Dominio.**
 
 ## Storia, leggenda e uso narrativo
 

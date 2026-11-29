@@ -10,15 +10,15 @@ Belzebub è un'entità estremamente malvagia e intelligente. Farà tutto ciò ch
 
 ## Possessione
 
-Quando una creatura tocchi i resti o vi entri entro portata Molto Vicina, effettua un Tiro di Reazione di Presenza contro la Difficoltà stabilita dal GM.
+Quando una creatura tocchi i resti o vi entri entro portata Prossima, effettua un Tiro Reazione di Presenza contro la Difficoltà stabilita dal GM.
 
 - **Fallimento:** il cadavere del demone scompare e lo spirito prende il controllo del bersaglio. Questi resta cosciente ma non può guidare il proprio corpo. Il demone usa il corpo, le Soglie di Danno e i Punti Ferita del bersaglio, ma non ha accesso ai suoi ricordi, relazioni, Esperienze o oggetti che richiedano un legame personale.
-- **Successo:** il bersaglio resiste, ma segna 1 Stress.
+- **Successo:** il bersaglio resiste, ma marca 1 Stress.
 - **Successo con Speranza:** il bersaglio apprende anche che intrappolare o negoziare con il demone è possibile prima dell'esorcismo.
 
 Per forzare il bersaglio posseduto a perdere il controllo, il demone può imporre una reazione di Presenza oppure Agilità contro la Difficoltà del GM. Un fallimento gli permette di agire mentre il bersaglio subisce Svantaggio alla propria reazione successiva. Il demone stesso non può essere danneggiato separatamente dal corpo ospite.
 
-La possessione termina se l'ospite raggiunge la propria soglia letale, se il demone la interrompe, oppure dopo un esorcismo riuscito. Durante l'esorcismo, il celebrante conduce una Prova di Tratto contro la Difficoltà del GM: con Speranza lo spirito è distrutto; con Paura il rito riesce, ma l'ospite segna 2 Stress e per il resto della scena subisce una severa interferenza spiritica. Al termine della possessione lo spirito di Belzebub muore e lo stesso personaggio non può essere posseduto di nuovo fino al riposo lungo.
+La possessione termina se l'ospite raggiunge la propria soglia letale, se il demone la interrompe, oppure dopo un esorcismo riuscito. Durante l'esorcismo, il celebrante conduce una Prova di Tratto contro la Difficoltà del GM: con Speranza lo spirito è distrutto; con Paura il rito riesce, ma l'ospite marca 2 Stress e per il resto della scena subisce una severa interferenza spiritica. Al termine della possessione lo spirito di Belzebub muore e lo stesso personaggio non può essere posseduto di nuovo fino al riposo lungo.
 
 ## Esempio narrativo
 

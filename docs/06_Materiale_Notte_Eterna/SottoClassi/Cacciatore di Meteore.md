@@ -29,7 +29,7 @@ Possiedi una conoscenza enciclopedica delle costellazioni e del moto dei corpi c
 ### Bagliore della Caduta
 Quando scateni una capacità della tua classe [[Sorcerer]] o una carta Dominio di attacco, puoi marcare **1 Stress** per far esplodere una pioggia di scintille purpuree attorno al bersaglio.
 
-Il bersaglio è temporaneamente **vulnerabile**. Se l’attacco infligge almeno danno Grave, Tutti i nemici entro portata **Molto Vicina** dal bersaglio primario subiscono la condizione **Vulnerabile**.
+Il bersaglio è temporaneamente **vulnerabile**. Se l’attacco infligge almeno danno Grave, Tutti i nemici entro portata **Prossima** dal bersaglio primario subiscono la condizione **Vulnerabile**.
 ## Caratteristiche di Maestria
 
 ### Araldo di Lanie

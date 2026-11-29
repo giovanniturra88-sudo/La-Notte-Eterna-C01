@@ -13,4 +13,4 @@ tier: 3
 - **Soglie di Danno:** 11 / 27
 - **Punteggio di Armatura:** 5
 
-> Vigile: +2 a Schivata
+> Vigile: +2 all'Evasione

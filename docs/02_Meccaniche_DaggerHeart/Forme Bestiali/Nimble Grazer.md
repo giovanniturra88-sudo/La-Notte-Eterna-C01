@@ -15,6 +15,6 @@ tier: 1
 
 ### CARATTERISTICHE
 
-**_Presa Elusiva:_** Quando un tiro di attacco contro di te starebbe per avere successo, puoi **segnare uno Stress** e tirare un **d4.** Aggiungi il risultato alla tua Evasione contro questo attacco.
+**_Presa Elusiva:_** Quando un tiro attacco contro di te starebbe per avere successo, puoi **marcare uno Stress** e tirare un **d4.** Aggiungi il risultato alla tua Evasione contro questo attacco.
 
 **_Fragile:_** Quando subisci danni Maggiori o superiori, esci dalla Forma Bestiale.

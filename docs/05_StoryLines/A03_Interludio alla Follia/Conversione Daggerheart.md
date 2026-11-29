@@ -165,7 +165,7 @@ La distruzione dei pianoforti mimic libera l'anima di [[Mortimer]].
 
 ## Almaredh
 ### Ruolo
-Antagonista Sociale
+Antagonista Controparte
 ### Tipo
 Stregone · Spiritualista · Traditore
 ### Comportamento
@@ -187,7 +187,7 @@ La caduta di [[Almaredh]] rivela la verità sul rituale.
 
 ## Pianoforti Mimic
 ### Ruolo
-Minion
+Seguace
 ### Tipo
 Mimic · Non Morto
 ### Comportamento

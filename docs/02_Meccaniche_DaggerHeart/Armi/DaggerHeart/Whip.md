@@ -15,5 +15,5 @@ type:
 
 ### EFFETTO
 
-**_Stordente:_** Segna un livello di Stress per scoccare la frusta e costringere tutti gli avversari entro portata di Mischia a rientrare in portata Ravvicinata.
+**_Stordente:_** Marca un livello di Stress per scoccare la frusta e costringere tutti gli avversari entro distanza di Mischia a rientrare a distanza Ravvicinata.
 ---

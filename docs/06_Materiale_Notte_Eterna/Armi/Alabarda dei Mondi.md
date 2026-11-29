@@ -20,4 +20,4 @@ type:
 
 ### Tratto dell'arma
 
-**_Fenditura Dimensionale:_** Una volta per riposo lungo, quando metti a segno un attacco e spendi 1 Speranza, sposta il bersaglio a un punto libero entro gittata Lontana oppure teletrasportalo in uno spazio libero entro gittata Molto Vicina dal tuo personaggio.
+**_Fenditura Dimensionale:_** Una volta per riposo lungo, quando metti a segno un attacco e spendi 1 Speranza, sposta il bersaglio a un punto libero entro gittata Lontana oppure teletrasportalo in uno spazio libero entro gittata Prossima dal tuo personaggio.

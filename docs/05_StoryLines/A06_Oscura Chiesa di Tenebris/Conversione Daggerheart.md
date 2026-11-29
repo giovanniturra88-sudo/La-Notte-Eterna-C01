@@ -213,7 +213,7 @@ Pressione costante.
 
 ## Paladini di Tenebris
 ### Ruolo
-Minion
+Seguace
 ### Tipo
 Immondo · Guerriero
 ### Comportamento
@@ -229,7 +229,7 @@ Pressione costante.
 
 ## Adepti di Tenebris
 ### Ruolo
-Minion
+Seguace
 ### Tipo
 Immondo · Incantatore
 ### Comportamento
@@ -245,7 +245,7 @@ Pressione costante.
 
 ## Assassini di Tenebris
 ### Ruolo
-Minion
+Seguace
 ### Tipo
 Immondo · Assassino
 ### Comportamento

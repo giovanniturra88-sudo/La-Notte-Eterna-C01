@@ -1,5 +1,5 @@
 ---
-alias: ["Spada Corta Avanzata"]
+alias: ["Spada Corta Superiore"]
 categoria: arma
 danno: d8+4
 gittata: mischia
@@ -15,5 +15,5 @@ type:
 
 ### EFFETTO
 
-**_Accoppiata:_** +4 al danno dell'arma primaria contro i bersagli entro portata Mischia.
+**_Accoppiata:_** +4 al danno dell'arma primaria contro i bersagli entro distanza Mischia.
 ---

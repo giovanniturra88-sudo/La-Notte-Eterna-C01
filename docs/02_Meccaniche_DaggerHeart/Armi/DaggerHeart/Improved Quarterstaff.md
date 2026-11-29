@@ -1,5 +1,5 @@
 ---
-alias: ["Bastone Lungo Migliorato"]
+alias: ["Bastone Lungo Perfezionato"]
 categoria: equipaggiamento
 danno: d10+6
 gittata: mischia

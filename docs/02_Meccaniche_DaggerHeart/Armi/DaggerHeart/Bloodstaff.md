@@ -15,5 +15,5 @@ type:
 
 ### EFFETTO
 
-**_Dolente:_** Ogni volta che colpisci con successo, devi segnare uno Stress.
+**_Dolente:_** Ogni volta che colpisci con successo, devi marcare uno Stress.
 ---

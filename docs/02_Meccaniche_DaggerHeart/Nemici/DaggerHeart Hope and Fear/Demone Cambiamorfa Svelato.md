@@ -1,14 +1,14 @@
 ---
 type:
   - "[[Creatura]]"
-  - "[[Solo]]"
+  - "[[Solitario]]"
 aliases:
  - "Shapeshifting Fiend Revealed"
 ---
 
 ## Demone Cambiamorfa Svelato
 * **Descrizione:** Un umanoide imponente, con una testa insettoide e molteplici gruppi di occhi rossi luminosi.
-* **Rango:** 3 (Solo)
+* **Rango:** 3 (Solitario)
 * **Difficoltà:** 17
 * **Soglie di Danno:** 20/32
 * **Punti Ferita:** 10 | **Stress:** 8
@@ -16,19 +16,19 @@ aliases:
 * **Attacchi:**
  * **Artigli di Mantide:** +3 | Prossima | 3d12+5 fisico
 * **Tratti e Capacità:**
- * **Inesorabile (3) - Passiva:** Il Demone può essere messo a fuoco fino a tre volte per turno del GM. Spendere Paura come di consueto per metterlo a fuoco.
+ * **Inesorabile (3) - Passiva:** Il Demone può diventare protagonista fino a tre volte per turno del GM. Spendere Paura come di consueto per renderlo protagonista.
  * **Resistenza Demonica - Passiva:** Il Demone ha resistenza ai danni magici e non può essere ingannato da illusioni magiche.
- * **Furia Demonica - Azione:** Spendere una Paura per effettuare un attacco standard con un bonus al tiro d'attacco pari al numero di Stress che il Demone ha segnato. In caso di successo, l'attacco infligge danni diretti.
- * **Sala degli Specchi - Azione:** Segnare 2 Stress per far evocare al Demone quattro duplicati illusori e attivare un Conto alla rovescia dei Duplicati (4). Quando il Demone viene bersagliato da un attacco, guadagna un bonus alla sua Difficoltà pari al valore attuale del dado del conto alla rovescia. Il conto alla rovescia si riduce quando un PG fallisce un attacco contro il Demone. Quando scatta, i duplicati svaniscono.
- * **Artiglio Lampo - Azione:** Spendere una Paura per far scatenare al Demone un arco di energia magica. Effettua un tiro d'attacco contro tutti i bersagli entro portata Ravvicinata. I bersagli contro cui l'attacco ha successo subiscono 3d20 danni magici.
- * **Giochi Mentali - Reazione:** Quando un attacco che bersaglia il Demone da oltre portata Prossima ha successo con Paura, puoi segnare uno Stress per far scambiare istantaneamente il Demone di posto con un PG entro portata Prossima. Il PG subisce i danni al suo posto.
+ * **Furia Demonica - Azione:** Spendere una Paura per effettuare un attacco standard con un bonus al tiro d'attacco pari al numero di Stress che il Demone ha marcato. In caso di successo, l'attacco infligge danni diretti.
+ * **Sala degli Specchi - Azione:** Marcare 2 Stress per far evocare al Demone quattro duplicati illusori e attivare un Conto alla Rovescia dei Duplicati (4). Quando il Demone viene bersagliato da un attacco, guadagna un bonus alla sua Difficoltà pari al valore attuale del dado del conto alla rovescia. Il conto alla rovescia si riduce quando un PG fallisce un attacco contro il Demone. Quando scatta, i duplicati svaniscono.
+ * **Artiglio Lampo - Azione:** Spendere una Paura per far scatenare al Demone un arco di energia magica. Effettua un tiro d'attacco contro tutti i bersagli entro distanza Ravvicinata. I bersagli contro cui l'attacco ha successo subiscono 3d20 danni magici.
+ * **Giochi Mentali - Reazione:** Quando un attacco che bersaglia il Demone da oltre distanza Prossima ha successo con Paura, puoi marcare uno Stress per far scambiare istantaneamente il Demone di posto con un PG entro distanza Prossima. Il PG subisce i danni al suo posto.
 
 ```statblock
 layout: DaggerHeart Nemici
 name: "Demone Cambiamorfa Svelato"
 description: "Un umanoide imponente, con una testa insettoide e molteplici gruppi di occhi rossi luminosi."
 tier: "3"
-ruolo: "Solo"
+ruolo: "Solitario"
 difficolta: "17"
 hp: "10"
 stress: "8"
@@ -39,16 +39,16 @@ attacchi:
     desc: "**+3** | Prossima | **3d12+5** fisico"
 tratti:
   - name: "Inesorabile (3)"
-    desc: "*- Passiva:* Il Demone può essere messo a fuoco fino a tre volte per turno del GM. Spendere Paura come di consueto per metterlo a fuoco."
+    desc: "*- Passiva:* Il Demone può diventare protagonista fino a tre volte per turno del GM. Spendere Paura come di consueto per renderlo protagonista."
   - name: "Resistenza Demonica"
     desc: "*- Passiva:* Il Demone ha resistenza ai danni magici e non può essere ingannato da illusioni magiche."
 capacita_speciali:
   - name: "Furia Demonica"
-    desc: "*- Azione:* Spendere una Paura per effettuare un attacco standard con un bonus al tiro d'attacco pari al numero di Stress che il Demone ha segnato. In caso di successo, l'attacco infligge danni diretti."
+    desc: "*- Azione:* Spendere una Paura per effettuare un attacco standard con un bonus al tiro d'attacco pari al numero di Stress che il Demone ha marcato. In caso di successo, l'attacco infligge danni diretti."
   - name: "Sala degli Specchi"
-    desc: "*- Azione:* Segnare 2 Stress per far evocare al Demone quattro duplicati illusori e attivare un Conto alla rovescia dei Duplicati (4). Quando il Demone viene bersagliato da un attacco, guadagna un bonus alla sua Difficoltà pari al valore attuale del dado del conto alla rovescia. Il conto alla rovescia si riduce quando un PG fallisce un attacco contro il Demone. Quando scatta, i duplicati svaniscono."
+    desc: "*- Azione:* Marcare 2 Stress per far evocare al Demone quattro duplicati illusori e attivare un Conto alla Rovescia dei Duplicati (4). Quando il Demone viene bersagliato da un attacco, guadagna un bonus alla sua Difficoltà pari al valore attuale del dado del conto alla rovescia. Il conto alla rovescia si riduce quando un PG fallisce un attacco contro il Demone. Quando scatta, i duplicati svaniscono."
   - name: "Artiglio Lampo"
-    desc: "*- Azione:* Spendere una Paura per far scatenare al Demone un arco di energia magica. Effettua un tiro d'attacco contro tutti i bersagli entro portata Ravvicinata. I bersagli contro cui l'attacco ha successo subiscono 3d20 danni magici."
+    desc: "*- Azione:* Spendere una Paura per far scatenare al Demone un arco di energia magica. Effettua un tiro d'attacco contro tutti i bersagli entro distanza Ravvicinata. I bersagli contro cui l'attacco ha successo subiscono 3d20 danni magici."
   - name: "Giochi Mentali"
-    desc: "*- Reazione:* Quando un attacco che bersaglia il Demone da oltre portata Prossima ha successo con Paura, puoi segnare uno Stress per far scambiare istantaneamente il Demone di posto con un PG entro portata Prossima. Il PG subisce i danni al suo posto."
+    desc: "*- Reazione:* Quando un attacco che bersaglia il Demone da oltre distanza Prossima ha successo con Paura, puoi marcare uno Stress per far scambiare istantaneamente il Demone di posto con un PG entro distanza Prossima. Il PG subisce i danni al suo posto."
 ```

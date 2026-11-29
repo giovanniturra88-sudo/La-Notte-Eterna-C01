@@ -7,6 +7,6 @@ Tipologia Carta: "[[Abilità]]"
 Titolo Inglese: Get back up
 ---
 
-Quando subisci danni Gravi, puoi **segnare uno Stress** per ridurre la gravità del danno di un livello.
+Quando subisci danni Gravi, puoi **marcare uno Stress** per ridurre la gravità del danno di un livello.
 
 ![[GET BACK UP.png]]

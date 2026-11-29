@@ -1,5 +1,5 @@
 ---
-alias: ["Martello da Guerra Avanzato"]
+alias: ["Martello da Guerra Superiore"]
 categoria: equipaggiamento
 danno: d12+9
 gittata: mischia

@@ -18,13 +18,13 @@ Guerriero nativo delle gelide tundre delle Valli dei Giganti, temprato dal gelo 
 ---
 
 ### Fondazione
-**_Il Gelo è Casa:_** Una volta per scena, contro ghiaccio, bufere, freddo ambientale o danni da freddo puoi ottenere **Vantaggio** a una prova o ridurre di una soglia i Punti Ferita segnati.
+**_Il Gelo è Casa:_** Una volta per scena, contro ghiaccio, bufere, freddo ambientale o danni da freddo puoi ottenere **Vantaggio** a una prova o ridurre di una soglia i Punti Ferita marcati.
 
 ---
 
 ### Specializzazione
 **_Lama di Ghiaccio:_** Quando colpisci con un attacco d'arma da mischia, puoi marcare **1 Stress** per infondere il colpo di un gelo devastante. L'attacco infligge **+1d6 danni da Freddo extra**.
-**_Valanga:_** Quando riesci in un attacco a portata **Mischia**, puoi spendere **1 Speranza** per travolgere il nemico: oltre ai danni, spingi il bersaglio indietro a portata **Molto Vicina** o lo rendi **Vulnerabile**.
+**_Valanga:_** Quando riesci in un attacco a portata **Mischia**, puoi spendere **1 Speranza** per travolgere il nemico: oltre ai danni, spingi il bersaglio indietro a portata **Prossima** o lo rendi **Vulnerabile**.
 
 ---
 

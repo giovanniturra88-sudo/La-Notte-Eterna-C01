@@ -1,14 +1,14 @@
 ---
 type:
   - "[[Creatura]]"
-  - "[[Standard]]"
+  - "[[Base]]"
 aliases:
  - "Guahalan Shifter"
 ---
 
 ## Cambiagui Guahalan
 * **Descrizione:** Un guerriero mascherato che cambia forma, con tratti animaleschi.
-* **Rango:** 2 (Standard)
+* **Rango:** 2 (Base)
 * **Difficoltà:** 15
 * **Soglie di Danno:** 9/18
 * **Punti Ferita:** 4 | **Stress:** 3
@@ -16,15 +16,15 @@ aliases:
 * **Attacchi:**
  * **Clava da Guerra:** +1 | Ravvicinata | 2d8+4 fisico
 * **Tratti e Capacità:**
- * **Scatenare la Bestia - Azione:** Spendere una Paura per far assumere al Cambiagui una forma più bestiale. Mentre è in questa forma, guadagna un bonus ai tiri d'attacco e sui danni pari al numero di Stress che ha segnato. Inoltre, può muoversi fino a portata Lontana invece di portata Ravvicinata prima di compiere un'azione.
- * **Attacco del Branco - Azione:** Segnare uno Stress per effettuare un attacco standard. In caso di successo, l'attacco guadagna un bonus ai danni pari al numero di altri Cambiagui entro portata Prossima del bersaglio.
+ * **Scatenare la Bestia - Azione:** Spendere una Paura per far assumere al Cambiagui una forma più bestiale. Mentre è in questa forma, guadagna un bonus ai tiri d'attacco e sui danni pari al numero di Stress che ha marcato. Inoltre, può muoversi fino a distanza Lontana invece di distanza Ravvicinata prima di compiere un'azione.
+ * **Attacco del Branco - Azione:** Marcare uno Stress per effettuare un attacco standard. In caso di successo, l'attacco guadagna un bonus ai danni pari al numero di altri Cambiagui entro distanza Prossima del bersaglio.
 
 ```statblock
 layout: DaggerHeart Nemici
 name: "Cambiagui Guahalan"
 description: "Un guerriero mascherato che cambia forma, con tratti animaleschi."
 tier: "2"
-ruolo: "Standard"
+ruolo: "Base"
 difficolta: "15"
 hp: "4"
 stress: "3"
@@ -35,7 +35,7 @@ attacchi:
     desc: "**+1** | Ravvicinata | **2d8+4** fisico"
 tratti:
   - name: "Scatenare la Bestia"
-    desc: "*- Azione:* Spendere una Paura per far assumere al Cambiagui una forma più bestiale. Mentre è in questa forma, guadagna un bonus ai tiri d'attacco e sui danni pari al numero di Stress che ha segnato. Inoltre, può muoversi fino a portata Lontana invece di portata Ravvicinata prima di compiere un'azione."
+    desc: "*- Azione:* Spendere una Paura per far assumere al Cambiagui una forma più bestiale. Mentre è in questa forma, guadagna un bonus ai tiri d'attacco e sui danni pari al numero di Stress che ha marcato. Inoltre, può muoversi fino a distanza Lontana invece di distanza Ravvicinata prima di compiere un'azione."
   - name: "Attacco del Branco"
-    desc: "*- Azione:* Segnare uno Stress per effettuare un attacco standard. In caso di successo, l'attacco guadagna un bonus ai danni pari al numero di altri Cambiagui entro portata Prossima del bersaglio."
+    desc: "*- Azione:* Marcare uno Stress per effettuare un attacco standard. In caso di successo, l'attacco guadagna un bonus ai danni pari al numero di altri Cambiagui entro distanza Prossima del bersaglio."
 ```

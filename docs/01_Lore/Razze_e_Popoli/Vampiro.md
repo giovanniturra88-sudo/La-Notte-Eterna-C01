@@ -20,7 +20,7 @@ Usa queste regole come riferimento homebrew per personaggi vampiri. Una trasform
 Quando diventi un vampiro:
 
 - conservi Tratti, ascendenza e comunità precedenti;
-- ottieni visione nel buio fino a portata Lontana;
+- ottieni visione nel buio fino a distanza Lontana;
 - il tuo attacco naturale di morso infligge `1d6` danni perforanti più `1d4` danni necrotici;
 - dopo aver inflitto danni necrotici con il morso, puoi cancellare 1 Stress.
 
@@ -37,7 +37,7 @@ Una volta per riposo lungo devi nutrirti di sangue da una creatura consenziente,
 ### Vulnerabilità e divieti
 
 - **Acqua corrente:** Al termine di ogni turno trascorso in acqua corrente, marca 1 Stress o subisci il conseguente effetto ambientale.
-- **Luce diretta:** In luce solare diretta, i tiri d'azione e i Tiri di Reazione subiscono Svantaggio. Se una scena in pieno sole si protrae, il GM può chiedere una prova di Forza per evitare 1 Punto Ferita.
+- **Luce diretta:** In luce solare diretta, i tiri d'azione e i Tiri Reazione subiscono Svantaggio. Se una scena in pieno sole si protrae, il GM può chiedere una prova di Forza per evitare 1 Punto Ferita.
 - **Argento:** Il primo attacco con argento che ti colpisce in una scena non può essere mitigato con effetti vampirici.
 - **Invito:** Non puoi entrare in una residenza privata senza un invito esplicito o coerentemente estorto narrativamente.
 - **Eterno Riposo:** Una volta ogni settimana devi completare almeno un riposo lungo in luogo sicuro e buio. Se fallisci, marca 1 Stress per ogni riposo successivo saltato finché non recuperi.
@@ -45,12 +45,12 @@ Una volta per riposo lungo devi nutrirti di sangue da una creatura consenziente,
 
 ## Creare vampiri
 
-Una volta ogni tre mesi, un vampiro può trasmettere il Sangue del Primo con il morso. Il bersaglio effettua un Tiro di Reazione di Forza o Presenza contro la Difficoltà impostata dal GM:
+Una volta ogni tre mesi, un vampiro può trasmettere il Sangue del Primo con il morso. Il bersaglio effettua un Tiro Reazione di Forza o Presenza contro la Difficoltà impostata dal GM:
 
 - con successo, può respingere il morso o accettarne le conseguenze;
 - con fallimento, la trasformazione inizia e richiede una scena, un rituale o un atto di salvezza appropriato per essere fermata prima che si compia;
 - dopo la trasformazione, il creatore mantiene un **Legame di Sangue** narrativo.
 
-Il Legame consente comunicazioni tra creatore e vampiro entro portata Molto Lontana in termini narrativi. Un vampiro può distorcere o negare un ordine con un Tiro di Reazione di Istinto, ma il tentativo aumenta la tensione e può diventare una complicazione di campagna.
+Il Legame consente comunicazioni tra creatore e vampiro entro portata Remota in termini narrativi. Un vampiro può distorcere o negare un ordine con un Tiro Reazione di Istinto, ma il tentativo aumenta la tensione e può diventare una complicazione di campagna.
 
 Vedi anche [[Hjilaki]].

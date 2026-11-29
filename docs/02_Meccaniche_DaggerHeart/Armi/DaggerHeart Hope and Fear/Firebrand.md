@@ -14,6 +14,6 @@ ruolo: "primaria"
 
 ### Tizzone Ardente
 
-**_Fiammeggiante: Con un attacco riuscito, il bersaglio prende fuoco e segna 1 PF all'inizio di ogni turno_**
+**_Fiammeggiante: Con un attacco riuscito, il bersaglio prende fuoco e marca 1 PF all'inizio di ogni turno_**
 
 ---

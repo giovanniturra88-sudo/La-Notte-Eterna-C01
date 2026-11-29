@@ -1,7 +1,7 @@
 ---
 type:
  - "[[PNG]]"
- - "[[Solo]]"
+ - "[[Solitario]]"
 storyline:
  - "[[La Morte Strisciante]]"
 luoghi:
@@ -64,7 +64,7 @@ Silke considera il sapere uno strumento di potere. Evita il confronto diretto fi
 ## Statistiche Daggerheart
 
 * **Descrizione:** Necromante Klorss elegante e metodica, protetta dal laboratorio che ha costruito sotto Mendulia's Rock.
-* **Rango:** 1 (Solo)
+* **Rango:** 1 (Solitario)
 * **Difficoltà:** 13
 * **Soglie di Danno:** 8/15
 * **Punti Ferita:** 8 | **Stress:** 5
@@ -73,20 +73,20 @@ Silke considera il sapere uno strumento di potere. Evita il confronto diretto fi
   * **Raggio d'Infernità:** +3 | Lontana | 1d10+4 magico
   * **Bastone Ferrato:** +2 | Ravvicinata | 1d8+2 fisico
 * **Tratti e Capacità:**
-  * **Inesorabile (2) - Passiva:** Silke può essere messa a fuoco fino a due volte per turno del GM. Spendere Paura come di consueto per metterla a fuoco.
+  * **Inesorabile (2) - Passiva:** Silke può diventare protagonista fino a due volte per turno del GM. Spendere Paura come di consueto per renderla protagonista.
   * **Padrona del Rituale - Passiva:** Mentre è nel [[Covo di Silke]] o in presenza di un glifo attivo, ottiene vantaggio sulle azioni per modificare l'ambiente, muovere una barriera o attivare un contenitore rituale.
-  * **Guanto Putrefatto - Azione:** **Segnare 1 Stress** per effettuare un attacco in portata Ravvicinata. In caso di successo, infligge 1d8+3 danni magici diretti e il bersaglio deve segnare 1 Stress.
-  * **Ritirata tra le Ombre - Azione:** **Segnare 1 Stress** per spostarsi fino a portata Lontana senza provocare attacchi. Prima del movimento può lasciare una falsa immagine che rimane visibile fino al termine del turno successivo.
+  * **Guanto Putrefatto - Azione:** **Marcare 1 Stress** per effettuare un attacco a distanza Ravvicinata. In caso di successo, infligge 1d8+3 danni magici diretti e il bersaglio deve marcare 1 Stress.
+  * **Ritirata tra le Ombre - Azione:** **Marcare 1 Stress** per spostarsi fino a distanza Lontana senza provocare attacchi. Prima del movimento può lasciare una falsa immagine che rimane visibile fino al termine del turno successivo.
   * **Risveglio Obbediente - Azione:** **Spendere 1 Paura** per animare un cadavere o rimettere in scena uno [[Zombie]] sconfitto con 1 PF. Silke può controllare al massimo due servitori non morti contemporaneamente.
-  * **Legame Spezzato - Reazione:** Quando un PG distrugge una spilla, un glifo o un componente rituale, Silke deve segnare 1 Stress oppure rinunciare a **Ritirata tra le Ombre** fino al proprio prossimo turno.
-  * **Ultimo Comando - Reazione:** Quando Silke segna la metà o più dei propri PF, può **spendere 1 Paura** per mettere immediatamente a fuoco lo [[Zombie Potenziato]] o il contenitore rituale ancora integro.
+  * **Legame Spezzato - Reazione:** Quando un PG distrugge una spilla, un glifo o un componente rituale, Silke deve marcare 1 Stress oppure rinunciare a **Ritirata tra le Ombre** fino al proprio prossimo turno.
+  * **Ultimo Comando - Reazione:** Quando Silke marca la metà o più dei propri PF, può **spendere 1 Paura** per rendere immediatamente protagonista lo [[Zombie Potenziato]] o il contenitore rituale ancora integro.
 
 ```statblock
 layout: DaggerHeart Nemici
 name: "Silke"
 description: "Necromante Klorss elegante e metodica, protetta dal laboratorio sotto Mendulia's Rock."
 tier: "1"
-ruolo: "Solo"
+ruolo: "Solitario"
 difficolta: "13"
 hp: "8"
 stress: "5"
@@ -99,20 +99,20 @@ attacchi:
     desc: "**+2** | Ravvicinata | **1d8+2** fisico"
 tratti:
   - name: "Inesorabile (2)"
-    desc: "*- Passiva:* Silke può essere messa a fuoco fino a due volte per turno del GM. Spendere Paura come di consueto per metterla a fuoco."
+    desc: "*- Passiva:* Silke può diventare protagonista fino a due volte per turno del GM. Spendere Paura come di consueto per renderla protagonista."
   - name: "Padrona del Rituale"
     desc: "*- Passiva:* Nel laboratorio o in presenza di un glifo attivo, Silke ottiene vantaggio per modificare l'ambiente o attivare un contenitore rituale."
 capacita_speciali:
   - name: "Guanto Putrefatto"
-    desc: "*- Azione:* Segnare 1 Stress per un attacco in portata Ravvicinata. In caso di successo infligge 1d8+3 danni magici diretti e il bersaglio segna 1 Stress."
+    desc: "*- Azione:* Marcare 1 Stress per un attacco a distanza Ravvicinata. In caso di successo infligge 1d8+3 danni magici diretti e il bersaglio marca 1 Stress."
   - name: "Ritirata tra le Ombre"
-    desc: "*- Azione:* Segnare 1 Stress per spostarsi fino a portata Lontana senza provocare attacchi, lasciando una falsa immagine fino al termine del turno successivo."
+    desc: "*- Azione:* Marcare 1 Stress per spostarsi fino a distanza Lontana senza provocare attacchi, lasciando una falsa immagine fino al termine del turno successivo."
   - name: "Risveglio Obbediente"
     desc: "*- Azione:* Spendere 1 Paura per animare un cadavere o rimettere in scena uno Zombie sconfitto con 1 PF. Silke controlla al massimo due servitori non morti."
   - name: "Legame Spezzato"
-    desc: "*- Reazione:* Quando un PG distrugge una spilla, un glifo o un componente rituale, Silke segna 1 Stress oppure perde Ritirata tra le Ombre fino al proprio prossimo turno."
+    desc: "*- Reazione:* Quando un PG distrugge una spilla, un glifo o un componente rituale, Silke marca 1 Stress oppure perde Ritirata tra le Ombre fino al proprio prossimo turno."
   - name: "Ultimo Comando"
-    desc: "*- Reazione:* Quando Silke segna metà o più dei propri PF, può spendere 1 Paura per mettere immediatamente a fuoco lo Zombie Potenziato o il contenitore rituale ancora integro."
+    desc: "*- Reazione:* Quando Silke marca metà o più dei propri PF, può spendere 1 Paura per rendere immediatamente protagonista lo Zombie Potenziato o il contenitore rituale ancora integro."
 ```
 
 ## Condotta al tavolo

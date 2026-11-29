@@ -14,4 +14,4 @@ alias: ["Plastrone dell'Albero di Ferro"]
 
 ### TRATTO DELL'ARMATURA
 
-**_Rinforzata:_** Quando segni l'ultimo slot dell'armatura, aumenta le tue Soglie di Danno di +2 finché non svuoti almeno 1 slot dell'armatura.
+**_Rinforzata:_** Quando marchi l'ultimo slot dell'armatura, aumenta le tue Soglie di Danno di +2 finché non svuoti almeno 1 slot dell'armatura.

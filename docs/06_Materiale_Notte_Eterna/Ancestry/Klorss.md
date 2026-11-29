@@ -10,7 +10,7 @@ status: Da verificare
 - **Archetipo**: Incantatori dell'Oscurità e Mediatori. Specializzati nel manipolare le energie necrotiche e nel percepire minacce che provengono da altri piani.
 
 ## Tratti Ancestrali (Meccaniche)
-- **Sintonia Ectoplasmica** *(prima feature)*: Una volta per scena, quando subisci danni magici, puoi marcare 1 *Stress* per ridurre di una soglia il numero di Punti Ferita che dovresti segnare.
+- **Sintonia Ectoplasmica** *(prima feature)*: Una volta per scena, quando subisci danni magici, puoi marcare 1 *Stress* per ridurre di una soglia il numero di Punti Ferita che dovresti marcare.
 - **Tocco del Velo** *(seconda feature)*: Una volta per scena puoi spendere 1 *Speranza*: un avversario entro **Vicina** marca 1 *Stress* e subisce **Svantaggio** al suo prossimo attacco.
 
 ## Integrazione in Nebvarasa

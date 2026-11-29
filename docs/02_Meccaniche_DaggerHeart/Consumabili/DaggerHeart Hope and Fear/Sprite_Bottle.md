@@ -9,4 +9,4 @@ roll: 20
 
 # Bottiglia dello Sprite
 
-Quando segni il tuo ultimo Punto Ferita, questa bottiglia si frantuma per rilasciare lo Sprite all'interno. Lo Sprite elimina tutti i tuoi Punti Ferita prima di dissolversi dal Regno Mortale.
+Quando marchi il tuo ultimo Punto Ferita, questa bottiglia si frantuma per rilasciare lo Sprite all'interno. Lo Sprite elimina tutti i tuoi Punti Ferita prima di dissolversi dal Regno Mortale.

@@ -4,12 +4,13 @@ type:
 source: DaggerHeart
 ---
 
-# Capo
+# Bruto
 
-Ruolo (Leader): avversario che comanda gli alleati, spesso con capacità che li potenziano o li rianimano.
+Ruolo (Bruiser, 4 Punti Battaglia): avversario resistente che sferra attacchi potenti.
 
 ## Voci correlate
 - [[Ruolo]]
+- [[Orda]]
 
 ## Citata da
 ```dataview

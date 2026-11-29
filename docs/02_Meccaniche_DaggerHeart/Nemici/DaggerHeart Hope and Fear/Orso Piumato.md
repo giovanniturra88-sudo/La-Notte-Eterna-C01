@@ -1,14 +1,14 @@
 ---
 type:
   - "[[Creatura]]"
-  - "[[Picchiatore]]"
+  - "[[Bruto]]"
 aliases:
  - "Fowlbear"
 ---
 
 ## Orso Piumato
 * **Descrizione:** Un orso grizzly con una pelliccia piumata e la testa di un'oca gigante.
-* **Rango:** 2 (Picchiatore)
+* **Rango:** 2 (Bruto)
 * **Difficoltà:** 15
 * **Soglie di Danno:** 14/28
 * **Punti Ferita:** 7 | **Stress:** 4
@@ -16,16 +16,16 @@ aliases:
 * **Attacchi:**
  * **Denti d'Oca e Artigli d'Orso:** +3 | Prossima | 2d12+2 fisico
 * **Tratti e Capacità:**
- * **Inesorabile (2) - Passiva:** L'Orso Piumato può essere messo a fuoco fino a due volte per turno del GM. Spendere Paura come di consueto per metterlo a fuoco.
- * **Doppio Colpo - Azione:** Segnare uno Stress per effettuare due attacchi standard. Se entrambi gli attacchi riescono contro lo stesso bersaglio, combina i danni.
- * **Raugurio Spaventoso - Azione:** Spendere una Paura per far scatenare all'Orso Piumato un ruggito terrificante e assordante. Ogni PG entro portata Ravvicinata deve effettuare un Tiro di Reazione di Presenza. I bersagli che falliscono devono segnare uno Stress, allontanarsi dall'Orso Piumato fino a portata Lontana e diventare *Vulnerabili* finché l'Orso Piumato non infligge loro danni. I bersagli che riescono devono segnare uno Stress o allontanarsi dall'Orso Piumato fino a portata Lontana.
+ * **Inesorabile (2) - Passiva:** L'Orso Piumato può diventare protagonista fino a due volte per turno del GM. Spendere Paura come di consueto per renderlo protagonista.
+ * **Doppio Colpo - Azione:** Marcare uno Stress per effettuare due attacchi standard. Se entrambi gli attacchi riescono contro lo stesso bersaglio, combina i danni.
+ * **Raugurio Spaventoso - Azione:** Spendere una Paura per far scatenare all'Orso Piumato un ruggito terrificante e assordante. Ogni PG entro distanza Ravvicinata deve effettuare un Tiro Reazione di Presenza. I bersagli che falliscono devono marcare uno Stress, allontanarsi dall'Orso Piumato fino a distanza Lontana e diventare *Vulnerabili* finché l'Orso Piumato non infligge loro danni. I bersagli che riescono devono marcare uno Stress o allontanarsi dall'Orso Piumato fino a distanza Lontana.
 
 ```statblock
 layout: DaggerHeart Nemici
 name: "Orso Piumato"
 description: "Un orso grizzly con una pelliccia piumata e la testa di un'oca gigante."
 tier: "2"
-ruolo: "Picchiatore"
+ruolo: "Bruto"
 difficolta: "15"
 hp: "7"
 stress: "4"
@@ -36,10 +36,10 @@ attacchi:
     desc: "**+3** | Prossima | **2d12+2** fisico"
 tratti:
   - name: "Inesorabile (2)"
-    desc: "*- Passiva:* L'Orso Piumato può essere messo a fuoco fino a due volte per turno del GM. Spendere Paura come di consueto per metterlo a fuoco."
+    desc: "*- Passiva:* L'Orso Piumato può diventare protagonista fino a due volte per turno del GM. Spendere Paura come di consueto per renderlo protagonista."
 capacita_speciali:
   - name: "Doppio Colpo"
-    desc: "*- Azione:* Segnare uno Stress per effettuare due attacchi standard. Se entrambi gli attacchi riescono contro lo stesso bersaglio, combina i danni."
+    desc: "*- Azione:* Marcare uno Stress per effettuare due attacchi standard. Se entrambi gli attacchi riescono contro lo stesso bersaglio, combina i danni."
   - name: "Raugurio Spaventoso"
-    desc: "*- Azione:* Spendere una Paura per far scatenare all'Orso Piumato un ruggito terrificante e assordante. Ogni PG entro portata Ravvicinata deve effettuare un Tiro di Reazione di Presenza. I bersagli che falliscono devono segnare uno Stress, allontanarsi dall'Orso Piumato fino a portata Lontana e diventare *Vulnerabili* finché l'Orso Piumato non infligge loro danni. I bersagli che riescono devono segnare uno Stress o allontanarsi dall'Orso Piumato fino a portata Lontana."
+    desc: "*- Azione:* Spendere una Paura per far scatenare all'Orso Piumato un ruggito terrificante e assordante. Ogni PG entro distanza Ravvicinata deve effettuare un Tiro Reazione di Presenza. I bersagli che falliscono devono marcare uno Stress, allontanarsi dall'Orso Piumato fino a distanza Lontana e diventare *Vulnerabili* finché l'Orso Piumato non infligge loro danni. I bersagli che riescono devono marcare uno Stress o allontanarsi dall'Orso Piumato fino a distanza Lontana."
 ```

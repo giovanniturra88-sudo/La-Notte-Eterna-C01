@@ -1,12 +1,12 @@
 ---
 type:
   - "[[Creatura]]"
-  - "[[Furtivo]]"
+  - "[[Sicario]]"
 ---
 
 ## Demone di Disperazione
 * **Descrizione:** Una creatura-demonio velata con arti lunghi, che penetra le ombre.
-* **Rango:** 3 (Furtivo)
+* **Rango:** 3 (Sicario)
 * **Difficoltà:** 17
 * **Soglie di Danno:** 18/35
 * **Punti Ferita:** 6 | **Stress:** 5
@@ -15,16 +15,16 @@ type:
  * **Fulmine di Miasma:** +3 | Lontana | 3d6+1 magico
 * **Tratti e Capacità:**
  * **Profondità di Disperazione - Passiva:** Il Demone infligge danni doppi ai PG con 0 Speranza.
- * **La Tua Lotta è Senza Senso - Azione:** **Spendere una Paura** per gravare sulle anime di tutti i PG entro portata Lontana. Tutti i bersagli colpiti sostituiscono il loro Dado Speranza con un **d8** fino a quando non ottengono un successo con Speranza o non completano il loro prossimo riposo.
- * **I Tuoi Amici Ti Deluderanno - Reazione:** Quando un PG fallisce con Paura, puoi **segnare uno Stress** per far perdere a tutti gli altri PG entro portata Ravvicinata una Speranza.
- * **Impulso - Reazione:** Quando il Demone infligge un attacco riuscito a un PG, guadagni una Paura.
+ * **La Tua Lotta è Senza Senso - Azione:** **Spendere una Paura** per gravare sulle anime di tutti i PG entro distanza Lontana. Tutti i bersagli colpiti sostituiscono il loro Dado Speranza con un **d8** fino a quando non ottengono un successo con Speranza o non completano il loro prossimo riposo.
+ * **I Tuoi Amici Ti Deluderanno - Reazione:** Quando un PG fallisce con Paura, puoi **marcare uno Stress** per far perdere a tutti gli altri PG entro distanza Ravvicinata una Speranza.
+ * **Slancio - Reazione:** Quando il Demone infligge un attacco riuscito a un PG, guadagni una Paura.
 
 ```statblock
 layout: DaggerHeart Nemici
 name: "Demone di Disperazione"
 description: "Una creatura-demonio velata con arti lunghi, che penetra le ombre."
 tier: "3"
-ruolo: "Furtivo"
+ruolo: "Sicario"
 difficolta: "17"
 hp: "6"
 stress: "5"
@@ -38,9 +38,9 @@ tratti:
     desc: "*- Passiva:* Il Demone infligge danni doppi ai PG con 0 Speranza."
 capacita_speciali:
   - name: "La Tua Lotta è Senza Senso"
-    desc: "*- Azione:* Spendere una Paura per gravare sulle anime di tutti i PG entro portata Lontana. Tutti i bersagli colpiti sostituiscono il loro Dado Speranza con un d8 fino a quando non ottengono un successo con Speranza o non completano il loro prossimo riposo."
+    desc: "*- Azione:* Spendere una Paura per gravare sulle anime di tutti i PG entro distanza Lontana. Tutti i bersagli colpiti sostituiscono il loro Dado Speranza con un d8 fino a quando non ottengono un successo con Speranza o non completano il loro prossimo riposo."
   - name: "I Tuoi Amici Ti Deluderanno"
-    desc: "*- Reazione:* Quando un PG fallisce con Paura, puoi segnare uno Stress per far perdere a tutti gli altri PG entro portata Ravvicinata una Speranza."
+    desc: "*- Reazione:* Quando un PG fallisce con Paura, puoi marcare uno Stress per far perdere a tutti gli altri PG entro distanza Ravvicinata una Speranza."
   - name: "Impulso"
     desc: "*- Reazione:* Quando il Demone infligge un attacco riuscito a un PG, guadagni una Paura."
 ```

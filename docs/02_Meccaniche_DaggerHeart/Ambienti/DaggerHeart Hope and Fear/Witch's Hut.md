@@ -7,7 +7,7 @@ type:
 
 **_Rango 2 Esplorazione.** _Una capanna rustica senza finestre, in equilibrio su due enormi zampe di gallina._
 
-- **Impulsi:** Mettere i brividi, trattenerli fino al ritorno della strega, chiuderli dentro, spostarsi in un luogo diverso, tentarli con stranezze magiche
+- **Impeti:** Mettere i brividi, trattenerli fino al ritorno della strega, chiuderli dentro, spostarsi in un luogo diverso, tentarli con stranezze magiche
 - **Difficoltà:** 14
 - **Avversari Potenziali:** Capanna dai Piedi di Pollo, Difese Incantate (Grottesco, Beffa Vorace, Spaventapasseri), Valdenhax, Vittime della Strega (Zucche Lanterne, Morditori dal Berretto Rosso)
 

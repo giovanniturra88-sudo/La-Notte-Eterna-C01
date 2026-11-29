@@ -1,12 +1,12 @@
 ---
 type:
   - "[[Creatura]]"
-  - "[[Picchiatore]]"
+  - "[[Bruto]]"
 ---
 
 ## Scorpione Gigante
 * **Descrizione:** Un artropode della dimensione di un umano con artigli che strappano e una coda pungente.
-* **Rango:** 1 (Picchiatore)
+* **Rango:** 1 (Bruto)
 * **Difficoltà:** 13
 * **Soglie di Danno:** 7/13
 * **Punti Ferita:** 6 | **Stress:** 3
@@ -14,8 +14,8 @@ type:
 * **Attacchi:**
  * **Pinzette:** +1 | Ravvicinata | 1d12+2 fisico
 * **Tratti e Capacità:**
- * **Doppio Colpo - Azione:** **Segnare uno Stress** per effettuare un attacco standard contro due bersagli in portata Ravvicinata.
- * **Veleno - Azione:** Effettua un attacco contro un bersaglio in portata Prossima. In caso di successo, **Spendere una Paura** per infliggere **1d4+4** danni fisici e _Avvelenarlo_ fino al loro prossimo riposo o finché non riescono a superare un Tiro di Conoscenza (16). Mentre è _Avvelenato_, il bersaglio deve lanciare un **d6** prima di effettuare un tiro d'azione. Su un risultato pari o inferiore a 4, deve segnare uno Stress.
+ * **Doppio Colpo - Azione:** **Marcare uno Stress** per effettuare un attacco standard contro due bersagli a distanza Ravvicinata.
+ * **Veleno - Azione:** Effettua un attacco contro un bersaglio a distanza Prossima. In caso di successo, **Spendere una Paura** per infliggere **1d4+4** danni fisici e _Avvelenarlo_ fino al loro prossimo riposo o finché non riescono a superare un Tiro di Conoscenza (16). Mentre è _Avvelenato_, il bersaglio deve lanciare un **d6** prima di effettuare un tiro d'azione. Su un risultato pari o inferiore a 4, deve marcare uno Stress.
  * **Impeto - Reazione:** Quando lo Scorpione infligge un attacco riuscito contro un PG, guadagni una Paura.
 
 ```statblock
@@ -23,7 +23,7 @@ layout: DaggerHeart Nemici
 name: "Scorpione Gigante"
 description: "Un artropode della dimensione di un umano con artigli che strappano e una coda pungente."
 tier: "1"
-ruolo: "Picchiatore"
+ruolo: "Bruto"
 difficolta: "13"
 hp: "6"
 stress: "3"
@@ -34,9 +34,9 @@ attacchi:
     desc: "**+1** | Ravvicinata | **1d12+2** fisico"
 capacita_speciali:
   - name: "Doppio Colpo"
-    desc: "*- Azione:* Segnare uno Stress per effettuare un attacco standard contro due bersagli in portata Ravvicinata."
+    desc: "*- Azione:* Marcare uno Stress per effettuare un attacco standard contro due bersagli a distanza Ravvicinata."
   - name: "Veleno"
-    desc: "*- Azione:* Effettua un attacco contro un bersaglio in portata Prossima. In caso di successo, Spendere una Paura per infliggere 1d4+4 danni fisici e Avvelenarlo fino al loro prossimo riposo o finché non riescono a superare un Tiro di Conoscenza (16). Mentre è Avvelenato, il bersaglio deve lanciare un d6 prima di effettuare un tiro d'azione. Su un risultato pari o inferiore a 4, deve segnare uno Stress."
+    desc: "*- Azione:* Effettua un attacco contro un bersaglio a distanza Prossima. In caso di successo, Spendere una Paura per infliggere 1d4+4 danni fisici e Avvelenarlo fino al loro prossimo riposo o finché non riescono a superare un Tiro di Conoscenza (16). Mentre è Avvelenato, il bersaglio deve lanciare un d6 prima di effettuare un tiro d'azione. Su un risultato pari o inferiore a 4, deve marcare uno Stress."
   - name: "Impeto"
     desc: "*- Reazione:* Quando lo Scorpione infligge un attacco riuscito contro un PG, guadagni una Paura."
 ```

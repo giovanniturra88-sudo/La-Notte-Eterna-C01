@@ -12,4 +12,4 @@ _I Hearthborne sono spesso cauti, generosi, isolati, loquaci, sorridenti e tradi
 
 ### TRATTO DI COMUNITÀ
 
-**_Stretti Legami:_** Una volta per riposo lungo, puoi spendere un numero qualsiasi di Speranze per concedere a un alleato entro portata Lontana un numero uguale di Speranze.
+**_Stretti Legami:_** Una volta per riposo lungo, puoi spendere un numero qualsiasi di Speranze per concedere a un alleato entro distanza Lontana un numero uguale di Speranze.

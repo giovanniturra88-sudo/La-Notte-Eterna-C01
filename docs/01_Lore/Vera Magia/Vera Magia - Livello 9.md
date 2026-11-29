@@ -22,7 +22,7 @@ status: Da adattare
 Il rituale supremo della distruzione. Reciti la capacità magica da una pergamena antica per un mese ininterrotto. Al completamento, il cielo si oscura e una pioggia di meteoriti catastrofica si abbatte sull'area.
 
 * **Convocazione:** Il GM attiva una minaccia di `1d4+1` Loy'ach adeguati al livello della campagna. Gli abominii attaccano indiscriminatamente chiunque si trovi nell'area.
-* **Prezzo della Magia:** Al termine del lancio, effettua un **Tiro di Reazione di Forza con Difficoltà impostata dal GM**:
+* **Prezzo della Magia:** Al termine del lancio, effettua un **Tiro Reazione di Forza con Difficoltà impostata dal GM**:
  * **Successo:** Marchi 4 Stress ed entri nello stato **Vulnerabile** fino al prossimo riposo lungo.
  * **Fallimento:** Marca tutti gli Stress rimanenti ed effettua immediatamente una Mossa di Morte. Il GM può convertire l'esito in una conseguenza cosmica di pari gravità.
 
@@ -32,16 +32,16 @@ Il rituale supremo della distruzione. Reciti la capacità magica da una pergamen
 * **Dominio / Tipo:** Incantesimo (Vera Magia)
 * **Requisiti:** Livello 9 | Costo: 3 Speranze
 * **Tempo di Esecuzione:** 8 ore
-* **Gittata:** Molto Lontana
+* **Gittata:** Remota
 * **Durata:** Fino a 10 Minuti (Scena di Combattimento)
 
-Disperdi in aria la leggendaria polvere di Yolamhra. Scegli qualsiasi numero di creature visibili entro la gittata: esse devono superare un **Tiro di Reazione di Forza (Difficoltà impostata dal GM)** o essere avvolte da un'aura lunare punitiva.
+Disperdi in aria la leggendaria polvere di Yolamhra. Scegli qualsiasi numero di creature visibili entro la gittata: esse devono superare un **Tiro Reazione di Forza (Difficoltà impostata dal GM)** o essere avvolte da un'aura lunare punitiva.
 
 **Creature afflitte:**
 * Sono **Accecati** e non possono diventare invisibili o nascondersi.
 * Il primo attacco contro ciascuna creatura afflitta in ogni turno ottiene Vantaggio.
 * La prima volta in ogni turno che subiscono danni, subiscono inoltre `1d8` danni radiosi.
-* Alla fine del loro turno possono ripetere un Tiro di Reazione di Forza. Il terzo successo complessivo termina l'effetto; ogni fallimento infligge `1d10` danni radiosi.
+* Alla fine del loro turno possono ripetere un Tiro Reazione di Forza. Il terzo successo complessivo termina l'effetto; ogni fallimento infligge `1d10` danni radiosi.
 
 ---
 
@@ -85,5 +85,5 @@ Sigilli la tua anima e la tua forza vitale all'interno di un reliquiario, anello
 Evochi una tempesta catastrofica di vento, pioggia e fulmini che copre un'intera area geografica.
 
 * **Effetto d'Ambiente:** Le creature a terra vedono il loro Movimento dimezzato. Il volo non magico è impossibile. Tutti gli attacchi a distanza e le prove di Percezione subiscono **Svantaggio**.
-* **Raffica Devastante:** Puoi spingere una creatura di una portata Molto Vicina. Effettua un Tiro di Reazione di Forza: con un fallimento la creatura cade a terra; se impatta un ostacolo, subisce `2d10+2` danni fisici.
-* **Invocare il Fulmine (una volta per scena):** Fai cadere fino a 3 fulmini nella zona. Le creature colpite effettuano un Tiro di Reazione di Agilità; con un fallimento subiscono `4d10` danni da fulmine, dimezzati se riescono.
+* **Raffica Devastante:** Puoi spingere una creatura di una portata Prossima. Effettua un Tiro Reazione di Forza: con un fallimento la creatura cade a terra; se impatta un ostacolo, subisce `2d10+2` danni fisici.
+* **Invocare il Fulmine (una volta per scena):** Fai cadere fino a 3 fulmini nella zona. Le creature colpite effettuano un Tiro Reazione di Agilità; con un fallimento subiscono `4d10` danni da fulmine, dimezzati se riescono.

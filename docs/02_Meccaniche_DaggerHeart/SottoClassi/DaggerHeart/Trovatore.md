@@ -14,15 +14,15 @@ spellcast_trait: Presenza
 *Sottoclasse della classe:* [[Bard]]
 *Tratto da Incantatore:* **Presenza (Presence)**
 
-## Descrizione e Priorità
+## Descrizione e Focus
 Sostenere e potenziare gli alleati attraverso canti, ballate e musiche sacre.
 
 ## Caratteristica di Fondazione (Foundation)
 **Esecutore di Talento (Gifted Performer):**
 Descrivi come ti esibisci per gli altri. Puoi eseguire ciascuna canzone una volta per riposo lungo:
-* **Canzone Rilassante (Relaxing Song):** Tu e tutti gli alleati entro portata Ravvicinata recuperate un Punto Ferita.
-* **Canzone Epica (Epic Song):** Rendi un bersaglio entro portata Ravvicinata temporaneamente Vulnerabile.
-* **Canzone Straziante (Heartbreaking Song):** Tu e tutti gli alleati entro portata Ravvicinata guadagnate una Speranza.
+* **Canzone Rilassante (Relaxing Song):** Tu e tutti gli alleati entro distanza Ravvicinata recuperate un Punto Ferita.
+* **Canzone Epica (Epic Song):** Rendi un bersaglio entro distanza Ravvicinata temporaneamente Vulnerabile.
+* **Canzone Straziante (Heartbreaking Song):** Tu e tutti gli alleati entro distanza Ravvicinata guadagnate una Speranza.
 
 ## Caratteristica di Specializzazione (Specialization)
 **Maestro (Maestro):**

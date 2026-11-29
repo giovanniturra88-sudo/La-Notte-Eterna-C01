@@ -74,9 +74,9 @@ Alcuni vengono sostituiti da servitori necromantici e non morti.
   * **Armi da Quartiere:** +1 | Ravvicinata | 1d8+2 fisico
 * **Esperienza:** Vicoli dei Bassifondi +3
 * **Tratti e Capacità:**
-  * **Orda (1d4+2) - Passiva:** Quando gli Scagnozzi hanno segnato metà o più dei loro PF, il danno del loro attacco standard diminuisce a 1d4+2.
+  * **Orda (1d4+2) - Passiva:** Quando gli Scagnozzi hanno marcato metà o più dei loro PF, il danno del loro attacco standard diminuisce a 1d4+2.
   * **Copertura dei Vicoli - Passiva:** Quando gli Scagnozzi attaccano da una copertura o controllano un'uscita, hanno vantaggio sull'attacco.
-  * **Pressione Coordinata - Azione:** **Segnare 1 Stress** per rendere _Trattenuto_ un bersaglio colto in portata Ravvicinata, finché il bersaglio non supera una prova o lo spazio viene spezzato.
+  * **Pressione Coordinata - Azione:** **Marcare 1 Stress** per rendere _Trattenuto_ un bersaglio colto a distanza Ravvicinata, finché il bersaglio non supera una prova o lo spazio viene spezzato.
   * **Sopravvivenza Prima di Tutto - Reazione:** Quando Grualk viene sconfitto, catturato o abbandona la scena, gli Scagnozzi possono fuggire o cercare un accordo. Se tentano di fuggire, il GM guadagna una Paura.
 
 ```statblock
@@ -95,12 +95,12 @@ attacchi:
     desc: "**+1** | Ravvicinata | **1d8+2** fisico"
 tratti:
   - name: "Orda (1d4+2)"
-    desc: "*- Passiva:* Quando gli Scagnozzi hanno segnato metà o più dei loro PF, il danno del loro attacco standard diminuisce a 1d4+2."
+    desc: "*- Passiva:* Quando gli Scagnozzi hanno marcato metà o più dei loro PF, il danno del loro attacco standard diminuisce a 1d4+2."
   - name: "Copertura dei Vicoli"
     desc: "*- Passiva:* Quando gli Scagnozzi attaccano da una copertura o controllano un'uscita, hanno vantaggio sull'attacco."
 capacita_speciali:
   - name: "Pressione Coordinata"
-    desc: "*- Azione:* Segnare 1 Stress per rendere Trattenuto un bersaglio colto in portata Ravvicinata, finché il bersaglio non supera una prova o lo spazio viene spezzato."
+    desc: "*- Azione:* Marcare 1 Stress per rendere Trattenuto un bersaglio colto a distanza Ravvicinata, finché il bersaglio non supera una prova o lo spazio viene spezzato."
   - name: "Sopravvivenza Prima di Tutto"
     desc: "*- Reazione:* Quando Grualk viene sconfitto, catturato o abbandona la scena, gli Scagnozzi possono fuggire o cercare un accordo. Se tentano di fuggire, il GM guadagna una Paura."
 ```

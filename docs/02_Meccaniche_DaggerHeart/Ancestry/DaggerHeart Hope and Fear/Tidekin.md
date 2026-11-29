@@ -12,7 +12,7 @@ source: DaggerHeart Hope and Fear
 ## Tratti Ancestrali (Meccaniche Daggerheart)
 
 - **Anfibio (Amphibious)**: Puoi respirare e muoverti naturalmente sott'acqua.
-- **Molla Vitale (Lifespring)**: Una volta per riposo, quando hai accesso a una piccola quantità d'acqua, puoi marcare uno Stress per rimuovere un Punto Ferita su di te o su un alleato entro portata Ravvicinata.
+- **Molla Vitale (Lifespring)**: Una volta per riposo, quando hai accesso a una piccola quantità d'acqua, puoi marcare uno Stress per rimuovere un Punto Ferita su di te o su un alleato entro distanza Ravvicinata.
 
 ## Integrazione in La Notte Eterna
 - **Presenza nel Mondo**: I Tidekin sono visti come figure di guarigione e adattamento. Le comunità costiere o fluviali li apprezzano per la capacità di esplorare le profondità. Tuttavia, in terre arse dalla siccità, potrebbero essere temuti come presagi di inondazioni.

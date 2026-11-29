@@ -1,14 +1,14 @@
 ---
 type:
   - "[[Creatura]]"
-  - "[[Standard]]"
+  - "[[Base]]"
 aliases:
  - "Common Ruffian"
 ---
 
 ## Ruffiano Comune
 * **Descrizione:** Un lavoratore o artigiano locale spinto dalle circostanze ad aggredire gli altri.
-* **Rango:** 1 (Standard)
+* **Rango:** 1 (Base)
 * **Difficoltà:** 12
 * **Soglie di Danno:** 6/10
 * **Punti Ferita:** 4 | **Stress:** 4
@@ -16,15 +16,15 @@ aliases:
 * **Attacchi:**
  * **Arma Improvvisata:** +0 | Ravvicinata | 1d8 fisico
 * **Tratti e Capacità:**
- * **Attacco di Gruppo - Azione:** Spendere una Paura per scegliere un bersaglio e mettere a fuoco tutti i Ruffiani entro portata Ravvicinata di esso. I Ruffiani si muovono in portata Ravvicinata del bersaglio ed effettuano un tiro d'attacco condiviso. In caso di successo, infliggono 1d8 danni fisici ciascuno. Combina questi danni.
- * **Istinto di Sopravvivenza - Reazione:** Quando il Ruffiano segna metà dei suoi PF, tira un d6. Con un risultato di 4 o superiore, il Ruffiano fugge dalla scena. Altrimenti, guadagni una Paura.
+ * **Attacco di Gruppo - Azione:** Spendere una Paura per scegliere un bersaglio e rendere protagonisti tutti i Ruffiani entro distanza Ravvicinata di esso. I Ruffiani si muovono a distanza Ravvicinata del bersaglio ed effettuano un tiro d'attacco condiviso. In caso di successo, infliggono 1d8 danni fisici ciascuno. Combina questi danni.
+ * **Istinto di Sopravvivenza - Reazione:** Quando il Ruffiano marca metà dei suoi PF, tira un d6. Con un risultato di 4 o superiore, il Ruffiano fugge dalla scena. Altrimenti, guadagni una Paura.
 
 ```statblock
 layout: DaggerHeart Nemici
 name: "Ruffiano Comune"
 description: "Un lavoratore o artigiano locale spinto dalle circostanze ad aggredire gli altri."
 tier: "1"
-ruolo: "Standard"
+ruolo: "Base"
 difficolta: "12"
 hp: "4"
 stress: "4"
@@ -35,7 +35,7 @@ attacchi:
     desc: "**+0** | Ravvicinata | **1d8** fisico"
 capacita_speciali:
   - name: "Attacco di Gruppo"
-    desc: "*- Azione:* Spendere una Paura per scegliere un bersaglio e mettere a fuoco tutti i Ruffiani entro portata Ravvicinata di esso. I Ruffiani si muovono in portata Ravvicinata del bersaglio ed effettuano un tiro d'attacco condiviso. In caso di successo, infliggono 1d8 danni fisici ciascuno. Combina questi danni."
+    desc: "*- Azione:* Spendere una Paura per scegliere un bersaglio e rendere protagonisti tutti i Ruffiani entro distanza Ravvicinata di esso. I Ruffiani si muovono a distanza Ravvicinata del bersaglio ed effettuano un tiro d'attacco condiviso. In caso di successo, infliggono 1d8 danni fisici ciascuno. Combina questi danni."
   - name: "Istinto di Sopravvivenza"
-    desc: "*- Reazione:* Quando il Ruffiano segna metà dei suoi PF, tira un d6. Con un risultato di 4 o superiore, il Ruffiano fugge dalla scena. Altrimenti, guadagni una Paura."
+    desc: "*- Reazione:* Quando il Ruffiano marca metà dei suoi PF, tira un d6. Con un risultato di 4 o superiore, il Ruffiano fugge dalla scena. Altrimenti, guadagni una Paura."
 ```

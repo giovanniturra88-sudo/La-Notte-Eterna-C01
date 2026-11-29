@@ -2,10 +2,10 @@
 type: 
   - "[[Armatura]]"
 original_name: "Advanced Chainmail Armor"
-alias: ["Armatura in Maglia Avanzata"]
+alias: ["Armatura in Maglia Superiore"]
 ---
 
-# Armatura in Maglia Avanzata
+# Armatura in Maglia Superiore
 
 **_Livello 3_** _Armatura_
 

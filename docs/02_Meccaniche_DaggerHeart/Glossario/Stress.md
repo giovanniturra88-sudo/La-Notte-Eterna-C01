@@ -6,7 +6,7 @@ source: DaggerHeart
 
 # Stress
 
-Risorsa che si segna per attivare capacità rischiose o subire conseguenze. Accumulare troppo Stress porta a conseguenze narrative e condizioni.
+Risorsa che si marca per attivare capacità rischiose o subire conseguenze. Accumulare troppo Stress porta a conseguenze narrative e condizioni.
 
 ## Voci correlate
 - [[Speranza]]

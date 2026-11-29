@@ -1,5 +1,5 @@
 ---
-alias: ["Mazza Avanzata"]
+alias: ["Mazza Superiore"]
 categoria: equipaggiamento
 danno: d8+7
 gittata: mischia

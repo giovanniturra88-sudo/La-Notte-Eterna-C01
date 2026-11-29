@@ -1,5 +1,5 @@
 ---
-alias: ["Grappler Migliorato"]
+alias: ["Grappler Perfezionato"]
 categoria: equipaggiamento
 danno: d6+2
 gittata: ravvicinato

@@ -14,10 +14,10 @@ type:
 * **Attacchi:**
  * **Bastone Corrotto:** +4 | Lontana | 4d6+10 magico
 * **Tratti e Capacità:**
- * **Conflagrazione - Azione:** **Spendere una Paura** per liberare una tempesta di fuoco divorante ed attaccare tutti i bersagli in portata Ravvicinata. I bersagli contro cui lo Stregone ha successo subiscono **2d10+6** danni magici diretti.
- * **Tavolozza dell'Incubo - Azione:** **Segnare uno Stress** per intrappolare un bersaglio in portata Lontana in una potente illusione delle sue peggiori paure. Mentre è intrappolato, il bersaglio è _Trattenuto_ e _Vulnerabile_ fino a quando non si libera, rimuovendo entrambe le condizioni, con un successo su un Tiro di Istinto.
- * **Scivoloso - Reazione:** Quando lo Stregone subisce danni da un attacco, può teletrasportarsi in portata Lontana.
- * **Catene della Colpa - Reazione: Conto alla rovescia (2d6):** Quando lo Stregone è a fuoco per la prima volta, attiva il Conto alla rovescia. Quando si attiva, tutti i bersagli in portata Lontana diventano _Vulnerabili_ e devono segnare uno Stress mentre rivivono i loro maggiori rimpianti. Un bersaglio può liberarsi dal suo rimorso con un successo su un Tiro di Presenza o Forza. Quando un PG fallisce nel liberarsi, perde una Speranza.
+ * **Conflagrazione - Azione:** **Spendere una Paura** per liberare una tempesta di fuoco divorante ed attaccare tutti i bersagli a distanza Ravvicinata. I bersagli contro cui lo Stregone ha successo subiscono **2d10+6** danni magici diretti.
+ * **Tavolozza dell'Incubo - Azione:** **Marcare uno Stress** per intrappolare un bersaglio a distanza Lontana in una potente illusione delle sue peggiori paure. Mentre è intrappolato, il bersaglio è _Trattenuto_ e _Vulnerabile_ fino a quando non si libera, rimuovendo entrambe le condizioni, con un successo su un Tiro di Istinto.
+ * **Scivoloso - Reazione:** Quando lo Stregone subisce danni da un attacco, può teletrasportarsi a distanza Lontana.
+ * **Catene della Colpa - Reazione: Conto alla Rovescia (2d6):** Quando lo Stregone è protagonista per la prima volta, attiva il Conto alla Rovescia. Quando si attiva, tutti i bersagli a distanza Lontana diventano _Vulnerabili_ e devono marcare uno Stress mentre rivivono i loro maggiori rimpianti. Un bersaglio può liberarsi dal suo rimorso con un successo su un Tiro di Presenza o Forza. Quando un PG fallisce nel liberarsi, perde una Speranza.
 
 ```statblock
 layout: DaggerHeart Nemici
@@ -35,11 +35,11 @@ attacchi:
     desc: "**+4** | Lontana | **4d6+10** magico"
 capacita_speciali:
   - name: "Conflagrazione"
-    desc: "*- Azione:* Spendere una Paura per liberare una tempesta di fuoco divorante ed attaccare tutti i bersagli in portata Ravvicinata. I bersagli contro cui lo Stregone ha successo subiscono 2d10+6 danni magici diretti."
+    desc: "*- Azione:* Spendere una Paura per liberare una tempesta di fuoco divorante ed attaccare tutti i bersagli a distanza Ravvicinata. I bersagli contro cui lo Stregone ha successo subiscono 2d10+6 danni magici diretti."
   - name: "Tavolozza dell'Incubo"
-    desc: "*- Azione:* Segnare uno Stress per intrappolare un bersaglio in portata Lontana in una potente illusione delle sue peggiori paure. Mentre è intrappolato, il bersaglio è Trattenuto e Vulnerabile fino a quando non si libera, rimuovendo entrambe le condizioni, con un successo su un Tiro di Istinto."
+    desc: "*- Azione:* Marcare uno Stress per intrappolare un bersaglio a distanza Lontana in una potente illusione delle sue peggiori paure. Mentre è intrappolato, il bersaglio è Trattenuto e Vulnerabile fino a quando non si libera, rimuovendo entrambe le condizioni, con un successo su un Tiro di Istinto."
   - name: "Scivoloso"
-    desc: "*- Reazione:* Quando lo Stregone subisce danni da un attacco, può teletrasportarsi in portata Lontana."
+    desc: "*- Reazione:* Quando lo Stregone subisce danni da un attacco, può teletrasportarsi a distanza Lontana."
   - name: "Catene della Colpa"
-    desc: "*- Reazione: Conto alla rovescia (2d6):* Quando lo Stregone è a fuoco per la prima volta, attiva il Conto alla rovescia. Quando si attiva, tutti i bersagli in portata Lontana diventano Vulnerabili e devono segnare uno Stress mentre rivivono i loro maggiori rimpianti. Un bersaglio può liberarsi dal suo rimorso con un successo su un Tiro di Presenza o Forza. Quando un PG fallisce nel liberarsi, perde una Speranza."
+    desc: "*- Reazione: Conto alla Rovescia (2d6):* Quando lo Stregone è protagonista per la prima volta, attiva il Conto alla Rovescia. Quando si attiva, tutti i bersagli a distanza Lontana diventano Vulnerabili e devono marcare uno Stress mentre rivivono i loro maggiori rimpianti. Un bersaglio può liberarsi dal suo rimorso con un successo su un Tiro di Presenza o Forza. Quando un PG fallisce nel liberarsi, perde una Speranza."
 ```

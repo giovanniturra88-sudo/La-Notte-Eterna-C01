@@ -12,7 +12,7 @@ tier: 1
 ruolo: "primaria"
 ---
 
-### Chakram Incantato Avanzato
+### Chakram Incantato Superiore
 
 **_Rimbalzo: Quando lanci questa arma, torna nella tua mano_**
 

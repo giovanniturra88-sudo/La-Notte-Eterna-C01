@@ -15,6 +15,6 @@ tier: 1
 
 ### CARATTERISTICHE
 
-**_Agile:_** Il tuo movimento è silenzioso e puoi **spendere una Speranza** per spostarti fino a portata Lontana senza tirare.
+**_Agile:_** Il tuo movimento è silenzioso e puoi **spendere una Speranza** per spostarti fino a distanza Lontana senza tirare.
 
 **_Fragile:_** Quando subisci danni Maggiori o superiori, esci dalla Forma Bestiale.

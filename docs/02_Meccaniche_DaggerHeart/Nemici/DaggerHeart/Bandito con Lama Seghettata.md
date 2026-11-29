@@ -1,12 +1,12 @@
 ---
 type:
   - "[[Creatura]]"
-  - "[[Standard]]"
+  - "[[Base]]"
 ---
 
 ## Bandito con Lama Seghettata
 * **Descrizione:** Un criminale astuto in un mantello che porta uno dei coltelli iconici della banda.
-* **Rango:** 1 (Standard)
+* **Rango:** 1 (Base)
 * **Difficoltà:** 12
 * **Soglie di Danno:** 8/14
 * **Punti Ferita:** 5 | **Stress:** 3
@@ -22,7 +22,7 @@ layout: DaggerHeart Nemici
 name: "Bandito con Lama Seghettata"
 description: "Un criminale astuto in un mantello che porta uno dei coltelli iconici della banda."
 tier: "1"
-ruolo: "Standard"
+ruolo: "Base"
 difficolta: "12"
 hp: "5"
 stress: "3"

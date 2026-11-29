@@ -14,7 +14,7 @@ spellcast_trait:
 *Sottoclasse della classe:* [[Guardian]]
 *Tratto da Incantatore:* **Nessuno (No Spellcast)**
 
-## Descrizione e Priorità
+## Descrizione e Focus
 Assorbire colpi colossali, resistere alle ferite più letali e bloccare i nemici.
 
 ## Caratteristica di Fondazione (Foundation)
@@ -29,11 +29,11 @@ Quando subisci danni fisici, puoi marcare una Casella Armatura aggiuntivo per ri
 Guadagni un bonus permanente di +2 alle tue soglie di danno (cumulativo con Unwavering).
 
 **Compagni d'Arme (Partners-in-Arms):**
-Quando un alleato entro portata Prossima subisce danni, puoi marcare un tuo Caselle Armatura per ridurre la gravità dell'attacco subito dall'alleato di una soglia di danno.
+Quando un alleato entro distanza Prossima subisce danni, puoi marcare un tuo Caselle Armatura per ridurre la gravità dell'attacco subito dall'alleato di una soglia di danno.
 
 ## Caratteristica di Maestria (Mastery)
 **Intrepido (Undaunted):**
 Guadagni un bonus permanente di +3 alle tue soglie di danno (cumulativo con i precedenti bonus).
 
 **Protettore Leale (Loyal Protector):**
-Quando un alleato entro portata Ravvicinata possiede 2 o meno Punti Ferita e sta per subire danni, puoi marcare uno Stress per scattare al suo fianco e subire quel danno al suo posto.
+Quando un alleato entro distanza Ravvicinata possiede 2 o meno Punti Ferita e sta per subire danni, puoi marcare uno Stress per scattare al suo fianco e subire quel danno al suo posto.

@@ -14,4 +14,4 @@ alias: ["Armatura Completa Rinforzata"]
 
 ### TRATTO
 
-**_Rinforzata:_** Quando segni uno Slot dell'Armatura, riduci la gravità di un attacco di due Soglie di Danno invece di una.
+**_Rinforzata:_** Quando marchi uno Slot dell'Armatura, riduci la gravità di un attacco di due Soglie di Danno invece di una.

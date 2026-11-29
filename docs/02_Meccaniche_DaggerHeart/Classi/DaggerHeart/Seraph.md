@@ -3,7 +3,7 @@ type: Classe
 source: DaggerHeart
 ---
 
-Hai scelto il percorso del Serafino.
+Hai scelto il percorso del Consacrato.
 
 I serafini sono guerrieri celesti imbevuti di potere divino, scelti dalle divinità per amministrare la guarigione o scatenare la punizione sacra sui nemici.
 
@@ -21,7 +21,7 @@ I serafini sono guerrieri celesti imbevuti di potere divino, scelti dalle divini
 # Speranza
 
 ## Caratteristica Speranza
-**_Supporto Vitale:_** Spendi 3 Speranze per curare 1 Punto Ferita a un alleato entro portata Ravvicinata.
+**_Supporto Vitale:_** Spendi 3 Speranze per curare 1 Punto Ferita a un alleato entro distanza Ravvicinata.
 
 # Sottoclassi
 Scegli tra la sottoclasse [[Campione Divino]] o [[Sentinella Alata]].

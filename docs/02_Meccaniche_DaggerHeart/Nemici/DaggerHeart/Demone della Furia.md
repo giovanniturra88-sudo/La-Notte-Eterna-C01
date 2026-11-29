@@ -1,12 +1,12 @@
 ---
 type:
   - "[[Creatura]]"
-  - "[[Picchiatore]]"
+  - "[[Bruto]]"
 ---
 
 ## Demone della Furia
 * **Descrizione:** Un demone corpulento con pugni delle dimensioni di massi, spinto da una rabbia senza fine.
-* **Rango:** 3 (Picchiatore)
+* **Rango:** 3 (Bruto)
 * **Difficoltà:** 17
 * **Soglie di Danno:** 22/40
 * **Punti Ferita:** 7 | **Stress:** 5
@@ -15,16 +15,16 @@ type:
  * **Pugni:** +3 | Prossima | 3d8+1 magico
 * **Tratti e Capacità:**
  * **Rabbia Ininterrotta - Passiva:** Gli attacchi del Demone infliggono danni diretti.
- * **Sete di Battaglia - Azione:** **Spendere una Paura** per far bollire il sangue di tutti i PG entro portata Lontana. Usano un d20 come Dado Paura fino alla fine della scena.
- * **Rappresaglia - Reazione:** Quando il Demone subisce danni da un attacco entro portata Ravvicinata, puoi **segnare uno Stress** per effettuare un attacco standard contro l'attaccante.
- * **Sangue e Anime - Reazione: Conto alla rovescia (Ciclo 6):** Si attiva la prima volta che il Demone viene messo a fuoco. Si riduce quando un PG compie un'azione violenta. Quando scatta, evoca **1d4** Demoni Minori, che appaiono entro portata Ravvicinata.
+ * **Sete di Battaglia - Azione:** **Spendere una Paura** per far bollire il sangue di tutti i PG entro distanza Lontana. Usano un d20 come Dado Paura fino alla fine della scena.
+ * **Rappresaglia - Reazione:** Quando il Demone subisce danni da un attacco entro distanza Ravvicinata, puoi **marcare uno Stress** per effettuare un attacco standard contro l'attaccante.
+ * **Sangue e Anime - Reazione: Conto alla Rovescia (Ciclo 6):** Si attiva la prima volta che il Demone diventa protagonista. Si riduce quando un PG compie un'azione violenta. Quando scatta, evoca **1d4** Demoni Minori, che appaiono entro distanza Ravvicinata.
 
 ```statblock
 layout: DaggerHeart Nemici
 name: "Demone della Furia"
 description: "Un demone corpulento con pugni delle dimensioni di massi, spinto da una rabbia senza fine."
 tier: "3"
-ruolo: "Picchiatore"
+ruolo: "Bruto"
 difficolta: "17"
 hp: "7"
 stress: "5"
@@ -38,9 +38,9 @@ tratti:
     desc: "*- Passiva:* Gli attacchi del Demone infliggono danni diretti."
 capacita_speciali:
   - name: "Sete di Battaglia"
-    desc: "*- Azione:* Spendere una Paura per far bollire il sangue di tutti i PG entro portata Lontana. Usano un d20 come Dado Paura fino alla fine della scena."
+    desc: "*- Azione:* Spendere una Paura per far bollire il sangue di tutti i PG entro distanza Lontana. Usano un d20 come Dado Paura fino alla fine della scena."
   - name: "Rappresaglia"
-    desc: "*- Reazione:* Quando il Demone subisce danni da un attacco entro portata Ravvicinata, puoi segnare uno Stress per effettuare un attacco standard contro l'attaccante."
+    desc: "*- Reazione:* Quando il Demone subisce danni da un attacco entro distanza Ravvicinata, puoi marcare uno Stress per effettuare un attacco standard contro l'attaccante."
   - name: "Sangue e Anime"
-    desc: "*- Reazione: Conto alla rovescia (Ciclo 6):* Si attiva la prima volta che il Demone viene messo a fuoco. Si riduce quando un PG compie un'azione violenta. Quando scatta, evoca 1d4 Demoni Minori, che appaiono entro portata Ravvicinata."
+    desc: "*- Reazione: Conto alla Rovescia (Ciclo 6):* Si attiva la prima volta che il Demone diventa protagonista. Si riduce quando un PG compie un'azione violenta. Quando scatta, evoca 1d4 Demoni Minori, che appaiono entro distanza Ravvicinata."
 ```

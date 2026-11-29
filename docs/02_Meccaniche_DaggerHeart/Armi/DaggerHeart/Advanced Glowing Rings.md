@@ -1,5 +1,5 @@
 ---
-alias: ["Anelli Luminosi Avanzati"]
+alias: ["Anelli Luminosi Superiori"]
 categoria: equipaggiamento
 danno: d10+8
 gittata: "prossimo"

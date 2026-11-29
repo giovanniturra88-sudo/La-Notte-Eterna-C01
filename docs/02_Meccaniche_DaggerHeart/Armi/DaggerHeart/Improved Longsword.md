@@ -1,5 +1,5 @@
 ---
-alias: ["Spada Lunga Migliorata"]
+alias: ["Spada Lunga Perfezionata"]
 categoria: equipaggiamento
 danno: d10+6
 gittata: mischia

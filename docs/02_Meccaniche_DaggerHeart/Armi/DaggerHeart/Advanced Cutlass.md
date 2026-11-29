@@ -1,5 +1,5 @@
 ---
-alias: ["Sciabola Avanzata"]
+alias: ["Sciabola Superiore"]
 categoria: equipaggiamento
 danno: d8+7
 gittata: mischia

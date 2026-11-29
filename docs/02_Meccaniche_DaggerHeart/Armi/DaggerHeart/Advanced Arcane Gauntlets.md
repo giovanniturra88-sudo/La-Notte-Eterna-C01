@@ -1,5 +1,5 @@
 ---
-alias: ["Manopole Arcane Avanzate"]
+alias: ["Manopole Arcane Superiori"]
 categoria: equipaggiamento
 danno: d10+9
 gittata: mischia

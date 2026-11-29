@@ -30,7 +30,7 @@ Mercenari d'élite delle accademie marziali dello Xanesh, famosi per la loro ver
 ---
 
 ### Maestria
-**_Eroe di Ventura:_** Una volta per scena puoi ottenere **Vantaggio** a un Tiro di Reazione difensivo contro un effetto fisico. Inoltre, una volta per riposo lungo, quando un nemico ti colpisce puoi spendere **1 Speranza** per costringerlo a ritirare; conserva il nuovo risultato.
+**_Eroe di Ventura:_** Una volta per scena puoi ottenere **Vantaggio** a un Tiro Reazione difensivo contro un effetto fisico. Inoltre, una volta per riposo lungo, quando un nemico ti colpisce puoi spendere **1 Speranza** per costringerlo a ritirare; conserva il nuovo risultato.
 
 ---
 

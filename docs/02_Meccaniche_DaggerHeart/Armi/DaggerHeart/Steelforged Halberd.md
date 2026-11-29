@@ -15,5 +15,5 @@ type:
 
 ### EFFETTO
 
-**_Spaventoso:_** Quando colpisci con successo, il bersaglio deve segnare un punto di Stress.
+**_Spaventoso:_** Quando colpisci con successo, il bersaglio deve marcare un punto di Stress.
 ---

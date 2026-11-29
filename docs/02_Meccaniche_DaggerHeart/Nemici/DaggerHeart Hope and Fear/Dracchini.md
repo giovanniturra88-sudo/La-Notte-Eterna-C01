@@ -16,9 +16,9 @@ aliases:
 * **Attacchi:**
  * **Piccole Mascelle e Artigli:** +2 | Ravvicinata | 4d6+10 fisico
 * **Tratti e Capacità:**
- * **Orda (2d6+5) - Passiva:** Quando i Dracchini hanno segnato metà o più dei loro PF, il loro attacco standard infligge 2d6+5 danni fisici.
- * **Vorace - Reazione:** Una volta per turno del GM, quando un PG segna un PF da un attacco effettuato dai Dracchini, puoi spendere una Paura per mettere di nuovo a fuoco i Dracchini.
- * **Sovraccarico - Reazione:** Quando i Dracchini subiscono danni Minori da un attacco in portata Ravvicinata, puoi segnare uno Stress per effettuare un attacco standard con vantaggio contro l'attaccante.
+ * **Orda (2d6+5) - Passiva:** Quando i Dracchini hanno marcato metà o più dei loro PF, il loro attacco standard infligge 2d6+5 danni fisici.
+ * **Vorace - Reazione:** Una volta per turno del GM, quando un PG marca un PF da un attacco effettuato dai Dracchini, puoi spendere una Paura per rendere di nuovo protagonisti i Dracchini.
+ * **Sovraccarico - Reazione:** Quando i Dracchini subiscono danni Minori da un attacco a distanza Ravvicinata, puoi marcare uno Stress per effettuare un attacco standard con vantaggio contro l'attaccante.
 
 ```statblock
 layout: DaggerHeart Nemici
@@ -36,10 +36,10 @@ attacchi:
     desc: "**+2** | Ravvicinata | **4d6+10** fisico"
 tratti:
   - name: "Orda (2d6+5)"
-    desc: "*- Passiva:* Quando i Dracchini hanno segnato metà o più dei loro PF, il loro attacco standard infligge 2d6+5 danni fisici."
+    desc: "*- Passiva:* Quando i Dracchini hanno marcato metà o più dei loro PF, il loro attacco standard infligge 2d6+5 danni fisici."
 capacita_speciali:
   - name: "Vorace"
-    desc: "*- Reazione:* Una volta per turno del GM, quando un PG segna un PF da un attacco effettuato dai Dracchini, puoi spendere una Paura per mettere di nuovo a fuoco i Dracchini."
+    desc: "*- Reazione:* Una volta per turno del GM, quando un PG marca un PF da un attacco effettuato dai Dracchini, puoi spendere una Paura per rendere di nuovo protagonisti i Dracchini."
   - name: "Sovraccarico"
-    desc: "*- Reazione:* Quando i Dracchini subiscono danni Minori da un attacco in portata Ravvicinata, puoi segnare uno Stress per effettuare un attacco standard con vantaggio contro l'attaccante."
+    desc: "*- Reazione:* Quando i Dracchini subiscono danni Minori da un attacco a distanza Ravvicinata, puoi marcare uno Stress per effettuare un attacco standard con vantaggio contro l'attaccante."
 ```

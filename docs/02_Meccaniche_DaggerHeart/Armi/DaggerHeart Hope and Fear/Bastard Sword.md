@@ -14,6 +14,6 @@ ruolo: "primaria"
 
 ### Spada Bastarda
 
-**_Pesante: Con un successo critico, il bersaglio segna anche uno Stress_**
+**_Pesante: Con un successo critico, il bersaglio marca anche uno Stress_**
 
 ---

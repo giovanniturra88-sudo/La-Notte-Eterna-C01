@@ -12,7 +12,7 @@ tier: 2
 ruolo: "secondaria"
 ---
 
-### Rune Focalizzate Migliorate
+### Rune Focalizzate Perfezionate
 
 **_Focalizzato: +1 ai danni dell'arma primaria contro bersagli entro gittata Prossima_**
 

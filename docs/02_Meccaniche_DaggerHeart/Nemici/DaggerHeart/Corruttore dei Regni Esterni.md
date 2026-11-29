@@ -14,7 +14,7 @@ type:
  * **Pseudopodi Corrosivi:** +7 | Prossima | 4d8+5 magico
 * **Tratti e Capacità:**
  * **Tocco che Frantuma la Volontà - Passiva:** Quando un PG subisce danni dal Corruttore, perde una Speranza.
- * **Espellere Rifiuti della Realtà - Azione:** **Segnare uno Stress** per scaricare porzioni parzialmente digerite di realtà consumate su tutti i bersagli entro portata Ravvicinata. I bersagli devono superare un Tiro di Reazione di Conoscenza o segnare 2 Stress.
+ * **Espellere Rifiuti della Realtà - Azione:** **Marcare uno Stress** per scaricare porzioni parzialmente digerite di realtà consumate su tutti i bersagli entro distanza Ravvicinata. I bersagli devono superare un Tiro Reazione di Conoscenza o marcare 2 Stress.
 
 ```statblock
 layout: DaggerHeart Nemici
@@ -34,5 +34,5 @@ tratti:
     desc: "*- Passiva:* Quando un PG subisce danni dal Corruttore, perde una Speranza."
 capacita_speciali:
   - name: "Espellere Rifiuti della Realtà"
-    desc: "*- Azione:* Segnare uno Stress per scaricare porzioni parzialmente digerite di realtà consumate su tutti i bersagli entro portata Ravvicinata. I bersagli devono superare un Tiro di Reazione di Conoscenza o segnare 2 Stress."
+    desc: "*- Azione:* Marcare uno Stress per scaricare porzioni parzialmente digerite di realtà consumate su tutti i bersagli entro distanza Ravvicinata. I bersagli devono superare un Tiro Reazione di Conoscenza o marcare 2 Stress."
 ```

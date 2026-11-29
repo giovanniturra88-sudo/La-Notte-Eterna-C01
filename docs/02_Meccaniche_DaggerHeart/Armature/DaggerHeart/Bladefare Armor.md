@@ -14,4 +14,4 @@ alias: ["Armatura Bladefare"]
 
 ### TRATTO DELL'ARMATURA
 
-**_Fisico:_** Non puoi segnare uno slot dell'armatura per ridurre i danni magici.
+**_Fisico:_** Non puoi marcare uno slot dell'armatura per ridurre i danni magici.

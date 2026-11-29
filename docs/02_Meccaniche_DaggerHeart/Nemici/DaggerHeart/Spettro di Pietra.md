@@ -1,12 +1,12 @@
 ---
 type:
   - "[[Creatura]]"
-  - "[[Furtivo]]"
+  - "[[Sicario]]"
 ---
 
 ## Spettro di Pietra
 * **Descrizione:** Un cacciatore che si nasconde, come un leone delle montagne furtivo, con un corpo di pietra grigio cenere.
-* **Rango:** 2 (Furtivo)
+* **Rango:** 2 (Sicario)
 * **Difficoltà:** 13
 * **Soglie di Danno:** 11/22
 * **Punti Ferita:** 6 | **Stress:** 3
@@ -15,16 +15,16 @@ type:
  * **Morso e Artigli:** +3 | Ravvicinata | 2d8+6 fisico
 * **Tratti e Capacità:**
  * **Camminatore di Pietra - Passiva:** Lo Spettro di Pietra può muoversi attraverso pietra e terra come se fosse aria. Mentre è all'interno di pietra o terra, è _Nascosto_ e immune a tutti i danni.
- * **Imboscata Rocciosa - Azione:** Mentre è _Nascosto_, **Segnare uno Stress** per saltare in portata Ravvicinata con un bersaglio in portata Prossima. Il bersaglio deve superare un Tiro di Reazione di Agilità o Istinto (15) o subire **2d8** danni fisici e diventare temporaneamente _Trattenuto_.
- * **Urlo dell'Avanzo - Azione:** **Spendere una Paura** per ruggire mentre sei all'interno di una grotta e causare un crollo. Tutti i bersagli in portata Ravvicinata devono superare un Tiro di Reazione di Agilità (14) o subire **2d10** danni fisici. Le macerie possono essere rimosse con un Conto alla rovescia (8).
- * **Impulso - Reazione:** Quando la Pietraccia effettua un attacco riuscito contro un PG, guadagni una Paura.
+ * **Imboscata Rocciosa - Azione:** Mentre è _Nascosto_, **Marcare uno Stress** per saltare a distanza Ravvicinata con un bersaglio a distanza Prossima. Il bersaglio deve superare un Tiro Reazione di Agilità o Istinto (15) o subire **2d8** danni fisici e diventare temporaneamente _Trattenuto_.
+ * **Urlo dell'Avanzo - Azione:** **Spendere una Paura** per ruggire mentre sei all'interno di una grotta e causare un crollo. Tutti i bersagli a distanza Ravvicinata devono superare un Tiro Reazione di Agilità (14) o subire **2d10** danni fisici. Le macerie possono essere rimosse con un Conto alla Rovescia (8).
+ * **Slancio - Reazione:** Quando la Pietraccia effettua un attacco riuscito contro un PG, guadagni una Paura.
 
 ```statblock
 layout: DaggerHeart Nemici
 name: "Spettro di Pietra"
 description: "Un cacciatore che si nasconde, come un leone delle montagne furtivo, con un corpo di pietra grigio cenere."
 tier: "2"
-ruolo: "Furtivo"
+ruolo: "Sicario"
 difficolta: "13"
 hp: "6"
 stress: "3"
@@ -38,9 +38,9 @@ tratti:
     desc: "*- Passiva:* Lo Spettro di Pietra può muoversi attraverso pietra e terra come se fosse aria. Mentre è all'interno di pietra o terra, è Nascosto e immune a tutti i danni."
 capacita_speciali:
   - name: "Imboscata Rocciosa"
-    desc: "*- Azione:* Mentre è Nascosto, Segnare uno Stress per saltare in portata Ravvicinata con un bersaglio in portata Prossima. Il bersaglio deve superare un Tiro di Reazione di Agilità o Istinto (15) o subire 2d8 danni fisici e diventare temporaneamente Trattenuto."
+    desc: "*- Azione:* Mentre è Nascosto, Marcare uno Stress per saltare a distanza Ravvicinata con un bersaglio a distanza Prossima. Il bersaglio deve superare un Tiro Reazione di Agilità o Istinto (15) o subire 2d8 danni fisici e diventare temporaneamente Trattenuto."
   - name: "Urlo dell'Avanzo"
-    desc: "*- Azione:* Spendere una Paura per ruggire mentre sei all'interno di una grotta e causare un crollo. Tutti i bersagli in portata Ravvicinata devono superare un Tiro di Reazione di Agilità (14) o subire 2d10 danni fisici. Le macerie possono essere rimosse con un Conto alla rovescia (8)."
+    desc: "*- Azione:* Spendere una Paura per ruggire mentre sei all'interno di una grotta e causare un crollo. Tutti i bersagli a distanza Ravvicinata devono superare un Tiro Reazione di Agilità (14) o subire 2d10 danni fisici. Le macerie possono essere rimosse con un Conto alla Rovescia (8)."
   - name: "Impulso"
     desc: "*- Reazione:* Quando la Pietraccia effettua un attacco riuscito contro un PG, guadagni una Paura."
 ```

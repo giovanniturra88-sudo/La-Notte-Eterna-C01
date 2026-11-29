@@ -1,5 +1,5 @@
 ---
-alias: ["Bastone Corto Avanzato"]
+alias: ["Bastone Corto Superiore"]
 categoria: equipaggiamento
 danno: d8+7
 gittata: ravvicinato

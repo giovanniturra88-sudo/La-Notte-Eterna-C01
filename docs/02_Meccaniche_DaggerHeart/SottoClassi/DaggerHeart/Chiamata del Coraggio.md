@@ -14,7 +14,7 @@ spellcast_trait:
 *Sottoclasse della classe:* [[Warrior]]
 *Tratto da Incantatore:* **Nessuno (No Spellcast)**
 
-## Descrizione e Priorità
+## Descrizione e Focus
 Ispirare gli alleati e guidare il gruppo con eroismo e sprezzo del pericolo.
 
 ## Caratteristica di Fondazione (Foundation)

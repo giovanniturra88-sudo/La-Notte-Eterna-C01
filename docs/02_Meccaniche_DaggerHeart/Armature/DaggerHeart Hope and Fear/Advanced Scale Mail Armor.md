@@ -2,11 +2,11 @@
 type: 
   - "[[Armatura]]"
 original_name: "Advanced Scale Mail Armor"
-alias: ["Corazza a Scaglie Avanzata"]
+alias: ["Corazza a Scaglie Superiore"]
 tier: 3
 ---
 
-# Corazza a Scaglie Avanzata
+# Corazza a Scaglie Superiore
 
 **Livello 5–7** _Armatura_
 

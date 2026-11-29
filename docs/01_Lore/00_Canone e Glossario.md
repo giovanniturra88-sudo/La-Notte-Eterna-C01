@@ -50,7 +50,7 @@ Una nota non deve essere marcata `Canonico` finché contiene regole incompatibil
 | Stress | stress points | `punto Stress` solo dove serve indicare una quantità. |
 | Punti Ferita | hit dice, punti vita | Usare solo per capacità che interagiscono effettivamente con i Punti Ferita di Daggerheart. |
 | Caselle Armatura | Classe Armatura, CA | Da preferire quando si descrive protezione dalle conseguenze di un colpo. |
-| Tiro di Reazione | tiro salvezza, TS | Specificare il Tratto richiesto. |
+| Tiro Reazione | tiro salvezza, TS | Specificare il Tratto richiesto. |
 | Prova di Tratto | prova di caratteristica | Specificare quando il tiro è legato a una caratteristica di Daggerheart. |
 | Tratto da incantatore | bonus di incantesimo, caratteristica da incantesimo | Il Tratto dipende dalla capacità usata. |
 | Ascendenza | razza | Il termine può comparire nelle citazioni o nel nome storico di una classificazione. |
@@ -60,7 +60,7 @@ Una nota non deve essere marcata `Canonico` finché contiene regole incompatibil
 
 ### Tempo, distanze e azioni
 
-- Le abilità nuove usano la terminologia di portata di Daggerheart: Mischia, Molto Vicina, Vicina, Lontana, Molto Lontana.
+- Le abilità nuove usano la terminologia di portata di Daggerheart: Mischia, Prossima, Vicina, Lontana, Remota.
 - `Prossima`, `Ravvicinata` e `Remota` sono termini residui da normalizzare rispettivamente nella portata Daggerheart appropriata; non vanno usati in nuove schede.
 - Durate come turno, scena, riposo breve e riposo lungo devono essere esplicite.
 - La notazione in minuti o ore resta valida quando descrive un rituale o un tempo narrativo.

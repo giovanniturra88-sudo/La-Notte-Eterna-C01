@@ -10,7 +10,7 @@ type:
 
 **_Tier 3_** _Oggetto_
 
-Una volta per riposo lungo, puoi spendere 1 Speranza e impartire a una creatura entro gittata Molto Vicina un ordine breve e non suicida. La creatura può resistere con un tiro appropriato; se fallisce, segue l'ordine per un'azione o subisce Svantaggio al prossimo tiro mentre lo contesta.
+Una volta per riposo lungo, puoi spendere 1 Speranza e impartire a una creatura entro gittata Prossima un ordine breve e non suicida. La creatura può resistere con un tiro appropriato; se fallisce, segue l'ordine per un'azione o subisce Svantaggio al prossimo tiro mentre lo contesta.
 
 - **Usi:** 1
 - **Ricarica:** Riposo lungo

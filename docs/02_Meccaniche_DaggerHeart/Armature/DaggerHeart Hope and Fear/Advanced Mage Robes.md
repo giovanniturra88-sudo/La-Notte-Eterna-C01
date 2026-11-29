@@ -2,11 +2,11 @@
 type: 
   - "[[Armatura]]"
 original_name: "Advanced Mage Robes"
-alias: ["Vesti del Mago Avanzate"]
+alias: ["Vesti del Mago Superiori"]
 tier: 3
 ---
 
-# Vesti del Mago Avanzate
+# Vesti del Mago Superiori
 
 **Livello 5–7** _Armatura_
 

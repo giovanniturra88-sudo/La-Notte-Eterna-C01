@@ -12,7 +12,7 @@ status: Canonico
 * **Attacchi:**
  * **Scossa di Terra:** **+2** | Ravvicinata | **1d8+3** Contundente
 * **Tratti e Capacità:**
- * **Fattura del Nuno - Azione:** **Segnare 1 Stress**; un bersaglio entro portata Prossima effettua un Tiro di Reazione di Istinto. Se fallisce, è *Vulnerabile* e la sua velocità è ridotta fino alla fine del prossimo riposo.
+ * **Fattura del Nuno - Azione:** **Marcare 1 Stress**; un bersaglio entro distanza Prossima effettua un Tiro Reazione di Istinto. Se fallisce, è *Vulnerabile* e la sua velocità è ridotta fino alla fine del prossimo riposo.
 
 ```statblock
 layout: DaggerHeart Nemici
@@ -30,5 +30,5 @@ attacchi:
     desc: "**+2** | Ravvicinata | **1d8+3** Contundente"
 tratti:
   - name: "Fattura del Nuno"
-    desc: "*- Azione:* **Segnare 1 Stress**; un bersaglio entro portata Prossima effettua un Tiro di Reazione di Istinto. Se fallisce, è *Vulnerabile* e la sua velocità è ridotta fino alla fine del prossimo riposo."
+    desc: "*- Azione:* **Marcare 1 Stress**; un bersaglio entro distanza Prossima effettua un Tiro Reazione di Istinto. Se fallisce, è *Vulnerabile* e la sua velocità è ridotta fino alla fine del prossimo riposo."
 ```

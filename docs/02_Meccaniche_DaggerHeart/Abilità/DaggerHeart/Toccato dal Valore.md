@@ -11,6 +11,6 @@ Quando 4 o più delle carte del dominio nella tua dotazione appartengono al domi
 
 - +1 di bonus al tuo Punteggio d'Armatura
 
-- Quando segni 1 o più Punti Ferita senza segnare una Slot d'Armatura, rimuovi uno Slot d'Armatura.
+- Quando marchi 1 o più Punti Ferita senza marcare una Slot d'Armatura, rimuovi uno Slot d'Armatura.
 
 ![[VALOR-TOUCHED.png]]

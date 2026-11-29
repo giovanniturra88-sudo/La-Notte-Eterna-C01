@@ -16,8 +16,8 @@ aliases:
 * **Attacchi:**
  * **Mordicchiare:** +0 | Ravvicinata | 1d8 fisico
 * **Tratti e Capacità:**
- * **Orda (1d4) - Passiva:** Quando lo Sciame ha segnato metà o più dei suoi PF, il suo attacco standard infligge 1d4 danni fisici.
- * **"Via di Lì, Via di Lì!" - Reazione:** Quando un attacco dello Sciame fa segnare PF a un bersaglio, puoi segnare uno Stress per rendere il bersaglio temporaneamente *Coperto di Ragni*. Mentre è *Coperto di Ragni*, il bersaglio deve tirare un d6 quando effettua un tiro di azione. Con un risultato di 4 o superiore, deve segnare uno Stress o guadagni una Paura.
+ * **Orda (1d4) - Passiva:** Quando lo Sciame ha marcato metà o più dei suoi PF, il suo attacco standard infligge 1d4 danni fisici.
+ * **"Via di Lì, Via di Lì!" - Reazione:** Quando un attacco dello Sciame fa marcare PF a un bersaglio, puoi marcare uno Stress per rendere il bersaglio temporaneamente *Coperto di Ragni*. Mentre è *Coperto di Ragni*, il bersaglio deve tirare un d6 quando effettua un tiro di azione. Con un risultato di 4 o superiore, deve marcare uno Stress o guadagni una Paura.
 
 ```statblock
 layout: DaggerHeart Nemici
@@ -35,8 +35,8 @@ attacchi:
     desc: "**+0** | Ravvicinata | **1d8** fisico"
 tratti:
   - name: "Orda (1d4)"
-    desc: "*- Passiva:* Quando lo Sciame ha segnato metà o più dei suoi PF, il suo attacco standard infligge 1d4 danni fisici."
+    desc: "*- Passiva:* Quando lo Sciame ha marcato metà o più dei suoi PF, il suo attacco standard infligge 1d4 danni fisici."
 capacita_speciali:
   - name: "Via di Lì, Via di Lì!"
-    desc: "*- Reazione:* Quando un attacco dello Sciame fa segnare PF a un bersaglio, puoi segnare uno Stress per rendere il bersaglio temporaneamente *Coperto di Ragni*. Mentre è *Coperto di Ragni*, il bersaglio deve tirare un d6 quando effettua un tiro di azione. Con un risultato di 4 o superiore, deve segnare uno Stress o guadagni una Paura."
+    desc: "*- Reazione:* Quando un attacco dello Sciame fa marcare PF a un bersaglio, puoi marcare uno Stress per rendere il bersaglio temporaneamente *Coperto di Ragni*. Mentre è *Coperto di Ragni*, il bersaglio deve tirare un d6 quando effettua un tiro di azione. Con un risultato di 4 o superiore, deve marcare uno Stress o guadagni una Paura."
 ```

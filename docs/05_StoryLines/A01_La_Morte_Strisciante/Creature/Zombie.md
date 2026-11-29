@@ -1,7 +1,7 @@
 ---
 type:
  - "[[Creatura]]"
- - "[[Standard]]"
+ - "[[Base]]"
 storyline:
  - "[[La Morte Strisciante]]"
 ---
@@ -37,7 +37,7 @@ Servono come guardiani del covo di [[Silke]].
 ## Statistiche Daggerheart
 
 * **Descrizione:** Un cadavere animato dalla magia di [[Silke]], lento ma ostinato nel compiere gli ordini ricevuti.
-* **Rango:** 1 (Standard)
+* **Rango:** 1 (Base)
 * **Difficoltà:** 11
 * **Soglie di Danno:** 5/9
 * **Punti Ferita:** 4 | **Stress:** 2
@@ -46,16 +46,16 @@ Servono come guardiani del covo di [[Silke]].
 * **Esperienza:** Braccare +2
 * **Tratti e Capacità:**
   * **Insensibile al Dolore - Passiva:** Lo Zombie non fugge né si arrende. Può ignorare effetti narrativi basati sulla paura o sull'intimidazione, salvo che siano esplicitamente mirati al controllo necromantico.
-  * **Morsi in Branco - Passiva:** Quando un altro Zombie è in portata Ravvicinata del bersaglio, lo Zombie ottiene vantaggio sull'attacco standard.
-  * **Presenza Orribile - Reazione:** Quando lo Zombie infligge danni e il bersaglio segna almeno 1 PF, il bersaglio deve segnare 1 Stress oppure perdere una Speranza.
-  * **Rialzarsi - Azione:** Una volta per scena, **segnare 1 Stress** dopo che lo Zombie è stato sconfitto per riportarlo in scena con 1 PF rimanente. Questa capacità non può essere usata se è stato colpito da fuoco, magia sacra o il corpo è stato separato dal circuito necromantico.
+  * **Morsi in Branco - Passiva:** Quando un altro Zombie è a distanza Ravvicinata del bersaglio, lo Zombie ottiene vantaggio sull'attacco standard.
+  * **Presenza Orribile - Reazione:** Quando lo Zombie infligge danni e il bersaglio marca almeno 1 PF, il bersaglio deve marcare 1 Stress oppure perdere una Speranza.
+  * **Rialzarsi - Azione:** Una volta per scena, **marcare 1 Stress** dopo che lo Zombie è stato sconfitto per riportarlo in scena con 1 PF rimanente. Questa capacità non può essere usata se è stato colpito da fuoco, magia sacra o il corpo è stato separato dal circuito necromantico.
 
 ```statblock
 layout: DaggerHeart Nemici
 name: "Zombie"
 description: "Un cadavere animato dalla magia di Silke, lento ma ostinato nel compiere gli ordini ricevuti."
 tier: "1"
-ruolo: "Standard"
+ruolo: "Base"
 difficolta: "11"
 hp: "4"
 stress: "2"
@@ -68,12 +68,12 @@ tratti:
   - name: "Insensibile al Dolore"
     desc: "*- Passiva:* Lo Zombie non fugge né si arrende. Può ignorare effetti narrativi basati sulla paura o sull'intimidazione, salvo che siano esplicitamente mirati al controllo necromantico."
   - name: "Morsi in Branco"
-    desc: "*- Passiva:* Quando un altro Zombie è in portata Ravvicinata del bersaglio, lo Zombie ottiene vantaggio sull'attacco standard."
+    desc: "*- Passiva:* Quando un altro Zombie è a distanza Ravvicinata del bersaglio, lo Zombie ottiene vantaggio sull'attacco standard."
 capacita_speciali:
   - name: "Presenza Orribile"
-    desc: "*- Reazione:* Quando lo Zombie infligge danni e il bersaglio segna almeno 1 PF, il bersaglio deve segnare 1 Stress oppure perdere una Speranza."
+    desc: "*- Reazione:* Quando lo Zombie infligge danni e il bersaglio marca almeno 1 PF, il bersaglio deve marcare 1 Stress oppure perdere una Speranza."
   - name: "Rialzarsi"
-    desc: "*- Azione:* Una volta per scena, segnare 1 Stress dopo che lo Zombie è stato sconfitto per riportarlo in scena con 1 PF rimanente. Questa capacità non può essere usata se è stato colpito da fuoco, magia sacra o il corpo è stato separato dal circuito necromantico."
+    desc: "*- Azione:* Una volta per scena, marcare 1 Stress dopo che lo Zombie è stato sconfitto per riportarlo in scena con 1 PF rimanente. Questa capacità non può essere usata se è stato colpito da fuoco, magia sacra o il corpo è stato separato dal circuito necromantico."
 ```
 
 ## Indicazioni di impiego

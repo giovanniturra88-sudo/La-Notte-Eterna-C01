@@ -20,4 +20,4 @@ type:
 
 ### Tratto dell'arma
 
-**_Lama Maledetta:_** Una volta per scena, quando metti a segno un attacco contro una creatura di luce o sacra, puoi segnare 1 Stress per aggiungere +d8 danni. La maledizione non è gratuita: quando il GM spende Paura contro di te mentre impugni Blackdoom, puoi subire 1 Stress per ridurre di un grado la conseguenza.
+**_Lama Maledetta:_** Una volta per scena, quando metti a segno un attacco contro una creatura di luce o sacra, puoi marcare 1 Stress per aggiungere +d8 danni. La maledizione non è gratuita: quando il GM spende Paura contro di te mentre impugni Blackdoom, puoi subire 1 Stress per ridurre di un grado la conseguenza.

@@ -1,12 +1,12 @@
 ---
 type:
   - "[[Creatura]]"
-  - "[[Sociale]]"
+  - "[[Controparte]]"
 ---
 
 ## Consigliere Reale
 * **Descrizione:** Un alto cortigiano con l'orecchio della nobiltà locale.
-* **Rango:** 2 (Sociale)
+* **Rango:** 2 (Controparte)
 * **Difficoltà:** 14
 * **Soglie di Danno:** 8/15
 * **Punti Ferita:** 3 | **Stress:** 3
@@ -14,8 +14,8 @@ type:
 * **Attacchi:**
  * **Verga:** -3 | Lontana | 1d4+3 fisico
 * **Tratti e Capacità:**
- * **Risposta Devastante - Passiva:** Un PG che ottiene un punteggio inferiore a 17 in un tiro d'azione mirato al Consigliere deve segnare uno Stress.
- * **Influenza - Azione:** **Segnare uno Stress** per influenzare un NPC entro portata Ravvicinata con parole sussurrate. L'opinione di quella persona su una questione si sposta verso la preferenza del Consigliere, a meno che non sia in diretto contrasto con i suoi motivi.
+ * **Risposta Devastante - Passiva:** Un PG che ottiene un punteggio inferiore a 17 in un tiro d'azione mirato al Consigliere deve marcare uno Stress.
+ * **Influenza - Azione:** **Marcare uno Stress** per influenzare un NPC entro distanza Ravvicinata con parole sussurrate. L'opinione di quella persona su una questione si sposta verso la preferenza del Consigliere, a meno che non sia in diretto contrasto con i suoi motivi.
  * **Capro Espiatorio - Azione:** **Spendere una Paura** per convincere una folla o un individuo notevole che una persona o gruppo è responsabile di qualche problema che colpisce il bersaglio. Il bersaglio diventa ostile verso il capro espiatorio fino a quando non viene convinto della sua innocenza con un tiro riuscito di Presenza (17).
 
 ```statblock
@@ -23,7 +23,7 @@ layout: DaggerHeart Nemici
 name: "Consigliere Reale"
 description: "Un alto cortigiano con l'orecchio della nobiltà locale."
 tier: "2"
-ruolo: "Sociale"
+ruolo: "Controparte"
 difficolta: "14"
 hp: "3"
 stress: "3"
@@ -34,10 +34,10 @@ attacchi:
     desc: "**-3** | Lontana | **1d4+3** fisico"
 tratti:
   - name: "Risposta Devastante"
-    desc: "*- Passiva:* Un PG che ottiene un punteggio inferiore a 17 in un tiro d'azione mirato al Consigliere deve segnare uno Stress."
+    desc: "*- Passiva:* Un PG che ottiene un punteggio inferiore a 17 in un tiro d'azione mirato al Consigliere deve marcare uno Stress."
 capacita_speciali:
   - name: "Influenza"
-    desc: "*- Azione:* Segnare uno Stress per influenzare un NPC entro portata Ravvicinata con parole sussurrate. L'opinione di quella persona su una questione si sposta verso la preferenza del Consigliere, a meno che non sia in diretto contrasto con i suoi motivi."
+    desc: "*- Azione:* Marcare uno Stress per influenzare un NPC entro distanza Ravvicinata con parole sussurrate. L'opinione di quella persona su una questione si sposta verso la preferenza del Consigliere, a meno che non sia in diretto contrasto con i suoi motivi."
   - name: "Capro Espiatorio"
     desc: "*- Azione:* Spendere una Paura per convincere una folla o un individuo notevole che una persona o gruppo è responsabile di qualche problema che colpisce il bersaglio. Il bersaglio diventa ostile verso il capro espiatorio fino a quando non viene convinto della sua innocenza con un tiro riuscito di Presenza (17)."
 ```

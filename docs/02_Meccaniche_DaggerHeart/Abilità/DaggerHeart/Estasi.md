@@ -7,6 +7,6 @@ Tipologia Carta: "[[Incantesimo]]"
 Titolo Inglese: Enrapture
 ---
 
-Effettua un **Tiro Incantesimo** contro un bersaglio entro portata Ravvicinata. Se ha successo, il bersaglio diventa temporaneamente _In Estasi_. Mentre è _In Estasi_, l'attenzione del bersaglio è fissata su di te, restringe il suo campo visivo e soffoca qualsiasi suono tranne la tua voce. Una volta per riposo, in caso di successo, puoi **segnare uno Stress** per costringere il bersaglio _In Estasi_ a segnare uno Stress anch'esso.
+Effettua un **Tiro Incantesimo** contro un bersaglio entro distanza Ravvicinata. Se ha successo, il bersaglio diventa temporaneamente _In Estasi_. Mentre è _In Estasi_, l'attenzione del bersaglio è fissata su di te, restringe il suo campo visivo e soffoca qualsiasi suono tranne la tua voce. Una volta per riposo, in caso di successo, puoi **marcare uno Stress** per costringere il bersaglio _In Estasi_ a marcare uno Stress anch'esso.
 
 ![[ENRAPTURE.png]]

@@ -14,7 +14,7 @@ Arkanis delle Lame è uno dei Cinque Signori dell'Armata dell'Apocalisse, signor
 ## Avversario Daggerheart
 
 - **Rango:** 3
-- **Ruolo:** Solo
+- **Ruolo:** Solitario
 - **Difficoltà:** 18
 - **Soglie di Danno:** 10/20
 - **Punti Ferita:** 9
@@ -22,10 +22,10 @@ Arkanis delle Lame è uno dei Cinque Signori dell'Armata dell'Apocalisse, signor
 - **Attacco — Lame Danzanti:** +4 | Mischia | 3d8+5 fisici
 
 ### Mosse
-- **Maestro del Duello: quando colpisce in Mischia, la prima creatura segnata perde 1 Paura dell'avversario o segna 1 Stress, a scelta del GM.**
+- **Maestro del Duello: quando colpisce in Mischia, la prima creatura contrassegnata perde 1 Paura dell'avversario o marca 1 Stress, a scelta del GM.**
 - **Furia di Lame - Azione: effettua fino a tre attacchi contro bersagli a Mischia o molto Vicini; un successo con Speranza può ancora essere diviso tra i bersagli.**
-- **Parata - Reazione: quando subirebbe danni, segna 1 Stress per aumentare la propria difficoltà contro quel singolo attacco di +2; su attacco fallito, il bersaglio segna 1 Stress.**
-- **Danza Cremisi - Paura: spendi 2 Paura; Arkanis compie un attacco a Lontana contro ogni PG nel suo raggio Molto Vicino, poi si riposiziona a Mischia con uno di loro.**
+- **Parata - Reazione: quando subirebbe danni, marca 1 Stress per aumentare la propria difficoltà contro quel singolo attacco di +2; su attacco fallito, il bersaglio marca 1 Stress.**
+- **Danza Cremisi - Paura: spendi 2 Paure; Arkanis compie un attacco a Lontana contro ogni PG nel suo raggio Prossima, poi si riposiziona a Mischia con uno di loro.**
 
 ## Storia, leggenda e uso narrativo
 

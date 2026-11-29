@@ -13,7 +13,7 @@ status: Canonico
  * **Piccolo Morso:** **+0** | Ravvicinata | **1d4** Fisico
 * **Tratti e Capacità:**
  * **Mimetismo Fluviale - Passiva:** Tra sassi e acqua, l’Ampara è *Nascosta* finché non si muove o attacca.
- * **Guscio Resistente - Azione:** Quando viene colpita, segnare 1 Stress per ridurre di 1 il numero di PF segnati da quel colpo; resta immobile fino al proprio prossimo turno.
+ * **Guscio Resistente - Azione:** Quando viene colpita, marcare 1 Stress per ridurre di 1 il numero di PF marcati da quel colpo; resta immobile fino al proprio prossimo turno.
 
 ```statblock
 layout: DaggerHeart Nemici
@@ -33,5 +33,5 @@ tratti:
   - name: "Mimetismo Fluviale"
     desc: "*- Passiva:* Tra sassi e acqua, l’Ampara è *Nascosta* finché non si muove o attacca."
   - name: "Guscio Resistente"
-    desc: "*- Azione:* Quando viene colpita, segnare 1 Stress per ridurre di 1 il numero di PF segnati da quel colpo; resta immobile fino al proprio prossimo turno."
+    desc: "*- Azione:* Quando viene colpita, marcare 1 Stress per ridurre di 1 il numero di PF marcati da quel colpo; resta immobile fino al proprio prossimo turno."
 ```

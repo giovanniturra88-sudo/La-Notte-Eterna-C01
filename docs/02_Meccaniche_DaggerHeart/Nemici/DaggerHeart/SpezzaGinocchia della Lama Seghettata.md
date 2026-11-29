@@ -1,12 +1,12 @@
 ---
 type:
   - "[[Creatura]]"
-  - "[[Picchiatore]]"
+  - "[[Bruto]]"
 ---
 
 ## SpezzaGinocchia della Lama Seghettata
 * **Descrizione:** Un combattente imponente che porta un grande mazzuolo.
-* **Rango:** 1 (Picchiatore)
+* **Rango:** 1 (Bruto)
 * **Difficoltà:** 12
 * **Soglie di Danno:** 7/14
 * **Punti Ferita:** 7 | **Stress:** 4
@@ -15,14 +15,14 @@ type:
  * **Mazzuolo:** -3 | Ravvicinata | 1d4+6 fisico
 * **Tratti e Capacità:**
  * **Li Ho Serrati - Passiva:** Le creature _Trattenute_ dallo SpezzaGinocchia subiscono il doppio dei danni dagli attacchi di altri avversari.
- * **Tienili Sotto Controllo - Azione:** Effettua un attacco contro un bersaglio in portata Ravvicinata. In caso di successo, il bersaglio non subisce danni ma è _Trattenuto_ e _Vulnerabile_. Il bersaglio può liberarsi, rimuovendo entrambe le condizioni, con un tiro di Forza riuscito oppure viene liberato automaticamente se lo SpezzaGinocchia subisce danni Gravi o superiori.
+ * **Tienili Sotto Controllo - Azione:** Effettua un attacco contro un bersaglio a distanza Ravvicinata. In caso di successo, il bersaglio non subisce danni ma è _Trattenuto_ e _Vulnerabile_. Il bersaglio può liberarsi, rimuovendo entrambe le condizioni, con un tiro di Forza riuscito oppure viene liberato automaticamente se lo SpezzaGinocchia subisce danni Gravi o superiori.
 
 ```statblock
 layout: DaggerHeart Nemici
 name: "SpezzaGinocchia della Lama Seghettata"
 description: "Un combattente imponente che porta un grande mazzuolo."
 tier: "1"
-ruolo: "Picchiatore"
+ruolo: "Bruto"
 difficolta: "12"
 hp: "7"
 stress: "4"
@@ -36,5 +36,5 @@ tratti:
     desc: "*- Passiva:* Le creature Trattenute dallo SpezzaGinocchia subiscono il doppio dei danni dagli attacchi di altri avversari."
 capacita_speciali:
   - name: "Tienili Sotto Controllo"
-    desc: "*- Azione:* Effettua un attacco contro un bersaglio in portata Ravvicinata. In caso di successo, il bersaglio non subisce danni ma è Trattenuto e Vulnerabile. Il bersaglio può liberarsi, rimuovendo entrambe le condizioni, con un tiro di Forza riuscito oppure viene liberato automaticamente se lo SpezzaGinocchia subisce danni Gravi o superiori."
+    desc: "*- Azione:* Effettua un attacco contro un bersaglio a distanza Ravvicinata. In caso di successo, il bersaglio non subisce danni ma è Trattenuto e Vulnerabile. Il bersaglio può liberarsi, rimuovendo entrambe le condizioni, con un tiro di Forza riuscito oppure viene liberato automaticamente se lo SpezzaGinocchia subisce danni Gravi o superiori."
 ```

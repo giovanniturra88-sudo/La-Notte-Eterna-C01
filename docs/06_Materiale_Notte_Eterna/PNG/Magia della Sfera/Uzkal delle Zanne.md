@@ -23,9 +23,9 @@ Uzkal è un brutale e primordiale capotribù, maestro supremo della caccia e del
 
 ### Mosse
 - **Ira del Predatore: quando un PG vicino subisce Paura, Uzkal ottiene vantaggio sul prossimo attacco contro di lui.**
-- **Ruggito del Capobranco - Azione: i nemici Vicini scelgono se segnare 1 Stress o perdere il turno contro di lui; gli alleati possono riposizionarsi.**
+- **Ruggito del Capobranco - Azione: i nemici Vicini scelgono se marcare 1 Stress o perdere il turno contro di lui; gli alleati possono riposizionarsi.**
 - **Controattacco Brutale - Reazione: quando un attacco in Mischia fallisce contro di lui, marca 1 Stress e colpisce subito l'attaccante.**
-- **Richiamo dei Loy'ach - Paura: spendi 2 Paura; due minacce bestiali entrano nella zona e inseguono il bersaglio che Uzkal ha Marcato.**
+- **Richiamo dei Loy'ach - Paura: spendi 2 Paure; due minacce bestiali entrano nella zona e inseguono il bersaglio che Uzkal ha Marcato.**
 
 ## Storia, leggenda e uso narrativo
 

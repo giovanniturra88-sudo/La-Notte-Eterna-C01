@@ -15,7 +15,7 @@ Chevya' potrebbe raccontare agli avventurieri di essere un campione dell'esercit
 ## Fischietto Celestiale
 Il fischietto è un oggetto di rara fattura, in oro bianco, e può essere usato una sola volta. Quando viene suonato, Chevya' interviene nel conflitto corrente oppure, se chiamato fuori da una scena di pericolo, all'inizio del prossimo conflitto.
 
-Il GM sceglie l'aiuto che meglio tutela il gruppo: Chevya' può impedire a una creatura entro portata Lontana di sferrare il colpo che la sconfiggerebbe, cancellare `3d12` danni destinati al gruppo oppure infliggere `3d12` danni radianti a un singolo campione del caos. La scelta viene prima descritta narrativamente e poi risolta nel modo stabilito dal GM. Terminato l'intervento, Chevya' riprende il fischietto con le buone o con le cattive e scompare.
+Il GM sceglie l'aiuto che meglio tutela il gruppo: Chevya' può impedire a una creatura entro distanza Lontana di sferrare il colpo che la sconfiggerebbe, cancellare `3d12` danni destinati al gruppo oppure infliggere `3d12` danni radianti a un singolo campione del caos. La scelta viene prima descritta narrativamente e poi risolta nel modo stabilito dal GM. Terminato l'intervento, Chevya' riprende il fischietto con le buone o con le cattive e scompare.
 
 Chiamarlo contro un nemico privo di legami con il caos richiede una Prova di Presenza per convincerlo; con Paura, Chevya' salva il gruppo ma pretenderà in seguito una penitenza, un oggetto o un servizio.
 

@@ -4,7 +4,7 @@ status: Canonico
 ---
 ## Kraven
 * **Descrizione:** Umanoide deformato e brutale che vive nelle caverne buie, specializzato in agguati al buio.
-* **Rango:** 1 (Minion / Orda)
+* **Rango:** 1 (Seguace / Orda)
 * **Difficoltà:** 11
 * **Soglie di Danno:** Nessuna
 * **Punti Ferita:** 1 | **Stress:** 1
@@ -13,14 +13,14 @@ status: Canonico
  * **Picco / Pugnale arrugginito:** **-2** | Ravvicinata | **2** Tagliente
 * **Tratti e Capacità:**
  * **Vantaggio nel Buio - Passiva:** Il Kraven ha vantaggio sugli attacchi contro bersagli che non sono esposti a una fonte di luce.
- * **Minion (3) - Passiva:** Viene sconfitto da qualsiasi danno. Per ogni 3 danni inflitti a un Kraven, sconfiggi un Kraven aggiuntivo nel raggio dell’attacco.
+ * **Seguace (3) - Passiva:** Viene sconfitto da qualsiasi danno. Per ogni 3 danni inflitti a un Kraven, sconfiggi un Kraven aggiuntivo nel raggio dell’attacco.
 
 ```statblock
 layout: DaggerHeart Nemici
 name: "Kraven"
 description: "Umanoide deformato e brutale che vive nelle caverne buie, specializzato in agguati al buio."
 tier: "1"
-ruolo: "Minion / Orda"
+ruolo: "Seguace / Orda"
 difficolta: "11"
 hp: "1"
 stress: "1"
@@ -32,6 +32,6 @@ attacchi:
 tratti:
   - name: "Vantaggio nel Buio"
     desc: "*- Passiva:* Il Kraven ha vantaggio sugli attacchi contro bersagli che non sono esposti a una fonte di luce."
-  - name: "Minion (3)"
+  - name: "Seguace (3)"
     desc: "*- Passiva:* Viene sconfitto da qualsiasi danno. Per ogni 3 danni inflitti a un Kraven, sconfiggi un Kraven aggiuntivo nel raggio dell’attacco."
 ```

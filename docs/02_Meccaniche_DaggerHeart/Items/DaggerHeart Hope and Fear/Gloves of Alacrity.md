@@ -9,4 +9,4 @@ roll: 37
 
 # Guanti di Rapidità
 
-Quando dovresti segnare uno Stress per ricaricare un'arma, non lo segni.
+Quando dovresti marcare uno Stress per ricaricare un'arma, non lo marchi.

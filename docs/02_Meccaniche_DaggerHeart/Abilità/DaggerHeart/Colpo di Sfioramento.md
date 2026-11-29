@@ -7,6 +7,6 @@ Tipologia Carta: "[[Abilità]]"
 Titolo Inglese: Glancing Blow
 ---
 
-Quando fallisci un [[Attacco|attacco]], puoi segnare uno [[Stress]] per infliggere danni d'arma utilizzando la metà della tua [[Competenza]].
+Quando fallisci un [[Attacco|attacco]], puoi marcare uno [[Stress]] per infliggere danni d'arma utilizzando la metà della tua [[Competenza]].
 
 ![[GLANCING BLOW.png]]

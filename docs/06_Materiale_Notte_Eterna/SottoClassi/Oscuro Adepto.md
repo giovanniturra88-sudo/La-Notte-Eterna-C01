@@ -19,7 +19,7 @@ Chierici e cultisti devoti del semidio [[Tenebris]], che stringono patti inferna
 ---
 
 ### Fondazione
-**_Protezione Infernale:_** Una volta per riposo lungo, quando subisci danni da un attacco, puoi marcare **1 Stress** e ridurre di una soglia i Punti Ferita che segni.
+**_Protezione Infernale:_** Una volta per riposo lungo, quando subisci danni da un attacco, puoi marcare **1 Stress** e ridurre di una soglia i Punti Ferita che marchi.
 
 ---
 
@@ -30,7 +30,7 @@ Chierici e cultisti devoti del semidio [[Tenebris]], che stringono patti inferna
 ---
 
 ### Maestria
-**_Pentacolo dei Dieci Devoti:_** La tua natura diventa **Immondo**. Una volta per scena ottieni **Vantaggio** per intimidire o ordinare, ma subisci **Svantaggio** alla prima prova di persuasione contro una creatura consacrata. Una volta per riposo lungo, contro un effetto di veleno o quando dovresti marcare Punti Ferita, puoi spendere **2 Speranze** per ridurre di una soglia i Punti Ferita segnati.
+**_Pentacolo dei Dieci Devoti:_** La tua natura diventa **Immondo**. Una volta per scena ottieni **Vantaggio** per intimidire o ordinare, ma subisci **Svantaggio** alla prima prova di persuasione contro una creatura consacrata. Una volta per riposo lungo, contro un effetto di veleno o quando dovresti marcare Punti Ferita, puoi spendere **2 Speranze** per ridurre di una soglia i Punti Ferita marcati.
 
 ---
 

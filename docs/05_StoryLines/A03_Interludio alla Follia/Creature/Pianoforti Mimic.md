@@ -29,7 +29,7 @@ I pianoforti mimic sono presenti in ogni rigo del pentagramma nel semipiano. Ogn
 
 ## Statistiche Daggerheart
 ### Rango
-Minion
+Seguace
 ### Tipo
 Mimic · Non Morto
 ### Comportamento

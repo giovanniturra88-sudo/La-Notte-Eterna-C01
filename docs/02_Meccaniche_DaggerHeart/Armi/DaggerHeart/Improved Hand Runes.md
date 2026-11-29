@@ -1,5 +1,5 @@
 ---
-alias: ["Runes della Mano Migliorate"]
+alias: ["Runes della Mano Perfezionate"]
 categoria: equipaggiamento
 danno: d10+3
 gittata: "prossimo"

@@ -1,5 +1,5 @@
 ---
-alias: ["Bacchetta Migliorata"]
+alias: ["Bacchetta Perfezionata"]
 categoria: equipaggiamento
 danno: d6+4
 gittata: lontano

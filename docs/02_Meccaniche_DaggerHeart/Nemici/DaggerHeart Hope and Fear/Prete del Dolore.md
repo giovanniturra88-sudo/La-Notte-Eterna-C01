@@ -1,14 +1,14 @@
 ---
 type:
   - "[[Creatura]]"
-  - "[[Sociale]]"
+  - "[[Controparte]]"
 aliases:
  - "Pain Priest"
 ---
 
 ## Prete del Dolore
 * **Descrizione:** Un membro di un ordine religioso extradimensionale, dedicato all'esplorazione dei confini della sofferenza e dell'estasi mortale.
-* **Rango:** 3 (Sociale)
+* **Rango:** 3 (Controparte)
 * **Difficoltà:** 16
 * **Soglie di Danno:** 16/32
 * **Punti Ferita:** 6 | **Stress:** 5
@@ -16,15 +16,15 @@ aliases:
 * **Attacchi:**
  * **Strumenti di Tortura:** +0 | Ravvicinata | 3d6+4 fisico
 * **Tratti e Capacità:**
- * **Camminare tra i Mondi - Azione:** Segnare uno Stress per posizionare il Prete in qualsiasi punto entro portata Remota e metterlo immediatamente a fuoco di nuovo.
- * **Piacere e Dolore - Reazione:** Quando un PG entro portata Ravvicinata del Prete guadagna una Speranza o segna PF, tira un d8. Su un risultato di 8, il Prete apre un portale alla sua dimensione originale e fugge lì con il membro del gruppo più vicino. Guadagni 1d6 Paura. Il portale rimane aperto finché il Prete non viene sconfitto o messo a fuoco di nuovo.
+ * **Camminare tra i Mondi - Azione:** Marcare uno Stress per posizionare il Prete in qualsiasi punto entro distanza Remota e renderlo immediatamente protagonista di nuovo.
+ * **Piacere e Dolore - Reazione:** Quando un PG entro distanza Ravvicinata del Prete guadagna una Speranza o marca PF, tira un d8. Su un risultato di 8, il Prete apre un portale alla sua dimensione originale e fugge lì con il membro del gruppo più vicino. Guadagni 1d6 Paura. Il portale rimane aperto finché il Prete non viene sconfitto o reso protagonista di nuovo.
 
 ```statblock
 layout: DaggerHeart Nemici
 name: "Prete del Dolore"
 description: "Un membro di un ordine religioso extradimensionale, dedicato all'esplorazione dei confini della sofferenza e dell'estasi mortale."
 tier: "3"
-ruolo: "Sociale"
+ruolo: "Controparte"
 difficolta: "16"
 hp: "6"
 stress: "5"
@@ -35,7 +35,7 @@ attacchi:
     desc: "**+0** | Ravvicinata | **3d6+4** fisico"
 tratti:
   - name: "Camminare tra i Mondi"
-    desc: "*- Azione:* Segnare uno Stress per posizionare il Prete in qualsiasi punto entro portata Remota e metterlo immediatamente a fuoco di nuovo."
+    desc: "*- Azione:* Marcare uno Stress per posizionare il Prete in qualsiasi punto entro distanza Remota e renderlo immediatamente protagonista di nuovo."
   - name: "Piacere e Dolore"
-    desc: "*- Reazione:* Quando un PG entro portata Ravvicinata del Prete guadagna una Speranza o segna PF, tira un d8. Su un risultato di 8, il Prete apre un portale alla sua dimensione originale e fugge lì con il membro del gruppo più vicino. Guadagni 1d6 Paura. Il portale rimane aperto finché il Prete non viene sconfitto o messo a fuoco di nuovo."
+    desc: "*- Reazione:* Quando un PG entro distanza Ravvicinata del Prete guadagna una Speranza o marca PF, tira un d8. Su un risultato di 8, il Prete apre un portale alla sua dimensione originale e fugge lì con il membro del gruppo più vicino. Guadagni 1d6 Paura. Il portale rimane aperto finché il Prete non viene sconfitto o reso protagonista di nuovo."
 ```

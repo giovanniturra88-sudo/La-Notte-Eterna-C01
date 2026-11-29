@@ -23,9 +23,9 @@ Mendulia è una figura venerata tra i superstiti di Neir. Devota all'antico cult
 
 ### Mosse
 - **Aura di Devozione: una volta per scena, Mendulia o un alleato Vicino recupera 1 Stress quando protegge qualcuno in pericolo.**
-- **Scacciare gli Abomini - Azione: costringe un non morto o un servitore di Tenebris entro portata Vicina a scegliere: ritirarsi fino a Lontano oppure segnare 2 Stress.**
+- **Scacciare gli Abomini - Azione: costringe un non morto o un servitore di Tenebris entro portata Vicina a scegliere: ritirarsi fino a Lontano oppure marcare 2 Stress.**
 - **Intercessione Divina - Reazione: quando un alleato subisce danni, marca 1 Stress per ridurre di 1 grado le conseguenze e cancellare una condizione.**
-- **Luce dell'Ultimo Rifugio - Paura: spendi 1 Paura; un alleato recupera 1 punto di Punti Ferita e ogni avversario di tipo non morto in vista segna 1 Stress.**
+- **Luce dell'Ultimo Rifugio - Paura: spendi 1 Paura; un alleato recupera 1 punto di Punti Ferita e ogni avversario di tipo non morto in vista marca 1 Stress.**
 
 ## Storia, leggenda e uso narrativo
 

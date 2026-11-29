@@ -12,7 +12,7 @@ tier: 2
 ruolo: "primaria"
 ---
 
-### Asta Avanzata
+### Asta Superiore
 
 **_Conduttivo: Con un attacco riuscito, puoi spendere una Speranza per far scattare una scarica di fulmini verso un altro bersaglio_**
 

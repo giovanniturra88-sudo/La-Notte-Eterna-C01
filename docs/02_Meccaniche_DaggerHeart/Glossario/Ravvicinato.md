@@ -6,11 +6,11 @@ source: DaggerHeart
 
 # Ravvicinato
 
-Banda di portata Ravvicinata (~3-9 m; Close): la distanza tipica del combattimento ravvicinato e degli attacchi alla portata.
+Banda di distanza Ravvicinata (~3-9 m; Close): la distanza tipica del combattimento ravvicinato e degli attacchi alla portata.
 
 ## Voci correlate
 - [[Lontano]]
-- [[a Distanza]]
+- [[Tiratore]]
 
 ## Citata da
 ```dataview

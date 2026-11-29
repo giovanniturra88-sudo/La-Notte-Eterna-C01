@@ -15,5 +15,5 @@ type:
 
 ### EFFETTO
 
-**_Bruciante:_** Quando ottieni un 6 su un dado del danno, il bersaglio deve segnare uno Stress.
+**_Bruciante:_** Quando ottieni un 6 su un dado del danno, il bersaglio deve marcare uno Stress.
 ---

@@ -1,14 +1,14 @@
 ---
 type:
   - "[[Creatura]]"
-  - "[[Picchiatore]]"
+  - "[[Bruto]]"
 aliases:
  - "Chicken-Foot Hut"
 ---
 
 ## Capanna a Zampa di Pollo
 * **Descrizione:** Un'alta capanna di legno che si muove su zampe di pollo giganti.
-* **Rango:** 2 (Picchiatore)
+* **Rango:** 2 (Bruto)
 * **Difficoltà:** 16
 * **Soglie di Danno:** 14/27
 * **Punti Ferita:** 8 | **Stress:** 2
@@ -16,16 +16,16 @@ aliases:
 * **Attacchi:**
  * **Piedi Artigliati:** +2 | Prossima | 2d10+3 fisico
 * **Tratti e Capacità:**
- * **Veloce - Passiva:** La Capanna può muoversi fino a portata Lontana quando è messa a fuoco.
- * **Doppio Colpo - Azione:** Segnare uno Stress per effettuare due attacchi standard. Se entrambi gli attacchi riescono contro lo stesso bersaglio, combina i danni.
- * **Fissare - Reazione:** Quando la Capanna effettua un attacco standard riuscito, puoi segnare uno Stress per rendere il bersaglio *Trattenuto* temporaneamente. La Capanna trascina il bersaglio Trattenuto quando si muove.
+ * **Veloce - Passiva:** La Capanna può muoversi fino a distanza Lontana quando è reso protagonista.
+ * **Doppio Colpo - Azione:** Marcare uno Stress per effettuare due attacchi standard. Se entrambi gli attacchi riescono contro lo stesso bersaglio, combina i danni.
+ * **Fissare - Reazione:** Quando la Capanna effettua un attacco standard riuscito, puoi marcare uno Stress per rendere il bersaglio *Trattenuto* temporaneamente. La Capanna trascina il bersaglio Trattenuto quando si muove.
 
 ```statblock
 layout: DaggerHeart Nemici
 name: "Capanna a Zampa di Pollo"
 description: "Un'alta capanna di legno che si muove su zampe di pollo giganti."
 tier: "2"
-ruolo: "Picchiatore"
+ruolo: "Bruto"
 difficolta: "16"
 hp: "8"
 stress: "2"
@@ -36,10 +36,10 @@ attacchi:
     desc: "**+2** | Prossima | **2d10+3** fisico"
 tratti:
   - name: "Veloce"
-    desc: "*- Passiva:* La Capanna può muoversi fino a portata Lontana quando è messa a fuoco."
+    desc: "*- Passiva:* La Capanna può muoversi fino a distanza Lontana quando è reso protagonista."
 capacita_speciali:
   - name: "Doppio Colpo"
-    desc: "*- Azione:* Segnare uno Stress per effettuare due attacchi standard. Se entrambi gli attacchi riescono contro lo stesso bersaglio, combina i danni."
+    desc: "*- Azione:* Marcare uno Stress per effettuare due attacchi standard. Se entrambi gli attacchi riescono contro lo stesso bersaglio, combina i danni."
   - name: "Fissare"
-    desc: "*- Reazione:* Quando la Capanna effettua un attacco standard riuscito, puoi segnare uno Stress per rendere il bersaglio *Trattenuto* temporaneamente. La Capanna trascina il bersaglio Trattenuto quando si muove."
+    desc: "*- Reazione:* Quando la Capanna effettua un attacco standard riuscito, puoi marcare uno Stress per rendere il bersaglio *Trattenuto* temporaneamente. La Capanna trascina il bersaglio Trattenuto quando si muove."
 ```

@@ -1,14 +1,14 @@
 ---
 type:
   - "[[Creatura]]"
-  - "[[Furtivo]]"
+  - "[[Sicario]]"
 aliases:
  - "Elk"
 ---
 
 ## Alce
 * **Descrizione:** Un grande cervide.
-* **Rango:** 1 (Furtivo)
+* **Rango:** 1 (Sicario)
 * **Difficoltà:** 13
 * **Soglie di Danno:** 4/8
 * **Punti Ferita:** 3 | **Stress:** 2
@@ -16,15 +16,15 @@ aliases:
 * **Attacchi:**
  * **Corna:** +0 | Ravvicinata | 1d8+1 fisico
 * **Tratti e Capacità:**
- * **Testata - Passiva:** Quando l'Alce si muove da portata Ravvicinata o oltre prima di effettuare un attacco standard, infligge 1d12+2 danni fisici invece dei suoi danni standard.
- * **Scatto - Reazione:** Quando l'Alce segna un PF o uno Stress, deve superare un Tiro di Reazione (10) o fuggire dalla scena.
+ * **Testata - Passiva:** Quando l'Alce si muove da distanza Ravvicinata o oltre prima di effettuare un attacco standard, infligge 1d12+2 danni fisici invece dei suoi danni standard.
+ * **Scatto - Reazione:** Quando l'Alce marca un PF o uno Stress, deve superare un Tiro Reazione (10) o fuggire dalla scena.
 
 ```statblock
 layout: DaggerHeart Nemici
 name: "Alce"
 description: "Un grande cervide."
 tier: "1"
-ruolo: "Furtivo"
+ruolo: "Sicario"
 difficolta: "13"
 hp: "3"
 stress: "2"
@@ -35,8 +35,8 @@ attacchi:
     desc: "**+0** | Ravvicinata | **1d8+1** fisico"
 tratti:
   - name: "Testata"
-    desc: "*- Passiva:* Quando l'Alce si muove da portata Ravvicinata o oltre prima di effettuare un attacco standard, infligge 1d12+2 danni fisici invece dei suoi danni standard."
+    desc: "*- Passiva:* Quando l'Alce si muove da distanza Ravvicinata o oltre prima di effettuare un attacco standard, infligge 1d12+2 danni fisici invece dei suoi danni standard."
 capacita_speciali:
   - name: "Scatto"
-    desc: "*- Reazione:* Quando l'Alce segna un PF o uno Stress, deve superare un Tiro di Reazione (10) o fuggire dalla scena."
+    desc: "*- Reazione:* Quando l'Alce marca un PF o uno Stress, deve superare un Tiro Reazione (10) o fuggire dalla scena."
 ```

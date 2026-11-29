@@ -15,5 +15,5 @@ type:
 
 ### EFFETTO
 
-**_Fortuna:_** Quando un attacco fallisce, puoi segnare uno Stress per ripetere il tiro di attacco.
+**_Fortuna:_** Quando un attacco fallisce, puoi marcare uno Stress per ripetere il tiro attacco.
 ---

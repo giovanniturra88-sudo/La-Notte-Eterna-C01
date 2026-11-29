@@ -9,4 +9,4 @@ roll: 38
 
 # Bevanda del Demiurgo
 
-Puoi bere questa bevanda per ottenere un bonus di +1 alla tua Competenza per il tuo prossimo tiro di attacco riuscito.
+Puoi bere questa bevanda per ottenere un bonus di +1 alla tua Competenza per il tuo prossimo tiro attacco riuscito.

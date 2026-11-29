@@ -17,4 +17,4 @@ type:
 
 ### Tratto dell'armatura
 
-**_Passo Silenzioso:_** Una volta per scena, puoi spendere 1 Speranza per ottenere Vantaggio su un tiro di Agilità legato a furtività o movimento. Se riesci, ti muovi fino a gittata Molto Vicina senza essere individuato da reazioni ordinarie.
+**_Passo Silenzioso:_** Una volta per scena, puoi spendere 1 Speranza per ottenere Vantaggio su un tiro di Agilità legato a furtività o movimento. Se riesci, ti muovi fino a gittata Prossima senza essere individuato da reazioni ordinarie.

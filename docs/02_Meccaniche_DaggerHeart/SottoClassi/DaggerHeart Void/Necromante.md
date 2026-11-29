@@ -23,10 +23,10 @@ La Necromanzia consente al Summoner di rianimare e controllare spiriti e corpi d
 Puoi evocare i *Cadaveri Rianimati* (Shambling Corpses) utilizzando il tuo **Secondo Cerchio** di evocazione.
 
 #### Fame della Tomba (Hunger of the Grave)
-Effettua un Tiro Incantesimo contro un bersaglio entro portata Lontana (Far). In caso di successo, i tuoi *Cadaveri Rianimati* si muovono per attaccare il bersaglio, infliggendo **5 danni fisici** per ciascun Cadavere Rianimato attivo, prima di ritornare da te. Successivamente, un *Cadavere Rianimato* scompare.
+Effettua un Tiro Incantesimo contro un bersaglio entro distanza Lontana (Far). In caso di successo, i tuoi *Cadaveri Rianimati* si muovono per attaccare il bersaglio, infliggendo **5 danni fisici** per ciascun Cadavere Rianimato attivo, prima di ritornare da te. Successivamente, un *Cadavere Rianimato* scompare.
 
 #### Raccolta Macabra (Macabre Harvest)
-Quando un avversario entro portata Lontana segna il suo ultimo Punto Ferita (viene sconfitto), puoi immediatamente evocare un *Cadavere Rianimato* nel tuo Secondo Cerchio senza dover segnare alcuno Stress.
+Quando un avversario entro distanza Lontana marca il suo ultimo Punto Ferita (viene sconfitto), puoi immediatamente evocare un *Cadavere Rianimato* nel tuo Secondo Cerchio senza dover marcare alcuno Stress.
 
 ---
 

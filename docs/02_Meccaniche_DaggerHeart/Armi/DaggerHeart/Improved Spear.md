@@ -1,5 +1,5 @@
 ---
-alias: ["Lancia Migliorata"]
+alias: ["Lancia Perfezionata"]
 categoria: equipaggiamento
 danno: d8+6
 gittata: "prossimo"

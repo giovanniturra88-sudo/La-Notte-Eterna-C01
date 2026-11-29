@@ -4,7 +4,7 @@ status: Canonico
 ---
 ## Hantu Loggok
 * **Descrizione:** Spettro maligno della foresta scaturito da un suicidio o omicidio cruento tra gli alberi-fungo.
-* **Rango:** 2 (Furtivo / Spettro)
+* **Rango:** 2 (Sicario / Spettro)
 * **Difficoltà:** 14
 * **Soglie di Danno:** 8/14
 * **Punti Ferita:** 4 | **Stress:** 5
@@ -13,14 +13,14 @@ status: Canonico
  * **Tocco Gelido dell'Anima:** **+3** | Ravvicinata | **2d8+4** Freddo/Necrotico
 * **Tratti e Capacità:**
  * **Incorporeo - Passiva:** Hantu può attraversare creature e ostacoli non magici e non può essere *Trattenuto* da impedimenti fisici.
- * **Lamento dell'Agonia - Azione:** **Spendere 1 Paura**; le creature entro portata Prossima effettuano un Tiro di Reazione di Istinto. Chi fallisce segna 2 Stress e perde 1 Speranza.
+ * **Lamento dell'Agonia - Azione:** **Spendere 1 Paura**; le creature entro distanza Prossima effettuano un Tiro Reazione di Istinto. Chi fallisce marca 2 Stress e perde 1 Speranza.
 
 ```statblock
 layout: DaggerHeart Nemici
 name: "Hantu Loggok"
 description: "Spettro maligno della foresta scaturito da un suicidio o omicidio cruento tra gli alberi-fungo."
 tier: "2"
-ruolo: "Furtivo / Spettro"
+ruolo: "Sicario / Spettro"
 difficolta: "14"
 hp: "4"
 stress: "5"
@@ -33,5 +33,5 @@ tratti:
   - name: "Incorporeo"
     desc: "*- Passiva:* Hantu può attraversare creature e ostacoli non magici e non può essere *Trattenuto* da impedimenti fisici."
   - name: "Lamento dell'Agonia"
-    desc: "*- Azione:* **Spendere 1 Paura**; le creature entro portata Prossima effettuano un Tiro di Reazione di Istinto. Chi fallisce segna 2 Stress e perde 1 Speranza."
+    desc: "*- Azione:* **Spendere 1 Paura**; le creature entro distanza Prossima effettuano un Tiro Reazione di Istinto. Chi fallisce marca 2 Stress e perde 1 Speranza."
 ```

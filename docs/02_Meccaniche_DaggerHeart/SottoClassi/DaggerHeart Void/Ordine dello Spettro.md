@@ -23,7 +23,7 @@ Questo ordine raccoglie i Blood Hunter che scivolano tra il regno dei vivi e que
 Quando ottieni un successo su un Tiro d'Azione con Paura, puoi spendere **1 Speranza** per eliminare **1 Stress**.
 
 #### Passo del Velo (Veilwalker)
-Puoi scivolare brevemente nel regno tra i vivi e i morti. **Segna 1 Stress** per muoverti fino a portata **Ravvicinata** attraverso creature e oggetti solidi.
+Puoi scivolare brevemente nel regno tra i vivi e i morti. **Marca 1 Stress** per muoverti fino a portata **Ravvicinata** attraverso creature e oggetti solidi.
 
 ---
 
@@ -40,8 +40,8 @@ Quando utilizzi la tua caratteristica *Veilwalker*, puoi ora muoverti fino a una
 Sei immune alla condizione **Vulnerabile**, a meno che tutti i tuoi slot Stress non siano occupati.
 
 #### Forma Spettrale (Spectral Form)
-Una volta per riposo lungo, quando stai per segnare il tuo ultimo Punto Ferita, puoi invece **segnare 1 Stress** ed entrare nella tua *Forma Spettrale*. Mentre sei in questa forma:
+Una volta per riposo lungo, quando stai per marcare il tuo ultimo Punto Ferita, puoi invece **marcare 1 Stress** ed entrare nella tua *Forma Spettrale*. Mentre sei in questa forma:
 - Puoi muoverti liberamente attraverso la materia fisica.
 - Ottieni **resistenza ai danni fisici**.
-- Ogni volta che dovresti segnare un Punto Ferita, segni invece **1 Stress**.
-- Esci da questa forma se il tuo ultimo slot Stress viene segnato o se recuperi un Punto Ferita.
+- Ogni volta che dovresti marcare un Punto Ferita, marchi invece **1 Stress**.
+- Esci da questa forma se il tuo ultimo slot Stress viene marcato o se recuperi un Punto Ferita.

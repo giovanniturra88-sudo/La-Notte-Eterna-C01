@@ -14,4 +14,4 @@ alias: ["Armatura Intessuta di Braci"]
 
 ### TRATTO DELL'ARMATURA
 
-**_Bruciante:_** Quando un avversario ti attacca in mischia, segna un punto di Stress.
+**_Bruciante:_** Quando un avversario ti attacca in mischia, marca un punto di Stress.

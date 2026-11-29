@@ -1,12 +1,12 @@
 ---
 type:
   - "[[Creatura]]"
-  - "[[Sociale]]"
+  - "[[Controparte]]"
 ---
 
 ## Barone Mercante
 * **Descrizione:** Un commerciante esperto con un'operazione di grandi dimensioni sotto il suo comando.
-* **Rango:** 2 (Sociale)
+* **Rango:** 2 (Controparte)
 * **Difficoltà:** 15
 * **Soglie di Danno:** 9/19
 * **Punti Ferita:** 5 | **Stress:** 3
@@ -14,15 +14,15 @@ type:
 * **Attacchi:**
  * **Rapiera:** -2 | Ravvicinata | 1d6+2 fisico
 * **Tratti e Capacità:**
- * **Chiunque Ha un Prezzo - Azione:** **Spendere una Paura** per offrire a una vittima un affare pericoloso in cambio di qualcosa che desidera o necessita. Se utilizzato su un PG, deve effettuare un Tiro di Reazione di Presenza (17). In caso di fallimento, deve segnare 2 Stress oppure accettare l'offerta.
- * **La Migliore Forza Pagata con Soldi - Azione:** Una volta per scena, **segnare uno Stress** per evocare **1d4+1** avversari di Rango 1, che appaiono a portata Lontana, per far rispettare la volontà del Barone.
+ * **Chiunque Ha un Prezzo - Azione:** **Spendere una Paura** per offrire a una vittima un affare pericoloso in cambio di qualcosa che desidera o necessita. Se utilizzato su un PG, deve effettuare un Tiro Reazione di Presenza (17). In caso di fallimento, deve marcare 2 Stress oppure accettare l'offerta.
+ * **La Migliore Forza Pagata con Soldi - Azione:** Una volta per scena, **marcare uno Stress** per evocare **1d4+1** avversari di Rango 1, che appaiono a distanza Lontana, per far rispettare la volontà del Barone.
 
 ```statblock
 layout: DaggerHeart Nemici
 name: "Barone Mercante"
 description: "Un commerciante esperto con un'operazione di grandi dimensioni sotto il suo comando."
 tier: "2"
-ruolo: "Sociale"
+ruolo: "Controparte"
 difficolta: "15"
 hp: "5"
 stress: "3"
@@ -33,7 +33,7 @@ attacchi:
     desc: "**-2** | Ravvicinata | **1d6+2** fisico"
 capacita_speciali:
   - name: "Chiunque Ha un Prezzo"
-    desc: "*- Azione:* Spendere una Paura per offrire a una vittima un affare pericoloso in cambio di qualcosa che desidera o necessita. Se utilizzato su un PG, deve effettuare un Tiro di Reazione di Presenza (17). In caso di fallimento, deve segnare 2 Stress oppure accettare l'offerta."
+    desc: "*- Azione:* Spendere una Paura per offrire a una vittima un affare pericoloso in cambio di qualcosa che desidera o necessita. Se utilizzato su un PG, deve effettuare un Tiro Reazione di Presenza (17). In caso di fallimento, deve marcare 2 Stress oppure accettare l'offerta."
   - name: "La Migliore Forza Pagata con Soldi"
-    desc: "*- Azione:* Una volta per scena, segnare uno Stress per evocare 1d4+1 avversari di Rango 1, che appaiono a portata Lontana, per far rispettare la volontà del Barone."
+    desc: "*- Azione:* Una volta per scena, marcare uno Stress per evocare 1d4+1 avversari di Rango 1, che appaiono a distanza Lontana, per far rispettare la volontà del Barone."
 ```

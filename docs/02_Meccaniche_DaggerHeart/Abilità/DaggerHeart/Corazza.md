@@ -12,6 +12,6 @@ Titolo Inglese: Armorer
 
 Mentre indossi l'armatura, ottieni un bonus di +1 al tuo Punteggio d'Armatura.
 
-Durante un riposo, quando scegli di riparare la tua armatura come mossa di tempo libero, i tuoi alleati liberano anche una Fessura d'Armatura.
+Durante un riposo, quando scegli di riparare la tua armatura come mossa di interludio, i tuoi alleati liberano anche una Fessura d'Armatura.
 
 ![[ARMORER.png]]

@@ -1,5 +1,5 @@
 ---
-alias: ["Scettro Avanzato"]
+alias: ["Scettro Superiore"]
 categoria: arma
 danno: d6+6
 gittata: lontano

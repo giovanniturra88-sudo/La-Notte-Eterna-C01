@@ -1,12 +1,12 @@
 ---
 type:
   - "[[Creatura]]"
-  - "[[Solo]]"
+  - "[[Solitario]]"
 ---
 
 ## Drago Vulcanico Predatore di Ossidiana
 * **Descrizione:** Una creatura alata massiccia con squame di ossidiana e artigli impossibilmente affilati.
-* **Rango:** 4 (Solo)
+* **Rango:** 4 (Solitario)
 * **Difficoltà:** 19
 * **Soglie di Danno:** 33/65
 * **Punti Ferita:** 6 | **Stress:** 5
@@ -14,19 +14,19 @@ type:
 * **Attacchi:**
  * **Artigli di Ossidiana:** +8 | Ravvicinata | 4d10+4 fisico
 * **Tratti e Capacità:**
- * **Inesorabile (2) - Passiva:** Il Predatore di Ossidiana può essere messo a fuoco fino a due volte per turno del GM. Spendere Paura come al solito per metterlo a fuoco.
+ * **Inesorabile (2) - Passiva:** Il Predatore di Ossidiana può diventare protagonista fino a due volte per turno del GM. Spendere Paura come al solito per renderlo protagonista.
  * **Volante - Passiva:** Mentre vola, il Predatore di Ossidiana guadagna un bonus di +3 alla sua Difficoltà.
  * **Squame di Ossidiana - Passiva:** Il Predatore di Ossidiana è resistente al danno fisico.
- * **Coda della Valanga - Azione:** **Segnare uno Stress** per effettuare un attacco contro tutti i bersagli entro portata Ravvicinata. I bersagli che falliscono l'attacco subiscono **4d6+4** danni fisici e vengono spinti a portata Lontana e diventano _Vulnerabili_ fino al loro prossimo tiro con Speranza.
- * **Attacco a Picco - Azione:** Se il Predatore di Ossidiana sta volando, **segnare uno Stress** per scegliere un punto entro portata Lontana. Muoviti verso quel punto ed effettua un attacco contro tutti i bersagli entro portata Prossima. I bersagli che falliscono l'attacco subiscono **2d10+6** danni fisici, devono segnare uno Stress e perdere una Speranza.
- * **Rabbia Eruzione (Cambio di Fase) - Reazione:** Quando il Predatore di Ossidiana segna l'ultimo PF, sostituiscilo con gli Scogli Fusi e mettilo immediatamente a fuoco.
+ * **Coda della Valanga - Azione:** **Marcare uno Stress** per effettuare un attacco contro tutti i bersagli entro distanza Ravvicinata. I bersagli che falliscono l'attacco subiscono **4d6+4** danni fisici e vengono spinti a distanza Lontana e diventano _Vulnerabili_ fino al loro prossimo tiro con Speranza.
+ * **Attacco a Picco - Azione:** Se il Predatore di Ossidiana sta volando, **marcare uno Stress** per scegliere un punto entro distanza Lontana. Muoviti verso quel punto ed effettua un attacco contro tutti i bersagli entro distanza Prossima. I bersagli che falliscono l'attacco subiscono **2d10+6** danni fisici, devono marcare uno Stress e perdere una Speranza.
+ * **Rabbia Eruzione (Cambio di Fase) - Reazione:** Quando il Predatore di Ossidiana marca l'ultimo PF, sostituiscilo con gli Scogli Fusi e renderlo immediatamente protagonista.
 
 ```statblock
 layout: DaggerHeart Nemici
 name: "Drago Vulcanico Predatore di Ossidiana"
 description: "Una creatura alata massiccia con squame di ossidiana e artigli impossibilmente affilati."
 tier: "4"
-ruolo: "Solo"
+ruolo: "Solitario"
 difficolta: "19"
 hp: "6"
 stress: "5"
@@ -37,16 +37,16 @@ attacchi:
     desc: "**+8** | Ravvicinata | **4d10+4** fisico"
 tratti:
   - name: "Inesorabile (2)"
-    desc: "*- Passiva:* Il Predatore di Ossidiana può essere messo a fuoco fino a due volte per turno del GM. Spendere Paura come al solito per metterlo a fuoco."
+    desc: "*- Passiva:* Il Predatore di Ossidiana può diventare protagonista fino a due volte per turno del GM. Spendere Paura come al solito per renderlo protagonista."
   - name: "Volante"
     desc: "*- Passiva:* Mentre vola, il Predatore di Ossidiana guadagna un bonus di +3 alla sua Difficoltà."
   - name: "Squame di Ossidiana"
     desc: "*- Passiva:* Il Predatore di Ossidiana è resistente al danno fisico."
 capacita_speciali:
   - name: "Coda della Valanga"
-    desc: "*- Azione:* Segnare uno Stress per effettuare un attacco contro tutti i bersagli entro portata Ravvicinata. I bersagli che falliscono l'attacco subiscono 4d6+4 danni fisici e vengono spinti a portata Lontana e diventano Vulnerabili fino al loro prossimo tiro con Speranza."
+    desc: "*- Azione:* Marcare uno Stress per effettuare un attacco contro tutti i bersagli entro distanza Ravvicinata. I bersagli che falliscono l'attacco subiscono 4d6+4 danni fisici e vengono spinti a distanza Lontana e diventano Vulnerabili fino al loro prossimo tiro con Speranza."
   - name: "Attacco a Picco"
-    desc: "*- Azione:* Se il Predatore di Ossidiana sta volando, segnare uno Stress per scegliere un punto entro portata Lontana. Muoviti verso quel punto ed effettua un attacco contro tutti i bersagli entro portata Prossima. I bersagli che falliscono l'attacco subiscono 2d10+6 danni fisici, devono segnare uno Stress e perdere una Speranza."
+    desc: "*- Azione:* Se il Predatore di Ossidiana sta volando, marcare uno Stress per scegliere un punto entro distanza Lontana. Muoviti verso quel punto ed effettua un attacco contro tutti i bersagli entro distanza Prossima. I bersagli che falliscono l'attacco subiscono 2d10+6 danni fisici, devono marcare uno Stress e perdere una Speranza."
   - name: "Rabbia Eruzione (Cambio di Fase)"
-    desc: "*- Reazione:* Quando il Predatore di Ossidiana segna l'ultimo PF, sostituiscilo con gli Scogli Fusi e mettilo immediatamente a fuoco."
+    desc: "*- Reazione:* Quando il Predatore di Ossidiana marca l'ultimo PF, sostituiscilo con gli Scogli Fusi e renderlo immediatamente protagonista."
 ```

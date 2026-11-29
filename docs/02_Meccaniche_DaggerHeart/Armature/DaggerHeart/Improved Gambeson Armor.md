@@ -2,10 +2,10 @@
 type: 
   - "[[Armatura]]"
 original_name: "Improved Gambeson Armor"
-alias: ["Gambeson Migliorato"]
+alias: ["Gambeson Perfezionato"]
 ---
 
-# Gambeson Migliorato
+# Gambeson Perfezionato
 
 **_Livello 2_** _Armatura_
 

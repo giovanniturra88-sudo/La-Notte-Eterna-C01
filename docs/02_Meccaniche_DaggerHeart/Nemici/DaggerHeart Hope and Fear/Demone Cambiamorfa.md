@@ -1,14 +1,14 @@
 ---
 type:
   - "[[Creatura]]"
-  - "[[Sociale]]"
+  - "[[Controparte]]"
 aliases:
  - "Shapeshifting Fiend"
 ---
 
 ## Demone Cambiamorfa
 * **Descrizione:** Un'entità malvagia che impersona una figura degna di fiducia.
-* **Rango:** 3 (Sociale)
+* **Rango:** 3 (Controparte)
 * **Difficoltà:** 17
 * **Soglie di Danno:** 20/32
 * **Punti Ferita:** 4 | **Stress:** 8
@@ -17,17 +17,17 @@ aliases:
  * **Lama Nascosta:** +3 | Ravvicinata | 3d8+3 fisico
 * **Tratti e Capacità:**
  * **Natura Demonica - Passiva:** Il Demone ha resistenza ai danni magici e non può essere ingannato da illusioni magiche.
- * **Impersonare - Azione:** Spendere una Paura per far trasformare magicamente il Demone in un umanoide con cui ha precedentemente interagito. Un PG che bersaglia il Demone mentre è nella forma di una persona a cui il PG tiene deve superare un Tiro di Reazione di Istinto o l'attacco fallisce e il PG deve segnare uno Stress.
- * **Diventare Invisibile - Azione:** Segnare uno Stress per rendere il Demone *Nascosto* finché non effettua un tiro d'azione o subisce danni.
- * **Guida Perversa - Reazione:** Quando un PG effettua un tiro d'azione mentre il Demone è nella scena, puoi segnare uno Stress per aggiungere 1d6 al risultato del suo Dado Paura.
- * **Smascherato! (Cambio di Fase) - Reazione:** Quando il Demone viene sconfitto o i PG scoprono la sua vera identità, sostituiscilo con *Demone Cambiamorfa Svelato* e mettilo immediatamente a fuoco.
+ * **Impersonare - Azione:** Spendere una Paura per far trasformare magicamente il Demone in un umanoide con cui ha precedentemente interagito. Un PG che bersaglia il Demone mentre è nella forma di una persona a cui il PG tiene deve superare un Tiro Reazione di Istinto o l'attacco fallisce e il PG deve marcare uno Stress.
+ * **Diventare Invisibile - Azione:** Marcare uno Stress per rendere il Demone *Nascosto* finché non effettua un tiro d'azione o subisce danni.
+ * **Guida Perversa - Reazione:** Quando un PG effettua un tiro d'azione mentre il Demone è nella scena, puoi marcare uno Stress per aggiungere 1d6 al risultato del suo Dado Paura.
+ * **Smascherato! (Cambio di Fase) - Reazione:** Quando il Demone viene sconfitto o i PG scoprono la sua vera identità, sostituiscilo con *Demone Cambiamorfa Svelato* e renderlo immediatamente protagonista.
 
 ```statblock
 layout: DaggerHeart Nemici
 name: "Demone Cambiamorfa"
 description: "Un'entità malvagia che impersona una figura degna di fiducia."
 tier: "3"
-ruolo: "Sociale"
+ruolo: "Controparte"
 difficolta: "17"
 hp: "4"
 stress: "8"
@@ -41,11 +41,11 @@ tratti:
     desc: "*- Passiva:* Il Demone ha resistenza ai danni magici e non può essere ingannato da illusioni magiche."
 capacita_speciali:
   - name: "Impersonare"
-    desc: "*- Azione:* Spendere una Paura per far trasformare magicamente il Demone in un umanoide con cui ha precedentemente interagito. Un PG che bersaglia il Demone mentre è nella forma di una persona a cui il PG tiene deve superare un Tiro di Reazione di Istinto o l'attacco fallisce e il PG deve segnare uno Stress."
+    desc: "*- Azione:* Spendere una Paura per far trasformare magicamente il Demone in un umanoide con cui ha precedentemente interagito. Un PG che bersaglia il Demone mentre è nella forma di una persona a cui il PG tiene deve superare un Tiro Reazione di Istinto o l'attacco fallisce e il PG deve marcare uno Stress."
   - name: "Diventare Invisibile"
-    desc: "*- Azione:* Segnare uno Stress per rendere il Demone *Nascosto* finché non effettua un tiro d'azione o subisce danni."
+    desc: "*- Azione:* Marcare uno Stress per rendere il Demone *Nascosto* finché non effettua un tiro d'azione o subisce danni."
   - name: "Guida Perversa"
-    desc: "*- Reazione:* Quando un PG effettua un tiro d'azione mentre il Demone è nella scena, puoi segnare uno Stress per aggiungere 1d6 al risultato del suo Dado Paura."
+    desc: "*- Reazione:* Quando un PG effettua un tiro d'azione mentre il Demone è nella scena, puoi marcare uno Stress per aggiungere 1d6 al risultato del suo Dado Paura."
   - name: "Smascherato! (Cambio di Fase)"
-    desc: "*- Reazione:* Quando il Demone viene sconfitto o i PG scoprono la sua vera identità, sostituiscilo con *Demone Cambiamorfa Svelato* e mettilo immediatamente a fuoco."
+    desc: "*- Reazione:* Quando il Demone viene sconfitto o i PG scoprono la sua vera identità, sostituiscilo con *Demone Cambiamorfa Svelato* e renderlo immediatamente protagonista."
 ```

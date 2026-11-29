@@ -1,5 +1,5 @@
 ---
-alias: ["Pugnalo Migliorato"]
+alias: ["Pugnalo Perfezionato"]
 categoria: arma
 danno: d8+2
 gittata: mischia

@@ -55,7 +55,7 @@ La tua pelle si ricopre di sigilli luminosi. Una volta per turno, un attacco con
 * **Durata:** fino al termine della scena
 * **Gittata:** Lontana
 
-Evochi una ruota infuocata. Se colpisci una creatura a portata Lontana, infliggi `1d12` danni magici da fuoco. Nel turno successivo puoi spostarla senza un nuovo tiro; se attraversa una creatura, questa effettua un Tiro di Reazione di Agilità per evitare `1d6` danni da fuoco.
+Evochi una ruota infuocata. Se colpisci una creatura a distanza Lontana, infliggi `1d12` danni magici da fuoco. Nel turno successivo puoi spostarla senza un nuovo tiro; se attraversa una creatura, questa effettua un Tiro Reazione di Agilità per evitare `1d6` danni da fuoco.
 
 ---
 
@@ -66,4 +66,4 @@ Evochi una ruota infuocata. Se colpisci una creatura a portata Lontana, infliggi
 * **Durata:** Fino al prossimo Riposo Breve/Lungo
 * **Gittata:** Personale
 
-I tuoi occhi brillano di luce azzurra. Puoi vedere perfettamente nell'oscurità naturale e magica fino a portata Molto Lontana e ottieni Vantaggio contro gli effetti che cercano di accecarti.
+I tuoi occhi brillano di luce azzurra. Puoi vedere perfettamente nell'oscurità naturale e magica fino a portata Remota e ottieni Vantaggio contro gli effetti che cercano di accecarti.

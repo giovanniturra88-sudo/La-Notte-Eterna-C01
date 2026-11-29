@@ -24,7 +24,7 @@ Paladini consacrati al dio scomparso [[Laon]] e alla sua Fiamma Perenne, guidati
 ---
 
 ### Specializzazione
-**_Sentinella Eterna:_** Una volta per riposo lungo, quando un colpo ti farebbe segnare almeno 2 Punti Ferita, puoi spendere **2 Speranze** e marcare **1 Stress** per ridurre di uno i Punti Ferita segnati.
+**_Sentinella Eterna:_** Una volta per riposo lungo, quando un colpo ti farebbe marcare almeno 2 Punti Ferita, puoi spendere **2 Speranze** e marcare **1 Stress** per ridurre di uno i Punti Ferita marcati.
 **_Sacra Ira:_** Una volta per scena, quando hai almeno la metà delle caselle di *Stress* marcate, puoi aggiungere **1d6** danni a un attacco d'arma.
 
 ---

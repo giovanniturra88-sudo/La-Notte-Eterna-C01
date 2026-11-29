@@ -15,5 +15,5 @@ type:
 
 ### EFFETTO
 
-**_Sbalorditivo:_** Segna uno stress per far scrocchiare la frusta e costringere tutti gli avversari entro portata Ravvicinato a ritirarsi a portata Lontana.
+**_Snervante:_** Marcate uno Stress per schioccare la frusta e costringere tutti gli avversari in Mischia ad allontanarsi a distanza Ravvicinata.
 ---

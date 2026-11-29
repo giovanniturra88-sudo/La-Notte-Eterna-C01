@@ -14,6 +14,6 @@ ruolo: "primaria"
 
 ### Grande Ascia del Dio della Tempesta
 
-**_Rimbalzo: Segna qualsiasi numero di Stress per colpire altrettante creature aggiuntive in gittata_**
+**_Rimbalzo: Marca qualsiasi numero di Stress per colpire altrettante creature aggiuntive in gittata_**
 
 ---

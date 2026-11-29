@@ -16,7 +16,7 @@ aliases:
 * **Attacchi:**
  * **Morsicatura:** -2 | Ravvicinata | 1d6+3 fisico
 * **Tratti e Capacità:**
- * **Orda (1d4+1) - Passiva:** Quando il Mawb di Rabble ha segnato metà o più dei suoi PF, il suo attacco standard infligge 1d4+1 danni fisici.
+ * **Orda (1d4+1) - Passiva:** Quando il Mawb di Rabble ha marcato metà o più dei suoi PF, il suo attacco standard infligge 1d4+1 danni fisici.
  * **Tornare Peggio - Reazione:** Quando il Mawb di Rabble viene sconfitto, puoi spendere una Paura per riportarlo in vita, rimuovendo tutti i PF e lo Stress. Il Mawb di Rabble guadagna un bonus a tutti i tiri pari al numero di volte in cui questo tratto è stato usato da questo Mawb di Rabble.
 
 ```statblock
@@ -35,7 +35,7 @@ attacchi:
     desc: "**-2** | Ravvicinata | **1d6+3** fisico"
 tratti:
   - name: "Orda (1d4+1)"
-    desc: "*- Passiva:* Quando il Mawb di Rabble ha segnato metà o più dei suoi PF, il suo attacco standard infligge 1d4+1 danni fisici."
+    desc: "*- Passiva:* Quando il Mawb di Rabble ha marcato metà o più dei suoi PF, il suo attacco standard infligge 1d4+1 danni fisici."
 capacita_speciali:
   - name: "Tornare Peggio"
     desc: "*- Reazione:* Quando il Mawb di Rabble viene sconfitto, puoi spendere una Paura per riportarlo in vita, rimuovendo tutti i PF e lo Stress. Il Mawb di Rabble guadagna un bonus a tutti i tiri pari al numero di volte in cui questo tratto è stato usato da questo Mawb di Rabble."

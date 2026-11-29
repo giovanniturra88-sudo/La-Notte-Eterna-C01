@@ -7,6 +7,6 @@ Tipologia Carta: "[[Incantesimo]]"
 Titolo Inglese: Healing hands
 ---
 
-Effettua un **Tiro Incantesimo (13)** e scegli come bersaglio una creatura diversa da te entro portata di mischia. In caso di successo, **segna uno Stress** per rimuovere 2 Punti Ferita o 2 Stress dal bersaglio. In caso di fallimento, **segna uno Stress** per rimuovere 1 Punto Ferita o 1 Stress dal bersaglio. Non puoi guarire lo stesso bersaglio di nuovo fino al tuo prossimo riposo lungo.
+Effettua un **Tiro Incantesimo (13)** e scegli come bersaglio una creatura diversa da te entro portata di mischia. In caso di successo, **marca uno Stress** per rimuovere 2 Punti Ferita o 2 Stress dal bersaglio. In caso di fallimento, **marca uno Stress** per rimuovere 1 Punto Ferita o 1 Stress dal bersaglio. Non puoi guarire lo stesso bersaglio di nuovo fino al tuo prossimo riposo lungo.
 
 ![[HEALING HANDS.png]]

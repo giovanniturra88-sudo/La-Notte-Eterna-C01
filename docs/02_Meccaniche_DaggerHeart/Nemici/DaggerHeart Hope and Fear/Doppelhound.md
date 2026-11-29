@@ -1,12 +1,12 @@
 ---
 type:
   - "[[Creatura]]"
-  - "[[Furtivo]]"
+  - "[[Sicario]]"
 ---
 
 ## Doppelhound
 * **Descrizione:** Un canide magico e feroce, con occhi luminosi e due code a frusta spinose. Confonde i nemici evocando un duplicato illusorio di sé.
-* **Rango:** 2 (Furtivo)
+* **Rango:** 2 (Sicario)
 * **Difficoltà:** 14
 * **Soglie di Danno:** 9/17
 * **Punti Ferita:** 4 | **Stress:** 5
@@ -14,15 +14,15 @@ type:
 * **Attacchi:**
  * **Sferzata della Coda Spinosa:** +3 | Prossima | 2d8+2 fisico
 * **Tratti e Capacità:**
- * **Bestia del Lampeggio - Passiva:** Quando il combattimento inizia, posiziona un duplicato entro portata Ravvicinata del Doppelhound. Il Doppelhound occupa sia la sua posizione che quella del duplicato. Il duplicato può muoversi quando il Doppelhound viene messo a fuoco, e il Doppelhound può bersagliare i nemici con attacchi come se fosse nella posizione del duplicato. Quando il Doppelhound o il duplicato vengono attaccati, l'attaccante tira un d6. Con un risultato pari, bersaglia il Doppelhound. Con un risultato dispari, bersaglia il duplicato e l'attacco fallisce. Se un attacco riesce contro il Doppelhound, il duplicato viene dissipato finché non spendi una Paura per evocarlo di nuovo.
- * **Doppio Colpo - Azione:** Segnare uno Stress per effettuare due attacchi standard. Se entrambi gli attacchi riescono contro lo stesso bersaglio, combina i danni.
+ * **Bestia del Lampeggio - Passiva:** Quando il combattimento inizia, posiziona un duplicato entro distanza Ravvicinata del Doppelhound. Il Doppelhound occupa sia la sua posizione che quella del duplicato. Il duplicato può muoversi quando il Doppelhound diventa protagonista, e il Doppelhound può bersagliare i nemici con attacchi come se fosse nella posizione del duplicato. Quando il Doppelhound o il duplicato vengono attaccati, l'attaccante tira un d6. Con un risultato pari, bersaglia il Doppelhound. Con un risultato dispari, bersaglia il duplicato e l'attacco fallisce. Se un attacco riesce contro il Doppelhound, il duplicato viene dissipato finché non spendi una Paura per evocarlo di nuovo.
+ * **Doppio Colpo - Azione:** Marcare uno Stress per effettuare due attacchi standard. Se entrambi gli attacchi riescono contro lo stesso bersaglio, combina i danni.
 
 ```statblock
 layout: DaggerHeart Nemici
 name: "Doppelhound"
 description: "Un canide magico e feroce, con occhi luminosi e due code a frusta spinose. Confonde i nemici evocando un duplicato illusorio di sé."
 tier: "2"
-ruolo: "Furtivo"
+ruolo: "Sicario"
 difficolta: "14"
 hp: "4"
 stress: "5"
@@ -33,8 +33,8 @@ attacchi:
     desc: "**+3** | Prossima | **2d8+2** fisico"
 tratti:
   - name: "Bestia del Lampeggio"
-    desc: "*- Passiva:* Quando il combattimento inizia, posiziona un duplicato entro portata Ravvicinata del Doppelhound. Il Doppelhound occupa sia la sua posizione che quella del duplicato. Il duplicato può muoversi quando il Doppelhound viene messo a fuoco, e il Doppelhound può bersagliare i nemici con attacchi come se fosse nella posizione del duplicato. Quando il Doppelhound o il duplicato vengono attaccati, l'attaccante tira un d6. Con un risultato pari, bersaglia il Doppelhound. Con un risultato dispari, bersaglia il duplicato e l'attacco fallisce. Se un attacco riesce contro il Doppelhound, il duplicato viene dissipato finché non spendi una Paura per evocarlo di nuovo."
+    desc: "*- Passiva:* Quando il combattimento inizia, posiziona un duplicato entro distanza Ravvicinata del Doppelhound. Il Doppelhound occupa sia la sua posizione che quella del duplicato. Il duplicato può muoversi quando il Doppelhound diventa protagonista, e il Doppelhound può bersagliare i nemici con attacchi come se fosse nella posizione del duplicato. Quando il Doppelhound o il duplicato vengono attaccati, l'attaccante tira un d6. Con un risultato pari, bersaglia il Doppelhound. Con un risultato dispari, bersaglia il duplicato e l'attacco fallisce. Se un attacco riesce contro il Doppelhound, il duplicato viene dissipato finché non spendi una Paura per evocarlo di nuovo."
 capacita_speciali:
   - name: "Doppio Colpo"
-    desc: "*- Azione:* Segnare uno Stress per effettuare due attacchi standard. Se entrambi gli attacchi riescono contro lo stesso bersaglio, combina i danni."
+    desc: "*- Azione:* Marcare uno Stress per effettuare due attacchi standard. Se entrambi gli attacchi riescono contro lo stesso bersaglio, combina i danni."
 ```

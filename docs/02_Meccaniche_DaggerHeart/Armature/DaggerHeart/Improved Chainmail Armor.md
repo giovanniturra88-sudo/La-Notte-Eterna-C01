@@ -2,10 +2,10 @@
 type: 
   - "[[Armatura]]"
 original_name: "Improved Chainmail Armor"
-alias: ["Corazza a Maglie Migliorata"]
+alias: ["Corazza a Maglie Perfezionata"]
 ---
 
-# Corazza a Maglie Migliorata
+# Corazza a Maglie Perfezionata
 
 **_Livello 2_** _Armatura_
 

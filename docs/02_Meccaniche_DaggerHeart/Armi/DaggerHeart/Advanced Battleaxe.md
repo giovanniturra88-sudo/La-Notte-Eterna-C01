@@ -1,5 +1,5 @@
 ---
-alias: ["Ascia da Battaglia Avanzata"]
+alias: ["Ascia da Battaglia Superiore"]
 categoria: equipaggiamento
 danno: d10+9
 gittata: mischia

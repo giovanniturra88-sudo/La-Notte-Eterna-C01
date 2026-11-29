@@ -26,7 +26,7 @@ Chierici e guaritori devoti del Viandante Misericordioso [[Fadranstaff]], pronti
 ---
 
 ### Specializzazione
-**_Aura del Risanamento:_** Una volta per riposo lungo, puoi spendere **2 Speranze** per incanalare un'aura di calda energia sacra attorno a te entro portata **Molto Vicina**. Finché mantieni la concentrazione (senza effettuare tiri d'attacco o muoverti):
+**_Aura del Risanamento:_** Una volta per riposo lungo, puoi spendere **2 Speranze** per incanalare un'aura di calda energia sacra attorno a te entro portata **Prossima**. Finché mantieni la concentrazione (senza effettuare tiri d'attacco o muoverti):
 * Quando lo spotlight si sposta su un compagno di squadra che si trova all'interno dell'aura guarisce **1 Stress**.
 * I nemici ottengono **Vantaggio** agli attacchi diretti contro di te mentre sostieni l'aura.
 **_Risanatore Esperto:_** Una volta per scena, quando una carta Dominio o una pergamena ti permette di far cancellare Punti Ferita o *Stress* a un alleato, quel bersaglio cancella 1 *Stress* aggiuntivo.

@@ -14,6 +14,6 @@ ruolo: "primaria"
 
 ### Katana Leggendaria
 
-**_Rapido: Quando effettui un attacco, puoi segnare uno Stress per colpire un'altra creatura in gittata_**
+**_Rapido: Quando effettui un attacco, puoi marcare uno Stress per colpire un'altra creatura in gittata_**
 
 ---

@@ -3,10 +3,10 @@ type:
   - "[[Armatura]]"
 original_name: Advanced Gambeson Armor
 alias:
-  - Gambeson Avanzato
+  - Gambeson Superiore
 ---
 
-# Gambeson Avanzato
+# Gambeson Superiore
 
 **_Livello 3_** _Armatura_
 

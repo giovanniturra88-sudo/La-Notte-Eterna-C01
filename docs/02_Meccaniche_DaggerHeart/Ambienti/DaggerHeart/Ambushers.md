@@ -7,7 +7,7 @@ type:
 
 **_Evento di Rango 1.**_ _Un'imboscata viene organizzata dai PG per cogliere di sorpresa avversari ignari._
 
-- **Impulsi:** Fuggire, riunirsi, proteggere i più vulnerabili
+- **Impeti:** Fuggire, riunirsi, proteggere i più vulnerabili
 - **Difficoltà:** Speciale (vedi "Forza Relativa")
 - **Avversari Potenziali:** Qualsiasi
 

@@ -1,5 +1,5 @@
 ---
-alias: ["Rapiere Avanzata"]
+alias: ["Rapiere Superiore"]
 categoria: equipaggiamento
 danno: d8+6
 gittata: mischia
@@ -15,5 +15,5 @@ type:
 
 ### EFFETTO
 
-**_Veloce:_** Quando esegui un attacco, puoi segnare uno Stress per prendere come bersaglio un'altra creatura entro portata.
+**_Veloce:_** Quando esegui un attacco, puoi marcare uno Stress per prendere come bersaglio un'altra creatura entro portata.
 ---

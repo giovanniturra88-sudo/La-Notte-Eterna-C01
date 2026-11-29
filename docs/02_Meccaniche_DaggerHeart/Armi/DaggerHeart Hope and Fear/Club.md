@@ -14,6 +14,6 @@ ruolo: "primaria"
 
 ### Mazza
 
-**_Non letale: Quando un bersaglio segnerebbe qualsiasi numero di Punti Ferita da un attacco con questa arma, segna invece un numero uguale di Stress_**
+**_Non letale: Quando un bersaglio segnerebbe qualsiasi numero di Punti Ferita da un attacco con questa arma, marca invece un numero uguale di Stress_**
 
 ---

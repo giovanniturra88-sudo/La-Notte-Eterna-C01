@@ -22,10 +22,10 @@ Muhnatari è il famigerato gigante del gelo a capo dell'Orda che nel 121 E.S. co
 - **Attacco — Artigli Sporiferi:** +4 | Mischia | 3d10+4 fisici
 
 ### Mosse
-- **Nube di Spore: l'area Molto Vicina è Pericolosa per i PG finché Muhnatari non viene allontanato.**
-- **Eruzione di Spore - Azione: colpisce tutti i bersagli in un'area Molto Vicina; chi non subisce danno segna 1 Stress o diventa Vulnerabile.**
-- **Scudo di Funghi - Reazione: quando subisce un colpo fisico, marca 1 Stress per ridurre le conseguenze e rendere l'area Molto Vicina Difficile.**
-- **Corte del Micelio - Paura: spendi 2 Paura; evoca due minacce di rango 1 e rende connessa una zona tra di esse e Muhnatari.**
+- **Nube di Spore: l'area Prossima è Pericolosa per i PG finché Muhnatari non viene allontanato.**
+- **Eruzione di Spore - Azione: colpisce tutti i bersagli in un'area Prossima; chi non subisce danno marca 1 Stress o diventa Vulnerabile.**
+- **Scudo di Funghi - Reazione: quando subisce un colpo fisico, marca 1 Stress per ridurre le conseguenze e rendere l'area Prossima Difficile.**
+- **Corte del Micelio - Paura: spendi 2 Paure; evoca due minacce di rango 1 e rende connessa una zona tra di esse e Muhnatari.**
 
 ## Storia, leggenda e uso narrativo
 

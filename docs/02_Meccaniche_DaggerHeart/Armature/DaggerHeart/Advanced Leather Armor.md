@@ -2,10 +2,10 @@
 type: 
   - "[[Armatura]]"
 original_name: "Advanced Leather Armor"
-alias: ["Armatura in Pelle Avanzata"]
+alias: ["Armatura in Pelle Superiore"]
 ---
 
-# Armatura in Pelle Avanzata
+# Armatura in Pelle Superiore
 
 **_Livello 3_** _Armatura_
 

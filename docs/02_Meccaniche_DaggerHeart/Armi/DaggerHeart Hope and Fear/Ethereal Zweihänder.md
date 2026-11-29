@@ -14,6 +14,6 @@ ruolo: "primaria"
 
 ### Zweihänder Etereo
 
-**_Etereo: Devi segnare uno Stress per evocare questa arma. Dura fino alla fine della scena_**
+**_Etereo: Devi marcare uno Stress per evocare questa arma. Dura fino alla fine della scena_**
 
 ---

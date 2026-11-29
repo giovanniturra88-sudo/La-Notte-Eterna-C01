@@ -23,4 +23,4 @@ I lupi mannari spesso faticano a controllare il loro istinto di caccia e la viol
 Quando marchi 1 o più Punti Ferita, puoi marcare uno Stress per entrare nella tua Forma del Lupo. Mentre sei in questa forma, ottieni un bonus di 1d10 ai tiri di attacco e di danno. Quando tiri con Speranza mentre sei in Forma del Lupo, devi marcare uno Stress. La tua Forma del Lupo dura finché non entri nel tuo "Furore Uggiolante" o finché non fai un riposo.
 
 ### Furore Uggiolante (Howling Rampage)
-Quando marchi l'ultimo Stress mentre sei in Forma del Lupo, entri in una furia. Tira un numero di d20 pari al tuo rango e infliggi tanto danno fisico a tutte le creature entro portata Ravvicinata, poi esci dalla Forma del Lupo.
+Quando marchi l'ultimo Stress mentre sei in Forma del Lupo, entri in una furia. Tira un numero di d20 pari al tuo rango e infliggi tanto danno fisico a tutte le creature entro distanza Ravvicinata, poi esci dalla Forma del Lupo.

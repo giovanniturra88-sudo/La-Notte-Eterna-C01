@@ -47,7 +47,7 @@ Controllano gli accessi alla locanda e all'asta.
 - **Balestra Pesante:** Attacco con Arma a Distanza: +3 al tiro per colpire, gittata 30/120 m, un bersaglio. Colpito: 6 (1d10 +1) danni perforanti.
 
 ## Statistiche Daggerheart
-- **Rango:** Minion
+- **Rango:** Seguace
 - **Difficoltà:** 12
 - **Punti Ferita:** 6
 - **Stress:** 3

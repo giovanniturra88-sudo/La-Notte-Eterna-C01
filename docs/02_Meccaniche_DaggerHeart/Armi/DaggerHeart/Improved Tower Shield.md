@@ -1,5 +1,5 @@
 ---
-alias: ["Scudo da Torre Migliorato"]
+alias: ["Scudo da Torre Perfezionato"]
 categoria: scudo
 danno: d6+2
 gittata: mischia

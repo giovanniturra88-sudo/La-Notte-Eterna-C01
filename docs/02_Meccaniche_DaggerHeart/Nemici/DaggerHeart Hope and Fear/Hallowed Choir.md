@@ -16,9 +16,9 @@ aliases:
 * **Attacchi:**
  * **Detonazione Corale:** +2 | Lontana | 4d10 magico
 * **Tratti e Capacità:**
- * **Orda (2d10) - Passiva:** Quando il Coro ha segnato metà o più dei suoi PF, il suo attacco standard infligge 2d10 danni magici.
- * **Coda Celeste - Passiva:** Conto alla rovescia (Ciclo 3). Il canto divino del Coro si accumula con ogni ritornello. Quando il Coro appare per la prima volta, attiva il conto alla rovescia. Si riduce quando un PG guadagna una Speranza. Quando scatta, posiziona un gettone su questa scheda. Il Coro guadagna un bonus ai tiri di danno pari al numero di gettoni su questa scheda.
- * **Assalto Aurale - Azione:** Il Coro sfoga la sua energia divina accumulata in un'unica scarica, rimuovendo tutti i gettoni da questo statblock. Infliggi 1d12 danni magici diretti a ogni nemico entro portata Ravvicinata per ogni gettoni rimosso.
+ * **Orda (2d10) - Passiva:** Quando il Coro ha marcato metà o più dei suoi PF, il suo attacco standard infligge 2d10 danni magici.
+ * **Coda Celeste - Passiva:** Conto alla Rovescia (Ciclo 3). Il canto divino del Coro si accumula con ogni ritornello. Quando il Coro appare per la prima volta, attiva il conto alla rovescia. Si riduce quando un PG guadagna una Speranza. Quando scatta, posiziona un gettone su questa scheda. Il Coro guadagna un bonus ai tiri di danno pari al numero di gettoni su questa scheda.
+ * **Assalto Aurale - Azione:** Il Coro sfoga la sua energia divina accumulata in un'unica scarica, rimuovendo tutti i gettoni da questo statblock. Infliggi 1d12 danni magici diretti a ogni nemico entro distanza Ravvicinata per ogni gettoni rimosso.
 
 ```statblock
 layout: DaggerHeart Nemici
@@ -36,10 +36,10 @@ attacchi:
     desc: "**+2** | Lontana | **4d10** magico"
 tratti:
   - name: "Orda (2d10)"
-    desc: "*- Passiva:* Quando il Coro ha segnato metà o più dei suoi PF, il suo attacco standard infligge 2d10 danni magici."
+    desc: "*- Passiva:* Quando il Coro ha marcato metà o più dei suoi PF, il suo attacco standard infligge 2d10 danni magici."
   - name: "Coda Celeste"
-    desc: "*- Passiva:* Conto alla rovescia (Ciclo 3). Il canto divino del Coro si accumula con ogni ritornello. Quando il Coro appare per la prima volta, attiva il conto alla rovescia. Si riduce quando un PG guadagna una Speranza. Quando scatta, posiziona un gettone su questa scheda. Il Coro guadagna un bonus ai tiri di danno pari al numero di gettoni su questa scheda."
+    desc: "*- Passiva:* Conto alla Rovescia (Ciclo 3). Il canto divino del Coro si accumula con ogni ritornello. Quando il Coro appare per la prima volta, attiva il conto alla rovescia. Si riduce quando un PG guadagna una Speranza. Quando scatta, posiziona un gettone su questa scheda. Il Coro guadagna un bonus ai tiri di danno pari al numero di gettoni su questa scheda."
 capacita_speciali:
   - name: "Assalto Aurale"
-    desc: "*- Azione:* Il Coro sfoga la sua energia divina accumulata in un'unica scarica, rimuovendo tutti i gettoni da questo statblock. Infliggi 1d12 danni magici diretti a ogni nemico entro portata Ravvicinata per ogni gettoni rimosso."
+    desc: "*- Azione:* Il Coro sfoga la sua energia divina accumulata in un'unica scarica, rimuovendo tutti i gettoni da questo statblock. Infliggi 1d12 danni magici diretti a ogni nemico entro distanza Ravvicinata per ogni gettoni rimosso."
 ```

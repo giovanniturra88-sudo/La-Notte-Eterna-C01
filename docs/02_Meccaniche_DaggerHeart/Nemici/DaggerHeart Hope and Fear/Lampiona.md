@@ -1,30 +1,30 @@
 ---
 type:
   - "[[Creatura]]"
-  - "[[Minion]]"
+  - "[[Seguace]]"
 aliases:
  - "Jack-O'-Lantern"
 ---
 
 ## Lampiona
 * **Descrizione:** Una zucca fluttuante o altro frutto a scorza, con un volto inciso. L'anima intrappolata al suo interno emana un bagliore inquietante.
-* **Rango:** 2 (Minion)
+* **Rango:** 2 (Seguace)
 * **Difficoltà:** 14
 * **Soglie di Danno:** Nessuna
 * **Punti Ferita:** 1 | **Stress:** 1
 * **Attacchi:**
  * **Morsicatura:** +2 | Ravvicinata | 6 fisico
 * **Tratti e Capacità:**
- * **Minion (4) - Passiva:** La Lampiona viene sconfitta quando subisce qualsiasi danno. Per ogni 4 danni che un PG infligge alla Lampiona, il PG sconfigge un Minion aggiuntivo entro portata contro cui l'attacco avrebbe successo.
- * **Attacco di Gruppo - Azione:** Spendere una Paura per scegliere un bersaglio e mettere a fuoco tutte le Lampiona entro portata Ravvicinata di esso. Quei Minion si muovono in portata Ravvicinata del bersaglio ed effettuano un tiro d'attacco condiviso. In caso di successo, infliggono 6 danni fisici ciascuno. Combina questi danni.
- * **Risata Gelante - Reazione:** Quando un PG entro portata Prossima tira con Paura, puoi segnare uno Stress per guadagnare una Paura aggiuntiva.
+ * **Seguace (4) - Passiva:** La Lampiona viene sconfitta quando subisce qualsiasi danno. Per ogni 4 danni che un PG infligge alla Lampiona, il PG sconfigge un Seguace aggiuntivo entro portata contro cui l'attacco avrebbe successo.
+ * **Attacco di Gruppo - Azione:** Spendere una Paura per scegliere un bersaglio e rendere protagonisti tutte le Lampiona entro distanza Ravvicinata di esso. Quei Seguaci si muovono a distanza Ravvicinata del bersaglio ed effettuano un tiro d'attacco condiviso. In caso di successo, infliggono 6 danni fisici ciascuno. Combina questi danni.
+ * **Risata Gelante - Reazione:** Quando un PG entro distanza Prossima tira con Paura, puoi marcare uno Stress per guadagnare una Paura aggiuntiva.
 
 ```statblock
 layout: DaggerHeart Nemici
 name: "Lampiona"
 description: "Una zucca fluttuante o altro frutto a scorza, con un volto inciso. L'anima intrappolata al suo interno emana un bagliore inquietante."
 tier: "2"
-ruolo: "Minion"
+ruolo: "Seguace"
 difficolta: "14"
 hp: "1"
 stress: "1"
@@ -33,11 +33,11 @@ attacchi:
   - name: "Morsicatura"
     desc: "**+2** | Ravvicinata | **6** fisico"
 tratti:
-  - name: "Minion (4)"
-    desc: "*- Passiva:* La Lampiona viene sconfitta quando subisce qualsiasi danno. Per ogni 4 danni che un PG infligge alla Lampiona, il PG sconfigge un Minion aggiuntivo entro portata contro cui l'attacco avrebbe successo."
+  - name: "Seguace (4)"
+    desc: "*- Passiva:* La Lampiona viene sconfitta quando subisce qualsiasi danno. Per ogni 4 danni che un PG infligge alla Lampiona, il PG sconfigge un Seguace aggiuntivo entro portata contro cui l'attacco avrebbe successo."
 capacita_speciali:
   - name: "Attacco di Gruppo"
-    desc: "*- Azione:* Spendere una Paura per scegliere un bersaglio e mettere a fuoco tutte le Lampiona entro portata Ravvicinata di esso. Quei Minion si muovono in portata Ravvicinata del bersaglio ed effettuano un tiro d'attacco condiviso. In caso di successo, infliggono 6 danni fisici ciascuno. Combina questi danni."
+    desc: "*- Azione:* Spendere una Paura per scegliere un bersaglio e rendere protagonisti tutte le Lampiona entro distanza Ravvicinata di esso. Quei Seguaci si muovono a distanza Ravvicinata del bersaglio ed effettuano un tiro d'attacco condiviso. In caso di successo, infliggono 6 danni fisici ciascuno. Combina questi danni."
   - name: "Risata Gelante"
-    desc: "*- Reazione:* Quando un PG entro portata Prossima tira con Paura, puoi segnare uno Stress per guadagnare una Paura aggiuntiva."
+    desc: "*- Reazione:* Quando un PG entro distanza Prossima tira con Paura, puoi marcare uno Stress per guadagnare una Paura aggiuntiva."
 ```

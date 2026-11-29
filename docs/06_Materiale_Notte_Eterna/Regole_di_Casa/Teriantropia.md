@@ -19,21 +19,21 @@ In ogni caso la teriantropia ha origini ben più antiche del [[Vampirismo]] e pe
 Il Morbo della Luna fu scagliato sul mondo dalla dea [[Iliar]] per punire i mortali dei loro crimini contro la natura. Questo male è particolarmente diffuso nelle zone rurali e selvagge di [[Neir]], dove prospera grazie alla superstizione e all'omertà. Sebbene la forma più comune di teriantropo sia il licantropo, questi esseri sono conosciuti per assumere numerose forme, alcune non terrestri.
 ## Regola homebrew: contagio
 
-Dopo un morso, la vittima effettua un Tiro di Reazione di *Forza* contro la Difficoltà del GM. Il successo respinge il morbo per quella esposizione; il fallimento produce un Contrassegno del Morbo della Luna. Entro 12 ore può essere tentata una purificazione narrativa. Un rituale riuscito cancella il contrassegno; altrimenti la trasformazione emerge alla luna piena successiva.
+Dopo un morso, la vittima effettua un Tiro Reazione di *Forza* contro la Difficoltà del GM. Il successo respinge il morbo per quella esposizione; il fallimento produce un Contrassegno del Morbo della Luna. Entro 12 ore può essere tentata una purificazione narrativa. Un rituale riuscito cancella il contrassegno; altrimenti la trasformazione emerge alla luna piena successiva.
 
 ## Trasformazione del Morbo della Luna
 
 Questa trasformazione adatta [[Werewolf]] e non sostituisce il bilanciamento base di Daggerheart.
 
 ### Forma Bestiale
-Una volta per riposo lungo, quando segni 1 o più Punti Ferita puoi marcare **1 Stress** per assumere una forma acquatica, alata o terrestre fino alla fine della scena. Durante la trasformazione:
+Una volta per riposo lungo, quando marchi 1 o più Punti Ferita puoi marcare **1 Stress** per assumere una forma acquatica, alata o terrestre fino alla fine della scena. Durante la trasformazione:
 
 - una volta per scena ottieni **Vantaggio** a inseguire, saltare, nuotare o volare;
 - un attacco naturale infligge **1d8** danni fisici usando il Tratto più appropriato;
 - dopo un risultato con Speranza puoi marcare **1 Stress** per aggiungere **1d4** danni al successivo attacco nella scena.
 
 ### Fuori Controllo
-Alla luna piena effettui un Tiro di Reazione di *Presenza* contro la Difficoltà del GM. Se fallisce, il GM usa la spinta degli istinti finché non raggiungi un riparo, un alleato spende **1 Speranza** per richiamarti o termina la notte. Il GM non sceglie una Mossa della Morte o conseguenze permanenti senza una posta esplicita.
+Alla luna piena effettui un Tiro Reazione di *Presenza* contro la Difficoltà del GM. Se fallisce, il GM usa la spinta degli istinti finché non raggiungi un riparo, un alleato spende **1 Speranza** per richiamarti o termina la notte. Il GM non sceglie una Mossa della Morte o conseguenze permanenti senza una posta esplicita.
 
 ### Argento
 Una volta per scena, quando subisci danni da una fonte d'argento, il GM può imporre **Svantaggio** al tuo prossimo tiro. Non vi sono immunità, vulnerabilità numeriche permanenti o effetti automatici su *Fuori Controllo*.
@@ -44,4 +44,4 @@ Una volta per scena, quando subisci danni da una fonte d'argento, il GM può imp
 | --- | --- |
 | Acquatica | Trascina una creatura afferrata di una fascia di portata oppure ottieni **Vantaggio** per rintracciarla in acqua. |
 | Alata | Copri una fascia di portata in più durante un movimento oppure ottieni **Vantaggio** al primo tiro basato sulla vista o sull'udito. |
-| Terrestre | Dopo un attacco riuscito, spingi il bersaglio a terra o a **Molto Vicina**; il GM stabilisce se è ammesso un Tiro di Reazione. |
+| Terrestre | Dopo un attacco riuscito, spingi il bersaglio a terra o a **Prossima**; il GM stabilisce se è ammesso un Tiro Reazione. |

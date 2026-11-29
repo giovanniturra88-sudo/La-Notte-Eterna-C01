@@ -1,5 +1,5 @@
 ---
-alias: ["Scudo Tondo Migliorato"]
+alias: ["Scudo Tondo Perfezionato"]
 categoria: scudo
 danno: d4+2
 gittata: mischia

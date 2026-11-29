@@ -15,5 +15,5 @@ type:
 
 ### EFFETTO
 
-**_Appaiato:_** +5 al danno dell'arma primaria contro i bersagli entro Portata Mischia
+**_Appaiato:_** +5 al danno dell'arma primaria contro i bersagli entro Distanza Mischia
 ---

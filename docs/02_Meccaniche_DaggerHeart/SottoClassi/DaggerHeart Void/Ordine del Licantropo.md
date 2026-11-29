@@ -20,11 +20,11 @@ Questo ordine incanala lo spirito e la maledizione del mannaro, consentendo al B
 ### CARATTERISTICHE DI FONDAZIONE
 
 #### Forma Ibrida (Hybrid Form)
-Puoi assumere una potente forma lupina ibrida. **Segna 1 Stress** per entrare in questa forma fino a quando tutti i tuoi slot Stress non sono pieni o la scena non termina. Mentre sei in questa forma:
+Puoi assumere una potente forma lupina ibrida. **Marca 1 Stress** per entrare in questa forma fino a quando tutti i tuoi slot Stress non sono pieni o la scena non termina. Mentre sei in questa forma:
 - Ottieni un bonus di **+1d4** a tutti i tuoi Tiri d'Azione e ai tiri di danno.
 
 #### La Bestia Interiore (The Beast Within)
-La bestia spinge per prendere il sopravvento. Quando ottieni Speranza mentre sei in *Forma Ibrida*, devi anche **segnare 1 Stress**.
+La bestia spinge per prendere il sopravvento. Quando ottieni Speranza mentre sei in *Forma Ibrida*, devi anche **marcare 1 Stress**.
 
 ---
 
@@ -44,4 +44,4 @@ Il dado bonus ottenuto dalla tua caratteristica *Forma Ibrida* aumenta a **1d6**
 Il dado bonus ottenuto dalla tua caratteristica *Forma Ibrida* aumenta a **1d8**.
 
 #### Rigenerazione (Regeneration)
-Quando ottieni un successo con Speranza mentre sei in *Forma Ibrida*, tira un **d4**. Se il risultato è superiore al numero attuale dei tuoi Punti Ferita non segnati (unmarked), puoi **eliminare/recuperare 1 Punto Ferita**.
+Quando ottieni un successo con Speranza mentre sei in *Forma Ibrida*, tira un **d4**. Se il risultato è superiore al numero attuale dei tuoi Punti Ferita non marcati (unmarked), puoi **eliminare/recuperare 1 Punto Ferita**.

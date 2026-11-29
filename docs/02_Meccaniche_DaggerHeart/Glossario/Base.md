@@ -4,9 +4,9 @@ type:
 source: DaggerHeart
 ---
 
-# Minion
+# Avversario Base
 
-Ruolo: avversario debole sconfitto da QUALSIASI danno; spesso in gruppo.
+Ruolo (Standard, 2 Punti Battaglia): l'avversario più comune e rappresentativo della sua fazione.
 
 ## Voci correlate
 - [[Ruolo]]
