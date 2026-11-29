@@ -15,5 +15,5 @@ type:
 
 ### EFFETTO
 
-**_Ritorno:_** Quando questa arma viene lanciata entro la sua gittata, essa ritorna immediatamente nella tua mano al termine dell'attacco.
+**_Ritornante:_** Quando questa arma viene lanciata entro la sua gittata, essa ritorna immediatamente nella tua mano al termine dell'attacco.
 ---

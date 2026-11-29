@@ -8,7 +8,7 @@ original_name: "Double Flail"
 ruolo: primaria
 tier: 3
 tipo_danno: fisica
-tratto: astuzia
+tratto: agilità
 type: 
   - "[[Arma]]"
 ---

@@ -8,7 +8,7 @@ original_name: "Returning Blade"
 ruolo: primaria
 tier: 1
 tipo_danno: magica
-tratto: agilità
+tratto: astuzia
 type: 
   - "[[Arma]]"
 ---

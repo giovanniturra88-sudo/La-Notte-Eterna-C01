@@ -8,7 +8,7 @@ original_name: "Spear"
 ruolo: primaria
 tier: 1
 tipo_danno: fisica
-tratto: agilità
+tratto: astuzia
 type: 
   - "[[Arma]]"
 ---

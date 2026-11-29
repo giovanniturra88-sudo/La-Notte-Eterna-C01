@@ -13,7 +13,7 @@ type:
 * **Attacchi:**
  * **Appendice Melma:** -1 | Ravvicinata | 1d4+2 magico
 * **Tratti e Capacità:**
- * **Bruciante - Reazione:** Quando una creatura a distanza Ravvicinata infligge danni alla Melma, essa subisce **1d6** danni magici diretti.
+ * **Ustionante - Reazione:** Quando una creatura a distanza Ravvicinata infligge danni alla Melma, essa subisce **1d6** danni magici diretti.
 
 ```statblock
 layout: DaggerHeart Nemici

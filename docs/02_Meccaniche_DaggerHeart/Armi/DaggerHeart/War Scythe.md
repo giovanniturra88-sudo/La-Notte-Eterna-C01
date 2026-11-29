@@ -8,7 +8,7 @@ original_name: "War Scythe"
 ruolo: primaria
 tier: 2
 tipo_danno: fisica
-tratto: agilità
+tratto: astuzia
 type: 
   - "[[Arma]]"
 ---

@@ -8,7 +8,7 @@ original_name: "Talon Blades"
 ruolo: primaria
 tier: 3
 tipo_danno: fisica
-tratto: agilità
+tratto: astuzia
 type: 
   - "[[Arma]]"
 ---

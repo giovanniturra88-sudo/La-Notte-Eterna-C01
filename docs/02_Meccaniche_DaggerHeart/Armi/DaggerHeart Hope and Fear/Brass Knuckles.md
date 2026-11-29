@@ -14,6 +14,6 @@ ruolo: "secondaria"
 
 ### Nocche di Ottone
 
-**_Paio: +2 ai danni dell'arma primaria contro bersagli entro gittata di Mischia_**
+**_Accoppiato: +2 ai danni dell'arma primaria contro bersagli entro gittata di Mischia_**
 
 ---

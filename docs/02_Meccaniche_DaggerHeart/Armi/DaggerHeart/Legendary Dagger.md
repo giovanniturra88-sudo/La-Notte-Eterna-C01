@@ -8,7 +8,7 @@ original_name: "Legendary Dagger"
 ruolo: primaria
 tier: 4
 tipo_danno: fisica
-tratto: agilità
+tratto: astuzia
 type: 
   - "[[Arma]]"
 ---

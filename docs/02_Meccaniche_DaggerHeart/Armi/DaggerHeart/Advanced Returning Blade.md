@@ -15,5 +15,5 @@ type:
 
 ### EFFETTO
 
-**_Ritorno:_** Quando lanci questa arma entro la sua portata, essa ritorna immediatamente nella tua mano al termine dell'attacco.
+**_Ritornante:_** Quando lanci questa arma entro la sua portata, essa ritorna immediatamente nella tua mano al termine dell'attacco.
 ---

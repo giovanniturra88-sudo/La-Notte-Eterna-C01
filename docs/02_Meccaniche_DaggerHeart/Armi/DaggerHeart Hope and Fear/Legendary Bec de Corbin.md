@@ -14,6 +14,6 @@ ruolo: "primaria"
 
 ### Bec de Corbin Leggendario
 
-**_Devastante: Prima di effettuare un tiro attacco, puoi marcare uno Stress per usare un d20 come dado di danno_**
+**_Devastatore: Prima di effettuare un tiro attacco, puoi marcare uno Stress per usare un d20 come dado di danno_**
 
 ---
