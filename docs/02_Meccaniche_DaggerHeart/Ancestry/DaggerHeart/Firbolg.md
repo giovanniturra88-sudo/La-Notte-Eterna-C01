@@ -11,9 +11,9 @@ source: DaggerHeart
 - **Archetipo**: Protettori, Custodi, Esperti di occultamento.
 
 ## Tratti Ancestrali (Meccaniche)
-- **Voce del Terreno**: Puoi comunicare brevemente con piante, funghi o strutture minerali per ottenere informazioni sull'ambiente circostante. Ottieni vantaggio nelle prove di *Conoscenza* riguardanti il territorio.
-- **Presenza Invisibile**: Puoi diventare impercettibile per un breve momento, confondendoti con le ombre della Notte Eterna. Marcare 1 *Stress* ti permette di evitare di essere il bersaglio di un attacco nemico.
-- **Peso della Protezione**: Quando un alleato vicino subisce danni, puoi decidere di subire tu stesso una parte di quei danni (o lo stress). Questa deviazione magica del danno è visibile ed energicamente dispendiosa, generando 1 punto di *Paura* nella riserva del GM.
+
+- **Carica (Charge):** Quando hai successo su un tiro di Agilit? per muoverti da portata Lontana o Remota a portata di Mischia con uno o pi? bersagli, puoi marcare 1 Stress per infliggere 1d12 danni fisici a tutti i bersagli entro portata di Mischia.
+- **Inamovibile (Unshakable):** Quando stai per marcare Stress, tira un d6. Con un risultato di 6, non segni quello Stress.
 
 ## Integrazione in Nebvarasa
 - **Percezione del Buio**: I Firbolg non hanno bisogno di luce; percepiscono le vibrazioni e le correnti magiche che permeano l'oscurità come se fossero correnti d'aria, muovendosi con naturalezza assoluta.

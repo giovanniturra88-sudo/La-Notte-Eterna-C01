@@ -10,11 +10,10 @@ source: DaggerHeart
 - **Origine**: Piccoli viaggiatori ed esperti di sopravvivenza che hanno prosperato grazie alla loro innata capacità di passare inosservati. In un mondo di giganti e rovine crollanti, gli Halfling sono coloro che mantengono i legami tra le comunità disperse, muovendosi dove altri non possono.
 - **Archetipo**: Supporto mobile, Opportunisti, Esploratori dei cunicoli.
 
-## Tratti Ancestrali (Meccaniche Daggerheart)
+## Tratti Ancestrali (Meccaniche)
 
-- **Fortuna del Caso**: Una volta per sessione, quando fallisci una prova o un tiro di attacco, puoi marcare 1 *Stress* per ritirare il dado e sommare il valore ottenuto al precedente risultato. La fortuna non è naturale, ma un'anomalia che attira la sorte benevola tra le pieghe del Vuoto.
-- **Passo Leggero**: La tua taglia minuta e la tua agilità ti permettono di ignorare i movimenti ostacolati. Puoi muoverti attraverso lo spazio occupato da una creatura di taglia superiore alla tua senza subire attacchi di opportunità. Inoltre, ottieni vantaggio nelle prove di *Agilità* per nasconderti o evitare di essere individuato in spazi trattenuti.
-- **Cuore Impavido**: Puoi utilizzare un'azione di reazione per rimuovere una condizione negativa minore (come *a terra* o *rallentato*) da un alleato entro gittata *vicina*. Questo atto di coraggio richiede una concentrazione magica che emette un debole impulso luminoso, rivelando la vostra posizione e generando 1 punto di *Paura* nella riserva del GM.
+- **Portafortuna (Luckbringer):** All'inizio di ogni sessione, ogni membro del gruppo ottiene 1 Speranza.
+- **Bussola Interiore (Internal Compass):** Quando ottieni 1 sul Dado Speranza, puoi ritirarlo.
 
 ## Integrazione in Nebvarasa
 

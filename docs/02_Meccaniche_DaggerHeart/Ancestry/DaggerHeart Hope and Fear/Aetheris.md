@@ -11,9 +11,8 @@ source: DaggerHeart Hope and Fear
 
 ## Tratti Ancestrali (Meccaniche Daggerheart)
 
-- **Aura Sacra (Hallowed Aura)**: Una volta per riposo lungo, quando un alleato entro portata Ravvicinata subisce un dado di *Paura*, puoi cambiarlo in un dado di *Speranza*.
-  
-- **Ali Celestiali (Celestial Wings)**: Possiedi ali che ti permettono di volare. Una volta per scena mentre voli, puoi spendere 1 *Speranza* invece di marcare una Casella Armatura.
+- **Aura Sacra (Hallowed Aura):** Una volta per riposo lungo, quando un alleato entro portata Ravvicinata ottiene un tiro con Paura, puoi trasformarlo in un tiro con Speranza.
+- **Ali Celestiali (Celestial Wings):** Possiedi ali che ti permettono di volare. Una volta per scena, mentre voli, puoi spendere 1 Speranza invece di marcare una Casella Armatura.
 
 ## Integrazione in La Notte Eterna
 - **Presenza nel Mondo**: Gli Aetheris sono visti come portatori di buon presagio o messaggi divini. La loro aura sacra è considerata una benedizione — o una maledizione, a seconda dei punti di vista. Fazioni religiose potrebbero venerarli, mentre i sospettosi li temono come presagi di cambiamento.

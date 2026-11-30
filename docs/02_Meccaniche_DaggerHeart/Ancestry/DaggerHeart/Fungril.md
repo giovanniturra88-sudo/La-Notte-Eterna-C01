@@ -11,9 +11,9 @@ source: DaggerHeart
 - **Archetipo**: Esperti di alchimia, Infiltratori silenziosi, Adattatori ambientali.
 
 ## Tratti Ancestrali (Meccaniche)
-- **Spore del Velo**: Puoi rilasciare una nube di spore invisibili in un'area vicina. Questo ti permette di percepire ogni movimento all'interno di quell'area per la durata di una scena.
-- **Corpo di Sottobosco**: Puoi attraversare spazi stretti o fessure come se fossi un liquido, rendendoti immune alle condizioni di *Terreno Difficile* o *Trattenuto*.
-- **Rigenerazione Miceliale**: Puoi recuperare 1 punto *Stress* consumando detriti organici o corruzione ambientale; tuttavia, questo processo rilascia una scia di energia che genera 1 punto di *Paura* nella riserva del GM.
+
+- **Rete Fungril (Fungril Network):** Effettua un Tiro Istinto (12) per utilizzare la tua rete miceliale e parlare con altri membri della tua ancestry. Con successo, puoi comunicare a qualsiasi distanza.
+- **Connessione con la Morte (Death Connection):** Mentre tocchi un cadavere deceduto di recente, puoi marcare 1 Stress per estrarne un ricordo collegato a una specifica emozione o sensazione scelta da te.
 
 ## Integrazione in Nebvarasa
 - **Percezione del Buio**: I Fungril "vedono" attraverso la rete di micelio che percorre ogni centimetro del terreno di Nebvarasa. Per loro, l'oscurità non esiste: sentono la pressione, l'umidità e il calore di ogni creatura vivente nel raggio di chilometri.

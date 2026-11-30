@@ -11,9 +11,9 @@ source: DaggerHeart
 - **Archetipo**: Illusori, Manipolatori, Esploratori del Velo.
 
 ## Tratti Ancestrali (Meccaniche)
-- **Velo dell'Illusione**: Una volta per sessione, puoi alterare la percezione della realtà per un istante, ottenendo vantaggio su una prova di *Presenza* per ingannare o distrarre una creatura.
-- **Volare**: Possiedi ali diafane o la capacità di fluttuare. Puoi superare ostacoli fisici o terreni difficili senza marcare *Stress*, ma solo se non trasporti carichi pesanti.
-- **Sintonia Instabile**: Puoi attingere al potere del Velo per potenziare un alleato; tuttavia, il contatto con questa energia pura attira le entità della Notte, generando 1 punto di *Paura* nella riserva del GM.
+
+- **Piega Fortuna (Luckbender):** Una volta per sessione, dopo che tu o un alleato consenziente entro portata Ravvicinata avete effettuato un tiro d'azione, puoi spendere 3 Speranze per ritirare i Dadi Dualit?.
+- **Ali (Wings):** Puoi volare. Mentre voli, dopo che un avversario ha effettuato un attacco contro di te, puoi marcare 1 Stress per ottenere un bonus di +2 all'Evasione contro quell'attacco.
 
 ## Integrazione in Nebvarasa
 - **Percezione del Buio**: I Fatati non vedono "la luce" come gli altri esseri organici, ma percepiscono le frequenze del piano astrale. Per loro, l'oscurità è una tela vibrante di colori invisibili, rendendo la Notte Eterna il loro terreno di caccia naturale.

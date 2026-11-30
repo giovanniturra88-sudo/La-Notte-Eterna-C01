@@ -9,9 +9,10 @@ source: DaggerHeart
 - **Origine**: costrutti senzienti forgiati nelle antiche fucine della Dimensione della Materia. La loro origine è legata sia alla tecnologia perduta della Guerra Celeste che alla volontà dei loro creatori mortali.
 - **Archetipo**: Costrutti dotati di anima o coscienza artificiale, spesso in cerca di uno scopo o di una comprensione della propria origine.
 
-## Tratti Ancestrali
-- **Progettato con uno scopo**: decidi chi ti ha creato e per quale scopo. Alla creazione del personaggio, scegli una delle tue Esperienze che meglio si allinea a questo scopo e ottieni un bonus permanente di +1 a essa.
-- **Efficiente**: Quando effettui un riposo breve, puoi scegliere una mossa da riposo lungo invece di una mossa da riposo breve.
+## Tratti Ancestrali (Meccaniche)
+
+- **Progettato con uno scopo (Purposeful Design):** Decidi chi ti ha creato e per quale scopo. Alla creazione del personaggio, scegli una delle tue Esperienze che meglio si allinea a tale scopo e ottieni un bonus permanente di +1 a quell'Esperienza.
+- **Efficiente (Efficient):** Durante un riposo breve puoi scegliere una mossa da riposo lungo al posto di una mossa da riposo breve.
 
 ## Approccio al Clank
 - **Impronta Sonora**: **Metallica/Risonante**. A seconda dei materiali di costruzione, i movimenti possono essere pesanti, scricchiolanti o ritmici.

@@ -11,8 +11,10 @@ source: DaggerHeart
 - **Archetipo**: Combattenti d'élite, Guardiani, Portatori di Fiamme Ancestrali.
 
 ## Tratti Ancestrali (Meccaniche)
-- **Scaglie Riflettenti**: Quando vieni colpito da un attacco magico, puoi marcare 1 *Stress* per ridurre il danno ricevuto del tuo bonus di competenza.
-- **Soffio Corrosivo**: Puoi sprigionare un soffio di energia instabile in un'area vicina; questo attacco infligge danni magici, ma genera 1 punto di *Paura* nella riserva del GM.
+
+- **Scaglie (Scales):** Le tue scaglie agiscono come protezione naturale. Quando subiresti un danno Grave, puoi marcare 1 Stress per segnare 1 Punto Ferita in meno.
+- **Soffio Elementale (Elemental Breath):** Scegli un elemento per il tuo soffio, per esempio elettricit?, fuoco o ghiaccio. Puoi usare questo soffio contro un bersaglio o un gruppo di bersagli entro portata Prossima, trattandolo come un'arma da Istinto che infligge d8 danni magici usando la tua Competenza.
+
 ## Integrazione in Nebvarasa
 - **Percezione del Buio**: Non sono ciechi, ma la loro vista si è evoluta per percepire le firme termiche. Vedono chiaramente anche nel buio più assoluto, identificando le creature viventi dalle loro emanazioni di calore.
 - **Relazione con le Fazioni**: Visti come i "nobili" delle lande desolate. Le fazioni di Neir li trattano con un rispetto timoroso, spesso cercando di allearsi con loro per proteggere le rotte carovaniere più pericolose.

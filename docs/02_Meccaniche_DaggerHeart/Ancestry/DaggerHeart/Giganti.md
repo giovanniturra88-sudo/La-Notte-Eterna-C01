@@ -10,11 +10,10 @@ source: DaggerHeart
 - **Origine**: Discendenti dei "Costruttori di Pilastri", creature titaniche che un tempo sorreggevano la volta del mondo. La loro statura è una reliquia di un'epoca di gloria, ora compressa dalla densità della Notte Eterna.
 - **Archetipo**: Tank d'assedio, Supporto strutturale, Custodi del limite.
 
-## Tratti Ancestrali (Meccaniche Daggerheart)
+## Tratti Ancestrali (Meccaniche)
 
-- **Stazza Titanica**: La tua taglia è superiore a quella media. Non puoi beneficiare di coperture parziali pensate per creature di taglia media. Tuttavia, puoi impugnare armi a due mani con una sola mano senza penalità. Quando utilizzi un'azione di movimento, puoi occupare e controllare lo spazio di due creature medie.
-- **Impatto Sismico**: Quando effettui un'azione di attacco corpo a corpo, puoi marcare 1 *Stress* per sprigionare un'onda d'urto d'impatto. Tutti i nemici in gittata *vicina* devono superare una prova di *Agilità* (Difficoltà basata sul tuo livello) o subire lo status *Prono* (A terra) e subire danni da forza pari al tuo modificatore di *Forza*.
-- **Vigore del Pilastro**: Una volta per sessione, quando subisci un colpo critico, puoi attivare questa reazione per trasformarlo in un colpo normale. Attivare questa capacità stabilizza il terreno attorno a te, ma richiama l'attenzione delle entità del Vuoto, generando immediatamente 1 punto di *Paura* nella riserva del GM.
+- **Resistenza (Endurance):** Ottieni uno slot Punto Ferita aggiuntivo alla creazione del personaggio.
+- **Portata (Reach):** Considera come aventi portata Prossima qualsiasi arma, abilit?, incantesimo o altra caratteristica che abbia normalmente portata di Mischia.
 
 ## Integrazione in Nebvarasa
 

@@ -11,9 +11,9 @@ source: DaggerHeart
 - **Archetipo**: Esploratori, Arcieri, Mediatori dei Veli.
 
 ## Tratti Ancestrali (Meccaniche)
-- **Agilità del Velo**: Puoi marcare 1 *Stress* per effettuare un'azione di movimento aggiuntiva in un turno, schivando i pericoli ambientali con grazia innaturale.
-- **Occhio dell'Erede**: Hai vantaggio alle prove di *Istinto* o *Conoscenza* quando interagisci con reperti o segreti legati all'epoca pre-caduta.
-- **Passo Silenzioso**: Puoi muoverti senza emettere alcun suono anche su terreni rumorosi o instabili, ma forzare questa furtività per un lungo periodo genera 1 punto di *Paura* nella riserva del GM.
+
+- **Reazioni Rapide (Quick Reactions):** Marca 1 Stress per ottenere Vantaggio su un Tiro di Reazione.
+- **Trance Celeste (Celestial Trance):** Durante un riposo, puoi entrare in trance per scegliere una mossa di riposo aggiuntiva.
 
 ## Integrazione in Nebvarasa
 - **Percezione del Buio**: Gli Elfi non vedono "nel buio", ma percepiscono le aure di energia dei luoghi e delle creature; questo permette loro di muoversi senza alcuna penalità nelle zone corrotte dalla Notte Eterna.
