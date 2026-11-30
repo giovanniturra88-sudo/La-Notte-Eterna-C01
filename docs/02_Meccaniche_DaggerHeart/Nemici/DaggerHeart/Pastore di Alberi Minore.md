@@ -8,7 +8,7 @@ type:
 * **Descrizione:** Una pianta ambulante che si leva per difendere la propria foresta.
 * **Rango:** 1 (Minion)
 * **Difficoltà:** 10
-* **Soglie di Danno:** Nessuna
+* **Soglie di Danno:** 5/10
 * **Punti Ferita:** 1 | **Stress:** 1
 * **Attacchi:**
  * **Ramo Artigliato:** -2 | Ravvicinata | 4 fisico
@@ -25,7 +25,7 @@ ruolo: "Minion"
 difficolta: "10"
 hp: "1"
 stress: "1"
-soglia_danni: "Nessuna"
+soglia_danni: "5/10"
 attacchi:
   - name: "Ramo Artigliato"
     desc: "**-2** | Ravvicinata | **4** fisico"

@@ -8,7 +8,7 @@ type:
 * **Descrizione:** Uno spirito malevolo e traslucido che possiede oggetti inanimati.
 * **Rango:** 1 (a Distanza)
 * **Difficoltà:** 9
-* **Soglie di Danno:** 4/7
+* **Soglie di Danno:** 4/Nessuna
 * **Punti Ferita:** 2 | **Stress:** 2
 * **Esperienza:** Spettrale +3
 * **Attacchi:**
@@ -28,7 +28,7 @@ difficolta: "9"
 hp: "2"
 stress: "2"
 esperienza: "Spettrale +3"
-soglia_danni: "4/7"
+soglia_danni: "4/Nessuna"
 attacchi:
   - name: "Oggetto Lanciato"
     desc: "**-1** | Lontana | **1d6+3** fisico"

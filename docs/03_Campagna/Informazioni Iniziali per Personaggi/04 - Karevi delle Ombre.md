@@ -1,8 +1,8 @@
 ---
 type: Informazioni Personaggio
 campagna: "[[La Notte Eterna]]"
-personaggio: "Karevi Slyborne, Rogue Ombra Notturna o ex Prescelto delle Tenebre"
-origine: "[[Impero delle Terre Nascoste]] o [[Mendulia's Rock]]"
+personaggio: Karevi Slyborne, Rogue Ombra Notturna o ex Prescelto delle Tenebre
+origine: "[[Impero delle Terre Nascoste]]"
 status: Condivisibile
 ---
 

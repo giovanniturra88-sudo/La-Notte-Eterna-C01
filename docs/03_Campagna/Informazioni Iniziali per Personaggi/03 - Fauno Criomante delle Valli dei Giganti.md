@@ -1,8 +1,8 @@
 ---
 type: Informazioni Personaggio
 campagna: "[[La Notte Eterna]]"
-personaggio: "Fauno Frostborne, Witch Criomante"
-origine: "[[Valli dei Giganti]] o [[Forte Arundex]]"
+personaggio: Fauno Frostborne, Witch Criomante
+origine: "[[docs/01_Lore/Geografia/Valli dei Giganti|Valli dei Giganti]]"
 status: Condivisibile
 ---
 
