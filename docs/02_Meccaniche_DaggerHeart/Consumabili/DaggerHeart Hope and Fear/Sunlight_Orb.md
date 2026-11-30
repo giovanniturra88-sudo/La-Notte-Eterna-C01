@@ -9,4 +9,4 @@ roll: 30
 
 # Sfera di Sole
 
-Puoi frantumare questa sfera per far sì che l'area entro gittata Remota appaia come un giorno illuminato dal sole per le prossime 24 ore.
+Puoi frantumare questa sfera per far sì che l'area entro distanza Remota appaia come un giorno illuminato dal sole per le prossime 24 ore.

@@ -17,7 +17,7 @@ status: Da adattare
 * **Durata:** Breve / 3 Utilizzi
 * **Gittata:** Prossima / Lancio
 
-Evochi una lama di energia bluastra con 3 usi. Puoi attivarla come arma a portata Prossima:
+Evochi una lama di energia bluastra con 3 usi. Puoi attivarla come arma a distanza Prossima:
 - A ogni attacco riuscito consuma 1 uso e infliggi `2d8` danni magici.
 - Quando le 3 cariche si esauriscono, l'arma scompare.
 
@@ -30,7 +30,7 @@ Evochi una lama di energia bluastra con 3 usi. Puoi attivarla come arma a portat
 * **Durata:** fino al termine della scena
 * **Gittata:** Remota
 
-Evochi un vento gelido in un'area a portata Remota. L'area diventa oscurata e chi vi entra o vi inizia il turno effettua un Tiro Reazione di Forza. Con un fallimento subisce `2d6` danni magici da freddo ed è **Trattenuto** fino alla fine del proprio turno successivo; con un successo subisce metà danno. Il ghiaccio si spezza se la creatura subisce danni magici da fuoco.
+Evochi un vento gelido in un'area a distanza Remota. L'area diventa oscurata e chi vi entra o vi inizia il turno effettua un Tiro Reazione di Forza. Con un fallimento subisce `2d6` danni magici da freddo ed è **Trattenuto** fino alla fine del proprio turno successivo; con un successo subisce metà danno. Il ghiaccio si spezza se la creatura subisce danni magici da fuoco.
 
 ---
 

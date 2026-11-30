@@ -14,6 +14,6 @@ ruolo: "primaria"
 
 ### Mazza a Razzo Superiore
 
-**_Concussivo: Con un attacco riuscito, puoi spendere una Speranza per respingere il bersaglio fino a gittata Lontana_**
+**_Concussivo: Con un attacco riuscito, puoi spendere una Speranza per respingere il bersaglio fino a distanza Lontana_**
 
 ---

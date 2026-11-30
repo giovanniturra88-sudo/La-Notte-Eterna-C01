@@ -10,7 +10,7 @@ aliases:
 * **Descrizione:** L'eco di un'anima perduta, sotto forma di un'ombra ectoplasmica.
 * **Rango:** 1 (Base)
 * **Difficoltà:** 11
-* **Soglie di Danno:** Nessuna
+* **Soglie di Danno:** 5/Nessuna
 * **Punti Ferita:** 2 | **Stress:** 1
 * **Esperienza:** Spettrale +3
 * **Attacchi:**
@@ -30,7 +30,7 @@ difficolta: "11"
 hp: "2"
 stress: "1"
 esperienza: "Spettrale +3"
-soglia_danni: "Nessuna"
+soglia_danni: "5/Nessuna"
 attacchi:
   - name: "Tocco Gelante"
     desc: "**-1** | Ravvicinata | **1d6+2** magico"

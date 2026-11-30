@@ -15,6 +15,6 @@ tier: 4
 
 ### CARATTERISTICHE
 
-**_Colpi Devastanti:_** Quando infliggi danni Gravi a un bersaglio entro portata di mischia, puoi **marcare uno Stress** per costringerlo a marcare un Punto Ferita aggiuntivo.
+**_Colpi Devastanti:_** Quando infliggi danni Gravi a un bersaglio entro distanza di Mischia, puoi **marcare uno Stress** per costringerlo a marcare un Punto Ferita aggiuntivo.
 
 **_Passo Colossale:_** Puoi spostarti fino a distanza Lontana senza tirare. Ignori il terreno accidentato (a discrezione del GM) grazie alla tua stazza.

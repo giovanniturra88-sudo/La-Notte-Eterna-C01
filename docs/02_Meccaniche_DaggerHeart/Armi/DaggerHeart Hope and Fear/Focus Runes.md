@@ -14,6 +14,6 @@ ruolo: "secondaria"
 
 ### Rune Focalizzate
 
-**_Focalizzato: +1 ai danni dell'arma primaria contro bersagli entro gittata Prossima_**
+**_Focalizzato: +1 ai danni dell'arma primaria contro bersagli entro distanza Prossima_**
 
 ---

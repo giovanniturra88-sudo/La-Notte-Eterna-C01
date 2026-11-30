@@ -10,7 +10,7 @@ aliases:
 * **Descrizione:** Un mollusco acquatico dal corpo morbido, con otto braccia dotate di ventose e una mascella dura e a forma di becco.
 * **Rango:** 1 (Sicario)
 * **Difficoltà:** 12
-* **Soglie di Danno:** 3/7
+* **Soglie di Danno:** 3/Nessuna
 * **Punti Ferita:** 2 | **Stress:** 3
 * **Esperienza:** Agilità +3, Acqua +3
 * **Attacchi:**
@@ -29,7 +29,7 @@ difficolta: "12"
 hp: "2"
 stress: "3"
 esperienza: "Agilità +3, Acqua +3"
-soglia_danni: "3/7"
+soglia_danni: "3/Nessuna"
 attacchi:
   - name: "Becco"
     desc: "**-1** | Ravvicinata | **1d6** fisico"

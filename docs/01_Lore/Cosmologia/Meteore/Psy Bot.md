@@ -27,8 +27,8 @@ Il GM può far avanzare Psy Bot dopo una prova decisiva o un evento emotivamente
 
 - **Fase 1 — Malfunzionante:** Psy Bot è minuscolo e potrebbe mancargli un arto. I suoi cannoni non funzionano, ma su comando può autodistruggersi. Le creature entro distanza Ravvicinata effettuano una reazione di Agilità contro la Difficoltà del GM: se falliscono subiscono 3d10 danni magici da fuoco; se riescono dimezzano i danni. P.B. si ripara solo dopo un intervento straordinario.
 - **Fase 2 — Riparato:** una volta per scena può attivare **Dardo di Fuoco** contro un bersaglio entro distanza Lontana, infliggendo 1d10 danni. Il colpo richiede una Prova di Tratto del portatore o del costrutto, con Difficoltà stabilita dal GM.
-- **Fase 3 — Cannoni:** Psy Bot può librarsi a portata Prossima e planare fino a terra. Le sue braccia diventano cannoni; durante un uso di Dardo di Fuoco può colpire due bersagli distinti, dividendo fra loro 1d10 danni totali.
-- **Fase 4 — Ali:** una volta per scena può volare fino a portata Remota per attraversare l'area corrente. La gittata di Dardo di Fuoco diventa Remota e il danno 2d10.
+- **Fase 3 — Cannoni:** Psy Bot può librarsi a distanza Prossima e planare fino a terra. Le sue braccia diventano cannoni; durante un uso di Dardo di Fuoco può colpire due bersagli distinti, dividendo fra loro 1d10 danni totali.
+- **Fase 4 — Ali:** una volta per scena può volare fino a distanza Remota per attraversare l'area corrente. La gittata di Dardo di Fuoco diventa Remota e il danno 2d10.
 - **Fase 5 — Spada:** Psy Bot può trasformarsi in una spada per una scena. Il portatore infligge 1d8 danni aggiuntivi con un attacco riuscito con Speranza, ma Psy Bot non può contemporaneamente usare Dardo di Fuoco e altre trasformazioni.
 - **Fase 6 — Mira raffinata:** il portatore di P.B. ottiene Vantaggio sul proprio primo Dardo di Fuoco della scena.
 - **Fase 7 — Armatura:** Psy Bot può diventare un'armatura e concedere una casella Armatura temporanea al portatore. La casella viene recuperata solo al riposo, o quando P.B. abbandona questa forma.

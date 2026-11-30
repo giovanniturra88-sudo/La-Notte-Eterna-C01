@@ -85,5 +85,5 @@ Sigilli la tua anima e la tua forza vitale all'interno di un reliquiario, anello
 Evochi una tempesta catastrofica di vento, pioggia e fulmini che copre un'intera area geografica.
 
 * **Effetto d'Ambiente:** Le creature a terra vedono il loro Movimento dimezzato. Il volo non magico è impossibile. Tutti gli attacchi a distanza e le prove di Percezione subiscono **Svantaggio**.
-* **Raffica Devastante:** Puoi spingere una creatura di una portata Prossima. Effettua un Tiro Reazione di Forza: con un fallimento la creatura cade a terra; se impatta un ostacolo, subisce `2d10+2` danni fisici.
+* **Raffica Devastante:** Puoi spingere una creatura di una distanza Prossima. Effettua un Tiro Reazione di Forza: con un fallimento la creatura cade a terra; se impatta un ostacolo, subisce `2d10+2` danni fisici.
 * **Invocare il Fulmine (una volta per scena):** Fai cadere fino a 3 fulmini nella zona. Le creature colpite effettuano un Tiro Reazione di Agilità; con un fallimento subiscono `4d10` danni magici da fulmine, dimezzati se riescono.

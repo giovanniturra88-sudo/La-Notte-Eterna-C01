@@ -14,6 +14,6 @@ ruolo: "secondaria"
 
 ### Coltelli Lanciabili Perfezionati
 
-**_Riserva: Puoi lanciare questa arma entro gittata Ravvicinata effettuando un tiro attacco usando Astuzia_**
+**_Riserva: Puoi lanciare questa arma entro distanza Ravvicinata effettuando un tiro attacco usando Astuzia_**
 
 ---

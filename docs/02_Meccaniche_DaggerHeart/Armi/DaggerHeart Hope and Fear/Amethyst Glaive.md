@@ -14,6 +14,6 @@ ruolo: "primaria"
 
 ### Glaive di Ametista
 
-**_Spazzata: Con un attacco riuscito, puoi colpire una creatura aggiuntiva entro gittata di Mischia_**
+**_Spazzata: Con un attacco riuscito, puoi colpire una creatura aggiuntiva entro distanza di Mischia_**
 
 ---

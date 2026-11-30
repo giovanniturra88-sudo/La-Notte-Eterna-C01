@@ -51,6 +51,6 @@ Una volta ogni tre mesi, un vampiro può trasmettere il Sangue del Primo con il 
 - con fallimento, la trasformazione inizia e richiede una scena, un rituale o un atto di salvezza appropriato per essere fermata prima che si compia;
 - dopo la trasformazione, il creatore mantiene un **Legame di Sangue** narrativo.
 
-Il Legame consente comunicazioni tra creatore e vampiro entro portata Remota in termini narrativi. Un vampiro può distorcere o negare un ordine con un Tiro Reazione di Istinto, ma il tentativo aumenta la tensione e può diventare una complicazione di campagna.
+Il Legame consente comunicazioni tra creatore e vampiro entro distanza Remota in termini narrativi. Un vampiro può distorcere o negare un ordine con un Tiro Reazione di Istinto, ma il tentativo aumenta la tensione e può diventare una complicazione di campagna.
 
 Vedi anche [[Hjilaki]].

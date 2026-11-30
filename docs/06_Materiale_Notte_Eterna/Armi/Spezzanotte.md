@@ -20,4 +20,4 @@ type:
 
 ### Tratto dell'arma
 
-**_Luce Scintillante:_** La lama illumina fino a gittata Lontana. Una volta per riposo breve, puoi spendere 1 Speranza: fino alla fine della scena, tu e un alleato ottenete Vantaggio al primo tiro per resistere a tenebre o spaventare creature non morte.
+**_Luce Scintillante:_** La lama illumina fino a distanza Lontana. Una volta per riposo breve, puoi spendere 1 Speranza: fino alla fine della scena, tu e un alleato ottenete Vantaggio al primo tiro per resistere a tenebre o spaventare creature non morte.

@@ -17,4 +17,4 @@ type:
 
 ### Tratto dell'armatura
 
-**_Ritorsione Tossica:_** Una volta per scena, quando un nemico entro gittata Mischia ti infligge danni, puoi spendere 1 Punteggio di Armatura. L'attaccante subisce +d6 danni fisici da veleno oppure diventa Vulnerabile fino alla fine del suo turno successivo.
+**_Ritorsione Tossica:_** Una volta per scena, quando un nemico entro distanza di Mischia ti infligge danni, puoi spendere 1 Punteggio di Armatura. L'attaccante subisce +d6 danni fisici da veleno oppure diventa Vulnerabile fino alla fine del suo turno successivo.

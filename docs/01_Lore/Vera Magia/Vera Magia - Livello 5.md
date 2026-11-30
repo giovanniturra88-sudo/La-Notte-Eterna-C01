@@ -17,7 +17,7 @@ status: Da adattare
 * **Durata:** Istantaneo
 * **Gittata:** Remota
 
-Un'unica imponente lancia di pura energia arcana trafigge un bersaglio: con successo infliggi `4d10+4` danni magici. L'esplosione risultante investe le creature entro portata Prossima; esse effettuano un Tiro Reazione di Forza per evitare di essere spinte e subiscono `2d8` danni magici, dimezzati se riescono.
+Un'unica imponente lancia di pura energia arcana trafigge un bersaglio: con successo infliggi `4d10+4` danni magici. L'esplosione risultante investe le creature entro distanza Prossima; esse effettuano un Tiro Reazione di Forza per evitare di essere spinte e subiscono `2d8` danni magici, dimezzati se riescono.
 
 ---
 
@@ -29,7 +29,7 @@ Un'unica imponente lancia di pura energia arcana trafigge un bersaglio: con succ
 * **Gittata:** Prossima
 
 Crea una frusta d'energia arcana che infligge `2d10` danni magici. Nei turni successivi puoi usarla senza ritirare il costo iniziale:
-- **Afferrare o scagliare:** Dopo un tiro riuscito, trascina o spingi una creatura di una portata Prossima e infliggi `2d8` danni magici.
+- **Afferrare o scagliare:** Dopo un tiro riuscito, trascina o spingi una creatura di una distanza Prossima e infliggi `2d8` danni magici.
 - **Bloccare:** La creatura viene **Trattenuta** fino alla fine del proprio turno successivo e subisce `2d8` danni magici.
 - **Scarica Arcana:** Consumi la frusta per un colpo finale che infligge `4d10+4` danni magici.
 
@@ -53,7 +53,7 @@ Schioccando le dita guidi un fulmine dal cielo su un bersaglio che conosci. Il b
 * **Durata:** 1 Scena
 * **Gittata:** Mischia / Personale
 
-Fornisce a te o a un alleato visioni del futuro immediato. Per la scena, il bersaglio ottiene Vantaggio ai Tiri Reazione. Una volta, quando un attacco lo manca, può spostarsi di una portata Prossima senza provocare attacchi.
+Fornisce a te o a un alleato visioni del futuro immediato. Per la scena, il bersaglio ottiene Vantaggio ai Tiri Reazione. Una volta, quando un attacco lo manca, può spostarsi di una distanza Prossima senza provocare attacchi.
 
 ---
 

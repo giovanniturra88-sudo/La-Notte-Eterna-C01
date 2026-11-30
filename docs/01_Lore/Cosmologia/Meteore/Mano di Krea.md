@@ -17,7 +17,7 @@ Ogni Dito fornisce inoltre il seguente potere. I primi utilizzi elencati si rinn
 2. **Dito della Non Vita**: una volta per riposo lungo, anima o comanda cadaveri e spettri non superiori al rango narrativo del portatore per il resto della scena.
 3. **Dito dell'Illusione**: una volta per scena, crea una falsa scena o immagine fino a distanza Lontana. Chi tenta di sfondare l'illusione con una Reazione tira con Svantaggio finché non la riconosce.
 4. **Dito del Tempo**: una volta per riposo lungo, consente di osservare un luogo noto o di attraversare una soglia ombrosa, spostandosi fino a distanza Lontana senza attraversare lo spazio intermedio. Il GM decide le conseguenze legate a luoghi protetti.
-5. **Dito del Dolore**: una volta per riposo lungo, infligge **d10 danni magici** a un bersaglio entro portata Prossima; con Speranza il portatore recupera 1 Stress. Due volte per riposo breve può invece assorbire vitalità a Mischia, infliggendo **d6 danni magici** e recuperando 1 Punto Ferita.
+5. **Dito del Dolore**: una volta per riposo lungo, infligge **d10 danni magici** a un bersaglio entro distanza Prossima; con Speranza il portatore recupera 1 Stress. Due volte per riposo breve può invece assorbire vitalità a Mischia, infliggendo **d6 danni magici** e recuperando 1 Punto Ferita.
 
 Usare un potere attiva l'attenzione delle fazioni di [[Maskarr]] e [[Krea]]. Il GM avanza di una tacca un orologio dedicato all'inseguimento; quando si completa, i loro agenti compaiono e cercano di appropriarsi del Dito. Le organizzazioni e le creature dedite alla ricerca delle Dita restano le principali minacce ricorrenti per i [[Cacciatore di Meteore]] e per tutti coloro che portano questi artefatti.
 

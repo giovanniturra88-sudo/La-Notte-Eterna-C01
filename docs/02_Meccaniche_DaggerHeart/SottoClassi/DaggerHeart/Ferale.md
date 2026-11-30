@@ -26,7 +26,7 @@ Hai un compagno animale di tua scelta (a discrezione del GM) che rimane al tuo f
 Scegli un'opzione di avanzamento aggiuntiva per il tuo compagno animale dalla sua scheda.
 
 **Legame di Battaglia (Battle-Bonded):**
-Quando un avversario effettua un attacco contro di te mentre si trova entro la portata di mischia del tuo compagno animale, ottieni un bonus di +2 alla tua Evasione contro quell'attacco.
+Quando un avversario effettua un attacco contro di te mentre si trova entro la distanza di Mischia del tuo compagno animale, ottieni un bonus di +2 alla tua Evasione contro quell'attacco.
 
 ## Caratteristica di Maestria (Mastery)
 **Addestramento Avanzato (Advanced Training):**

@@ -8,7 +8,7 @@ Titolo Inglese: Book of Tyfar
 ---
 
 ## Fiamma Selvaggia
-Fai un **Tiro Magia** contro fino a tre avversari entro portata di mischia. I bersagli contro cui riesci a colpire subiscono **2d6** danni magici e devono marcare uno Stress poiché fiamme scoppiettano dalla tua mano.
+Fai un **Tiro Magia** contro fino a tre avversari entro distanza di Mischia. I bersagli contro cui riesci a colpire subiscono **2d6** danni magici e devono marcare uno Stress poiché fiamme scoppiettano dalla tua mano.
 ## Mano Magica
 Evochi una mano magica della stessa grandezza e forza della tua, entro distanza Lontana.
 ## Nebbia Misteriosa

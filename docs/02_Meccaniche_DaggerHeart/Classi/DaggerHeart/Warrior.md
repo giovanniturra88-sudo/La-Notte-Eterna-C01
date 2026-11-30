@@ -26,7 +26,7 @@ I guerrieri dedicano la vita allo studio e alla maestria delle armi da mischia. 
 Scegli tra la sottoclasse [[Chiamata del Coraggio]] o [[Chiamata dello Sterminatore]].
 
 # Caratteristiche di Classe
-**_Attacco di Opportunità:_** Se un nemico tenta di fuggire dalla portata di mischia, effettua un tiro reazione. Al successo, infliggi danno o blocchi il suo movimento.
+**_Attacco di Opportunità:_** Se un nemico tenta di fuggire dalla distanza di Mischia, effettua un tiro reazione. Al successo, infliggi danno o blocchi il suo movimento.
 **_Addestramento in Combattimento:_** Ignori l'ingombro (burden) quando equipaggi armi fisiche. Quando infliggi danno fisico, aggiungi il tuo livello al tiro di danno.
 
 # Domande di Sfondo

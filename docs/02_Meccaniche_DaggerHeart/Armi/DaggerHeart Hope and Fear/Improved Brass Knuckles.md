@@ -14,6 +14,6 @@ ruolo: "secondaria"
 
 ### Nocche di Ottone Perfezionate
 
-**_Accoppiato: +3 ai danni dell'arma primaria contro bersagli entro gittata di Mischia_**
+**_Accoppiato: +3 ai danni dell'arma primaria contro bersagli entro distanza di Mischia_**
 
 ---

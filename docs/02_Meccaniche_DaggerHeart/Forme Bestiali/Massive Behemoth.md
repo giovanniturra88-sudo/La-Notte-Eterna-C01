@@ -17,6 +17,6 @@ tier: 4
 
 **_Trasporto:_** Puoi trasportare fino a quattro alleati in groppa a te quando ti muovi.
 
-**_Demolire:_** **Spendi una Speranza** per spostarti fino a distanza Lontana in linea retta ed effettuare un attacco contro tutti i bersagli entro portata di mischia dalla linea. I bersagli contro cui riesci subiscono **d8+10** danni fisici usando la tua Competenza e sono temporaneamente _Vulnerabili._
+**_Demolire:_** **Spendi una Speranza** per spostarti fino a distanza Lontana in linea retta ed effettuare un attacco contro tutti i bersagli entro distanza di Mischia dalla linea. I bersagli contro cui riesci subiscono **d8+10** danni fisici usando la tua Competenza e sono temporaneamente _Vulnerabili._
 
 **_Impavido:_** Ottieni un bonus di +2 a tutte le tue soglie di danno.

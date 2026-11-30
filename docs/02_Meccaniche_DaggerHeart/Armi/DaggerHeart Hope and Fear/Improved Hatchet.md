@@ -14,6 +14,6 @@ ruolo: "secondaria"
 
 ### Ascia Perfezionata
 
-**_Seguito: Con un attacco riuscito con la tua arma primaria entro gittata di Mischia, puoi marcare uno Stress per ottenere un bonus di +1 alla tua Competenza per questo attacco_**
+**_Seguito: Con un attacco riuscito con la tua arma primaria entro distanza di Mischia, puoi marcare uno Stress per ottenere un bonus di +1 alla tua Competenza per questo attacco_**
 
 ---

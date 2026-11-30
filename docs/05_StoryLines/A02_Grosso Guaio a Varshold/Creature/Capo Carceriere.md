@@ -49,7 +49,7 @@ Custodisce le prigioni de [[Il Rana]].
 - **Sfondamento:** Attacco con Arma da Mischia: +7 al tiro attacco, portata 1,5 m, una creatura. Colpito: 9 (2d4 +4) danni fisici contundenti. Se il bersaglio è una creatura di taglia Media o inferiore, deve superare un Tiro Reazione di Forza con Difficoltà 15, altrimenti cade a terra a terra.
 
 ## Statistiche Daggerheart
-- **Rango:** Capo
+- **Rango:** Condottiero
 - **Difficoltà:** 15
 - **Punti Ferita:** 10
 - **Stress:** 5

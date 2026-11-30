@@ -14,6 +14,6 @@ ruolo: "secondaria"
 
 ### Bastone Segmentato
 
-**_Doppio Uso: +1 al Punteggio di Armatura; +1 ai danni dell'arma primaria entro gittata di Mischia_**
+**_Doppio Uso: +1 al Punteggio di Armatura; +1 ai danni dell'arma primaria entro distanza di Mischia_**
 
 ---

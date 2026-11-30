@@ -10,7 +10,7 @@ type:
 
 **_Tier 1_** _Oggetto_
 
-Una volta per riposo breve, puoi aprire il cesto e scagliare vipere evocate entro gittata Prossima. Una creatura interessata deve reagire con Agilità: se fallisce, subisce +d6 danni fisici da veleno oppure diventa Vulnerabile fino alla fine del suo turno successivo.
+Una volta per riposo breve, puoi aprire il cesto e scagliare vipere evocate entro distanza Prossima. Una creatura interessata deve reagire con Agilità: se fallisce, subisce +d6 danni fisici da veleno oppure diventa Vulnerabile fino alla fine del suo turno successivo.
 
 - **Usi:** 1
 - **Ricarica:** Riposo breve

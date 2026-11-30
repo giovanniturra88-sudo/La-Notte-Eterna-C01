@@ -22,9 +22,9 @@ Una volta per scena il GM può offrire a chi reca l'oggetto 1 Speranza in antici
 ## Cranio intatto
 Se il cranio resta integro può essere usato come focus da una persona affine alla sua indole. Una volta per scena, gli attacchi e le magie che lo impiegano ottengono Vantaggio. Inoltre, al momento del legame lo spirito decide un dono coerente con la sua natura:
 
-- **Male:** una volta per scena il portatore può rispondere a un colpo subito con una scarica d'ombra entro portata Prossima, infliggendo 1d8 danni; il bersaglio può reagire con Agilità per dimezzarli.
-- **Neutrale:** una volta per scena può esalare una nube tossica entro portata Prossima; la creatura scelta reagisce con Forza contro la Difficoltà del GM o marca 1 Stress.
-- **Bene:** una volta per riposo breve può annullare 1 Stress di un alleato a portata Prossima, ma marca 1 Stress se il cranio ritiene che l'aiuto tradisca un precedente giuramento.
+- **Male:** una volta per scena il portatore può rispondere a un colpo subito con una scarica d'ombra entro distanza Prossima, infliggendo 1d8 danni; il bersaglio può reagire con Agilità per dimezzarli.
+- **Neutrale:** una volta per scena può esalare una nube tossica entro distanza Prossima; la creatura scelta reagisce con Forza contro la Difficoltà del GM o marca 1 Stress.
+- **Bene:** una volta per riposo breve può annullare 1 Stress di un alleato a distanza Prossima, ma marca 1 Stress se il cranio ritiene che l'aiuto tradisca un precedente giuramento.
 
 ## Rimuovere la Maledizione
 Il cranio è costruito come una prigione, quindi spezzare la maledizione richiede un rituale importante, un luogo consacrato o una reliquia capace di contenere lo spirito. La creatura che conduce il rito compie una Prova di Tratto contro la Difficoltà del GM: con Speranza libera lo spirito senza concedergli un nuovo ospite; con Paura lo libera comunque, ma l'effetto viene trattato come cranio infranto e lo spirito sceglie subito un oggetto nel luogo.

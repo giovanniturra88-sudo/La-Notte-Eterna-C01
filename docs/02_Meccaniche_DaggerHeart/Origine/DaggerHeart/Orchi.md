@@ -12,9 +12,8 @@ source: DaggerHeart
 
 ## Privilegi dell'Origine
 
-- **Furia Primordiale**: Il tuo corpo ignora il dolore fino all'ultimo respiro. Non subisci penalità alle prove di *Forza* o *Astuzia* a causa dello stato di *Stress* finché non hai marcato almeno metà dei tuoi spazi totali di *Punti Ferita* o *Stress*.
-- **Corazza di Cicatrici**: La tua pelle è ispessita da anni di esposizione alla corruzione e scontri violenti. Ottieni +1 permanente al tuo valore di *Punteggio di Armatura* (Armatura). Inoltre, quando vieni colpito da un attacco fisico, puoi marcare 1 *Stress* per ridurre il danno subito del tuo bonus di *Forza*.
-- **Grido di Guerra**: Puoi emettere un boato ancestrale che scuote l'aria carica di magia di Nebvarasa. Ottieni vantaggio nelle prove di *Presenza* per intimidire i nemici o attirare la loro attenzione. Attivare questa capacità costringe i nemici vicini a focalizzarsi su di te, ma richiama le creature del Vuoto, generando immediatamente 1 punto di *Paura* nella riserva del GM.
+- **Robusto (Sturdy)**: Quando ti rimane 1 Punto Ferita, gli attacchi contro di te hanno Svantaggio.
+- **Zanne (Tusks)**: Quando hai successo su un attacco contro un bersaglio entro distanza di Mischia, puoi spendere 1 Speranza per colpirlo con le zanne, infliggendo 1d6 danni aggiuntivi.
 
 ## Integrazione in Nebvarasa
 

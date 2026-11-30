@@ -14,6 +14,6 @@ ruolo: "primaria"
 
 ### Arco Corto Elfico
 
-**_Silenzioso: Puoi effettuare attacchi con questa arma senza allertare le creature entro gittata Ravvicinata_**
+**_Silenzioso: Puoi effettuare attacchi con questa arma senza allertare le creature entro distanza Ravvicinata_**
 
 ---

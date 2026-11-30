@@ -14,6 +14,6 @@ ruolo: "primaria"
 
 ### Zanna del Demone
 
-**_Incendiario: −1 ad Agilità; con un attacco riuscito, tutte le creature entro gittata Prossima del bersaglio devono marcare un Punto Ferita_**
+**_Incendiario: −1 ad Agilità; con un attacco riuscito, tutte le creature entro distanza Prossima del bersaglio devono marcare un Punto Ferita_**
 
 ---

@@ -10,8 +10,9 @@ source: DaggerHeart
 - **Archetipo**: Costrutti dotati di anima o coscienza artificiale, spesso in cerca di uno scopo o di una comprensione della propria origine.
 
 ## Privilegi dell'Origine
-- **Progettato con uno scopo**: decidi chi ti ha creato e per quale scopo. Alla creazione del personaggio, scegli una delle tue Esperienze che meglio si allinea a questo scopo e ottieni un bonus permanente di +1 a essa.
-- **Efficiente**: Quando effettui un riposo breve, puoi scegliere una mossa da riposo lungo invece di una mossa da riposo breve.
+
+- **Progettato con uno scopo (Purposeful Design)**: Decidi chi ti ha creato e per quale scopo. Alla creazione del personaggio, scegli una delle tue Esperienze che meglio si allinea a tale scopo e ottieni un bonus permanente di +1 a quell'Esperienza.
+- **Efficiente (Efficient)**: Durante un riposo breve puoi scegliere una mossa di riposo lungo al posto di una mossa di riposo breve.
 
 ## Approccio al Clank
 - **Impronta Sonora**: **Metallica/Risonante**. A seconda dei materiali di costruzione, i movimenti possono essere pesanti, scricchiolanti o ritmici.

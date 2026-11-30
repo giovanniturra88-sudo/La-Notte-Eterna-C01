@@ -42,7 +42,7 @@ Evochi 3 stelle fluttuanti che orbitano intorno a te.
 * **Protezione Divina:** Una volta per turno, finché hai almeno una stella attorno a te, un attacco contro di te subisce Svantaggio. Le stelle riducono inoltre di una casella il primo danno da fuoco o freddo subito in scena.
 * **Scagliare una Stella (Azione):** Puoi lanciare una delle tue stelle contro un bersaglio entro Remota (*Tiro Incantesimo*).
  * **Colpito:** Il bersaglio subisce `4d10` danni radiosi.
- * **Esplosione d'Area:** La stella esplode anche se manca. Le creature entro portata Prossima subiscono `2d10` danni radiosi, dimezzati da un Tiro Reazione di Agilità riuscito.
+ * **Esplosione d'Area:** La stella esplode anche se manca. Le creature entro distanza Prossima subiscono `2d10` danni radiosi, dimezzati da un Tiro Reazione di Agilità riuscito.
 
 ---
 

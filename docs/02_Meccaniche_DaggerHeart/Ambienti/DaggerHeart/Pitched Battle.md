@@ -13,7 +13,7 @@ type:
 
 ### CARATTERISTICHE
 
-**_Alla Deriva su un Mare d'Acciaio - Passiva:_** Attraversare un campo di battaglia durante un combattimento in corso è estremamente pericoloso. Un PG deve superare un Tiro Agilità persino per muoversi, e con un successo può spostarsi al massimo fino a distanza Ravvicinata. Se un avversario è entro portata di mischia da lui, deve marcare uno Stress per effettuare un Tiro Agilità e muoversi. _I combattenti ti scambiano per il nemico o ti considerano un intruso? Riesci a distinguere amici e nemici nella mischia?_
+**_Alla Deriva su un Mare d'Acciaio - Passiva:_** Attraversare un campo di battaglia durante un combattimento in corso è estremamente pericoloso. Un PG deve superare un Tiro Agilità persino per muoversi, e con un successo può spostarsi al massimo fino a distanza Ravvicinata. Se un avversario è entro distanza di Mischia da lui, deve marcare uno Stress per effettuare un Tiro Agilità e muoversi. _I combattenti ti scambiano per il nemico o ti considerano un intruso? Riesci a distinguere amici e nemici nella mischia?_
 
 **_Radere al Suolo e Saccheggiare - Azione:_** La forza d'attacco alza la posta appiccando un incendio, rubando un bene prezioso, rapendo una persona importante o uccidendo la popolazione. _Cosa ha valore qui? Chi è più vulnerabile?_
 

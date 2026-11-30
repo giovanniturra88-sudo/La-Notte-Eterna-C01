@@ -13,7 +13,7 @@ I ladri sono maestri dell'ombra, del sotterfugio e del crimine. Si muovono nell'
 - **PUNTI FERITA INIZIALI -** 6
 - **TRATTI SUGGERITI -** +1 Agilità, -1 Forza, +2 Astuzia, +0 Istinto, +1 Presenza, +0 Conoscenza
 - **ARMA PRIMARIA SUGGERITA -** Pugnale (Astuzia Mischia, d8+1 fisici, Una Mano)
-- **ARMA SECONDARIA SUGGERITA -** Pugnale Piccolo (Astuzia Mischia, d8 fisici, Una Mano - In Coppia: +2 al danno dell'arma principale contro i bersagli a portata di mischia)
+- **ARMA SECONDARIA SUGGERITA -** Pugnale Piccolo (Astuzia Mischia, d8 fisici, Una Mano - In Coppia: +2 al danno dell'arma principale contro i bersagli a distanza di Mischia)
 - **ARMATURA SUGGERITA -** Armatura di Gambeson (Soglie 5/11, Punteggio di Armatura 3 - Flessibile: +1 all'Evasione)
 - **OGGETTI DI CLASSE -** Un set di attrezzi da falsario o un rampino
 ---
@@ -28,7 +28,7 @@ Scegli tra la sottoclasse [[Ombra Notturna]] o [[Ladro]].
 
 # Caratteristiche di Classe
 **_Ammantato (Cloaked):_** Ogni volta che saresti Nascosto (Hidden), sei invece Ammantato (Cloaked). In aggiunta ai benefici della condizione Nascosto, mentre sei Ammantato rimani invisibile se resti fermo quando un avversario si sposta dove potrebbe vederti. Dopo aver effettuato un attacco o terminato un movimento in linea di vista di un avversario, non sei più Ammantato.
-**_Attacco Furtivo (Sneak Attack):_** Quando colpisci un bersaglio mentre sei Ammantato o quando un alleato è a portata di mischia con esso, aggiungi un numero di d6 pari al tuo rango al tiro di danno.
+**_Attacco Furtivo (Sneak Attack):_** Quando colpisci un bersaglio mentre sei Ammantato o quando un alleato è a distanza di Mischia con esso, aggiungi un numero di d6 pari al tuo rango al tiro di danno.
 
 # Domande di Sfondo
 _Rispondi a una qualsiasi delle seguenti domande di background._

@@ -14,6 +14,6 @@ ruolo: "primaria"
 
 ### Grande Spada di Luminite
 
-**_Illuminante: Questa arma emette luce brillante entro gittata di Mischia e luce fioca per gittata Prossima_**
+**_Illuminante: Questa arma emette luce brillante entro distanza di Mischia e luce fioca per distanza Prossima_**
 
 ---

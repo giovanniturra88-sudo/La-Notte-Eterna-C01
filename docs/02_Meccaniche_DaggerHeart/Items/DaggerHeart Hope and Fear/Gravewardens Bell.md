@@ -9,4 +9,4 @@ roll: 29
 
 # Campana del Custode delle Tombe
 
-Questa campana suona quando un fantasma o una creatura non morta si muove entro gittata Lontana da essa.
+Questa campana suona quando un fantasma o una creatura non morta si muove entro distanza Lontana da essa.

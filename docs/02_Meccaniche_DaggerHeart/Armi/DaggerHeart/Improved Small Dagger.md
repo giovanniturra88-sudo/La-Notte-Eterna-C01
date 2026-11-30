@@ -15,5 +15,5 @@ type:
 
 ### EFFETTO
 
-**_Accoppiato:_** +3 al danno dell'arma primaria contro i bersagli entro Gittata Mischia
+**_Accoppiato:_** +3 al danno dell'arma primaria contro i bersagli entro Distanza di Mischia
 ---

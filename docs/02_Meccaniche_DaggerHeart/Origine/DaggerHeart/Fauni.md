@@ -11,9 +11,9 @@ source: DaggerHeart
 - **Archetipo**: Esploratori di terre selvagge, Esperti di sopravvivenza, Cantori dell'eco.
 
 ## Privilegi dell'Origine
-- **Passo Silvano**: Ottieni vantaggio alle prove di *Istinto* per navigare in ambienti naturali, anche se distorti o contaminati dalla corruzione.
-- **Resilienza Ferina**: Quando subisci danni, puoi marcare 1 *Stress* per ignorare gli effetti di rallentamento o condizioni ambientali avverse fino alla fine del tuo prossimo turno.
-- **Richiamo dell'Eco**: Puoi emettere un richiamo che amplifica le tue percezioni o quelle dei tuoi alleati; questo uso innaturale dei tuoi sensi attira le presenze del sottobosco, generando 1 punto di *Paura* nella riserva del GM.
+
+- **Balzo Caprino (Caprine Leap)**: Puoi saltare in qualsiasi punto entro distanza Ravvicinata come se utilizzassi il normale movimento, superando ostacoli, brecce o barriere con facilità.
+- **Calcio (Kick)**: Quando hai successo su un attacco contro un bersaglio entro distanza di Mischia, puoi marcare 1 Stress per respingere te o il bersaglio fino a distanza Prossima e infliggere 2d6 danni aggiuntivi.
 
 ## Integrazione in Nebvarasa
 - **Percezione del Buio**: I Fauni percepiscono la Notte Eterna attraverso i sensi olfattivi e uditivi potenziati. Non subiscono penalità nel buio, poiché percepiscono l'ambiente circostante come una mappa di odori e suoni in costante mutamento.

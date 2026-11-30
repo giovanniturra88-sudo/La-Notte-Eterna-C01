@@ -17,7 +17,7 @@ status: Da adattare
 * **Durata:** Istantaneo
 * **Gittata:** Remota
 
-Scagli fino a 3 dardi di energia pura su uno o più bersagli. Effettua un tiro per ogni bersaglio; con successo, assegna a ciascuno un dardo che infligge `2d8+2` danni magici. Se più dardi colpiscono lo stesso bersaglio, infliggi anche `1d8` danni alle creature entro portata Prossima, dimezzati da un Tiro Reazione di Agilità riuscito.
+Scagli fino a 3 dardi di energia pura su uno o più bersagli. Effettua un tiro per ogni bersaglio; con successo, assegna a ciascuno un dardo che infligge `2d8+2` danni magici. Se più dardi colpiscono lo stesso bersaglio, infliggi anche `1d8` danni alle creature entro distanza Prossima, dimezzati da un Tiro Reazione di Agilità riuscito.
 
 ---
 
@@ -28,7 +28,7 @@ Scagli fino a 3 dardi di energia pura su uno o più bersagli. Effettua un tiro p
 * **Durata:** fino al termine della scena
 * **Gittata:** Prossima
 
-Evochi un'imponente sfera di energia lunare. Chiunque si trovi nell'area al momento dell'evocazione effettua un Tiro Reazione di Forza: con un fallimento viene spinto all'esterno e subisce `3d10+3` danni magici; con successo subisce metà danno senza essere spinto. Le creature che iniziano il turno entro portata Prossima dalla sfera subiscono `2d8+2` danni radiosi o necrotici in base alla fase lunare.
+Evochi un'imponente sfera di energia lunare. Chiunque si trovi nell'area al momento dell'evocazione effettua un Tiro Reazione di Forza: con un fallimento viene spinto all'esterno e subisce `3d10+3` danni magici; con successo subisce metà danno senza essere spinto. Le creature che iniziano il turno entro distanza Prossima dalla sfera subiscono `2d8+2` danni radiosi o necrotici in base alla fase lunare.
 
 ---
 
@@ -50,7 +50,7 @@ Proietti una linea fiammeggiante fino a distanza Lontana. Le creature travolte e
 * **Durata:** fino al termine della scena
 * **Gittata:** Remota
 
-Crea un globo violaceo opaco. Le creature al suo interno effettuano un Tiro Reazione di Conoscenza: con un fallimento subiscono `2d8` danni magici psichici e sono **Stordite** fino alla fine del proprio turno successivo. Puoi muovere la sfera fino a portata Prossima nel tuo turno; subire danni pone fine all'effetto.
+Crea un globo violaceo opaco. Le creature al suo interno effettuano un Tiro Reazione di Conoscenza: con un fallimento subiscono `2d8` danni magici psichici e sono **Stordite** fino alla fine del proprio turno successivo. Puoi muovere la sfera fino a distanza Prossima nel tuo turno; subire danni pone fine all'effetto.
 
 ---
 

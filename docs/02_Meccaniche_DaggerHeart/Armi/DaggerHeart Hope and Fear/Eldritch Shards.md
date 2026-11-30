@@ -14,6 +14,6 @@ ruolo: "primaria"
 
 ### Schegge Eldritch
 
-**_Frammentato: Puoi dividere i danni tra più bersagli entro gittata Prossima_**
+**_Frammentato: Puoi dividere i danni tra più bersagli entro distanza Prossima_**
 
 ---

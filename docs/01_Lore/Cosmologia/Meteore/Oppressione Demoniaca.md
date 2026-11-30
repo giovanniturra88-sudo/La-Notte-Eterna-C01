@@ -10,7 +10,7 @@ Belzebub è un'entità estremamente malvagia e intelligente. Farà tutto ciò ch
 
 ## Possessione
 
-Quando una creatura tocchi i resti o vi entri entro portata Prossima, effettua un Tiro Reazione di Presenza contro la Difficoltà stabilita dal GM.
+Quando una creatura tocchi i resti o vi entri entro distanza Prossima, effettua un Tiro Reazione di Presenza contro la Difficoltà stabilita dal GM.
 
 - **Fallimento:** il cadavere del demone scompare e lo spirito prende il controllo del bersaglio. Questi resta cosciente ma non può guidare il proprio corpo. Il demone usa il corpo, le Soglie di Danno e i Punti Ferita del bersaglio, ma non ha accesso ai suoi ricordi, relazioni, Esperienze o oggetti che richiedano un legame personale.
 - **Successo:** il bersaglio resiste, ma marca 1 Stress.

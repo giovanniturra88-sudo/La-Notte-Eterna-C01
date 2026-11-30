@@ -24,7 +24,7 @@ Miharu era il fratello di Miuru, il cacciatore più prode della tribù: debole e
 ### Mosse
 - **Aura di Diffidenza: chi ottiene Paura in una scena con Miharu può imporre svantaggio a una prova del primo bersaglio che tenta di aiutarlo.**
 - **Colpo del Traditore - Azione: marca 1 Stress; attacca un bersaglio che non ha ancora danneggiato Miharu in questa scena con +2 alla difficoltà del bersaglio.**
-- **Ritorsione d'Ombra - Reazione: quando un alleato lo abbandona o un attacco lo costringe a ritirarsi, infligge l'attacco base a chi si trova entro portata Prossima.**
+- **Ritorsione d'Ombra - Reazione: quando un alleato lo abbandona o un attacco lo costringe a ritirarsi, infligge l'attacco base a chi si trova entro distanza Prossima.**
 - **Patto Spezzato - Paura: spendi 1 Paura; il prossimo alleato del gruppo a interagire con Miharu deve scegliere tra marcare 1 Stress o rivelare un segreto utile.**
 
 ## Storia, leggenda e uso narrativo

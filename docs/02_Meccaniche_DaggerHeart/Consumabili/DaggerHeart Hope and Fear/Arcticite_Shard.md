@@ -9,4 +9,4 @@ roll: 36
 
 # Scheggia di Articaite
 
-Scegli un punto entro gittata Lontana. Tutti i bersagli entro gittata Ravvicinata da quel punto devono avere successo su un Tiro Reazione (16) o subiscono 3d6 danni magici e diventano temporaneamente Trattenuti dal ghiaccio.
+Scegli un punto entro distanza Lontana. Tutti i bersagli entro distanza Ravvicinata da quel punto devono avere successo su un Tiro Reazione (16) o subiscono 3d6 danni magici e diventano temporaneamente Trattenuti dal ghiaccio.

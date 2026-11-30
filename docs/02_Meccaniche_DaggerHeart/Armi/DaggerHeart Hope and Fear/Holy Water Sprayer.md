@@ -14,6 +14,6 @@ ruolo: "primaria"
 
 ### Spray di Acqua Santa
 
-**_Ustionante: I bersagli entro gittata Prossima dell'impatto devono marcare uno Stress o prendere fuoco, marcando 2 PF_**
+**_Ustionante: I bersagli entro distanza Prossima dell'impatto devono marcare uno Stress o prendere fuoco, marcando 2 PF_**
 
 ---

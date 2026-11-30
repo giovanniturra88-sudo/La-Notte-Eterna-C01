@@ -19,7 +19,7 @@ status: Da adattare
 * **Gittata:** Prossima (Raggio)
 * **Durata:** Fino al prossimo Riposo Lungo
 
-Tracci un circolo del raggio di una portata Prossima usando carboni e carne sacrificale. Il circolo diventa invisibile a chi non dispone di vera visione o sensi speciali; individuarlo richiede una prova di Istinto contro la Difficoltà impostata dal GM.
+Tracci un circolo del raggio di una distanza Prossima usando carboni e carne sacrificale. Il circolo diventa invisibile a chi non dispone di vera visione o sensi speciali; individuarlo richiede una prova di Istinto contro la Difficoltà impostata dal GM.
 
 Quando una creatura entra nell'area o vi inizia il turno, effettua un Tiro Reazione di Forza:
 * **Fallimento:** È **Incapacitata** fino alla fine del proprio turno successivo. Alla fine di ogni turno può ripetere il tiro. Dopo il terzo fallimento complessivo, subisce anche `2d8` danni magici psichici.

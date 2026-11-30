@@ -9,4 +9,4 @@ roll: 56
 
 # Scialle di Penne
 
-Se un avversario ti attacca entro gittata di Mischia, deve avere successo su un Tiro Reazione (12) o marcare un Punto Ferita.
+Se un avversario ti attacca entro distanza di Mischia, deve avere successo su un Tiro Reazione (12) o marcare un Punto Ferita.

@@ -14,7 +14,7 @@ aliases:
 Gli attacchi a distanza con Prima Lucis hanno distanza Lontana. Quando il portatore la impugna contro un immondo o un non morto, il suo prossimo attacco della scena ha Vantaggio. I colpi ordinari infliggono 1d8 danni e un bersaglio vulnerabile alla luce radiante marca inoltre 1 Stress. I proiettili sono luce solare.
 
 ## Guida Infallibile
-Chi viene colpito dalla pistola resta avvolto da una luce fioca per il resto della scena. In tale luce, non può nascondersi e le illusioni che ne occultano la presenza terminano. Un successo con Speranza rende visibile anche ciò che si trovava a portata Prossima.
+Chi viene colpito dalla pistola resta avvolto da una luce fioca per il resto della scena. In tale luce, non può nascondersi e le illusioni che ne occultano la presenza terminano. Un successo con Speranza rende visibile anche ciò che si trovava a distanza Prossima.
 
 ## Simulacro del Sole
 All'interno dell'arma risiede una sfera di brillante luce dorata, simulacro del sole che fu. L'arma genera luce solare fino a distanza Ravvicinata e penombra per un'ulteriore distanza Ravvicinata.
@@ -25,15 +25,15 @@ Una volta per riposo lungo, il portatore può incanalare la sfera e tracciare un
 Fino al prossimo riposo breve, dopo questo impiego Prima Lucis non può infliggere il danno radiante aggiuntivo.
 
 ## Richiamo del Sole
-Solo nelle notti di luna piena, quando il potere di [[Laon]] è al suo apogeo, il portatore può esplodere un colpo verso il cielo. Fino a portata Remota il luogo viene per un'ora illuminato come da un assolato giorno di primavera. Questa proprietà può essere usata una volta per riposo lungo. Il GM può spendere 1 Paura per generare una complicazione legata alle fazioni che individuano la luce.
+Solo nelle notti di luna piena, quando il potere di [[Laon]] è al suo apogeo, il portatore può esplodere un colpo verso il cielo. Fino a distanza Remota il luogo viene per un'ora illuminato come da un assolato giorno di primavera. Questa proprietà può essere usata una volta per riposo lungo. Il GM può spendere 1 Paura per generare una complicazione legata alle fazioni che individuano la luce.
 
 ## Eternamente Ricercata
 Quando un personaggio entra in possesso dell'arma è costantemente ricercato dal [[Dominio delle Trame]]. Ogni volta che la pistola viene usata in pubblico o si attiva Richiamo del Sole, il GM può spendere 1 Paura per aggiungere una squadra di guerrieri vampiro impegnati a recuperarne la Prima Lucis: un imminente ingombro narrativo, non un numero fisso di nemici.
 
 ## Ultima Luce
-Il portatore può afferrare la sfera luminosa, marcare 3 Stress e strappare il cuore dalla Prima Lucis. La saetta risultante raggiunge un punto entro portata Remota; ogni creatura entro distanza Ravvicinata da esso effettua una reazione di Forza contro la Difficoltà del GM.
+Il portatore può afferrare la sfera luminosa, marcare 3 Stress e strappare il cuore dalla Prima Lucis. La saetta risultante raggiunge un punto entro distanza Remota; ogni creatura entro distanza Ravvicinata da esso effettua una reazione di Forza contro la Difficoltà del GM.
 
-Chi fallisce subisce 4d12 danni magici radianti, marca 1 Stress aggiuntivo e non vede fino al prossimo riposo. Chi riesce dimezza i danni e non subisce l'accecamento. Non morti e immondi reagiscono con Svantaggio. L'esplosione genera luce solare fino a portata Remota. Dopo l'uso, la pistola si sgretola e la sfera non esiste più.
+Chi fallisce subisce 4d12 danni magici radianti, marca 1 Stress aggiuntivo e non vede fino al prossimo riposo. Chi riesce dimezza i danni e non subisce l'accecamento. Non morti e immondi reagiscono con Svantaggio. L'esplosione genera luce solare fino a distanza Remota. Dopo l'uso, la pistola si sgretola e la sfera non esiste più.
 
 ## Distruggere l'Arma
 Il solo possessore può rimuovere la sfera solare al suo interno, distruggendo la Prima Lucis come descritto in Ultima Luce.

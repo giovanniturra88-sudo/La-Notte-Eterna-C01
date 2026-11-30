@@ -14,6 +14,6 @@ ruolo: "primaria"
 
 ### Zanna del Drago Troncata Leggendaria
 
-**_Distruttivo: −1 ad Agilità; con un attacco riuscito, tutti gli avversari entro gittata Prossima devono marcare uno Stress_**
+**_Distruttivo: −1 ad Agilità; con un attacco riuscito, tutti gli avversari entro distanza Prossima devono marcare uno Stress_**
 
 ---

@@ -66,4 +66,4 @@ Evochi una ruota infuocata. Se colpisci una creatura a distanza Lontana, infligg
 * **Durata:** Fino al prossimo Riposo Breve/Lungo
 * **Gittata:** Personale
 
-I tuoi occhi brillano di luce azzurra. Puoi vedere perfettamente nell'oscurità naturale e magica fino a portata Remota e ottieni Vantaggio contro gli effetti che cercano di accecarti.
+I tuoi occhi brillano di luce azzurra. Puoi vedere perfettamente nell'oscurità naturale e magica fino a distanza Remota e ottieni Vantaggio contro gli effetti che cercano di accecarti.

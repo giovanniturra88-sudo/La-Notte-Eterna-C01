@@ -10,7 +10,7 @@ type:
 
 **_Tier 2_** _Oggetto_
 
-Una volta per riposo breve, puoi lanciare la catena contro un bersaglio entro gittata Prossima. Spendi 1 Speranza ed effettua un tiro Forza: se riesci, il bersaglio è impedito nei movimenti e ottiene Svantaggio al prossimo tiro, finché non usa un'azione per liberarsi.
+Una volta per riposo breve, puoi lanciare la catena contro un bersaglio entro distanza Prossima. Spendi 1 Speranza ed effettua un tiro Forza: se riesci, il bersaglio è impedito nei movimenti e ottiene Svantaggio al prossimo tiro, finché non usa un'azione per liberarsi.
 
 - **Usi:** 1
 - **Ricarica:** Riposo breve

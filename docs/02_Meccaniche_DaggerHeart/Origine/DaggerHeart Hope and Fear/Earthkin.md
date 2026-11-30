@@ -11,9 +11,8 @@ source: DaggerHeart Hope and Fear
 
 ## Privilegi dell'Origine
 
-- **Pelle di Pietra (Stoneskin)**: Ottieni un bonus permanente di +1 al tuo *Punteggio di Armatura* e soglie di danno alla creazione del personaggio.
-  
-- **Immobilità (Immovable)**: Mentre sei a contatto con il terreno, non puoi essere sollevato o spostato contro la tua volontà.
+- **Pelle di Pietra (Stoneskin)**: Ottieni un bonus permanente di +1 al Punteggio di Armatura e alle soglie di danno alla creazione del personaggio.
+- **Inamovibile (Immovable)**: Mentre sei a contatto con il terreno, non puoi essere sollevato o spostato contro la tua volontà.
 
 ## Integrazione in La Notte Eterna
 - **Presenza nel Mondo**: Gli Earthkin sono temuti e rispettati per la loro resistenza naturale. Le fazioni che operano nel sottosuolo o nelle fortificazioni li cercano come soldati d'elite. Tuttavia, la loro natura "inesorabile" li rende sospetti agli occhi di chi teme i poteri tellurici.

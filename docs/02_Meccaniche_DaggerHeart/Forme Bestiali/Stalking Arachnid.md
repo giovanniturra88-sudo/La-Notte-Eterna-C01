@@ -15,6 +15,6 @@ tier: 1
 
 ### CARATTERISTICHE
 
-**_Morso Velenoso:_** Quando ottieni successo su un attacco contro un bersaglio entro portata di mischia, il bersaglio diventa temporaneamente _Avvelenato_. Una creatura _Avvelenata_ subisce **1d10** danni fisici diretti ogni volta che agisce.
+**_Morso Velenoso:_** Quando ottieni successo su un attacco contro un bersaglio entro distanza di Mischia, il bersaglio diventa temporaneamente _Avvelenato_. Una creatura _Avvelenata_ subisce **1d10** danni fisici diretti ogni volta che agisce.
 
 **_Lancia-Ragnatele:_** Puoi creare un materiale di ragnatela resistente, utile sia per le avventure sia per la battaglia. La ragnatela è abbastanza resistente da sostenere una creatura. Puoi _Trattenere_ temporaneamente un bersaglio entro distanza Ravvicinata riuscendo in un Tiro Astuzia contro di esso.

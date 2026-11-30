@@ -17,4 +17,4 @@ tier: 3
 
 **_Difesa Fisica:_** Ottieni un bonus di +3 alle tue soglie di danno.
 
-**_Morso a Scatto:_** Quando ottieni successo su un attacco contro un bersaglio entro portata di mischia, puoi **spendere una Speranza** per bloccare quell'avversario tra le tue fauci, rendendolo temporaneamente _Trattenuto_ e _Vulnerabile._
+**_Morso a Scatto:_** Quando ottieni successo su un attacco contro un bersaglio entro distanza di Mischia, puoi **spendere una Speranza** per bloccare quell'avversario tra le tue fauci, rendendolo temporaneamente _Trattenuto_ e _Vulnerabile._

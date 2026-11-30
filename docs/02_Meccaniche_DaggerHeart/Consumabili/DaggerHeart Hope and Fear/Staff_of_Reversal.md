@@ -9,4 +9,4 @@ roll: 33
 
 # Bastone dell'Inversione
 
-Puoi rompere questo bastone contro il terreno per invertire una trasformazione o un effetto magico entro gittata Lontana.
+Puoi rompere questo bastone contro il terreno per invertire una trasformazione o un effetto magico entro distanza Lontana.

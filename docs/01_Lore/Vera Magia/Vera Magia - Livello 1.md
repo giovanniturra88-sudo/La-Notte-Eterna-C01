@@ -49,7 +49,7 @@ Infondi di energia una lappola. Quando consumata da te o da un alleato, per una 
 * **Durata:** fino al termine della scena
 * **Gittata:** Lontana
 
-Marchi un bersaglio con un sigillo a forma di luna. Per il resto della scena conosci la sua posizione se si trova entro portata Remota, e il tuo prossimo attacco riuscito contro di lui infligge `+1d8` danni magici psichici. Il bersaglio subisce inoltre Svantaggio al prossimo tiro, salvo che superi un Tiro Reazione di Presenza o Istinto.
+Marchi un bersaglio con un sigillo a forma di luna. Per il resto della scena conosci la sua posizione se si trova entro distanza Remota, e il tuo prossimo attacco riuscito contro di lui infligge `+1d8` danni magici psichici. Il bersaglio subisce inoltre Svantaggio al prossimo tiro, salvo che superi un Tiro Reazione di Presenza o Istinto.
 
 ---
 
@@ -60,4 +60,4 @@ Marchi un bersaglio con un sigillo a forma di luna. Per il resto della scena con
 * **Durata:** Istantaneo
 * **Gittata:** Remota
 
-Un rombo devastante esplode in un punto a portata Remota. Tutte le creature entro portata Prossima subiscono `1d8` danni magici da tuono ed effettuano un Tiro Reazione di Forza. Con un fallimento sono **Assordate** e subiscono Svantaggio al prossimo tiro. Il boato è udibile a chilometri di distanza.
+Un rombo devastante esplode in un punto a distanza Remota. Tutte le creature entro distanza Prossima subiscono `1d8` danni magici da tuono ed effettuano un Tiro Reazione di Forza. Con un fallimento sono **Assordate** e subiscono Svantaggio al prossimo tiro. Il boato è udibile a chilometri di distanza.

@@ -14,6 +14,6 @@ ruolo: "primaria"
 
 ### Fucile Arcano Superiore
 
-**_Mira: Il tuo attacco ha svantaggio se il bersaglio è entro gittata Prossima da te_**
+**_Mira: Il tuo attacco ha svantaggio se il bersaglio è entro distanza Prossima da te_**
 
 ---

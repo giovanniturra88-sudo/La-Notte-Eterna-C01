@@ -51,7 +51,7 @@ Imponi un marchio argentato che rivela la creatura anche se invisibile. Il primo
 * **Gittata:** Incantatore (Prossima / Cubo)
 * **Durata:** Fino al prossimo Riposo Lungo (Estendibile)
 
-Delimiti un'area fino a portata Prossima disponendo i reagenti ai vertici e posizionandoti al centro. Un qualsiasi numero di oggetti, creature ed elementi del terreno a tua scelta diventa invisibile nell'area, mentre un'illusione totale visiva, sonora, termica e olfattiva copre l'intera zona.
+Delimiti un'area fino a distanza Prossima disponendo i reagenti ai vertici e posizionandoti al centro. Un qualsiasi numero di oggetti, creature ed elementi del terreno a tua scelta diventa invisibile nell'area, mentre un'illusione totale visiva, sonora, termica e olfattiva copre l'intera zona.
 
 * **Controllo dell'Illusione:** Finché riesci a vedere l'area, puoi usare la tua azione per modificarne i dettagli.
 * **Limiti dell'Illusione:** L'illusione non ha consistenza tattile. Interagire fisicamente con un elemento finto rivela la sua natura illusoria. Gli elementi reali resi invisibili rimangono comunque tangibili e solidi.

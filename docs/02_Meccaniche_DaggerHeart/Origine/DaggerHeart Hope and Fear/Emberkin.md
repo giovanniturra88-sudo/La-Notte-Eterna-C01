@@ -11,8 +11,8 @@ source: DaggerHeart Hope and Fear
 
 ## Privilegi dell'Origine
 
-- **Ignifugo (Fireproof)**: Sei immune al danno da fiamma magica o comune.
-- **Accensione (Ignition)**: Marca uno Stress per avvolgere la tua arma primaria in fiamme fino alla fine della scena. Mentre l'arma è in fiamme, emette una luce brillante e ottieni un bonus di 1d6 ai tiri di danno con quell'arma.
+- **Ignifugo (Fireproof)**: Sei immune ai danni da fiamma magica o mondana.
+- **Accensione (Ignition)**: Marca 1 Stress per avvolgere la tua arma primaria nelle fiamme fino alla fine della scena. Mentre l'arma è avvolta dalle fiamme, emette luce intensa e ottieni un bonus di 1d6 ai tiri di danno effettuati con quell'arma.
 
 ## Integrazione in La Notte Eterna
 - **Presenza nel Mondo**: Gli Emberkin sono visti come forze della natura — distruttivi ma anche purificatori. Le comunità che li accettano li utilizzano per forgiatura, riscaldamento e difesa. Quelli repressi possono esplodere in violenza incontrollata.

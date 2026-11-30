@@ -9,4 +9,4 @@ roll: 21
 
 # Bomba di Gravità
 
-Puoi lanciare questa sfera meccanica delle dimensioni di una pesca contro un punto entro gittata Lontana. Essa implode e attira tutte le creature e gli oggetti entro gittata Ravvicinata da quel punto in gittata Mischia con essa.
+Puoi lanciare questa sfera meccanica delle dimensioni di una pesca contro un punto entro distanza Lontana. Essa implode e attira tutte le creature e gli oggetti entro distanza Ravvicinata da quel punto in distanza di Mischia con essa.
