@@ -3,7 +3,7 @@ type: Abilità
 Livello: 3
 Dominio:
   - "[[Lama]]"
-Costo di Richiamo: 0
+Costo di Richiamo: 1
 Tipologia Carta: "[[Abilità]]"
 Titolo Inglese: Scramble
 ---

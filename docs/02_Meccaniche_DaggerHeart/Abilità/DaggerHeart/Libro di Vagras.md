@@ -1,7 +1,7 @@
 ---
 type: Abilità
 Livello: 2
-Dominio: "[[Codice ]]"
+Dominio: "[[Codice]]"
 Costo di Richiamo: 2
 Tipologia Carta: "[[Grimorio]]"
 Titolo Inglese: Book of Vagras

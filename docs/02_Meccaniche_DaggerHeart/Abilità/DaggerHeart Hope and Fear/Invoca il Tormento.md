@@ -1,9 +1,9 @@
 ---
-type: Incantesimo
+type: Abilità
 Livello: 10
 Dominio: "[[Terrore]]"
 Costo di Richiamo: 2
-Tipologia Carta: "[[Incantesimo]]"
+Tipologia Carta: "[[Abilità]]"
 Titolo Inglese: Invoke Torment
 ---
 Infliggi danni doppi ai bersagli che hanno tutti i loro **Stress** marcati.

@@ -3,7 +3,7 @@ type: Abilità
 Livello: 6
 Dominio: "[[Saggezza]]"
 Costo di Richiamo: 1
-Tipologia Carta: "[[Incantesimo]]"
+Tipologia Carta: "[[Abilità]]"
 Titolo Inglese: Forager
 ---
 
