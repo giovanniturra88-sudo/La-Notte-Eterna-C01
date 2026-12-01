@@ -7,6 +7,8 @@ Hai scelto il percorso del Guerriero.
 
 I guerrieri dedicano la vita allo studio e alla maestria delle armi da mischia. Forti, agili e letali, dominano il combattimento con tattiche perfette.
 
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «GUERRIERO» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.3272-3321).
+
 ---
 - **DOMINI -** [[Lama]] & [[Ossa]]
 - **EVASIONE INIZIALE -** 11
@@ -27,7 +29,7 @@ Scegli tra la sottoclasse [[Chiamata del Coraggio]] o [[Chiamata dello Sterminat
 
 # Caratteristiche di Classe
 **_Attacco di Opportunità:_** Se un nemico tenta di fuggire dalla distanza di Mischia, effettua un tiro reazione. Al successo, infliggi danno o blocchi il suo movimento.
-**_Addestramento in Combattimento:_** Ignori l'ingombro (burden) quando equipaggi armi fisiche. Quando infliggi danno fisico, aggiungi il tuo livello al tiro di danno.
+**_Addestrato al Combattimento:_** Ignori l'ingombro (burden) quando equipaggi armi fisiche. Quando infliggi danno fisico, aggiungi il tuo livello al tiro di danno.
 
 # Domande di Sfondo
 _Rispondi a una qualsiasi delle seguenti domande di background._

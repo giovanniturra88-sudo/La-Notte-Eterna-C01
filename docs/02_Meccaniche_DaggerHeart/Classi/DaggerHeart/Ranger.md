@@ -7,6 +7,8 @@ Hai scelto il percorso del Ranger.
 
 I ranger sono cacciatori provetti e maestri della sopravvivenza nelle terre selvagge. Usano tattiche micidiali e letali attacchi a distanza per abbattere le loro prede.
 
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «RANGER» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.3542-3581).
+
 ---
 - **DOMINI -** [[Ossa]] & [[Saggezza]]
 - **EVASIONE INIZIALE -** 12

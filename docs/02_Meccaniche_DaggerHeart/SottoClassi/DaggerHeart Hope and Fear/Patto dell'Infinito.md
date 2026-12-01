@@ -14,6 +14,8 @@ Sottoclasse del [[Warlock]]
 
 Il Patto dell'Infinito (Pact of the Endless) concede al warlock il potere di resistere ai colpi più devastanti e di sfuggire persino all'abbraccio della morte, avvolgendosi nell'aspetto eterno e inamovibile del proprio patrono.
 
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), «Pact of the Endless» (`GdR_txt/DaggerHeart/Daggerheart_Hope_and_Fear_Interactive_Book.txt`, r.759-826); ripreso nell'SRD 2.0 (`GdR_txt/DaggerHeart/DH_SRD_2_2026_08_25.txt`, r.2580-2616). Traduzione Vault: non esiste una resa ufficiale ITA.
+
 - **TRATTO DA INCANTATORE -** Presenza
 
 ## Caratteristiche di Fondazione (Rango 1)

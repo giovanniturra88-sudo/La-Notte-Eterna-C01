@@ -14,15 +14,17 @@ tratto_incantatore: Presenza
 *Sottoclasse della classe:* [[Bard]]
 *Tratto da Incantatore:* **Presenza (Presence)**
 
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «TROVATORE» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.2191-2242).
+
 ## Descrizione e Focus
 Sostenere e potenziare gli alleati attraverso canti, ballate e musiche sacre.
 
 ## Caratteristica di Fondazione (Foundation)
-**Esecutore di Talento (Gifted Performer):**
+**Musico Eccezionale (Gifted Performer):**
 Descrivi come ti esibisci per gli altri. Puoi eseguire ciascuna canzone una volta per riposo lungo:
-* **Canzone Rilassante (Relaxing Song):** Tu e tutti gli alleati entro distanza Ravvicinata recuperate un Punto Ferita.
-* **Canzone Epica (Epic Song):** Rendi un bersaglio entro distanza Ravvicinata temporaneamente Vulnerabile.
-* **Canzone Straziante (Heartbreaking Song):** Tu e tutti gli alleati entro distanza Ravvicinata guadagnate una Speranza.
+* **Canzone Popolare (Relaxing Song):** Tu e tutti gli alleati entro distanza Ravvicinata recuperate un Punto Ferita.
+* **Canto Epico (Epic Song):** Rendi un bersaglio entro distanza Ravvicinata temporaneamente Vulnerabile.
+* **Ballata (Heartbreaking Song):** Tu e tutti gli alleati entro distanza Ravvicinata guadagnate una Speranza.
 
 ## Caratteristica di Specializzazione (Specialization)
 **Maestro (Maestro):**
@@ -30,4 +32,4 @@ I tuoi canti di adunata temprano il coraggio di chi ascolta. Quando dai un **Dad
 
 ## Caratteristica di Maestria (Mastery)
 **Virtuoso (Virtuoso):**
-Sei tra i più grandi esecutori della tua arte e la tua abilità è sconfinata. Puoi eseguire ciascuna delle canzoni della tua caratteristica **Esecutore di Talento** due volte invece di una sola volta per riposo lungo.
+Sei tra i più grandi esecutori della tua arte e la tua abilità è sconfinata. Puoi eseguire ciascuna delle canzoni della tua caratteristica **Musico Eccezionale** due volte invece di una sola volta per riposo lungo.

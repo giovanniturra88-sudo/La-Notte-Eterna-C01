@@ -15,6 +15,8 @@ La Teurgia permette al Summoner di canalizzare il divino e la luce, evocando ang
 
 - **TRATTO DA INCANTATORE:** Conoscenza
 
+> **Fonte:** *DaggerHeart Void* — materiale di terze parti (non ufficiale); il testo sorgente non è presente in `GdR_txt/`, la scheda è una traduzione Vault.
+
 ---
 
 ### CARATTERISTICHE DI FONDAZIONE

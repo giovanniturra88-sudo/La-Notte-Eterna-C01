@@ -15,6 +15,8 @@ Questo ordine raccoglie i Blood Hunter che scivolano tra il regno dei vivi e que
 
 - **TRATTO DA INCANTATORE:** Agilità
 
+> **Fonte:** *DaggerHeart Void* — materiale di terze parti (non ufficiale); il testo sorgente non è presente in `GdR_txt/`, la scheda è una traduzione Vault.
+
 ---
 
 ### CARATTERISTICHE DI FONDAZIONE
@@ -23,14 +25,14 @@ Questo ordine raccoglie i Blood Hunter che scivolano tra il regno dei vivi e que
 Quando ottieni un successo su un Tiro d'Azione con Paura, puoi spendere **1 Speranza** per eliminare **1 Stress**.
 
 #### Passo del Velo (Veilwalker)
-Puoi scivolare brevemente nel regno tra i vivi e i morti. **Marca 1 Stress** per muoverti fino a portata **Ravvicinata** attraverso creature e oggetti solidi.
+Puoi scivolare brevemente nel regno tra i vivi e i morti. **Marca 1 Stress** per muoverti fino a distanza **Ravvicinata** attraverso creature e oggetti solidi.
 
 ---
 
 ### CARATTERISTICA DI SPECIALIZZAZIONE
 
 #### Inseguitore del Velo (Veilstalker)
-Quando utilizzi la tua caratteristica *Veilwalker*, puoi ora muoverti fino a una posizione entro portata **Lontana** (Far). Inoltre, ottieni **vantaggio** sul tuo prossimo Tiro d'Azione in questa scena.
+Quando utilizzi la tua caratteristica *Veilwalker*, puoi ora muoverti fino a una posizione entro distanza **Lontana** (Far). Inoltre, ottieni **vantaggio** sul tuo prossimo Tiro d'Azione in questa scena.
 
 ---
 

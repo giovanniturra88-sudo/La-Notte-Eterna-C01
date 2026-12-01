@@ -14,6 +14,8 @@ Sottoclasse del [[Warlock]]
 
 Il Patto dell'Ira (Pact of the Wrathful) trasforma il warlock in un araldo di distruzione, infondendo i suoi attacchi della collera divina del patrono per punire e incenerire chiunque osi opporsi alla sua volontà.
 
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), «Pact of the Wrathful» (`GdR_txt/DaggerHeart/Daggerheart_Hope_and_Fear_Interactive_Book.txt`, r.879-938); ripreso nell'SRD 2.0 (`GdR_txt/DaggerHeart/DH_SRD_2_2026_08_25.txt`, r.2617-2679). Traduzione Vault: non esiste una resa ufficiale ITA.
+
 - **TRATTO DA INCANTATORE -** Presenza
 
 ## Caratteristiche di Fondazione (Rango 1)
@@ -27,7 +29,7 @@ Quando marchi un qualsiasi numero di Punti Ferita a causa di un attacco subito, 
 ## Caratteristiche di Specializzazione (Rango 2)
 
 ### Portata Minacciosa (Menacing Reach)
-Spendi un Favore per aumentare la gittata della tua arma primaria di un gradino (es. da Mischia a Prossimo, o da Prossimo a Ravvicinato) fino a una gittata massima di **Remoto**. Questo effetto termina quando metti a segno un attacco con successo con quell'arma.
+Spendi un Favore per aumentare la Portata della tua arma primaria di un gradino (es. da Mischia a Prossima, o da Prossima a Ravvicinata) fino a una distanza massima di **Remota**. Questo effetto termina quando metti a segno un attacco con successo con quell'arma.
 
 ### Indebolire i Nemici (Diminish My Foes)
 Quando metti a segno un successo con Speranza su un tiro di azione contro un bersaglio, puoi spendere un qualsiasi numero di Favori per costringere il bersaglio a marcare **un pari numero di Stress**.

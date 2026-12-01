@@ -7,10 +7,12 @@ Hai scelto il percorso dell'Assassino.
 
 Gli assassini sono professionisti della morte. Usano la furtività assoluta, i veleni debilitanti e la precisione chirurgica dei loro colpi per eliminare i bersagli più protetti del mondo.
 
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), «ASSASSIN» (`GdR_txt/DaggerHeart/Daggerheart_Hope_and_Fear_Interactive_Book.txt`, r.276-342); ripreso nell'SRD 2.0 (`GdR_txt/DaggerHeart/DH_SRD_2_2026_08_25.txt`, r.671-704). Traduzione Vault: non esiste una resa ufficiale ITA; il blocco «TRATTI/ARMA/ARMATURA SUGGERITI» non è attestato in queste fonti (forma convenzione Vault).
+
 ---
 - **DOMINI -** [[Lama]] & [[Mezzanotte]]
 - **EVASIONE INIZIALE -** 12
-- **PUNTI FERATA INIZIALI -** 5
+- **PUNTI FERITA INIZIALI -** 5
 - **TRATTI SUGGERITI -** +1 Agilità, -1 Forza, +2 Astuzia, +1 Istinto, +0 Presenza, +0 Conoscenza
 - **ARMA PRIMARIA SUGGERITA -** Pugnale (Astuzia Mischia, d8+1 fisici, Una Mano)
 - **ARMA SECONDARIA SUGGERITA -** Balestra a Mano (Astuzia Lontano, d6+1 fisici, Una Mano)

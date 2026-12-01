@@ -5,15 +5,18 @@ source: DaggerHeart
 ---
 
 ![](../../../04_Risorse/Pictures/umani_pic.png)
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «PRIVILEGI DELL'ORIGINE — Umani» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.4497-4512); *Daggerheart — Carte Stampabili 1.1* (ITA), carta «Umani» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Carte Stampabili 1.1.txt`, r.962-969).
+
 ## Profilo
 - **Descrizione Visiva**: Gli esseri umani sono facilmente riconoscibili per le loro mani agili, le orecchie arrotondate e i corpi robusti, adatti alla resistenza. La loro altezza media varia da poco meno di 1,5 metri a circa 2 metri. Hanno una corporatura molto varia, con alcuni piuttosto robusti, altri agili e molti che si collocano in una posizione intermedia. Gli esseri umani sono fisicamente adattabili e si adattano a climi rigidi con relativa facilità. In generale, gli esseri umani vivono fino a circa 100 anni, con cambiamenti fisici significativi tra la giovinezza e la vecchiaia.
-- **Origine**: Gli abitanti di Neir. In un mondo dove il sole è stato rubato e la realtà si sta sgretolando, gli umani sono la razza che più di ogni altra cerca di mantenere ordine, commercio e strutture di potere. La loro resilienza non è magica, ma frutto di una testarda volontà di non scomparire nel Vuoto.
+- **Origine**: Gli abitanti di Neir. In un mondo dove il sole è stato rubato e la realtà si sta sgretolando, gli umani sono il popolo che più di ogni altro cerca di mantenere ordine, commercio e strutture di potere. La loro resilienza non è magica, ma frutto di una testarda volontà di non scomparire nel Vuoto.
 - **Archetipo**: Generalisti, Leader, Pionieri, Costruttori di imperi.
 
 ## Privilegi dell'Origine
 
-- **Grande Resistenza (High Stamina)**: Ottieni uno slot Stress aggiuntivo alla creazione del personaggio.
-- **Adattabilità (Adaptability)**: Quando fallisci un tiro che ha utilizzato una delle tue Esperienze, puoi marcare 1 Stress per ritirare.
+- **Vigore (High Stamina)**: Ottieni una casella Stress aggiuntiva alla creazione del personaggio.
+- **Versatilità (Adaptability)**: Quando fallisci un tiro che ha utilizzato una delle tue Esperienze, puoi marcare 1 Stress per ritirare.
 
 ## Integrazione in Nebvarasa
 

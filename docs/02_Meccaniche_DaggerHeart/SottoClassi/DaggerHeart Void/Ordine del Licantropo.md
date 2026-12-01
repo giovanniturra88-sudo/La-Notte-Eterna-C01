@@ -15,6 +15,8 @@ Questo ordine incanala lo spirito e la maledizione del mannaro, consentendo al B
 
 - **TRATTO DA INCANTATORE:** Forza
 
+> **Fonte:** *DaggerHeart Void* — materiale di terze parti (non ufficiale); il testo sorgente non è presente in `GdR_txt/`, la scheda è una traduzione Vault.
+
 ---
 
 ### CARATTERISTICHE DI FONDAZIONE

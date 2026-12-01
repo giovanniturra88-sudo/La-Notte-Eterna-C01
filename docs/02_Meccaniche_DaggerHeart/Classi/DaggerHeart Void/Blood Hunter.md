@@ -7,6 +7,8 @@ Hai scelto il percorso del Cacciatore di Sangue.
 
 I Cacciatori di Sangue sono cacciatori oscuri che brandiscono i poteri della magia del sangue (emocraft) e modificano i propri corpi per dare la caccia alle peggiori mostruosità del mondo.
 
+> **Fonte:** *DaggerHeart Void* — materiale di terze parti (non ufficiale); il testo sorgente non è presente in `GdR_txt/`, la scheda è una traduzione Vault.
+
 ---
 - **DOMINI -** [[Sangue]] & [[Ossa]]
 - **EVASIONE INIZIALE -** 11

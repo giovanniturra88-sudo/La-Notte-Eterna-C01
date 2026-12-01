@@ -5,6 +5,9 @@ source: DaggerHeart
 ---
 
 ![](../../../04_Risorse/Pictures/ribbet_pic.png)
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «PRIVILEGI DELL'ORIGINE — Ribbet» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.4447-4472); *Daggerheart — Carte Stampabili 1.1* (ITA), carta «Ribbet» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Carte Stampabili 1.1.txt`, r.1016-1025).
+
 ## Profilo
 - **Descrizione Visiva**: I Ribbet assomigliano a rane antropomorfe con occhi sporgenti e mani e piedi palmati. Hanno una pelle liscia (anche se a volte verrucosa) e umida e occhi posizionati su entrambi i lati della testa. Alcuni Ribbet hanno zampe posteriori più lunghe del doppio del torso, mentre altri hanno arti corti. Indipendentemente dalle loro dimensioni (che variano da circa 90 cm a 135 cm), i Ribbet si muovono principalmente saltando. Tutti i Ribbet hanno arti palmati, che permettono loro di nuotare con facilità. Alcuni Ribbet possiedono un mimetismo naturale verde e marrone, mentre altri sono dai colori vivaci con motivi audaci. Indipendentemente dal loro aspetto, tutti i Ribbet nascono da uova deposte in acqua, si schiudono in girini e, dopo circa 6-7 anni, crescono fino a diventare anfibi in grado di muoversi sulla terraferma. I Ribbet vivono per circa 100 anni.
 - **Origine**: Creature anfibie native delle cisterne, delle fognature corrose e delle zone umide di Neir. I Ribbet si sono adattati a un ambiente saturo di residui alchemici e umidità perenne, sviluppando una biologia che trasforma la corruzione ambientale in una forma di energia vitale.
@@ -13,7 +16,7 @@ source: DaggerHeart
 ## Privilegi dell'Origine
 
 - **Anfibio (Amphibious)**: Puoi respirare e muoverti naturalmente sott'acqua.
-- **Lunga Lingua (Long Tongue)**: Puoi usare la lunga lingua per afferrare oggetti entro distanza Ravvicinata. Puoi marcare 1 Stress per usarla come arma da Astuzia a distanza Ravvicinata che infligge d12 danni fisici usando la tua Competenza.
+- **Lingualunga (Long Tongue)**: Puoi usare la lunga lingua per afferrare oggetti entro distanza Ravvicinata. Puoi marcare 1 Stress per usarla come arma da Astuzia a distanza Ravvicinata che infligge d12 danni fisici usando la tua Competenza.
 
 ## Integrazione in Nebvarasa
 

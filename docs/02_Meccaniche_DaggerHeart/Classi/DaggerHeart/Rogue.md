@@ -7,6 +7,8 @@ Hai scelto il percorso del Fuorilegge.
 
 I ladri sono maestri dell'ombra, del sotterfugio e del crimine. Si muovono nell'oscurità colpendo i punti deboli dei nemici con attacchi furtivi devastanti.
 
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «FUORILEGGE» (EN *Rogue*) (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.2974-3023).
+
 ---
 - **DOMINI -** [[Mezzanotte]] & [[Grazia]]
 - **EVASIONE INIZIALE -** 12

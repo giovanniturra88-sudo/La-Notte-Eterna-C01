@@ -5,6 +5,9 @@ source: DaggerHeart
 ---
 
 ![](../../../04_Risorse/Pictures/elfi_pic.png)
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «PRIVILEGI DELL'ORIGINE — Elfi» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.4114-4137); *Daggerheart — Carte Stampabili 1.1* (ITA), carta «Elfi» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Carte Stampabili 1.1.txt`, r.839-852).
+
 ## Profilo
 - **Descrizione Visiva**: sono tipicamente umanoidi alti con orecchie a punta e sensi estremamente sviluppati. Le loro orecchie variano in dimensioni e forma appuntita e, con l'età, le punte iniziano a incurvarsi. Sebbene gli elfi presentino una vasta gamma di corporature, sono tutti piuttosto alti, con altezze che vanno da circa 1,80 a 2 metri e mezzo. Tutti gli elfi hanno la capacità di entrare in una trance celeste, anziché dormire. Questo permette loro di riposare efficacemente in un breve lasso di tempo. Alcuni elfi possiedono quella che è conosciuta come una "forma mistica", che si manifesta quando un elfo si è dedicato allo studio o alla protezione del mondo naturale così profondamente che la sua forma fisica cambia. Queste caratteristiche possono includere lentiggini celestiali, la presenza di foglie, viticci o fiori tra i capelli, occhi che brillano come fuoco e altro ancora. A volte questi tratti sono ereditari, ma se un elfo cambia ambiente o focus magico, il suo aspetto cambia nel tempo. Poiché gli elfi vivono per circa 350 anni, queste caratteristiche possono cambiare più di una volta nel corso della loro vita.
 - **Origine**: Antichi custodi dei sentieri tra i mondi, sopravvissuti alla dissoluzione dei piani. La loro essenza è intrinsecamente legata alle correnti residue di magia che permeano ancora Nebvarasa.
@@ -12,8 +15,8 @@ source: DaggerHeart
 
 ## Privilegi dell'Origine
 
-- **Reazioni Rapide (Quick Reactions)**: Marca 1 Stress per ottenere Vantaggio su un Tiro Reazione.
-- **Trance Celeste (Celestial Trance)**: Durante un riposo, puoi entrare in trance per scegliere una mossa di riposo aggiuntiva.
+- **Reazione Istintiva (Quick Reactions)**: Marca 1 Stress per ottenere Vantaggio su un Tiro Reazione.
+- **Dormiveglia (Celestial Trance)**: Durante un riposo, puoi entrare in trance per scegliere una mossa di interludio aggiuntiva.
 
 ## Integrazione in Nebvarasa
 - **Percezione del Buio**: Gli Elfi non vedono "nel buio", ma percepiscono le aure di energia dei luoghi e delle creature; questo permette loro di muoversi senza alcuna penalità nelle zone corrotte dalla Notte Eterna.

@@ -6,13 +6,15 @@ source: DaggerHeart Hope and Fear
 Dominio:
   - "[[Saggezza]]"
   - "[[Terrore]]"
-tratto_incantatore: Istinto
+tratto_incantatore: Conoscenza
 ---
 
 # Congrega della Siepe
 Sottoclasse della [[Witch|Strega]]
 
-Le streghe della Congrega della Siepe (Hedge Coven) praticano la stregoneria tradizionale della terra e dei rimedi naturali, combinando l'erboristica alla manipolazione degli spiriti protettivi per curare e fortificare i propri compagni.
+Le streghe della Congrega della Siepe (Hedge) praticano la stregoneria tradizionale della terra e dei rimedi naturali, combinando l'erboristica alla manipolazione degli spiriti protettivi per curare e fortificare i propri compagni.
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), «Hedge» (`GdR_txt/DaggerHeart/Daggerheart_Hope_and_Fear_Interactive_Book.txt`, r.1014-1053); ripreso nell'SRD 2.0 (`GdR_txt/DaggerHeart/DH_SRD_2_2026_08_25.txt`, r.2872-2916). Traduzione Vault: non esiste una resa ufficiale ITA.
 
 - **TRATTO DA INCANTATORE -** Conoscenza
 
@@ -35,4 +37,4 @@ La tua magia punisce i bersagli designati. Ottieni **vantaggio** su tutti i tiri
 ## Caratteristiche di Maestria (Rango 3)
 
 ### Cerchio del Potere (Circle of Power)
-Una volta per riposo, traccia un cerchio sul terreno che delimiti un'area Prossima intorno a te, e posiziona un numero di gettoni su questa carta pari al tuo tratto da Incantatore. Finché si trovano all'interno del cerchio, tu e i tuoi alleati guadagnate un bonus di **+2 alle soglie di danno, ai tiri d'attacco e all'Evasione**. Rimuovi un gettone ogni volta che una creatura all'interno del cerchio effettua un tiro di azione o elude un attacco. Questo cerchio dura finché l'ultimo gettone non viene rimosso o finché non esci dal cerchio.
+Una volta per riposo, traccia un cerchio sul terreno che delimiti un'area Prossima intorno a te, e posiziona un numero di gettoni su questa carta pari al tuo tratto da Incantatore. Finché si trovano all'interno del cerchio, tu e i tuoi alleati guadagnate un bonus di **+2 alle soglie di danno, ai tiri d'attacco e all'Evasione**. Rimuovi un gettone ogni volta che tu o un alleato all'interno del cerchio effettuate un tiro di azione o eludete un attacco. Questo cerchio dura finché l'ultimo gettone non viene rimosso o finché non esci dal cerchio.

@@ -7,6 +7,8 @@ Hai scelto il percorso della Strega.
 
 Le streghe comunicano con gli spiriti degli antenati e le forze elementali. Attraverso incantesimi, talismani e macabre fatture (hex), modellano la realtà.
 
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), «WITCH» (`GdR_txt/DaggerHeart/Daggerheart_Hope_and_Fear_Interactive_Book.txt`, r.943-1006); ripreso nell'SRD 2.0 (`GdR_txt/DaggerHeart/DH_SRD_2_2026_08_25.txt`, r.2810-2865). Traduzione Vault: non esiste una resa ufficiale ITA; il blocco «TRATTI/ARMA/ARMATURA SUGGERITI» non è attestato in queste fonti (forma convenzione Vault).
+
 ---
 - **DOMINI -** [[Saggezza]] & [[Terrore]]
 - **EVASIONE INIZIALE -** 10

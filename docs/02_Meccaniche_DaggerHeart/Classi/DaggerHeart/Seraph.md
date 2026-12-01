@@ -7,6 +7,8 @@ Hai scelto il percorso del Consacrato.
 
 I serafini sono guerrieri celesti imbevuti di potere divino, scelti dalle divinità per amministrare la guarigione o scatenare la punizione sacra sui nemici.
 
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «CONSACRATO» (EN *Seraph*) (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.2243-2284).
+
 ---
 - **DOMINI -** [[Splendore]] & [[Valore]]
 - **EVASIONE INIZIALE -** 9

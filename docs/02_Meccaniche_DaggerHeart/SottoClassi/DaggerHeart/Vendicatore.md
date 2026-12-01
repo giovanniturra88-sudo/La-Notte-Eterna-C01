@@ -14,20 +14,22 @@ tratto_incantatore:
 *Sottoclasse della classe:* [[Guardian]]
 *Tratto da Incantatore:* **Nessuno (No Spellcast)**
 
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «GUARDIANO — VENDICATORE» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.3220-3240).
+
 ## Descrizione e Focus
 Annichilire chiunque osi attaccare te o ferire i tuoi protetti.
 
 ## Caratteristica di Fondazione (Foundation)
-**A Proprio Agio (At Ease):**
-Ottieni uno slot di Stress aggiuntivo permanente alla creazione del personaggio.
+**A Suo Agio (At Ease):**
+Guadagni una Casella Stress aggiuntiva permanente alla creazione del personaggio.
 
 **Vendetta (Revenge):**
-Quando un avversario entro distanza di Mischia ha successo in un attacco contro di te, puoi marcare 2 Stress per costringere l'attaccante a marcare un Punto Ferita.
+Quando un avversario entro distanza di Mischia riesce a sferrare un attacco contro di te, puoi marcare 2 Stress per costringere l'attaccante a subire un Punto Ferita.
 
 ## Caratteristica di Specializzazione (Specialization)
-**Atto di Rappresaglia (Act of Reprisal):**
-Quando un avversario danneggia un alleato entro distanza di Mischia, guadagni un bonus di +1 alla tua Competenza per il tuo prossimo attacco andato a segno contro quell'avversario.
+**Rappresaglia (Act of Reprisal):**
+Quando un avversario danneggia un alleato entro distanza di Mischia, ottieni un bonus di +1 alla tua Competenza per il tuo prossimo attacco riuscito contro quell'avversario.
 
 ## Caratteristica di Maestria (Mastery)
 **Nemesi (Nemesis):**
-Spendi 2 Speranze per designare una creatura come tua **Nemesi** fino al tuo prossimo riposo. Quando effettui un attacco contro la tua Nemesi, puoi scambiare i risultati dei tuoi dadi di Speranza e Paura. Puoi avere una sola Nemesi attiva alla volta.
+Spendi 2 Speranze per **Dare Priorità** a un avversario fino al tuo prossimo riposo. Quando effettui un attacco contro l'avversario a cui hai dato Priorità, puoi scambiare i risultati dei Dadi Speranza e Paura. Puoi Dare Priorità a un solo avversario alla volta.

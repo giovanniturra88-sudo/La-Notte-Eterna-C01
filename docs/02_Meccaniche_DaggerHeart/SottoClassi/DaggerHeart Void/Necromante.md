@@ -15,6 +15,8 @@ La Necromanzia consente al Summoner di rianimare e controllare spiriti e corpi d
 
 - **TRATTO DA INCANTATORE:** Conoscenza
 
+> **Fonte:** *DaggerHeart Void* — materiale di terze parti (non ufficiale); il testo sorgente non è presente in `GdR_txt/`, la scheda è una traduzione Vault.
+
 ---
 
 ### CARATTERISTICHE DI FONDAZIONE

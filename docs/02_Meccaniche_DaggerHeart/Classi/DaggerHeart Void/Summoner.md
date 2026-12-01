@@ -7,6 +7,8 @@ Hai scelto il percorso dell'Evocatore.
 
 Gli Evocatori sono incantatori occulti che aprono varchi planari per evocare e comandare spiriti del destino, non morti o entità angeliche affinché combattano per loro.
 
+> **Fonte:** *DaggerHeart Void* — materiale di terze parti (non ufficiale); il testo sorgente non è presente in `GdR_txt/`, la scheda è una traduzione Vault.
+
 ---
 - **DOMINI -** [[Sangue]] & [[Splendore]]
 - **EVASIONE INIZIALE -** 10

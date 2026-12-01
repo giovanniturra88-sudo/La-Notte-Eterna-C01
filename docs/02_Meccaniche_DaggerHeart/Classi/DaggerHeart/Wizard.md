@@ -7,6 +7,8 @@ Hai scelto il percorso del Mago.
 
 I maghi acquisiscono e affinano poteri magici immensi attraverso lo studio accademico, l'uso di grimoiri, rune e complessi trattati arcani.
 
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «MAGO» (EN *Wizard*) (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.3411-3478).
+
 ---
 - **DOMINI -** [[Codice]] & [[Splendore]]
 - **EVASIONE INIZIALE -** 11
@@ -27,7 +29,7 @@ Scegli tra la sottoclasse [[Scuola della Conoscenza]] o [[Scuola della Guerra]].
 
 # Caratteristiche di Classe
 **_Prestidigitazione:_** Puoi eseguire piccoli effetti magici innocui e sottili a piacimento (cambiare colore a un oggetto, accendere una candela, riparare un piccolo oggetto).
-**_Segni Misteriosi (Strange Patterns):_** Scegli un numero tra 1 e 12. Quando lanci quel numero su un Dado Dualità, ottieni 1 Sferzata di Speranza o rimuovi 1 Stress. Puoi cambiare il numero durante un riposo lungo.
+**_Segni Misteriosi (Strange Patterns):_** Scegli un numero tra 1 e 12. Quando lanci quel numero su un Dado Dualità, guadagni 1 Speranza o rimuovi 1 Stress. Puoi cambiare il numero durante un riposo lungo.
 
 # Domande di Sfondo
 _Rispondi a una qualsiasi delle seguenti domande di background._

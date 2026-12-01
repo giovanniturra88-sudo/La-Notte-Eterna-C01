@@ -14,11 +14,13 @@ tratto_incantatore: Presenza
 *Sottoclasse della classe:* [[Bard]]
 *Tratto da Incantatore:* **Presenza (Presence)**
 
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «ORATORE» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.2163-2190).
+
 ## Descrizione e Focus
 Utilizzare giochi di parole arguti, dialoghi accattivanti e discorsi capaci di dominare la mente e ispirare le masse.
 
 ## Caratteristica di Fondazione (Foundation)
-**Discorso Incoraggiante (Rousing Speech):**
+**Discorso Ispiratore (Rousing Speech):**
 Una volta per riposo lungo, puoi tenere un discorso accorato e stimolante. Tutti gli alleati entro distanza Lontana cancellano 2 Stress.
 
 **Cuore di Poeta (Heart of a Poet):**

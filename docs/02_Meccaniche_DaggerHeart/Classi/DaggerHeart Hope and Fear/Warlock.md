@@ -3,9 +3,11 @@ type: Classe
 source: DaggerHeart Hope and Fear
 ---
 
-Hai scelto il percorso dello Stregone.
+Hai scelto il percorso del Warlock.
 
-Gli stregoni stipulano patti sacrileghi con potenti patroni celesti, fatati o abissali in cambio di una magia occulta, sinistra e manipolatrice.
+I warlock stipulano patti sacrileghi con potenti patroni celesti, fatati o abissali in cambio di una magia occulta, sinistra e manipolatrice.
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), «WARLOCK» (`GdR_txt/DaggerHeart/Daggerheart_Hope_and_Fear_Interactive_Book.txt`, r.731-805); ripreso nell'SRD 2.0 (`GdR_txt/DaggerHeart/DH_SRD_2_2026_08_25.txt`, r.2468-2524). Traduzione Vault: non esiste una resa ufficiale ITA; il blocco «TRATTI/ARMA/ARMATURA SUGGERITI» non è attestato in queste fonti (forma convenzione Vault).
 
 ---
 - **DOMINI -** [[Terrore]] & [[Grazia]]
@@ -30,7 +32,7 @@ Scegli tra la sottoclasse [[Patto dell'Infinito]] o [[Patto dell'Ira]].
 **_Favore:_** Inizi con 3 Favori. Puoi compiere un rito di tributo durante un riposo per riguadagnare Favori pari al tuo tratto da Incantatore. Inoltre, quando hai successo con Speranza su un tiro d'azione, puoi scegliere di guadagnare un Favore al posto di una Speranza.
 
 # Esempi di Sfera d'Influenza
-Ambizione, Artisti, Caos, Oscurità, Morte, Giocatori d'azzardo, Onore, Giustizia, Leader, Amore, Misericordia, Mischief, Natura, Protettori, Vendetta, Studiosi, Segreti, Soldati, Forza, Viaggiatori, Tricchi, Verità, Guerra, Saggezza.
+Ambizione, Artisti, Caos, Oscurità, Morte, Giocatori d'azzardo, Onore, Giustizia, Leader, Amore, Misericordia, Dispetti, Natura, Protettori, Vendetta, Studiosi, Segreti, Soldati, Forza, Viaggiatori, Imbroglioni, Verità, Guerra, Saggezza.
 
 # Domande di Sfondo
 _Rispondi a una qualsiasi delle seguenti domande di background._

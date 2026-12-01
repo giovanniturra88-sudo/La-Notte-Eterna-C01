@@ -7,6 +7,8 @@ Hai scelto il percorso del Combattente.
 
 I combattenti sono esperti del combattimento corpo a corpo senz'armi. Trasformano i propri corpi in armi d'acciaio, sferrando pugni e calci con potenza micidiale.
 
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), «BRAWLER» (`GdR_txt/DaggerHeart/Daggerheart_Hope_and_Fear_Interactive_Book.txt`, r.423-491); ripreso nell'SRD 2.0 (`GdR_txt/DaggerHeart/DH_SRD_2_2026_08_25.txt`, r.916-995). Traduzione Vault: non esiste una resa ufficiale ITA; il blocco «TRATTI/ARMA/ARMATURA SUGGERITI» non è attestato in queste fonti (forma convenzione Vault).
+
 ---
 - **DOMINI -** [[Valore]] & [[Ossa]]
 - **EVASIONE INIZIALE -** 10

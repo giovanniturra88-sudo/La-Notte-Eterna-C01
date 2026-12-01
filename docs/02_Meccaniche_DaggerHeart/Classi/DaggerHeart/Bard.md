@@ -7,6 +7,8 @@ Hai scelto il percorso del Bardo.
 
 I bardi sono i maestri della captazione e del fascino in tutti i regni. Esperti in canti, esibizioni, storie e giochi di parole, prosperano nelle situazioni sociali e sanno ispirare i compagni sul campo di battaglia.
 
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «BARDO» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.2120-2155).
+
 ---
 - **DOMINI -** [[Grazia]] & [[Codice]]
 - **EVASIONE INIZIALE -** 10

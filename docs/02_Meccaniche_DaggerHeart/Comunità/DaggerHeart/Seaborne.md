@@ -8,6 +8,8 @@ source: DaggerHeart
 
 Far parte di una comunità seaborne significa aver vissuto su o vicino a un grande specchio d'acqua. Le comunità seaborne sono costruite, sia fisicamente che culturalmente, attorno alle acque specifiche che chiamano casa. Alcuni di questi gruppi vivono lungo la riva, costruendo porti per la gente del posto e per i viaggiatori. Questi porti fungono da centri di commercio, attrazioni turistiche o anche solo da luogo sicuro dove riposare il capo dopo settimane di viaggio. Altri seaborne vivono sull'acqua in piccole barche o grandi navi, con l'idea di "casa" che comprende una nave e il suo equipaggio, piuttosto che una qualsiasi massa di terraferma. Qualunque sia la loro esatta ubicazione, le comunità seaborne sono strettamente legate alle maree dell'oceano e alle creature che le abitano. I Seaborne imparano a pescare in giovane età e si allenano dalla nascita a trattenere il respiro e nuotare anche nelle acque più tempestose. Gli individui di questi gruppi sono molto ricercati per le loro abilità marinare, e molti diventano capitani di navi, sia all'interno della propria comunità, sia lavorando per altri, sia alla guida di una potente operazione navale.
 
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «MARITTIMA» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.4693-4714); *Daggerheart — Carte Stampabili 1.1* (ITA), carta «Marittima» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Carte Stampabili 1.1.txt`, r.1133, 1137-1144). Nomi ufficiali ITA: comunità **Marittima**, privilegio **Sentire la Marea**.
+
 _I Seaborne sono spesso franchi, collaborativi, esuberanti, fieri, risoluti e temprati._
 
 ### TRATTO DI COMUNITÀ
