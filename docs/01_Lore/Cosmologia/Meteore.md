@@ -26,7 +26,7 @@ Le singole meteore mantengono il proprio grado di rarità e il valore narrativo 
 - un effetto numerico permanente deve essere trasformato in Vantaggio, resistenza, una casella temporanea o un uso limitato;
 - cariche e usi vanno convertiti in uso per scena, per riposo o in gettoni esplicitamente tracciabili;
 - le Difficoltà fisse sono stabilite dal GM in base alla situazione;
-- le creature restano Avversari Daggerheart e non usano riduzioni automatiche a una Mossa di Morte, azioni multiple o bonus di sistema esterni;
+- le creature restano Avversari Daggerheart e non usano riduzioni automatiche a una Mossa finale, azioni multiple o bonus di sistema esterni;
 - effetti catastrofici, desideri e alterazioni permanenti richiedono sempre un costo, una vulnerabilità o una conseguenza narrativa.
 
 Una meteora resta utilizzabile solo dopo la rimozione dei residui legacy; fino ad allora il suo `status` resta `Da adattare`.

@@ -23,6 +23,7 @@ type: Indice
 
 ## 🔗 Collegamenti Rapidi
 - **Indici — Giocatore**: [[Indice Origine]] · [[Indice Comunità]] · [[Indice Classi]] · [[Indice SottoClassi]] · [[Indice Domini]]
+- **Indici — Regole e meccanismi**: [[Indice Regole e Meccanismi]] · [[Indice Glossario]] · [[Indice Trasformazioni]] · [[Indice Forme Bestiali]] · [[Indice Regole di Casa]] · [[Indice Vera Magia]]
 - **Indici — Equipaggiamento**: [[Indice Armi]] · [[Indice Armature]] · [[Indice Oggetti e Consumabili]]
 - **Indici — Master**: [[Indice Luoghi]] · [[Indice NPC]] · [[Indice Artefatti]]
 - **Lore**: [[Neir]] · [[Notte Eterna]]

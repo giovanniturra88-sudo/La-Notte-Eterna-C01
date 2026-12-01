@@ -32,7 +32,7 @@ Una volta per riposo lungo devi nutrirti di sangue da una creatura consenziente,
 
 - Non hai bisogno di nutrirti con cibo comune e acqua.
 - Riduci di una casella il primo danno necrotico subito durante ogni scena.
-- Non puoi rigenerarti spontaneamente da un evento che dovrebbe risolversi con una Mossa di Morte senza esplicito intervento del Sangue del Primo o del GM.
+- Non puoi rigenerarti spontaneamente da un evento che dovrebbe risolversi con una Mossa finale senza esplicito intervento del Sangue del Primo o del GM.
 
 ### Vulnerabilità e divieti
 

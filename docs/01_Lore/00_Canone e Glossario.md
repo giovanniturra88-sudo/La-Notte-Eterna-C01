@@ -11,6 +11,8 @@ status: Canonico
 
 Questa nota stabilisce le convenzioni da applicare a nuove note e successive revisioni del vault. Non sostituisce automaticamente il testo esistente: le conversioni devono essere eseguite in revisioni controllate.
 
+> **Fonte:** convenzioni di progetto in `04-CONVERSION.md` (SCELTE DI CONVERSIONE CONSOLIDATE e mappatura D&D→Daggerheart) e `05-EN-ITA.md` (glossario ufficiale EN→IT, fonte unica dei termini); per la terminologia, *Daggerheart — Manuale Base 1.2* (ITA) (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`). Le decisioni canoniche di campagna sono quelle registrate in questa nota.
+
 ## Ordine di autorità
 
 In caso di conflitto, il canone ha il seguente ordine:
