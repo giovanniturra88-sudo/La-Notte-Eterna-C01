@@ -7,6 +7,8 @@ status: Da verificare
 Molti studiosi e teologi hanno vanamente cercato, consultando tomi polverosi e oracoli, di scoprire come sia nato il fenomeno del vampirismo.
 Recentemente, nella Biblioteca Reale di [[Azkabel]] gli studiosi hanno scoperto un libricino polveroso intitolato Avventure nei Piani. Il diario, scritto da un anonimo [[06_Materiale_Notte_Eterna/Origine/Wiloi|Wiloi]] intorno al 500 E.S., racconta le peripezie di un giovane mago tra i piani della [[Dimensione della Materia]]. Il resoconto più importante è quello conclusivo, che salta immediatamente all'occhio del lettore: se il resto del tomo è scritto in uno stile elegante e sicuro, quest'ultimo brano presenta una forma stentata, quasi come se il mago fosse caduto vittima di una malattia degenerativa.
 
+> **Fonte (homebrew LNE→DH):** adattamento da *La Notte Eterna — Manuale Base* (D&D 5e), «Vampirismo» (`GdR_txt/NE_DnD/jul-03_LNE-B-CBKI_Manuale-base_ebook.txt`, r.2445-2600: lore, «Vampiro» e «Tratti del Vampiro») alle regole di *Daggerheart* (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.6082-6150 Tiri Reazione; r.6170-6210 Vantaggio e Svantaggio; r.5475 e 5515-5528 Stress; r.6693-6700 Riposo Lungo; r.6326-6350 Condizioni) e alla trasformazione **Vampire** di *Daggerheart: Hope & Fear* (EN) (`GdR_txt/DaggerHeart/Daggerheart_Hope_and_Fear_Interactive_Book.txt`, r.2251-2300). Non è materiale ufficiale Daggerheart.
+
 *«... La lugubre natura di quel piano ha sconvolto la mia ragione. Ripenso spesso al vento che scuoteva quel mondo: esso urla nella mia testa segreti che non voglio conoscere.»*
 *«L'esperienza mi ha cambiato per sempre. Non riesco a bere né a mangiare. Mi sono rinchiuso in laboratorio nella speranza di sfuggire alla molesta luce del sole. I miei occhi si sono abituati al buio assoluto; colgo particolari di cui prima non conoscevo neppure l'esistenza.»*
 *«Mi desto al tramonto. Ho un terribile presentimento. Non riesco a zittire le urla nella mia testa!» «Questa notte ho finalmente compreso. Le tenebre di quel mondo mi hanno reso un'ombra fatta di carne. Devo nutrirmi della vita al suo stadio primordiale: il sangue è la linfa che alimenta i miei nuovi e incredibili poteri.»*
@@ -32,7 +34,7 @@ Una volta prima di un tiro d'azione o di reazione puoi spendere 1 Gettone Sangue
 
 ### Fame
 
-Quando termini un riposo lungo senza Gettoni Sangue, marca **1 Stress**. Se lo *Stress* è già pieno, la fame non attiva una Mossa della Morte: il GM introduce una complicazione di caccia, debolezza o perdita di controllo.
+Quando termini un riposo lungo senza Gettoni Sangue, marca **1 Stress**. Se lo *Stress* è già pieno, la fame non attiva una Mossa finale: il GM introduce una complicazione di caccia, debolezza o perdita di controllo.
 
 ### Vulnerabilità scelta
 

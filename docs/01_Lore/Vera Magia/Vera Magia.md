@@ -13,6 +13,8 @@ aliases:
 
 Il sistema di **Nebvarasa** è sorretto dalla **Vera Magia**, un'antica forza primordiale che trascende ogni altra fonte di potenziale nelle [[Dimensione dello Spirito]] e nella [[Dimensione della Materia]]. La Vera Magia penetra qualsiasi barriera o effetto di soppressione magica ordinario.
 
+> **Fonte (homebrew LNE→DH):** adattamento da *La Notte Eterna — Manuale Base* (D&D 5e), «Vera Magia» (`GdR_txt/NE_DnD/jul-03_LNE-B-CBKI_Manuale-base_ebook.txt`, r.21664-21712: fonti del Fuoco Segreto, Rengaria, origine dei draghi, apprendimento) alle regole di *Daggerheart* (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.5868-5885 Tiro Incantesimo; r.2090-2092 Tratto da Incantatore; r.1205-1214 e 5300-5306 Speranza; r.5475 e 5515-5528 Stress; r.5387-5400 Punti Ferita e Soglie di Danno). Non è materiale ufficiale Daggerheart.
+
 ---
 
 ## 🌋 Le Fonti di Vera Magia

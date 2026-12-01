@@ -10,6 +10,8 @@ status: Da adattare
 
 # Vera Magia - Livello 6
 
+> **Fonte (homebrew LNE→DH):** adattamento da *La Notte Eterna — Manuale Base* (D&D 5e), «Vera Magia di 6° livello» (`GdR_txt/NE_DnD/jul-03_LNE-B-CBKI_Manuale-base_ebook.txt`, r.22409-22567: Circolo della Furia Terrestre, Cuore del Caos Elementale, Marchio della Luna Crescente, Reale Miraggio di Sagister, Superba Infusione Arcana) alle regole di *Daggerheart* (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.5868-5885 Tiro Incantesimo; r.1205-1214 Speranza; r.5475 e 5515-5528 Stress; r.6082-6150 Tiri Reazione; r.6170-6210 Vantaggio e Svantaggio; r.6326-6350 Condizioni). Non è materiale ufficiale Daggerheart.
+
 ### Circolo della Furia Terrestre
 * **Livello:** 6
 * **Costo:** 2 Speranze
@@ -38,7 +40,7 @@ Carichi di energia primordiale un cuore organico. Ingerendolo, riduci di una cas
 ### Marchio della Luna Crescente
 * **Livello:** 6
 * **Costo:** 2 Speranze
-* **Tiro d'Attacco / Magia:** Tiro Incantesimo
+* **Tiro:** Incantesimo
 * **Durata:** fino al termine della scena
 * **Gittata:** Lontana
 

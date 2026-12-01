@@ -6,6 +6,9 @@ status: Da verificare
 
 # Ispirazione Divina
 Su [[Neir]] le divinità non sono entità astratte e indifferenti alla sorte mortale. La loro stessa esistenza dipende dal grado di devozione di cui godono: maggiore il numero di fedeli, più grande la fonte di energia da cui possono attingere per combattere la [[Guerra Celeste]]. Parte di questo potere viene a sua volta utilizzato per esaudire le preghiere dei fedeli attraverso benedizioni e miracoli, innescando così un legame tra [[Dimensione dello Spirito]] e [[Dimensione della Materia]].
+
+> **Fonte (homebrew LNE→DH):** adattamento da *La Notte Eterna — Manuale Base* (D&D 5e), «Ispirazione Divina» (`GdR_txt/NE_DnD/jul-03_LNE-B-CBKI_Manuale-base_ebook.txt`, r.1377-1525: ottenere e usare l'Ispirazione; Doni Divini r.1531-1621) alle regole di *Daggerheart* (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.6170-6210 Vantaggio e Svantaggio; r.6082-6150 Tiri Reazione; r.5475 e 5515-5528 Stress; r.1205-1214 e 5271-5284 Speranza e Paura; r.6693-6700 Riposo Lungo). Non è materiale ufficiale Daggerheart.
+
 ## Regola homebrew: ottenere Ispirazione Divina
 
 L'Ispirazione Divina è una risorsa personale con un massimo di **6 punti**. Un personaggio ne può accumulare o conservare solo se il culto della propria divinità fa parte del suo concetto di personaggio.

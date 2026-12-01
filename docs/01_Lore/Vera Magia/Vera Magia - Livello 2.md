@@ -10,6 +10,8 @@ status: Da adattare
 
 # Vera Magia - Livello 2
 
+> **Fonte (homebrew LNE→DH):** adattamento da *La Notte Eterna — Manuale Base* (D&D 5e), «Vera Magia di 2° livello» (`GdR_txt/NE_DnD/jul-03_LNE-B-CBKI_Manuale-base_ebook.txt`, r.21828-21949: Funghi Salutari di Iliar, Pelle Arcana, Lama Lunare, Ruota di Fiamme, Vera Scurovisione) alle regole di *Daggerheart* (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.5868-5885 Tiro Incantesimo; r.1205-1214 Speranza; r.5475 e 5515-5528 Stress; r.6082-6150 Tiri Reazione; r.6170-6210 Vantaggio e Svantaggio; r.6326-6350 Condizioni). Non è materiale ufficiale Daggerheart.
+
 ### Funghi Salutari di Iliar
 * **Livello:** 2
 * **Costo:** 1 Speranza
@@ -62,7 +64,7 @@ Evochi una ruota infuocata. Se colpisci una creatura a distanza Lontana, infligg
 ### Vera vede nel buio
 * **Livello:** 2
 * **Costo:** 1 Speranza
-* **Tiro d'Attacco / Magia:** Automatico
+* **Tiro:** Automatico
 * **Durata:** Fino al prossimo Riposo Breve/Lungo
 * **Gittata:** Personale
 

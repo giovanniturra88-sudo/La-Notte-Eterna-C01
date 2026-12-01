@@ -10,6 +10,8 @@ status: Da adattare
 
 # Vera Magia - Livello 4
 
+> **Fonte (homebrew LNE→DH):** adattamento da *La Notte Eterna — Manuale Base* (D&D 5e), «Vera Magia di 4° livello» (`GdR_txt/NE_DnD/jul-03_LNE-B-CBKI_Manuale-base_ebook.txt`, r.22089-22255: Dardo Incantato Superiore, Miraggio Lunare, Raggio Vulcanico, Sfera Mentale di Najestarr, Suprema Illusione di Sagister) alle regole di *Daggerheart* (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.5868-5885 Tiro Incantesimo; r.1205-1214 Speranza; r.5475 e 5515-5528 Stress; r.6082-6150 Tiri Reazione; r.6170-6210 Vantaggio e Svantaggio; r.6326-6350 Condizioni). Non è materiale ufficiale Daggerheart.
+
 ### Dardo Incantato Superiore
 * **Livello:** 4
 * **Costo:** 2 Speranze
