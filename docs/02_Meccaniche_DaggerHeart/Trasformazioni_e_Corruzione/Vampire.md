@@ -1,6 +1,13 @@
+---
+type: Trasformazione
+source: DaggerHeart Hope and Fear
+---
+
 # Vampiro (Vampire)
 
 I Vampiri sono creature non morte con affilate zanne che si nutrono del sangue dei vivi. Non nascono, ma vengono creati: "sireati" da un altro vampiro attraverso un morso e uno scambio di sangue, trasformati attraverso rituali occulti, esperimenti alchemici o cambi misteriosi. Poiché quelli che diventano vampiri muoiono e tornano come entità soprannaturali, devono consumare il sangue — l'essenza vitale — degli altri per sopravvivere.
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), «Vampire» (`GdR_txt/DaggerHeart/Daggerheart_Hope_and_Fear_Interactive_Book.txt`, r.2251-2299). La carta **Vampire** non compare nel capitolo Transformations dell'SRD 2.0, che presenta le altre cinque (`GdR_txt/DaggerHeart/DH_SRD_2_2026_08_25.txt`, r.4274-4633); nello stesso SRD la trasformazione è però richiamata in «The Hunt» (`GdR_txt/DaggerHeart/DH_SRD_2_2026_08_25.txt`, r.27452-27524). Traduzione Vault: non esiste una resa ufficiale ITA.
 
 A prima vista, molti vampiri sono indistinguibili dai membri tipici della loro stirpe. Oltre alle loro caratteristiche zanne, la vampiricità può influenzarli in molti modi sottili o evidenti: pelle giallastra, vene visibili, occhi che brillano nel buio, o in alcuni casi, bellezza potenziata. A seconda della natura della loro origine vampirica, gli individui possono fermare l'invecchiamento al momento della trasformazione e rimanere vibranti e potenti molto più a lungo dei loro coetanei che sono caduti agli strali del tempo.
 

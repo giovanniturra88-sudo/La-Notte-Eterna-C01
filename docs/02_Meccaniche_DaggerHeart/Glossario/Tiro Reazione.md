@@ -6,7 +6,9 @@ source: DaggerHeart
 
 # Tiro Reazione
 
-Il tiro difensivo che un bersaglio effettua contro una Difficoltà quando subisce un effetto che richiede di resistere (es. Tiro Reazione di Agilità). Equivale ai tiri salvezza di D&D.
+Tiro in risposta a un attacco o a un pericolo, che rappresenta il tentativo di evitare o resistere all'effetto. Il GM indica il tratto da usare (es. Tiro Reazione di Agilità) e si tira come un normale Tiro Azione, ma i Tiri Reazione non generano Speranza né Paura e gli alleati non possono aiutarvi. Con un successo critico si ignorano gli effetti che si sarebbero subiti, senza però rimuovere Stress né guadagnare Speranza; gli avversari effettuano i Tiri Reazione tirando un d20.
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «Tiri Reazione» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.6088-6089, 6123-6147); cfr. «Tiri Reazione degli Avversari» (r.14730-14739).
 
 ## Voci correlate
 - [[Difficoltà]]

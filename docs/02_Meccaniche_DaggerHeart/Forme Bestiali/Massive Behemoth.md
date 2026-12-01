@@ -8,6 +8,8 @@ tier: 4
 
 **_Rango 4_** _(Elefante, Mammut, Rinoceronte, ecc.)_
 
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «OPZIONI DI FORMA BESTIALE — RANGO 4: Mastodonte Colossale» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.2873-2901); cfr. *Daggerheart SRD 2.0* (EN) (`GdR_txt/DaggerHeart/DH_SRD_2_2026_08_25.txt`, r.1633-1665) = *Core Book* (EN) (`GdR_txt/DaggerHeart/Daggerheart_Core_Book_-_Full_Art_Cards_-_9-09-25.txt`, r.35570-35610).
+
 - **Bonus di Tratto:** Forza +3
 - **Bonus di Evasione:** Evasione +1
 - **Attacco:** Mischia Forza d12+12 fisici

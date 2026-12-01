@@ -1,6 +1,13 @@
+---
+type: Trasformazione
+source: DaggerHeart Hope and Fear
+---
+
 # Nonmorto Risvegliato (Reanimated)
 
 I Risvegliati sono cadaveri riportati in vita. Sia attraverso un incantesimo, un rituale sacro, esperimenti arcani o altri metodi innaturali, questi mortali sono tornati dalla morte come non-morti e sono vincolati ai loro corpi in decomposizione. I nuovi Risvegliati sembrano, il più delle volte, membri tipici della loro stirpe, ma col tempo devono rattoppare e riparare i loro corpi con ossa, carne e altri materiali raccolti da creature recentemente decedute.
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), «Reanimated» (`GdR_txt/DaggerHeart/Daggerheart_Hope_and_Fear_Interactive_Book.txt`, r.2096-2147); ripreso nell'SRD 2.0 (`GdR_txt/DaggerHeart/DH_SRD_2_2026_08_25.txt`, r.4428-4512). Traduzione Vault: non esiste una resa ufficiale ITA.
 
 Alcuni usano ago, filo ed erbe per riparare le ferite, altri usano magia per incorporare questi materiali in sé stessi. Le storie descrivono molti Risvegliati come aventi una durabilità aumentata o, in alcuni casi, immunizzazione al dolore. Questo può essere vero per alcuni, ma molti sperimentano una prolungata agonia — sia dagli echi fisici della loro stessa morte, dal disagio di muovere un corpo in decomposizione, dalla difficoltà di controllare le parti amalgamate, o dall'angoscia mentale di essere stati strappati con la forza alla morte in una seconda vita.
 

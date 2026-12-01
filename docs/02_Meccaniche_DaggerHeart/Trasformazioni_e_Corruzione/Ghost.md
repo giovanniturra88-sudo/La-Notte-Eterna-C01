@@ -1,6 +1,13 @@
+---
+type: Trasformazione
+source: DaggerHeart Hope and Fear
+---
+
 # Fantasma (Ghost)
 
-I Fantasmi sono gli spiriti dei viventi che sono vincolati al Piano Mortale. Possono essere evocati dopo la morte attraverso riti necromantici, esperimenti alchemici, o la disperazione di un caro. Alcuni possono non aver mai attraversato il velo della morte, specialmente quelli che hanno incontrato una fine orribile, sono stati uccisi con un'arma maledetta, o sono morti in un luogo di potere.
+I Fantasmi sono gli spiriti dei morti che sono vincolati al Piano Mortale. Possono essere evocati dopo la morte attraverso riti necromantici, esperimenti alchemici, o la disperazione di un caro. Alcuni possono non aver mai attraversato il velo della morte, specialmente quelli che hanno incontrato una fine orribile, sono stati uccisi con un'arma maledetta, o sono morti in un luogo di potere.
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), «Ghost» (`GdR_txt/DaggerHeart/Daggerheart_Hope_and_Fear_Interactive_Book.txt`, r.2021-2084); ripreso nell'SRD 2.0 (`GdR_txt/DaggerHeart/DH_SRD_2_2026_08_25.txt`, r.4331-4422). Traduzione Vault: non esiste una resa ufficiale ITA.
 
 Perché occupano lo spazio tra vita e morte, un fantasma può spostarsi tra il fisico e lo spettrale, e a volte attraversare oggetti solidi. Alcuni fantasmi sono quasi indistinguibili dai viventi, altri emanano aure spettrali, appaiono desaturati in colore, o portano evidenze fisiche della loro causa di morte.
 

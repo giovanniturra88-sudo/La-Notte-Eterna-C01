@@ -6,7 +6,9 @@ source: DaggerHeart
 
 # Ruolo
 
-Il ruolo tattico di un avversario (Bruto, Orda, Condottiero, Seguace, Tiratore, Sicario, Controparte, Solitario, Avversario Base, Supporto) usato per pianificare gli scontri e il costo in Punti Battaglia.
+Il ruolo tattico di un avversario (in italiano ufficiale **tipo di avversario**): Bruto, Orda, Condottiero, Seguace, Tiratore, Sicario, Controparte, Solitario, Avversario Base, Supporto. Serve a pianificare gli scontri e il costo in Punti Battaglia.
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «Tipi di Avversari» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.17580-17601); cfr. «Guida alla Battaglia» e «Spendere i Punti Battaglia» (r.17882-17894, 17919-17930).
 
 ## Costi in Punti Battaglia
 

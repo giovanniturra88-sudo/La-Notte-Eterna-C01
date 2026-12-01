@@ -6,6 +6,8 @@ source: DaggerHeart
 
 La Grazia è il dominio del **carisma.** Attraverso racconti entusiasmanti, incantesimi affascinanti o una cortina di menzogne, chi canalizza questo potere definisce le realtà dei propri avversari, piegando la percezione alla propria volontà. La Grazia offre ai suoi portatori magnetismo grezzo e padronanza del linguaggio. Il dominio della Grazia può essere utilizzato dalle classi [[Bard]], [[Rogue]] e [[Warlock]].
 
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «DOMINIO DELLA GRAZIA» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.31438-31749); per la classe [[Warlock]]: *Daggerheart: Hope & Fear* (EN), «DOMAINS — Dread and Grace» (`GdR_txt/DaggerHeart/Daggerheart_Hope_and_Fear_Interactive_Book.txt`, r.748-749); elenco e livelli delle 21 carte verificati su `02_Meccaniche_DaggerHeart/Abilità/DaggerHeart/`.
+
 ### CARTE DEL DOMINIO
 
 | **Livello** | **Opzione 1**             | **Opzione 2**               | **Opzione 3**            |

@@ -1,6 +1,13 @@
+---
+type: Trasformazione
+source: DaggerHeart Hope and Fear
+---
+
 # Demiurgo (Demigod)
 
-I demigod sono creature mortali le cui vene scorrono con il sangue degli dèi. Tipicamente ottengono il loro potere dalla parentela divina, compiendo un'impresa incredibile, o ricevendo un dono da un dio. Molti demigod appaiono come un membro tipico della loro stirpe mortale, ma tutti possiedono una sottile luminosità e un bagliore negli occhi. Sono inoltre noti per avere pelle perlacea o metallica, e potrebbero crescere di dimensioni o ottenere caratteristiche fisiche legate al loro potere quando questo si rivela. Poiché condividono il sangue di una Divinità Debole, un Dio Dimenticato, un Nuovo Dio o qualsiasi altra divinità, nessun due demigod si somigliano.
+I demigod sono creature mortali le cui vene scorrono con il sangue degli dèi. Tipicamente ottengono il loro potere dalla parentela divina, compiendo un'impresa incredibile, o ricevendo un dono da un dio. Molti demigod appaiono come un membro tipico della loro stirpe mortale, ma tutti possiedono una sottile luminosità e un bagliore negli occhi. Sono inoltre noti per avere pelle perlacea o metallica, e potrebbero crescere di dimensioni o ottenere caratteristiche fisiche legate al loro potere quando questo si rivela. Poiché condividono il sangue di una Divinità Debole, un Dio Dimenticato, un Nuovo Dio o qualsiasi altra divinità, non esistono due demigod uguali.
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), «Demigod» (`GdR_txt/DaggerHeart/Daggerheart_Hope_and_Fear_Interactive_Book.txt`, r.1947-1995); ripreso nell'SRD 2.0 (`GdR_txt/DaggerHeart/DH_SRD_2_2026_08_25.txt`, r.4329-4407). Traduzione Vault: non esiste una resa ufficiale ITA.
 
 I demigod sono dotati di un frammento di potere divino, ma non tutto ciò che un demigod eredita è una benedizione. Sebbene spesso eccellano in compiti per cui sono ben adatti, le aspettative poste su di loro sono spesso difficili e costose da soddisfare.
 

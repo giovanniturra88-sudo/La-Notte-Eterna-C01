@@ -8,6 +8,8 @@ tier: 3
 
 **_Rango 3_** _(Grifone, Sfinge, ecc.)_
 
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «OPZIONI DI FORMA BESTIALE — RANGO 3: Ibrido Leggendario» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.2862-2870); cfr. *Daggerheart SRD 2.0* (EN) (`GdR_txt/DaggerHeart/DH_SRD_2_2026_08_25.txt`, r.1604-1623) = *Core Book* (EN) (`GdR_txt/DaggerHeart/Daggerheart_Core_Book_-_Full_Art_Cards_-_9-09-25.txt`, r.35552-35562).
+
 - **Bonus di Tratto:** Forza +2
 - **Bonus di Evasione:** Evasione +3
 - **Attacco:** Mischia Forza d10+8 fisici

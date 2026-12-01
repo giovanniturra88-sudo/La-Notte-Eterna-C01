@@ -8,10 +8,12 @@ tier: 3
 
 **_Rango 3_** _(Opzioni di Rango 1 Potenziate)_
 
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «OPZIONI DI FORMA BESTIALE — RANGO 3: Bestia Leggendaria» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.2849-2860); cfr. *Daggerheart SRD 2.0* (EN) (`GdR_txt/DaggerHeart/DH_SRD_2_2026_08_25.txt`, r.1587-1602) = *Core Book* (EN) (`GdR_txt/DaggerHeart/Daggerheart_Core_Book_-_Full_Art_Cards_-_9-09-25.txt`, r.35538-35550).
+
 - **Bonus di Tratto:** +1 al tratto usato dalla forma (Evoluto)
 - **Bonus di Evasione:** +2 (Evoluto)
 - **Attacco:** quello della forma scelta (v. Evoluto)
-- **Vantaggi:** attaccare, nuotare, rintracciare
+- **Vantaggi:** quelli della forma scelta (v. Evoluto)
 
 ### CARATTERISTICHE
 

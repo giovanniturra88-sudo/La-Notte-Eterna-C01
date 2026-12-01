@@ -8,6 +8,8 @@ tier: 2
 
 **_Rango 2_** _(Orso, Toro, Alce, ecc.)_
 
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «OPZIONI DI FORMA BESTIALE — RANGO 2: Bestia Possente» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.2731-2776); cfr. *Daggerheart SRD 2.0* (EN) (`GdR_txt/DaggerHeart/DH_SRD_2_2026_08_25.txt`, r.1465-1474) = *Core Book* (EN) (`GdR_txt/DaggerHeart/Daggerheart_Core_Book_-_Full_Art_Cards_-_9-09-25.txt`, r.35432-35445).
+
 - **Bonus di Tratto:** Forza +3
 - **Bonus di Evasione:** Evasione +1
 - **Attacco:** Mischia Forza d10+4 fisici

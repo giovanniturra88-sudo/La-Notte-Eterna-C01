@@ -8,6 +8,8 @@ tier: 2
 
 **_Rango 2_** _(Armadillo, Pangolino, Tartaruga, ecc.)_
 
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «OPZIONI DI FORMA BESTIALE — RANGO 2: Sentinella Corazzata» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.2665-2706); cfr. *Daggerheart SRD 2.0* (EN) (`GdR_txt/DaggerHeart/DH_SRD_2_2026_08_25.txt`, r.1445-1463) = *Core Book* (EN) (`GdR_txt/DaggerHeart/Daggerheart_Core_Book_-_Full_Art_Cards_-_9-09-25.txt`, r.35370-35430).
+
 - **Bonus di Tratto:** Forza +1
 - **Bonus di Evasione:** Evasione +1
 - **Attacco:** Mischia Forza d8+2 fisici

@@ -8,6 +8,8 @@ tier: 2
 
 **_Rango 2_** _(Cammello, Cavallo, Zebra, ecc.)_
 
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «OPZIONI DI FORMA BESTIALE — RANGO 2: Corridore Potente» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.2667-2718); cfr. *Daggerheart SRD 2.0* (EN) (`GdR_txt/DaggerHeart/DH_SRD_2_2026_08_25.txt`, r.1480-1494) = *Core Book* (EN) (`GdR_txt/DaggerHeart/Daggerheart_Core_Book_-_Full_Art_Cards_-_9-09-25.txt`, r.35372-35413).
+
 - **Bonus di Tratto:** Agilità +1
 - **Bonus di Evasione:** Evasione +2
 - **Attacco:** Mischia Agilità d8+1 fisici

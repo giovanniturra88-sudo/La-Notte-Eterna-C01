@@ -6,6 +6,8 @@ source: DaggerHeart
 
 L'Arcano è il dominio della magia **innata e istintiva**. Chi sceglie questa via si collega alle forze grezze ed enigmatiche dei regni per manipolare sia la propria energia che gli elementi. L'Arcano offre poteri volatili, ma sono incredibilmente potenti quando vengono canalizzati correttamente. Il dominio dell'Arcano può essere utilizzato dalle classi [[Druid]] e [[Sorcerer]].
 
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «DOMINIO DELL'ARCANO» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.30655-30985); elenco e livelli delle 21 carte verificati su `02_Meccaniche_DaggerHeart/Abilità/DaggerHeart/`.
+
 ### CARTE DEL DOMINIO
 
 | **Livello** | **Opzione 1**              | **Opzione 2**                   | **Opzione 3**            |

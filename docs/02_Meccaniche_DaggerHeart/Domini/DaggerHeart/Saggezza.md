@@ -6,6 +6,8 @@ source: DaggerHeart
 
 La Saggezza è il dominio **del mondo naturale.** Coloro che percorrono questa via si connettono al potere senza limiti della terra e delle sue creature per liberare una magia grezza. La Saggezza concede ai suoi seguaci la vitalità di un fiore in fiore e la ferocia di un predatore affamato. Il dominio della Saggezza può essere utilizzato dalle classi [[Druid]], [[Ranger]] e [[Witch]].
 
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «DOMINIO DELLA SAGGEZZA» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.32598-32989); per la classe [[Witch]]: *Daggerheart: Hope & Fear* (EN), «DOMAINS — Sage and Dread» (`GdR_txt/DaggerHeart/Daggerheart_Hope_and_Fear_Interactive_Book.txt`, r.962-963); elenco e livelli delle 21 carte verificati su `02_Meccaniche_DaggerHeart/Abilità/DaggerHeart/`.
+
 ### CARTE DEL DOMINIO
 
 | **Livello** | **Opzione 1**                | **Opzione 2**                 | **Opzione 3**        |

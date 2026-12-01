@@ -1,6 +1,12 @@
+---
+type: Indice
+---
+
 # Trasformazioni e Corruzione
 
 Le Trasformazioni rappresentano cambiamenti specifici o augmentazioni di un personaggio di Daggerheart, spesso attraverso mezzi magici. Le trasformazioni offrono sia un beneficio meccanico che un inconveniente narrativo.
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), «Transformations» e «Granting Transformations» (`GdR_txt/DaggerHeart/Daggerheart_Hope_and_Fear_Interactive_Book.txt`, r.1887-1945; elenco delle sei trasformazioni r.181-183); ripreso nell'SRD 2.0 (`GdR_txt/DaggerHeart/DH_SRD_2_2026_08_25.txt`, r.4274-4327). Traduzione Vault: non esiste una resa ufficiale ITA.
 
 ## Panoramica
 
@@ -12,7 +18,7 @@ Le trasformazioni rappresentano un cambiamento fondamentale del proprio personag
 
 - **Un PC può avere solo UNA trasformazione.**
 - Una carta trasformazione **non conta** contro il limite di carte dominio.
-- Quando un personaggio guadagna una trasformazione, aggiungere la carta al carico come se fosse parte della eredità del personaggio.
+- Quando un personaggio guadagna una trasformazione, aggiungere la carta alla dotazione come se fosse parte dell'eredità del personaggio.
 - Ogni trasformazione include domande per aiutare a sviluppare il concetto del personaggio.
 - Alcune trasformazioni sono più adatte per la creazione del personaggio, altre per sviluppi narrativi durante la campagna.
 
@@ -35,7 +41,7 @@ Le trasformazioni possono essere introdotte in diversi modi:
 
 2. **Attacco del Cattivo**: Una trasformazione come Vampire o Werewolf potrebbe essere guadagnata quando il villain principale della campagna prende di mira un PC con un attacco significativo.
 
-3. **Patto Narrativo**: Una trasformazione come Reanimated o Ghost potrebbe essere guadagnata quando un PC fa uno storico-accelerante bargain in cambio della propria resurrezione.
+3. **Patto Narrativo**: Una trasformazione come Reanimated o Ghost potrebbe essere guadagnata quando un PC stringe un patto che cambia il corso della storia in cambio della propria resurrezione.
 
 4. **Morte e Resurrezione**: Un PC che muore in un luogo di grande magia o fa un patto potrebbe tornare come Ghost o Reanimated.
 
