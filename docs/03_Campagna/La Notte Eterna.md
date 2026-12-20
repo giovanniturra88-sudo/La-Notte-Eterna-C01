@@ -51,7 +51,7 @@ La storyline canonicamente avviata è **[[A01_La_Morte_Strisciante]]**:
 - **Dashboard**: [[Home]]
 - **Lore**: [[Neir]] · [[Notte Eterna]]
 - **Materiale homebrew**: [[06_Materiale_Notte_Eterna]]
-- **Regole di casa**: [[Vampirismo]] · [[Teriantropia]] · [[Ispirazione Divina]]
+- **Regole di casa**: [[Vampirismo]] · [[Teriantropia]] · [[Ispirazione Divina]] · [[Oscurità e Scurovisione]]
 
 ## 📝 Note del Master
 
