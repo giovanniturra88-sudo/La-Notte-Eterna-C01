@@ -43,30 +43,44 @@ Le [[Anima Struggente]] sono una delle minacce più temute dai viaggiatori nella
 - [[Krea]]
 - [[When Angels Cry]]
 
-## Statistiche 5e (da convertire)
-### Statistiche Base
-- **Classe Armatura:** 15 (naturale)
-- **Punti Ferita:** 60 (10d8 + 20)
-- **Velocità:** 9 m, fluttuare 9 m
-- **Tiri Salvezza:** Des +4, Cos +4, Sag +3
-- **Abilità:** Intuizione +3
-- **Resistenze ai Danni:** Contundenti, perforanti e taglienti da attacchi non magici
-- **Immunità alle Condizioni:** Avvelenato, Malattia, Terrorizzato
-- **Sensi:** vede nel buio (18 m), **Percepire:** 11
-- **Linguaggi:** Quello conosciuto in vita, ma può solo farfugliare in maniera sconnessa.
-- **Sfida:** 5 (1.800 PE)
-- **Armi Spettrali:** Gli attacchi dell'[[Anima Struggente]] sono considerati magici.
+## Statistiche Daggerheart
+- **Rango:** 3 (Sicario)
+- **Difficoltà:** 16
+- **Soglie di Danno:** Minore: 8 | Maggiore: 16 | Grave: 30
+- **Punti Ferita:** 6 | **Stress:** 4
+- **Esperienza:** Intuizione +3 (vedi abilità)
+- **Attacchi:** Tocco del Dolore (+3 vs Evasione, 3d8+3 danni magici necrotici)
+- **Tratti e Capacità:**
+  - **Attacchi Spettrali - Azione:** effettua fino a 2 attacchi con il Tocco del Dolore.
+  - **Armi Spettrali - Passiva:** i suoi attacchi sono considerati magici.
+  - **Sguardo dell'Angoscia - Azione:** un bersaglio visibile entro distanza Ravvicinata effettua un Tiro Reazione di Presenza (13) o subisce 3d6 danni magici psichici e svantaggio ai tiri d'attacco e alle prove per 1 minuto; può ripetere il tiro alla fine di ogni suo turno.
+  - **Farfugliare Sconnesso - Azione:** le creature entro distanza Ravvicinata che possono udirla effettuano un Tiro Reazione di Istinto (13) o confondono per 1 minuto le proprie azioni e i propri bersagli; possono ripetere il tiro alla fine di ogni turno.
+  - **Sensi e Immunità - Passiva:** vede nel buio (18 m); Percepire 11; immune a veleno, malattia e Terrorizzato; resistente ai danni fisici non magici; può solo farfugliare in maniera sconnessa.
 
-### Azioni
-- **Attacchi Multipli.** L'[[Anima Struggente]] effettua due attacchi in mischia.
-- **Tocco del Dolore.** Attacco con Arma da Mischia: +5 al colpire, gittata 1,5 metri, un bersaglio. Colpito: 13 (3d8 + 0) danni magici necrotici.
-- **Sguardo dell'Angoscia.** Usando un'azione, l'[[Anima Struggente]] fissa un bersaglio che è in grado di vedere entro 18 metri da essa. Il bersaglio deve superare un Tiro Reazione di Presenza con Difficoltà 13 o subire 10 (3d6) danni magici psichici e svantaggio ai tiro attacco e alle prove di abilità per 1 minuto. Il bersaglio può ripetere il Tiro Reazione alla fine di ogni suo turno, terminando l'effetto se ha successo.
-- **Farfugliare Sconnesso.** L'[[Anima Struggente]] emette un farfugliare continuo e confuso. Ogni creatura entro 9 metri da essa che possa sentirla deve superare un Tiro Reazione di Istinto con Difficoltà 13 o subire l'effetto dell'incantesimo Confusione per 1 minuto. Una creatura può ripetere il Tiro Reazione alla fine di ciascun suo turno, terminando l'effetto su se stessa in caso di successo.
+> [!info]- Statistiche 5e (riferimento storico — consultabili)
+> ### Statistiche Base
+> - **Classe Armatura:** 15 (naturale)
+> - **Punti Ferita:** 60 (10d8 + 20)
+> - **Velocità:** 9 m, fluttuare 9 m
+> - **Tiri Salvezza:** Des +4, Cos +4, Sag +3
+> - **Abilità:** Intuizione +3
+> - **Resistenze ai Danni:** Contundenti, perforanti e taglienti da attacchi non magici
+> - **Immunità alle Condizioni:** Avvelenato, Malattia, Terrorizzato
+> - **Sensi:** vede nel buio (18 m), **Percepire:** 11
+> - **Linguaggi:** Quello conosciuto in vita, ma può solo farfugliare in maniera sconnessa.
+> - **Sfida:** 5 (1.800 PE)
+> - **Armi Spettrali:** Gli attacchi dell'[[Anima Struggente]] sono considerati magici.
 
-### Caratteristiche
-- FOR 10 (+0)
-- DES 14 (+2)
-- COS 14 (+2)
-- INT 16 (+3)
-- SAG 12 (+1)
-- CAR 8 (-1)
+> ### Azioni
+> - **Attacchi Multipli.** L'[[Anima Struggente]] effettua due attacchi in mischia.
+> - **Tocco del Dolore.** Attacco con Arma da Mischia: +5 al colpire, gittata 1,5 metri, un bersaglio. Colpito: 13 (3d8 + 0) danni magici necrotici.
+> - **Sguardo dell'Angoscia.** Usando un'azione, l'[[Anima Struggente]] fissa un bersaglio che è in grado di vedere entro 18 metri da essa. Il bersaglio deve superare un Tiro Reazione di Presenza con Difficoltà 13 o subire 10 (3d6) danni magici psichici e svantaggio ai tiro attacco e alle prove di abilità per 1 minuto. Il bersaglio può ripetere il Tiro Reazione alla fine di ogni suo turno, terminando l'effetto se ha successo.
+> - **Farfugliare Sconnesso.** L'[[Anima Struggente]] emette un farfugliare continuo e confuso. Ogni creatura entro 9 metri da essa che possa sentirla deve superare un Tiro Reazione di Istinto con Difficoltà 13 o subire l'effetto dell'incantesimo Confusione per 1 minuto. Una creatura può ripetere il Tiro Reazione alla fine di ciascun suo turno, terminando l'effetto su se stessa in caso di successo.
+
+> ### Caratteristiche
+> - FOR 10 (+0)
+> - DES 14 (+2)
+> - COS 14 (+2)
+> - INT 16 (+3)
+> - SAG 12 (+1)
+> - CAR 8 (-1)

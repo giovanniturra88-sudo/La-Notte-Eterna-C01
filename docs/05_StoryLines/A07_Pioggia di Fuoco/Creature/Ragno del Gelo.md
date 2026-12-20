@@ -18,15 +18,29 @@ Guardiani della [[Caverna dei Cristalli]].
 ## Storyline Coinvolte
 ### [[Pioggia di Fuoco]]
 Compare nel Tunnel d'ingresso della [[Caverna dei Cristalli]].
-## Statistiche 5e
-- Mostruosità di taglia media, senza indole definita
-- CA 13 (armatura naturale)
-- Punti Ferita 45 (7d8+14)
-- Velocità 9 m, scalare 9 m
-- Abilità: Furtività +7
-- Immunità ai Danni: freddo
-- Sfida 2 (450 PE)
-- Andatura sulla Ragnatela; Movimenti del Ragno; Percezione del Ragnatela
+## Statistiche Daggerheart
+- **Rango:** 2 (Sicario)
+- **Difficoltà:** 13
+- **Soglie di Danno:** Minore: 5 | Maggiore: 10 | Grave: 20
+- **Punti Ferita:** 4 | **Stress:** 3
+- **Esperienza:** Furtività +4 (vedi abilità)
+- **Attacchi:** Morso (+2 vs Evasione, 2d6+3 danni fisici perforanti)
+- **Tratti e Capacità:**
+  - **Andatura sulla Ragnatela - Passiva:** si muove su ghiaccio e superfici scivolose senza difficoltà.
+  - **Movimenti del Ragno - Passiva:** scala superfici ghiacciate e tende imboscate in luoghi impervi.
+  - **Percezione del Ragnatela - Passiva:** avverte le vibrazioni; non può essere colto di sorpresa.
+  - **Ragnatela di Gelo - Azione:** un bersaglio entro distanza Ravvicinata effettua un Tiro Reazione di Agilità (13) o resta Trattenuto finché non si libera superando una prova.
+  - **Immune al Gelo - Passiva:** immune ai danni magici da gelo.
+
+> [!info]- Statistiche 5e (riferimento storico — consultabili)
+> - Mostruosità di taglia media, senza indole definita
+> - CA 13 (armatura naturale)
+> - Punti Ferita 45 (7d8+14)
+> - Velocità 9 m, scalare 9 m
+> - Abilità: Furtività +7
+> - Immunità ai Danni: freddo
+> - Sfida 2 (450 PE)
+> - Andatura sulla Ragnatela; Movimenti del Ragno; Percezione del Ragnatela
 ## Collegamenti
 - [[Regina del Gelo]]
 - [[Caverna dei Cristalli]]

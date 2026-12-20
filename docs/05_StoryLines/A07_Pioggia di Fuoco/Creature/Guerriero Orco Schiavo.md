@@ -18,14 +18,25 @@ Servitori della [[Regina del Gelo]] nella [[Caverna dei Cristalli]].
 ## Storyline Coinvolte
 ### [[Pioggia di Fuoco]]
 Compare nella [[Caverna dei Cristalli]].
-## Statistiche 5e
-- Umanoide di taglia media (orco), di indole malvagia e anarchica
-- CA 15 (giaco di maglia)
-- Punti Ferita 60 (8d8+24)
-- Velocità 9 m
-- Abilità: Intimidazione +2
-- Sfida 3 (700 PE)
-- Attacchi Selvaggi; Resistenza Implacabile
+## Statistiche Daggerheart
+- **Rango:** 2 (Avversario Base)
+- **Difficoltà:** 13
+- **Soglie di Danno:** Minore: 5 | Maggiore: 10 | Grave: 20
+- **Punti Ferita:** 5 | **Stress:** 3
+- **Esperienza:** Intimidire +2 (vedi abilità)
+- **Attacchi:** Arma da Guerra (+2 vs Evasione, 2d6+3 danni fisici taglienti)
+- **Tratti e Capacità:**
+  - **Attacchi Selvaggi - Azione:** effettua fino a 2 attacchi con l'arma da guerra.
+  - **Resistenza Implacabile - Passiva:** una volta per scena, quando un effetto lo ridurrebbe a 0 PF, può invece scendere a 1 PF.
+
+> [!info]- Statistiche 5e (riferimento storico — consultabili)
+> - Umanoide di taglia media (orco), di indole malvagia e anarchica
+> - CA 15 (giaco di maglia)
+> - Punti Ferita 60 (8d8+24)
+> - Velocità 9 m
+> - Abilità: Intimidazione +2
+> - Sfida 3 (700 PE)
+> - Attacchi Selvaggi; Resistenza Implacabile
 ## Collegamenti
 - [[Regina del Gelo]]
 - [[Caverna dei Cristalli]]
