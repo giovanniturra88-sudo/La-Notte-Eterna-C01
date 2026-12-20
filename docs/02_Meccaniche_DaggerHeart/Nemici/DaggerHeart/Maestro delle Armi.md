@@ -35,6 +35,6 @@ capacita_speciali:
     desc: "*- Azione:* Effettua un attacco standard contro un bersaglio. In caso di successo, Marcare uno Stress per Provocare il bersaglio fino al suo prossimo attacco riuscito. La prossima volta che il bersaglio Provocato attacca, avrà svantaggio contro bersagli diversi dal Maestro delle Armi."
   - name: "Esplosione di Adrenalina"
     desc: "*- Azione:* Una volta per scena, Spendere una Paura per rimuovere 2 PF e 2 Stress."
-  - name: "Impulso"
+  - name: "Slancio"
     desc: "*- Reazione:* Quando il Maestro delle Armi effettua un attacco riuscito contro un PG, guadagni una Paura."
 ```

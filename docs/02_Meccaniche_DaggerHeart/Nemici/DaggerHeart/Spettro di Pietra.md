@@ -41,6 +41,6 @@ capacita_speciali:
     desc: "*- Azione:* Mentre è Nascosto, Marcare uno Stress per saltare a distanza Ravvicinata con un bersaglio a distanza Prossima. Il bersaglio deve superare un Tiro Reazione di Agilità o Istinto (15) o subire 2d8 danni fisici e diventare temporaneamente Trattenuto."
   - name: "Urlo dell'Avanzo"
     desc: "*- Azione:* Spendere una Paura per ruggire mentre sei all'interno di una grotta e causare un crollo. Tutti i bersagli a distanza Ravvicinata devono superare un Tiro Reazione di Agilità (14) o subire 2d10 danni fisici. Le macerie possono essere rimosse con un Conto alla Rovescia (8)."
-  - name: "Impulso"
+  - name: "Slancio"
     desc: "*- Reazione:* Quando la Pietraccia effettua un attacco riuscito contro un PG, guadagni una Paura."
 ```

@@ -42,6 +42,6 @@ capacita_speciali:
     desc: "*- Azione:* Spendere una Paura per trasformare l'area entro distanza Prossima in un bioma diverso. Tutti i bersagli in quest'area subiscono 2d6+3 danni magici diretti."
   - name: "Riflesso Magico"
     desc: "*- Reazione:* Quando l'Elementale subisce danno da un attacco a distanza Ravvicinata, infliggi al nemico una quantità di danno uguale alla metà di quello che ha inflitto."
-  - name: "Impulso"
+  - name: "Slancio"
     desc: "*- Reazione:* Quando l'Elementale effettua un attacco riuscito contro un PG, guadagni una Paura."
 ```

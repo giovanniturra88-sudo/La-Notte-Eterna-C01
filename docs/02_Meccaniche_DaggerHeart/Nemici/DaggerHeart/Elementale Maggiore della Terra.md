@@ -42,6 +42,6 @@ tratti:
 capacita_speciali:
   - name: "Frana"
     desc: "*- Azione:* Marcare uno Stress per creare una frana che seppellisce il terreno davanti all'Elementale entro distanza Ravvicinata con caduta di rocce. Tutte le vittime in quest'area devono effettuare un Tiro Reazione di Agilità (19). Le vittime che falliscono subiscono 2d12+5 danni fisici e diventano Vulnerabili fino al loro prossimo tiro con Speranza. Le vittime che riescono subiscono metà danno."
-  - name: "Impulso"
+  - name: "Slancio"
     desc: "*- Reazione:* Quando l'Elementale effettua un attacco riuscito contro un PG, guadagni una Paura."
 ```

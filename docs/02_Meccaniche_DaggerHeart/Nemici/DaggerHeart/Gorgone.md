@@ -44,6 +44,6 @@ capacita_speciali:
     desc: "*- Azione:* Effettua un tiro d'attacco contro un bersaglio entro distanza Ravvicinata utilizzando i serpenti protettivi della Gorgone. In caso di successo, marcare uno Stress per infliggere 2d10+4 danni fisici e il bersaglio deve marcare uno Stress."
   - name: "Sguardo Petrificante"
     desc: "*- Reazione:* Quando la Gorgone subisce danni da un attacco entro distanza Ravvicinata, puoi spendere una Paura per costringere l'attaccante a fare un Tiro Reazione di Istinto. Se fallisce, inizia a trasformarsi in pietra, marcando un PF e iniziando un Conto alla Rovescia (4). Questo conto alla rovescia si riduce quando la Gorgone viene attaccata. Quando scatta, il bersaglio deve effettuare una Mossa finale. Se la Gorgone viene sconfitta, tutti i Conti alla Rovescia terminano."
-  - name: "Impulso"
+  - name: "Slancio"
     desc: "*- Reazione:* Quando la Gorgone effettua un attacco riuscito contro un PG, guadagni una Paura."
 ```

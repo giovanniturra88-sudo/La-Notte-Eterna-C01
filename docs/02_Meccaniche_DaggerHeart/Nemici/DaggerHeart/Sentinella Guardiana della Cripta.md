@@ -39,6 +39,6 @@ capacita_speciali:
     desc: "*- Azione:* Spendere uno Stress per scegliere un bersaglio a distanza Prossima e renderlo protagonista. Quel bersaglio ha svantaggio sui tiri d'attacco quando si trova a distanza Prossima dalla Sentinella. La Sentinella può rendere protagonista un solo bersaglio alla volta."
   - name: "Fulmine di Mana"
     desc: "*- Azione:* Spendere una Paura per lanciare magia esplosiva verso un punto a distanza Lontana. Tutti i bersagli a distanza Prossima da quel punto devono effettuare un Tiro Reazione di Agilità. I bersagli che falliscono subiscono 2d8+20 danni magici e vengono spinti a distanza Ravvicinata. I bersagli che riescono subiscono metà danno e non vengono spinti."
-  - name: "Impulso"
+  - name: "Slancio"
     desc: "*- Reazione:* Quando la Sentinella effettua un attacco riuscito contro un PG, guadagni una Paura."
 ```

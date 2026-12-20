@@ -18,7 +18,7 @@ La Saggezza è il dominio **del mondo naturale.** Coloro che percorrono questa v
 |    **4**    | [[Morsa Mortale]]            | [[Campo di Guarigione]]       | —                    |
 |    **5**    | [[Pelle di Spine]]           | [[Fortezza Selvaggia]]        | —                    |
 |    **6**    | [[Equidi Evocati]]           | [[Raccoglitore]]              | —                    |
-|    **7**    | [[Tocco del Saggio]]         | [[Impulso Selvaggio]]         | —                    |
+|    **7**    | [[Tocco del Saggio]]         | [[Impeto Selvaggio]]         | —                    |
 |    **8**    | [[Spiritelli della Foresta]] | [[Barriera di Rigenerazione]] | —                    |
 |    **9**    | [[Santuario della Selva]]    | [[Dominio Vegetale]]          | —                    |
 |   **10**    | [[Forza della Natura]]       | [[Tempesta]]                  | —                    |

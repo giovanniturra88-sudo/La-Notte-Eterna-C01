@@ -40,6 +40,6 @@ capacita_speciali:
     desc: "*- Azione:* Evoca tre Servitori della Lama Seghettata, che appaiono a distanza Lontana."
   - name: "Colpo di Grazia"
     desc: "*- Azione:* Spendere una Paura per effettuare un attacco contro un bersaglio Vulnerabile a distanza Ravvicinata. In caso di successo, infliggi 2d6+12 danni fisici e il bersaglio deve marcare uno Stress."
-  - name: "Impulso"
+  - name: "Slancio"
     desc: "*- Reazione:* Quando il Tenente effettua un attacco riuscito contro un PG, guadagni una Paura."
 ```

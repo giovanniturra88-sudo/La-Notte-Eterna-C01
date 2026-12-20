@@ -44,6 +44,6 @@ capacita_speciali:
     desc: "*- Azione:* Effettua un tiro d'attacco contro un bersaglio a distanza Ravvicinata. In caso di successo, marcare uno Stress per afferrarlo con un tentacolo e trascinarlo sott'acqua. Il bersaglio è Trattenuto e Vulnerabile fino a quando non si libera con un tiro Forza riuscito o il Kraken subisce danni Gravi. Mentre è Trattenuto e Vulnerabile in questo modo, un bersaglio deve marcare uno Stress quando effettua un tiro d'azione."
   - name: "Esplosione Bollente"
     desc: "*- Azione:* Spendere una Paura per sprigionare una linea d'acqua bollente verso qualsiasi numero di bersagli in una linea fino a distanza Lontana. Tutti i bersagli devono superare un Tiro Reazione di Agilità o subire 4d6+9 danni fisici. Se un bersaglio marca una Casella Armatura per ridurre i danni, deve anche marcare uno Stress."
-  - name: "Impulso"
+  - name: "Slancio"
     desc: "*- Reazione:* Quando il Kraken effettua un attacco riuscito contro un PG, guadagni una Paura."
 ```
