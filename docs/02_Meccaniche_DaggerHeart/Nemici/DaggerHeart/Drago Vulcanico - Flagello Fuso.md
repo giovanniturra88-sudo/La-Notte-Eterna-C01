@@ -5,7 +5,7 @@ type:
 Titolo Inglese: "Volcanic Dragon: Molten Scourge"
 ---
 
-## Drago Vulcanico: Flagello Fuso
+## Drago Vulcanico - Flagello Fuso
 * **Descrizione:** Infuriato dalle proprie ferite, il drago esplode in lava fusa.
 * **Rango:** 4 (Solitario)
 * **Difficoltà:** 20
@@ -25,7 +25,7 @@ Titolo Inglese: "Volcanic Dragon: Molten Scourge"
 
 ```statblock
 layout: DaggerHeart Nemici
-name: "Drago Vulcanico: Flagello Fuso"
+name: "Drago Vulcanico - Flagello Fuso"
 description: "Infuriato dalle proprie ferite, il drago esplode in lava fusa."
 tier: "4"
 ruolo: "Solitario"

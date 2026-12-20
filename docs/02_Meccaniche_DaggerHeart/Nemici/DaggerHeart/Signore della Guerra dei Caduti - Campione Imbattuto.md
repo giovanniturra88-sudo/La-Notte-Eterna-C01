@@ -5,7 +5,7 @@ type:
 Titolo Inglese: "Fallen Warlord: Undefeated Champion"
 ---
 
-## Signore della Guerra dei Caduti: Campione Imbattuto
+## Signore della Guerra dei Caduti - Campione Imbattuto
 * **Descrizione:** Ciò che solo i più temuti hanno la possibilità di temere.
 * **Rango:** 4 (Solitario)
 * **Difficoltà:** 18
@@ -25,7 +25,7 @@ Titolo Inglese: "Fallen Warlord: Undefeated Champion"
 
 ```statblock
 layout: DaggerHeart Nemici
-name: "Signore della Guerra dei Caduti: Campione Imbattuto"
+name: "Signore della Guerra dei Caduti - Campione Imbattuto"
 description: "Ciò che solo i più temuti hanno la possibilità di temere."
 tier: "4"
 ruolo: "Solitario"

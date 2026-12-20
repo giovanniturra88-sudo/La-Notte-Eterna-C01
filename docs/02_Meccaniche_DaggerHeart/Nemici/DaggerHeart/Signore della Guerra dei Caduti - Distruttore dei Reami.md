@@ -5,7 +5,7 @@ type:
 Titolo Inglese: "Fallen Warlord: Realm-Breaker"
 ---
 
-## Signore della Guerra dei Caduti: Distruttore dei Reami
+## Signore della Guerra dei Caduti - Distruttore dei Reami
 * **Descrizione:** Un Dio Caduto, avvolto dalla rabbia e dal risentimento, che porta millenni di esperienza nell'infrangere gli spiriti degli eroi.
 * **Rango:** 4 (Solitario)
 * **Difficoltà:** 20
@@ -24,7 +24,7 @@ Titolo Inglese: "Fallen Warlord: Realm-Breaker"
 
 ```statblock
 layout: DaggerHeart Nemici
-name: "Signore della Guerra dei Caduti: Distruttore dei Reami"
+name: "Signore della Guerra dei Caduti - Distruttore dei Reami"
 description: "Un Dio Caduto, avvolto dalla rabbia e dal risentimento, che porta millenni di esperienza nell'infrangere gli spiriti degli eroi."
 tier: "4"
 ruolo: "Solitario"

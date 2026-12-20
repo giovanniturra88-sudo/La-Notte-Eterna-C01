@@ -5,7 +5,7 @@ type:
 Titolo Inglese: "Volcanic Dragon: Obsidian Predator"
 ---
 
-## Drago Vulcanico: Predatore di Ossidiana
+## Drago Vulcanico - Predatore di Ossidiana
 * **Descrizione:** Una creatura alata massiccia con squame di ossidiana e artigli impossibilmente affilati.
 * **Rango:** 4 (Solitario)
 * **Difficoltà:** 19
@@ -24,7 +24,7 @@ Titolo Inglese: "Volcanic Dragon: Obsidian Predator"
 
 ```statblock
 layout: DaggerHeart Nemici
-name: "Drago Vulcanico: Predatore di Ossidiana"
+name: "Drago Vulcanico - Predatore di Ossidiana"
 description: "Una creatura alata massiccia con squame di ossidiana e artigli impossibilmente affilati."
 tier: "4"
 ruolo: "Solitario"

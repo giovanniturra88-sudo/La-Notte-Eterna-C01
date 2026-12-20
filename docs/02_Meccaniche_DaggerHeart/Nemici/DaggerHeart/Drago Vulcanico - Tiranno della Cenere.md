@@ -5,7 +5,7 @@ type:
 Titolo Inglese: "Volcanic Dragon: Ashen Tyrant"
 ---
 
-## Drago Vulcanico: Tiranno della Cenere
+## Drago Vulcanico - Tiranno della Cenere
 * **Descrizione:** Nessun nemico è mai stato abbastanza insensato da ferire il drago in questo modo. Mentre la lava si solidifica, diventa cenere come i passati avversari del drago.
 * **Rango:** 4 (Solitario)
 * **Difficoltà:** 18
@@ -25,7 +25,7 @@ Titolo Inglese: "Volcanic Dragon: Ashen Tyrant"
 
 ```statblock
 layout: DaggerHeart Nemici
-name: "Drago Vulcanico: Tiranno della Cenere"
+name: "Drago Vulcanico - Tiranno della Cenere"
 description: "Nessun nemico è mai stato abbastanza insensato da ferire il drago in questo modo. Mentre la lava si solidifica, diventa cenere come i passati avversari del drago."
 tier: "4"
 ruolo: "Solitario"
