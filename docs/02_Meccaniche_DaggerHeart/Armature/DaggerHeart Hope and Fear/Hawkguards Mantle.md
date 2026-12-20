@@ -1,9 +1,9 @@
 ---
 type: 
   - "[[Armatura]]"
-original_name: "Hawkguard's Mantle"
 alias: ["Manto del Falcoguardiano"]
 tier: 2
+Titolo Inglese: Hawkguard's Mantle
 ---
 
 # Manto del Falcoguardiano

@@ -1,9 +1,9 @@
 ---
 type: 
   - "[[Armatura]]"
-original_name: "Gilded Sunplate"
 alias: ["Piastra Solare Dorata"]
 tier: 2
+Titolo Inglese: Gilded Sunplate
 ---
 
 # Piastra Solare Dorata

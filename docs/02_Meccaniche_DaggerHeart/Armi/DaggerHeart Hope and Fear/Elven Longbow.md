@@ -10,6 +10,7 @@ type:
   - "[[Arma]]"
 tier: 2
 ruolo: "primaria"
+Titolo Inglese: Elven Longbow
 ---
 
 ### Arco Lungo Elfico

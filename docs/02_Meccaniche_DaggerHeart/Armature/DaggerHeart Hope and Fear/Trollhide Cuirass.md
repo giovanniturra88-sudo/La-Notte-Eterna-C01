@@ -1,9 +1,9 @@
 ---
 type: 
   - "[[Armatura]]"
-original_name: "Trollhide Cuirass"
 alias: ["Corazza Pelle di Troll"]
 tier: 2
+Titolo Inglese: Trollhide Cuirass
 ---
 
 # Corazza Pelle di Troll

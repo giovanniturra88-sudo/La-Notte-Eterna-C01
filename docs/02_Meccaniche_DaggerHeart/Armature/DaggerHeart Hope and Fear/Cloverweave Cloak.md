@@ -1,9 +1,9 @@
 ---
 type: 
   - "[[Armatura]]"
-original_name: "Cloverweave Cloak"
 alias: ["Mantello Tessuto a Trifoglio"]
 tier: 3
+Titolo Inglese: Cloverweave Cloak
 ---
 
 # Mantello Tessuto a Trifoglio

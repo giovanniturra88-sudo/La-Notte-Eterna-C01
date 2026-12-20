@@ -1,9 +1,9 @@
 ---
 type: 
   - "[[Armatura]]"
-original_name: "Resonant Harness"
 alias: ["Imbragatura Risonante"]
 tier: 4
+Titolo Inglese: Resonant Harness
 ---
 
 # Imbragatura Risonante

@@ -10,6 +10,7 @@ type:
   - "[[Arma]]"
 tier: 4
 ruolo: "primaria"
+Titolo Inglese: Demon's Edge
 ---
 
 ### Lama del Demone

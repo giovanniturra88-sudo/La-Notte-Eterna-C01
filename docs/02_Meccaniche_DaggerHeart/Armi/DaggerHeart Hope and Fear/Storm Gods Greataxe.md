@@ -10,6 +10,7 @@ type:
   - "[[Arma]]"
 tier: 4
 ruolo: "primaria"
+Titolo Inglese: Storm God's Greataxe
 ---
 
 ### Grande Ascia del Dio della Tempesta

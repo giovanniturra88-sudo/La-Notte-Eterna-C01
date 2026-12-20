@@ -1,9 +1,9 @@
 ---
 type: 
   - "[[Armatura]]"
-original_name: "Stormthread Habit"
 alias: ["Abito dal Filo di Tempesta"]
 tier: 2
+Titolo Inglese: Stormthread Habit
 ---
 
 # Abito dal Filo di Tempesta

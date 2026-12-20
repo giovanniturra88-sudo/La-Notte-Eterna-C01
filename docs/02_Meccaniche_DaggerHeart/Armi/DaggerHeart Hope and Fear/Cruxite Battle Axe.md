@@ -10,6 +10,7 @@ type:
   - "[[Arma]]"
 tier: 2
 ruolo: "primaria"
+Titolo Inglese: Cruxite Battle Axe
 ---
 
 ### Ascia da Guerra di Cruxite

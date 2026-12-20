@@ -1,9 +1,9 @@
 ---
 type: 
   - "[[Armatura]]"
-original_name: "Advanced Scale Mail Armor"
 alias: ["Corazza a Scaglie Superiore"]
 tier: 3
+Titolo Inglese: Advanced Scale Mail Armor
 ---
 
 # Corazza a Scaglie Superiore

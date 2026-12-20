@@ -10,6 +10,7 @@ type:
   - "[[Arma]]"
 tier: 3
 ruolo: "primaria"
+Titolo Inglese: Pile of Roots Mk II
 ---
 
 ### Mucchio di Radici Mk II

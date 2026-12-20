@@ -10,6 +10,7 @@ type:
   - "[[Arma]]"
 tier: 2
 ruolo: "secondaria"
+Titolo Inglese: Improved Hatchet
 ---
 
 ### Ascia Perfezionata

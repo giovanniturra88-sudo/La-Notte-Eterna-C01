@@ -10,6 +10,7 @@ type:
   - "[[Arma]]"
 tier: 3
 ruolo: "primaria"
+Titolo Inglese: Ringing War Drum
 ---
 
 ### Tamburo di Guerra Risonante

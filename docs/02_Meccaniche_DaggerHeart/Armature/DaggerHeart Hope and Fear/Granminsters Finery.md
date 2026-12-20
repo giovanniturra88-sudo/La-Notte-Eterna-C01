@@ -1,9 +1,9 @@
 ---
 type: 
   - "[[Armatura]]"
-original_name: "Granminster's Finery"
 alias: ["Ornamenti di Granminster"]
 tier: 3
+Titolo Inglese: Granminster's Finery
 ---
 
 # Ornamenti di Granminster

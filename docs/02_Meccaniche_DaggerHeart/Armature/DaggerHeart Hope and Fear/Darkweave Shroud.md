@@ -1,9 +1,9 @@
 ---
 type: 
   - "[[Armatura]]"
-original_name: "Darkweave Shroud"
 alias: ["Sudario di Trama Oscura"]
 tier: 4
+Titolo Inglese: Darkweave Shroud
 ---
 
 # Sudario di Trama Oscura

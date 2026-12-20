@@ -1,9 +1,9 @@
 ---
 type: 
   - "[[Armatura]]"
-original_name: "Enchanter's Robes"
 alias: ["Veste dell'Incantatore"]
 tier: 2
+Titolo Inglese: Enchanter's Robes
 ---
 
 # Veste dell'Incantatore

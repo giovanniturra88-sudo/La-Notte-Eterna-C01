@@ -1,9 +1,9 @@
 ---
 type: 
   - "[[Armatura]]"
-original_name: "Legendary Brigandine Armor"
 alias: ["Corazza Brigandina Leggendaria"]
 tier: 4
+Titolo Inglese: Legendary Brigandine Armor
 ---
 
 # Corazza Brigandina Leggendaria

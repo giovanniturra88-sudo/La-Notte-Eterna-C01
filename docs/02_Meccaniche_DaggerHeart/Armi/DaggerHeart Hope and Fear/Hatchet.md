@@ -10,6 +10,7 @@ type:
   - "[[Arma]]"
 tier: 1
 ruolo: "secondaria"
+Titolo Inglese: Hatchet
 ---
 
 ### Ascia

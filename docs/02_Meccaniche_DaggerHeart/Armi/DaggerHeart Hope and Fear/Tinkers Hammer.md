@@ -10,6 +10,7 @@ type:
   - "[[Arma]]"
 tier: 1
 ruolo: "primaria"
+Titolo Inglese: Tinker's Hammer
 ---
 
 ### Martello del Fabbro

@@ -16,7 +16,7 @@ I Cacciatori di Sangue sono cacciatori oscuri che brandiscono i poteri della mag
 - **PUNTI FERITA INIZIALI -** 7
 - **TRATTI SUGGERITI -** +1 Istinto, 0 Presenza, 0 Conoscenza (Inoltre: Mutante/Spettro +2 Agilità, -1 Forza, +1 Astuzia | Licantropo +1 Agilità, +2 Forza, -1 Astuzia)
 - **ARMA PRIMARIA SUGGERITA -** Mutante/Spettro: Spada Lunga (Agilità Mischia, d10+3 fisici, Due Mani) | Licantropo: Ascia da Battaglia (Forza Mischia, d10+3 fisici, Due Mani)
-- **ARMATURA SUGGERITA -** Armatura di Cuoio (Soglie 6/13, Punteggio di Armatura 3)
+- **ARMATURA SUGGERITA -** Corazza di Cuoio (Soglie 6/13, Punteggio di Armatura 3)
 - **OGGETTI DI CLASSE -** Un oggetto insanguinato che simboleggia uno dei loro crimini
 ---
 

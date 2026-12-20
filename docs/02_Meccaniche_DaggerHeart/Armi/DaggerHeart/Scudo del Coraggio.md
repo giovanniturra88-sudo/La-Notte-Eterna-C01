@@ -1,0 +1,19 @@
+---
+alias: ["Scudo del Coraggio"]
+categoria: scudo
+danno: d4+6
+gittata: mischia
+ingombro: "una mano"
+ruolo: secondaria
+tier: 4
+tipo_danno: fisica
+tratto: agilità
+type: 
+  - "[[Arma]]"
+Titolo Inglese: Braveshield
+---
+
+### EFFETTO
+
+**_Rifugio:_** Quando marchi una Casella Armatura, riduci il danno per te e per tutti gli alleati entro Distanza Mischia da te che hanno subito lo stesso danno.
+---

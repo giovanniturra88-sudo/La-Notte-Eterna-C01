@@ -1,9 +1,9 @@
 ---
 type: 
   - "[[Armatura]]"
-original_name: "Improved Banded Armor"
 alias: ["Corazza Fasciata Perfezionata"]
 tier: 2
+Titolo Inglese: Improved Banded Armor
 ---
 
 # Corazza Fasciata Perfezionata

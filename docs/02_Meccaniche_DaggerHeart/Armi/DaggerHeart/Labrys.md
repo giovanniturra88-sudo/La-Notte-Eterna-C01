@@ -1,0 +1,19 @@
+---
+alias: ["Labrys"]
+categoria: equipaggiamento
+danno: d10+7
+gittata: mischia
+ingombro: "due mani"
+ruolo: primaria
+tier: 3
+tipo_danno: fisica
+tratto: forza
+type: 
+  - "[[Arma]]"
+Titolo Inglese: Labrys Axe
+---
+
+### EFFETTO
+
+**_Protettivo:_** +1 al Punteggio di Armatura
+---

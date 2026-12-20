@@ -10,6 +10,7 @@ type:
   - "[[Arma]]"
 tier: 4
 ruolo: "primaria"
+Titolo Inglese: Starmetal Blade
 ---
 
 ### Lama di Starmetal

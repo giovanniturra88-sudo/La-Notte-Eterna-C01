@@ -1,9 +1,9 @@
 ---
 type: 
   - "[[Armatura]]"
-original_name: "Skywarden's Lamellar"
 alias: ["Lamellata del Cielguardia"]
 tier: 3
+Titolo Inglese: Skywarden's Lamellar
 ---
 
 # Lamellata del Cielguardia

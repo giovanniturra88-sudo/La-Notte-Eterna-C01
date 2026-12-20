@@ -10,6 +10,7 @@ type:
   - "[[Arma]]"
 tier: 4
 ruolo: "primaria"
+Titolo Inglese: Legendary Severed Dragon Claw
 ---
 
 ### Zanna del Drago Troncata Leggendaria

@@ -15,8 +15,8 @@ Gli stregoni nascono con un talento magico innato, un potere grezzo che scorre n
 - **EVASIONE INIZIALE -** 10
 - **PUNTI FERITA INIZIALI -** 6
 - **TRATTI SUGGERITI -** +0 Agilità, -1 Forza, +1 Astuzia, +2 Istinto, +1 Presenza, +0 Conoscenza
-- **ARMA PRIMARIA SUGGERITA -** Bastone Doppio (Istinto Lontano, d6+3 magici, Due Mani)
-- **ARMATURA SUGGERITA -** Armatura di Gambeson (Soglie 5/11, Punteggio di Armatura 3 - Flessibile: +1 all'Evasione)
+- **ARMA PRIMARIA SUGGERITA -** Bastone Gemello (Istinto Lontano, d6+3 magici, Due Mani)
+- **ARMATURA SUGGERITA -** Gambesone (Soglie 5/11, Punteggio di Armatura 3 - Flessibile: +1 all'Evasione)
 - **OGGETTI DI CLASSE -** Un globo sussurrante o un cimelio di famiglia
 ---
 

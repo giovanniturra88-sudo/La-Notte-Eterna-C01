@@ -1,0 +1,19 @@
+---
+alias: ["Pugnale Ricurvo"]
+categoria: equipaggiamento
+danno: d8+9
+gittata: mischia
+ingombro: "una mano"
+ruolo: primaria
+tier: 4
+tipo_danno: fisica
+tratto: astuzia
+type: 
+  - "[[Arma]]"
+Titolo Inglese: Curved Dagger
+---
+
+### EFFETTO
+
+**_Sehato:_** Quando ottieni un 1 su un dado del danno, questo infligge 8 danni invece.
+---

@@ -22,7 +22,7 @@ Il **Cacciatore delle Ombre** ha adattato il proprio stile di caccia alla notte 
 - **TRATTI SUGGERITI -** +2 Agilità, -1 Forza, +1 Astuzia, +1 Istinto, 0 Presenza, 0 Conoscenza
 - **ARMA PRINCIPALE SUGGERITA -** Arco Corto dell'Ombra (Agilità Lontano - d6+3 fisici - Due Mani)
 - **ARMA SECONDARIA SUGGERITA -** Pugnale d'Argento (Astuzia **Mischia** - d8 fisici - Una Mano)
-- **ARMATURA SUGGERITA -** Armatura di Cuoio
+- **ARMATURA SUGGERITA -** Corazza di Cuoio
 ---
 
 # Speranza

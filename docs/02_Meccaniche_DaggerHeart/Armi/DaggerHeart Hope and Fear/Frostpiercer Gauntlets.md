@@ -10,6 +10,7 @@ type:
   - "[[Arma]]"
 tier: 3
 ruolo: "primaria"
+Titolo Inglese: Frostpiercer Gauntlets
 ---
 
 ### Guantoni del Perforatore di Ghiaccio

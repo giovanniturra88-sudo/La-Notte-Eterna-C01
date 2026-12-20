@@ -1,9 +1,9 @@
 ---
 type: 
   - "[[Armatura]]"
-original_name: "Rune-Forged Exosuit"
 alias: ["Esosuite Runefondata"]
 tier: 4
+Titolo Inglese: Rune-Forged Exosuit
 ---
 
 # Esosuite Runefondata

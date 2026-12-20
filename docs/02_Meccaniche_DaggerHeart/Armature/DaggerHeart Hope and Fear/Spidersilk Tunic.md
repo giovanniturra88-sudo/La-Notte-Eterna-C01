@@ -1,9 +1,9 @@
 ---
 type: 
   - "[[Armatura]]"
-original_name: "Spidersilk Tunic"
 alias: ["Tunica di Seta di Ragno"]
 tier: 2
+Titolo Inglese: Spidersilk Tunic
 ---
 
 # Tunica di Seta di Ragno

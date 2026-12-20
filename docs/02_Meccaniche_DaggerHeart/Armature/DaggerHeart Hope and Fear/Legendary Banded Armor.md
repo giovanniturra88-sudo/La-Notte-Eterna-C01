@@ -1,9 +1,9 @@
 ---
 type: 
   - "[[Armatura]]"
-original_name: "Legendary Banded Armor"
 alias: ["Corazza Fasciata Leggendaria"]
 tier: 4
+Titolo Inglese: Legendary Banded Armor
 ---
 
 # Corazza Fasciata Leggendaria

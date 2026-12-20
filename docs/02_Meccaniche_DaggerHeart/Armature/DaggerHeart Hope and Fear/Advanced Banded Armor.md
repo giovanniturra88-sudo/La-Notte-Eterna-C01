@@ -1,9 +1,9 @@
 ---
 type: 
   - "[[Armatura]]"
-original_name: "Advanced Banded Armor"
 alias: ["Corazza Fasciata Superiore"]
 tier: 3
+Titolo Inglese: Advanced Banded Armor
 ---
 
 # Corazza Fasciata Superiore

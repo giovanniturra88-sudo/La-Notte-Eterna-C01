@@ -1,9 +1,9 @@
 ---
 type: 
   - "[[Armatura]]"
-original_name: "Advanced Mage Robes"
 alias: ["Vesti del Mago Superiori"]
 tier: 3
+Titolo Inglese: Advanced Mage Robes
 ---
 
 # Vesti del Mago Superiori

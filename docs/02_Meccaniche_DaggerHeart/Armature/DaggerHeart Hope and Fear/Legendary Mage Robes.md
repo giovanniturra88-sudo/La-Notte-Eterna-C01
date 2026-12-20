@@ -1,9 +1,9 @@
 ---
 type: 
   - "[[Armatura]]"
-original_name: "Legendary Mage Robes"
 alias: ["Vesti del Mago Leggendarie"]
 tier: 4
+Titolo Inglese: Legendary Mage Robes
 ---
 
 # Vesti del Mago Leggendarie

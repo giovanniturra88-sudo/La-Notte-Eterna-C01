@@ -1,0 +1,19 @@
+---
+alias: ["Guanti di Fusione"]
+categoria: equipaggiamento
+danno: d6+9
+gittata: "remoto"
+ingombro: "due mani"
+ruolo: primaria
+tier: 4
+tipo_danno: magica
+tratto: conoscenza
+type: 
+  - "[[Arma]]"
+Titolo Inglese: Fusion Gloves
+---
+
+### EFFETTO
+
+**_Legame:_** Ottieni un bonus ai tuoi tiri di danno pari al tuo livello.
+---

@@ -1,9 +1,9 @@
 ---
 type: 
   - "[[Armatura]]"
-original_name: "Wyrdwood Splint Armor"
 alias: ["Corazza a Stecche di Legno del Fato"]
 tier: 2
+Titolo Inglese: Wyrdwood Splint Armor
 ---
 
 # Corazza a Stecche di Legno del Fato

@@ -1,9 +1,9 @@
 ---
 type: 
   - "[[Armatura]]"
-original_name: "Improved Brigandine Armor"
 alias: ["Corazza Brigandina Perfezionata"]
 tier: 2
+Titolo Inglese: Improved Brigandine Armor
 ---
 
 # Corazza Brigandina Perfezionata

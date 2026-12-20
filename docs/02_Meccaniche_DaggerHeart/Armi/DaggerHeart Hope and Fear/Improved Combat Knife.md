@@ -10,6 +10,7 @@ type:
   - "[[Arma]]"
 tier: 1
 ruolo: "primaria"
+Titolo Inglese: Improved Combat Knife
 ---
 
 ### Coltello da Combattimento Perfezionato

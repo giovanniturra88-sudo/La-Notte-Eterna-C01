@@ -1,9 +1,9 @@
 ---
 type: 
   - "[[Armatura]]"
-original_name: "Circle-Forged Dreadplate"
 alias: ["Corazza del Terrore Forgiata nel Cerchio"]
 tier: 4
+Titolo Inglese: Circle-Forged Dreadplate
 ---
 
 # Corazza del Terrore Forgiata nel Cerchio

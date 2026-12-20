@@ -1,9 +1,9 @@
 ---
 type: 
   - "[[Armatura]]"
-original_name: "Improved Mage Robes"
 alias: ["Vesti del Mago Perfezionate"]
 tier: 2
+Titolo Inglese: Improved Mage Robes
 ---
 
 # Vesti del Mago Perfezionate

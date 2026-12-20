@@ -1,9 +1,9 @@
 ---
 type: 
   - "[[Armatura]]"
-original_name: "Astral Raiment"
 alias: ["Veste Astrale"]
 tier: 3
+Titolo Inglese: Astral Raiment
 ---
 
 # Veste Astrale

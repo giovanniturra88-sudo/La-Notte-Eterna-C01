@@ -10,6 +10,7 @@ type:
   - "[[Arma]]"
 tier: 1
 ruolo: "secondaria"
+Titolo Inglese: Rune Shield
 ---
 
 ### Scudo a Rune

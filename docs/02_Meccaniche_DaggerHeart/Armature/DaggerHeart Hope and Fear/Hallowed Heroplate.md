@@ -1,9 +1,9 @@
 ---
 type: 
   - "[[Armatura]]"
-original_name: "Hallowed Heroplate"
 alias: ["Corazza Sacra dell'Eroe"]
 tier: 4
+Titolo Inglese: Hallowed Heroplate
 ---
 
 # Corazza Sacra dell'Eroe

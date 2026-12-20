@@ -1,9 +1,9 @@
 ---
 type: 
   - "[[Armatura]]"
-original_name: "Bloodstone Plate Armor"
 alias: ["Corazza Piastra Sanguidra"]
 tier: 3
+Titolo Inglese: Bloodstone Plate Armor
 ---
 
 # Corazza Piastra Sanguidra

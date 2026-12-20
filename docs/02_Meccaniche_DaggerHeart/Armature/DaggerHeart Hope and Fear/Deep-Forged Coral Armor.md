@@ -1,9 +1,9 @@
 ---
 type: 
   - "[[Armatura]]"
-original_name: "Deep-Forged Coral Armor"
 alias: ["Corazza di Corallo delle Profondità"]
 tier: 3
+Titolo Inglese: Deep-Forged Coral Armor
 ---
 
 # Corazza di Corallo delle Profondità

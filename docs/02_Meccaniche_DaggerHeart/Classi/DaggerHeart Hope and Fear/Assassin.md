@@ -16,8 +16,8 @@ Gli assassini sono professionisti della morte. Usano la furtività assoluta, i v
 - **PUNTI FERITA INIZIALI -** 5
 - **TRATTI SUGGERITI -** +1 Agilità, -1 Forza, +2 Astuzia, +1 Istinto, +0 Presenza, +0 Conoscenza
 - **ARMA PRIMARIA SUGGERITA -** Pugnale (Astuzia Mischia, d8+1 fisici, Una Mano)
-- **ARMA SECONDARIA SUGGERITA -** Balestra a Mano (Astuzia Lontano, d6+1 fisici, Una Mano)
-- **ARMATURA SUGGERITA -** Armatura di Cuoio (Soglie 6/13, Punteggio di Armatura 3)
+- **ARMA SECONDARIA SUGGERITA -** Balestra Leggera (Astuzia Lontano, d6+1 fisici, Una Mano)
+- **ARMATURA SUGGERITA -** Corazza di Cuoio (Soglie 6/13, Punteggio di Armatura 3)
 - **OGGETTI DI CLASSE -** Una lista di nomi con diversi bersagli sbarrati o una lama arrugginita con un'insegna di gilda
 ---
 

@@ -10,6 +10,7 @@ type:
   - "[[Arma]]"
 tier: 2
 ruolo: "primaria"
+Titolo Inglese: Amethyst Glaive
 ---
 
 ### Glaive di Ametista

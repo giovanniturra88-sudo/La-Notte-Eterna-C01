@@ -1,9 +1,9 @@
 ---
 type: 
   - "[[Armatura]]"
-original_name: "Godbound Laminar"
 alias: ["Corazza Laminare Divina"]
 tier: 4
+Titolo Inglese: Godbound Laminar
 ---
 
 # Corazza Laminare Divina

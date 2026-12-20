@@ -1,9 +1,9 @@
 ---
 type: 
   - "[[Armatura]]"
-original_name: "Legendary Scale Mail Armor"
 alias: ["Corazza a Scaglie Leggendaria"]
 tier: 4
+Titolo Inglese: Legendary Scale Mail Armor
 ---
 
 # Corazza a Scaglie Leggendaria

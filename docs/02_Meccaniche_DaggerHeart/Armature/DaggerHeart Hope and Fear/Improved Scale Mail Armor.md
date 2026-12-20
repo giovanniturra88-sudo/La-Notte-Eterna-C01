@@ -1,9 +1,9 @@
 ---
 type: 
   - "[[Armatura]]"
-original_name: "Improved Scale Mail Armor"
 alias: ["Corazza a Scaglie Perfezionata"]
 tier: 2
+Titolo Inglese: Improved Scale Mail Armor
 ---
 
 # Corazza a Scaglie Perfezionata

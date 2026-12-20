@@ -10,6 +10,7 @@ type:
   - "[[Arma]]"
 tier: 1
 ruolo: "primaria"
+Titolo Inglese: Advanced Arcane Rifle
 ---
 
 ### Fucile Arcano Superiore

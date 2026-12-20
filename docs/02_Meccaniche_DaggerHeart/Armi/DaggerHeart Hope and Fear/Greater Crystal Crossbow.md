@@ -10,6 +10,7 @@ type:
   - "[[Arma]]"
 tier: 2
 ruolo: "primaria"
+Titolo Inglese: Greater Crystal Crossbow
 ---
 
 ### Grande Arco da Caccia di Cristallo
