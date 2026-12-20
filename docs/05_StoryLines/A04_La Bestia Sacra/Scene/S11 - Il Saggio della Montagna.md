@@ -20,15 +20,15 @@ Una maestosa catena montuosa.
 
 ## PNG Coinvolti
 - [[Eneli]]
-- [[Saggio della Montagna]]
+- [[S11 - Il Saggio della Montagna|Saggio della Montagna]]
 
 ## Cosa apprendono i PG
-- Il loro cammino incrocerà una processione di fedeli, minatori impoveriti e famiglie al seguito diretti verso il [[Saggio della Montagna]], eremita noto per la sua profonda saggezza.
+- Il loro cammino incrocerà una processione di fedeli, minatori impoveriti e famiglie al seguito diretti verso il [[S11 - Il Saggio della Montagna|Saggio della Montagna]], eremita noto per la sua profonda saggezza.
 - Sentendo parlare di questo individuo, Eneli esprime apertamente e per la prima volta i propri pensieri. Afferma di non aver mai visto né sentito parlare del Saggio, ma ogni fibra del suo corpo sembra tendere verso una fiducia incondizionata nei confronti dell'eremita.
 - Eneli rivela quindi agli avventurieri il proprio profondo desiderio di sicurezza e di conforto sotto la protezione del Saggio, lontano da coloro che cercano soltanto di danneggiarla o di sfruttarla.
 
 ## Segreti
-- Affidare Eneli alla protezione del [[Saggio della Montagna]] segna il culmine dell'avventura e ne rappresenta l'esito più favorevole.
+- Affidare Eneli alla protezione del [[S11 - Il Saggio della Montagna|Saggio della Montagna]] segna il culmine dell'avventura e ne rappresenta l'esito più favorevole.
 - Per ulteriori dettagli, fare riferimento alla sezione Conclusioni che fornisce ulteriori informazioni sulle possibili soluzioni alla storia.
 
 ## Ricompensa

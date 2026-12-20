@@ -49,7 +49,7 @@ Tutti e quattro i Custodi dei Segreti condividono i seguenti privilegi di classe
 - [[Zarand]]
 ### Nemici
 - [[Eneli]]
-- [[Chiesa di Halthea]]
+- Chiesa di Halthea
 - [[Chiesa di Garod]]
 
 ## Coinvolgimento nella Storyline

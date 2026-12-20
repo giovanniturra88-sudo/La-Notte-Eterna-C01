@@ -7,7 +7,7 @@ storyline:
 
 ## Situazione
 
-La nave salpa al sorgere della luna con a bordo gli avventurieri. Il viaggio sembra procedere tranquillo ma dopo due giorni di navigazione gli avventurieri fanno una scoperta sconfortante: il vascello è stato deliberatamente sabotato dai [[Prescelti dalle Tenebre]], i danni sono estremamente gravi e non possono essere riparati.
+La nave salpa al sorgere della luna con a bordo gli avventurieri. Il viaggio sembra procedere tranquillo ma dopo due giorni di navigazione gli avventurieri fanno una scoperta sconfortante: il vascello è stato deliberatamente sabotato dai [[Prescelto dalle Tenebre|Prescelti dalle Tenebre]], i danni sono estremamente gravi e non possono essere riparati.
 
 ## Scopo
 Naufragio e scontro con [[Tumbrod il Serpente]].

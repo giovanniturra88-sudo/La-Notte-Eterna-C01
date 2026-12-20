@@ -12,7 +12,7 @@ luoghi:
 # Eneli
 
 ## Ruolo
-Personaggio centrale di [[La Bestia Sacra]]. Fanciulla di lignaggio celestiale e immondo, nata dall'amore proibito tra l'angelo [[Seraphiel]] e il diavolo [[Moraxius]]. La sua stessa esistenza pone gli avventurieri davanti a una serie di dilemmi morali.
+Personaggio centrale di [[La Bestia Sacra]]. Fanciulla di lignaggio celestiale e immondo, nata dall'amore proibito tra l'angelo Seraphiel e il diavolo Moraxius. La sua stessa esistenza pone gli avventurieri davanti a una serie di dilemmi morali.
 
 ## Descrizione
 Eneli è una fanciulla di sedici anni, pura e ignara di ciò che la attende. Ha magnifiche ali angeliche, capelli chiari e delicati come seta che sembrano danzare verso l'alto come se fossero accarezzati da correnti divine. La sua mano destra emana un flebile bagliore dorato, quella sinistra una luce cremisi. Tra la chioma spuntano delle corna.
@@ -25,7 +25,7 @@ Eneli è una fanciulla di sedici anni, pura e ignara di ciò che la attende. Ha 
 - Scontroso (quando la natura infernale si risveglia)
 
 ## Storia
-Eneli è il frutto proibito di un amore dannato tra [[Seraphiel]], radiosa e compassionevole, e [[Moraxius]], diavolo affascinante e astuto. I due si innamorarono durante una breve tregua nella Guerra Celeste e fuggirono in un atollo disabitato tra le Isole dei Virtuosi. Ma celestiali e immondi si misero alla ricerca dei disertori. Dopo una lunga ricerca, una pattuglia di assassini angelici trovò i fuggitivi, che dopo una feroce battaglia riuscirono a distruggere. Mentre si accingevano a distruggere l'infante, sul luogo arrivò una pattuglia di diavoli. Le Isole dei Virtuosi furono scosse da una seconda terribile battaglia. Mentre angeli e diavoli combattevano, le anime di alcuni mortali riuscirono a trarre in salvo Eneli: la protessero per anni anche a costo di ritardare la loro traslazione definitiva nella Canzone di Nebvarasa.
+Eneli è il frutto proibito di un amore dannato tra Seraphiel, radiosa e compassionevole, e Moraxius, diavolo affascinante e astuto. I due si innamorarono durante una breve tregua nella Guerra Celeste e fuggirono in un atollo disabitato tra le Isole dei Virtuosi. Ma celestiali e immondi si misero alla ricerca dei disertori. Dopo una lunga ricerca, una pattuglia di assassini angelici trovò i fuggitivi, che dopo una feroce battaglia riuscirono a distruggere. Mentre si accingevano a distruggere l'infante, sul luogo arrivò una pattuglia di diavoli. Le Isole dei Virtuosi furono scosse da una seconda terribile battaglia. Mentre angeli e diavoli combattevano, le anime di alcuni mortali riuscirono a trarre in salvo Eneli: la protessero per anni anche a costo di ritardare la loro traslazione definitiva nella Canzone di Nebvarasa.
 
 Compiuti sedici anni, i suoi poteri hanno iniziato a manifestarsi attirando attenzioni indesiderate. Le anime hanno compreso che sarebbe stato impossibile proteggere Eneli, e loro malgrado ne hanno affidato le sorti al destino, proiettandola sotto forma di meteora verso la Dimensione della Materia e nello specifico su Neir.
 
@@ -47,14 +47,14 @@ La natura immonda di Eneli può essere risvegliata dalle azioni degli avventurie
 
 ## Relazioni
 ### Genitori
-- [[Seraphiel]] (angelo)
-- [[Moraxius]] (diavolo)
+- Seraphiel (angelo)
+- Moraxius (diavolo)
 ### Alleati
 - [[Alysara]] (alleato condizionato)
 - Avventurieri
 ### Nemici
 - [[Chiesa di Garod]]
-- [[Chiesa di Halthea]]
+- Chiesa di Halthea
 - [[Circolo dei Segreti]]
 
 ## Trasformazioni

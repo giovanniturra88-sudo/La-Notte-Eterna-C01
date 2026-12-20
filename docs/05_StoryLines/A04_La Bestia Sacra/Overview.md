@@ -16,7 +16,7 @@ ambientazione:
 
 ## Riassunto
 
-A ovest della [[Baia di Redoro]], nel fitto di una selva di alberi-fungo, la caduta di una meteora genera un ampio cratere. Tra la nube di cenere gli avventurieri scoprono [[Eneli]], una fanciulla di lignaggio celestiale e immondo, nata dall'amore proibito tra l'angelo [[Seraphiel]] e il diavolo [[Moraxius]]. La sua stessa esistenza pone gli avventurieri davanti a una serie di dilemmi morali: tre fazioni rivali — la [[Chiesa di Garod]], la [[Chiesa di Halthea]] e il [[Circolo dei Segreti]] — la bramano per i suoi straordinari poteri, mentre un enigmatico [[Saggio della Montagna]] potrebbe proteggerla. Le scelte dei personaggi plasmeranno il corso della Guerra Celeste e il futuro stesso di Nebvarasa.
+A ovest della [[Baia di Redoro]], nel fitto di una selva di alberi-fungo, la caduta di una meteora genera un ampio cratere. Tra la nube di cenere gli avventurieri scoprono [[Eneli]], una fanciulla di lignaggio celestiale e immondo, nata dall'amore proibito tra l'angelo Seraphiel e il diavolo Moraxius. La sua stessa esistenza pone gli avventurieri davanti a una serie di dilemmi morali: tre fazioni rivali — la [[Chiesa di Garod]], la Chiesa di Halthea e il [[Circolo dei Segreti]] — la bramano per i suoi straordinari poteri, mentre un enigmatico [[S11 - Il Saggio della Montagna|Saggio della Montagna]] potrebbe proteggerla. Le scelte dei personaggi plasmeranno il corso della Guerra Celeste e il futuro stesso di Nebvarasa.
 
 ## PNG Principali
 - [[Eneli]]
@@ -53,4 +53,4 @@ A ovest della [[Baia di Redoro]], nel fitto di una selva di alberi-fungo, la cad
 - [[S12 - Niente Sarà Più lo Stesso]]
 
 ## Epilogo
-L'avventura offre finali diversi a seconda delle scelte compiute dai giocatori. Gli avventurieri possono affidare [[Eneli]] al [[Saggio della Montagna]] (l'esito più favorevole, che concede la Benedizione di Lurtan), elevarla a [[Giudice dei Mondi]] presso il [[Tempio di Halthea]], consegnarla alla [[Chiesa di Garod]] per farne il [[Comandante delle Legioni Infernali]], o distruggerla mediante il Fuoco Segreto del [[Circolo dei Segreti]]. Ciascuno di questi finali presenta conseguenze distinte e potenziali trame per ulteriori avventure.
+L'avventura offre finali diversi a seconda delle scelte compiute dai giocatori. Gli avventurieri possono affidare [[Eneli]] al [[S11 - Il Saggio della Montagna|Saggio della Montagna]] (l'esito più favorevole, che concede la Benedizione di Lurtan), elevarla a [[Eneli - Giudice dei Mondi]] presso il [[Tempio di Halthea]], consegnarla alla [[Chiesa di Garod]] per farne il [[Eneli - Comandante delle Legioni Infernali]], o distruggerla mediante il Fuoco Segreto del [[Circolo dei Segreti]]. Ciascuno di questi finali presenta conseguenze distinte e potenziali trame per ulteriori avventure.

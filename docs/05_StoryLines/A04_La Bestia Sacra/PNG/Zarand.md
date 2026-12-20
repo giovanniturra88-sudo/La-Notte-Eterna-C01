@@ -36,7 +36,7 @@ Zarand è un druido elfo dei boschi, membro del [[Circolo dei Segreti]]. Ha intr
 - [[Custodi dei Segreti]]
 ### Nemici
 - [[Eneli]]
-- [[Chiesa di Halthea]]
+- Chiesa di Halthea
 - [[Chiesa di Garod]]
 
 ## Coinvolgimento nella Storyline

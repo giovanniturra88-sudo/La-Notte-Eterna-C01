@@ -37,6 +37,6 @@ Un luogo sacro sommerso nelle profondità oceaniche, avvolto da un'atmosfera di 
 
 ## Collegamenti
 - [[Tumbrod il Serpente]]
-- [[Aglilaka]]
+- Aglilaka
 - [[Glumdrung]]
 - [[La Bestia Sacra]]

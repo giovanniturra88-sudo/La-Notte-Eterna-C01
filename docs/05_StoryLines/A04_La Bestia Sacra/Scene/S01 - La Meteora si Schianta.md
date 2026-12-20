@@ -24,7 +24,7 @@ Il cratere si trova nel fitto di una selva di alberi-fungo, a ovest della [[Baia
 - [[Eneli]]
 
 ## Cosa apprendono i PG
-- La fanciulla è [[Eneli]], un essere di lignaggio celestiale e immondo nato dall'amore proibito tra una celestiale e un diavolo, [[Seraphiel]] e [[Moraxius]].
+- La fanciulla è [[Eneli]], un essere di lignaggio celestiale e immondo nato dall'amore proibito tra una celestiale e un diavolo, Seraphiel e Moraxius.
 - Eneli è stata proiettata sotto forma di meteora verso la Dimensione della Materia e nello specifico su Neir, dove sono meno profonde le ingerenze celestiali e immonde.
 - La fanciulla ha magnifiche ali angeliche, capelli chiari e delicati come seta, e due mani: quella destra emana un flebile bagliore dorato, quella sinistra una luce cremisi.
 - Tra la chioma della fanciulla spuntano delle corna.

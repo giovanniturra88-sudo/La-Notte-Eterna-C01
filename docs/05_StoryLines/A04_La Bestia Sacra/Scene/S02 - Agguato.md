@@ -10,7 +10,7 @@ storyline:
 Gli avventurieri ed [[Eneli]] hanno trovato rifugio ai piedi di un colossale albero-fungo nel fitto della selva. Il tenue ronzio emesso dalla vegetazione circostante si unisce al suono di una pioggerella sottile, creando una sinfonia carica di attesa. I latrati uditi in precedenza sono svaniti e gli avventurieri decidono di proseguire con cautela.
 
 ## Scopo
-Primo scontro con i [[Prescelti dalle Tenebre]] e incontro con [[Alysara]].
+Primo scontro con i [[Prescelto dalle Tenebre|Prescelti dalle Tenebre]] e incontro con [[Alysara]].
 
 ## Obiettivo
 Sopravvivere all'agguato e accettare la scorta di [[Alysara]].
@@ -20,10 +20,10 @@ Il fitto della selva di alberi-fungo, a ovest della [[Baia di Redoro]].
 
 ## PNG Coinvolti
 - [[Alysara]]
-- [[Prescelti dalle Tenebre]]
+- [[Prescelto dalle Tenebre|Prescelti dalle Tenebre]]
 
 ## Cosa apprendono i PG
-- I [[Prescelti dalle Tenebre]] sono assassini armati fino ai denti, con agilità soprannaturale, il cui obiettivo è la ragazza.
+- I [[Prescelto dalle Tenebre|Prescelti dalle Tenebre]] sono assassini armati fino ai denti, con agilità soprannaturale, il cui obiettivo è la ragazza.
 - [[Alysara]] è una sacerdotessa di Halthea, inviata dalla Chiesa dell'Ardita per condurre la fanciulla in salvo a [[Öuin]].
 - La caduta di Eneli era stata predetta.
 - Se i Prescelti dalle Tenebre dovessero catturare Eneli, sfrutterebbero la sua natura diabolica, trasformandola in una potente campionessa del male, facendo pendere la bilancia in favore di Garod e delle sue legioni immonde.

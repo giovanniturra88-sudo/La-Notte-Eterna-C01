@@ -7,7 +7,7 @@ storyline:
 
 ## Situazione
 
-Se gli avventurieri si rifiutano di affidare Eneli alla protezione del [[Saggio della Montagna]], mentre viaggiano verso il [[Tempio di Halthea]] incontreranno un piccolo distaccamento di paladini di Halthea (20 paladini di Halthea, ciascuno di 8° livello).
+Se gli avventurieri si rifiutano di affidare Eneli alla protezione del [[S11 - Il Saggio della Montagna|Saggio della Montagna]], mentre viaggiano verso il [[Tempio di Halthea]] incontreranno un piccolo distaccamento di paladini di Halthea (20 paladini di Halthea, ciascuno di 8° livello).
 
 ## Scopo
 Arrivo al Tempio di Halthea e rituale finale.
@@ -33,7 +33,7 @@ Il [[Tempio di Halthea]].
 - Ovviamente, gli avventurieri potranno tentare un'impresa folle: affrontare 10 paladini di Halthea - il numero minimo di questi campioni sacri che sorveglierà Eneli - e fuggire, ma il combattimento rischia di sopraffarli facilmente.
 - Se non liberano Eneli, finalmente ha luogo il rituale sacro: l'avatar di Halthea scende dal cielo tra gli adoratori in preghiera, un flusso di gelida luce bianca inonda il tempio mentre i tratti celesti di Eneli si fanno sempre più marcati, indurendosi.
 - Al termine del rituale, la ragazza si trasforma nel Giudice dei Mondi, proclamando a gran voce l'inizio della crociata di purificazione.
-- Anche se è troppo tardi, gli avventurieri potrebbero ricordare l'avvertimento del [[Circolo dei Segreti]] o pensare al [[Saggio della Montagna]], che hanno ignorato lungo la strada...
+- Anche se è troppo tardi, gli avventurieri potrebbero ricordare l'avvertimento del [[Circolo dei Segreti]] o pensare al [[S11 - Il Saggio della Montagna|Saggio della Montagna]], che hanno ignorato lungo la strada...
 
 ## Conclusioni
 L'avventura offre finali diversi a seconda delle scelte compiute dai giocatori. Ecco i possibili esiti:

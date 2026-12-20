@@ -7,7 +7,7 @@ storyline:
 
 ## Situazione
 
-Gli avventurieri riprendono il loro viaggio verso [[Cajeta]], inconsapevolmente attirati in una pericolosa trappola di sabbie mobili creata dai [[Custodi dei Segreti]]: i druidi hanno raggiunto il punto di impatto della meteora in ritardo rispetto ad [[Alysara]] e ai [[Prescelti dalle Tenebre]], ma sono determinati a catturare [[Eneli]]. Riescono a recuperare terreno rispetto agli avventurieri e, seguendone gli spostamenti, pianificano una trappola lungo il loro percorso.
+Gli avventurieri riprendono il loro viaggio verso [[Cajeta]], inconsapevolmente attirati in una pericolosa trappola di sabbie mobili creata dai [[Custodi dei Segreti]]: i druidi hanno raggiunto il punto di impatto della meteora in ritardo rispetto ad [[Alysara]] e ai [[Prescelto dalle Tenebre|Prescelti dalle Tenebre]], ma sono determinati a catturare [[Eneli]]. Riescono a recuperare terreno rispetto agli avventurieri e, seguendone gli spostamenti, pianificano una trappola lungo il loro percorso.
 
 ## Scopo
 Scontro con i [[Custodi dei Segreti]] e la trappola delle sabbie mobili.
@@ -31,7 +31,7 @@ Un avvallamento lungo la strada verso [[Cajeta]], circondato da bassi declivi.
 
 ## Indizi
 - La trappola si estende in un'area di 18 metri di raggio, in un leggero avvallamento circondato da bassi declivi, indistinguibile dal territorio circostante anche ad un'attenta analisi.
-- La strada che separa gli avventurieri da [[Cajeta]] è piuttosto lunga e anche poco battuta in questo periodo dell'anno, quando i traffici marittimi provenienti da nord sono resi pericolosi dalla nebbia che avvolge l'infida costa di [[Redoro]].
+- La strada che separa gli avventurieri da [[Cajeta]] è piuttosto lunga e anche poco battuta in questo periodo dell'anno, quando i traffici marittimi provenienti da nord sono resi pericolosi dalla nebbia che avvolge l'infida costa di [[Baia di Redoro|Redoro]].
 
 ## Meccaniche della Trappola
 Le sabbie mobili possono causare quattro condizioni, di pericolosità crescente:

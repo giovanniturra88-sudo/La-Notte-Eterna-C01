@@ -9,7 +9,7 @@ luoghi:
 # Zethan
 
 ## Ruolo
-Rinomato mercante specializzato in rari oggetti magici, comprese le meteore. Emissario dei [[Prescelti dalle Tenebre]].
+Rinomato mercante specializzato in rari oggetti magici, comprese le meteore. Emissario dei [[Prescelto dalle Tenebre|Prescelti dalle Tenebre]].
 
 ## Descrizione
 Zethan è un mercante di [[Cajeta]], specializzato in rari oggetti magici.
@@ -20,7 +20,7 @@ Zethan è un mercante di [[Cajeta]], specializzato in rari oggetti magici.
 - Manipolatore
 
 ## Storia
-Zethan è un emissario dei [[Prescelti dalle Tenebre]], agisce segretamente per conto della [[Chiesa di Garod]].
+Zethan è un emissario dei [[Prescelto dalle Tenebre|Prescelti dalle Tenebre]], agisce segretamente per conto della [[Chiesa di Garod]].
 
 ## Obiettivi
 ### Pubblici
@@ -33,10 +33,10 @@ Zethan è un emissario dei [[Prescelti dalle Tenebre]], agisce segretamente per 
 
 ## Relazioni
 ### Alleati
-- [[Prescelti dalle Tenebre]]
+- [[Prescelto dalle Tenebre|Prescelti dalle Tenebre]]
 - [[Chiesa di Garod]]
 ### Nemici
-- [[Chiesa di Halthea]]
+- Chiesa di Halthea
 - [[Alysara]]
 
 ## Coinvolgimento nella Storyline

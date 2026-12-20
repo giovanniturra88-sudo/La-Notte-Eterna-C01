@@ -7,7 +7,7 @@ storyline:
 
 ## Situazione
 
-I [[Prescelti dalle Tenebre]] sono ancora sulle loro tracce: la caccia è guidata da [[Ghyzzman]], il vescovo di Garod nella provincia di Petralta, scortato da due soldati immondi.
+I [[Prescelto dalle Tenebre|Prescelti dalle Tenebre]] sono ancora sulle loro tracce: la caccia è guidata da [[Ghyzzman]], il vescovo di Garod nella provincia di Petralta, scortato da due soldati immondi.
 
 ## Scopo
 Scontro con Ghyzzman e i Prescelti dalle Tenebre.
@@ -20,7 +20,7 @@ Una vecchia torre in rovina sulla strada per [[Gundazar]].
 
 ## PNG Coinvolti
 - [[Ghyzzman]]
-- [[Prescelti dalle Tenebre]]
+- [[Prescelto dalle Tenebre|Prescelti dalle Tenebre]]
 - [[Eneli]]
 - [[Alysara]]
 
