@@ -91,24 +91,36 @@ Liberato dall'influsso di [[Marut]], Alastro cessa di rubare energia vitale.
 ### Morte
 Alastro non cederà la [[Tavoletta Proibita]] senza combattere, continuando a difenderla fino alla morte all'occorrenza.
 
-## Statistiche 5e
-- **Taglia:** Medio Umanoide (Umano)
-- **Allineamento:** Buono Neutrale
-- **Classe Armatura:** 13 (armatura imbottita)
-- **Punti Ferita:** 6 (1d8 +2)
-- **Velocità:** 9 m
-- **Tiri Salvezza:** Carisma +6, Destrezza +4
-- **Abilità:** Inganno +6, Intrattenere +6, Persuasione +6, Arcana +4
-- **Sensi:** **Percepire:** 12
-- **Lingue:** Imperiale
-- **Sfida:** 1/2 (100 PE)
-- **Posseduto:** Lo spirito di [[Marut]] abita il corpo di Alastro ma non lo possiede. Alastro segue i comandi di [[Marut]] come se fosse sotto l'effetto di "dominio mentale". Alastro inoltre possiede resistenza ai danni magici necrotici e da fuoco ed è immune alla condizione Terrorizzato e affascinato.
-- **Incantesimi:** Alastro è un incantatore di 1° livello. La sua caratteristica da incantatore è Carisma (Difficoltà del Tiro Incantesimo 14, +6 al tiro attacco degli attacchi con incantesimo).
-  - Effetti minori (a volontà): beffa crudele, illusione minore
-  - 1° livello (2 slot): amicizia con gli animali, parlare con gli animali, passo veloce, risata incontenibile
-- **Azioni:**
-  - Scimitarra. Attacco con Arma in Mischia: +4 al tiro attacco, portata 1,5 m, un bersaglio. Colpito: 5 (1d6 +2) danni fisici taglienti.
-- **Attributi:** FOR 12 (+1), DES 15 (+2), COS 15 (+2), INT 15 (+2), SAG 14 (+2), CAR 18 (+4)
+## Statistiche Daggerheart
+- **Rango:** 1 (Avversario Base / Incantatore)
+- **Difficoltà:** 12
+- **Soglie di Danno:** Minore: 4 | Maggiore: 7 | Grave: 12
+- **Punti Ferita:** 5 | **Stress:** 3
+- **Esperienza:** Convincente +2
+- **Attacchi:** Scimitarra (+2 vs Evasione, 1d6+2 danni fisici taglienti)
+- **Tratto da Incantatore:** Presenza (Difficoltà 14)
+- **Tratti e Capacità:**
+  - **Posseduto - Passiva:** Lo spirito di [[Marut]] abita il corpo di Alastro senza possederlo; Alastro segue i comandi di [[Marut]] come sotto un dominio mentale. Ha resistenza ai danni magici necrotici e da fuoco ed è immune alle condizioni Terrorizzato e Affascinato.
+  - **Incantesimi - Azione:** Effetti minori a volontà (beffa crudele, illusione minore); **Spendere 1 Paura** per amicizia con gli animali, parlare con gli animali, passo veloce o risata incontenibile. Il bersaglio delle capacità evocative effettua un Tiro Reazione di Istinto (14).
+
+> [!info]- Statistiche 5e (riferimento storico — consultabili)
+> - **Taglia:** Medio Umanoide (Umano)
+> - **Allineamento:** Buono Neutrale
+> - **Classe Armatura:** 13 (armatura imbottita)
+> - **Punti Ferita:** 6 (1d8 +2)
+> - **Velocità:** 9 m
+> - **Tiri Salvezza:** Carisma +6, Destrezza +4
+> - **Abilità:** Inganno +6, Intrattenere +6, Persuasione +6, Arcana +4
+> - **Sensi:** **Percepire:** 12
+> - **Lingue:** Imperiale
+> - **Sfida:** 1/2 (100 PE)
+> - **Posseduto:** Lo spirito di [[Marut]] abita il corpo di Alastro ma non lo possiede. Alastro segue i comandi di [[Marut]] come se fosse sotto l'effetto di "dominio mentale". Alastro inoltre possiede resistenza ai danni magici necrotici e da fuoco ed è immune alla condizione Terrorizzato e affascinato.
+> - **Incantesimi:** Alastro è un incantatore di 1° livello. La sua caratteristica da incantatore è Carisma (Difficoltà del Tiro Incantesimo 14, +6 al tiro attacco degli attacchi con incantesimo).
+>   - Effetti minori (a volontà): beffa crudele, illusione minore
+>   - 1° livello (2 slot): amicizia con gli animali, parlare con gli animali, passo veloce, risata incontenibile
+> - **Azioni:**
+>   - Scimitarra. Attacco con Arma in Mischia: +4 al tiro attacco, portata 1,5 m, un bersaglio. Colpito: 5 (1d6 +2) danni fisici taglienti.
+> - **Attributi:** FOR 12 (+1), DES 15 (+2), COS 15 (+2), INT 15 (+2), SAG 14 (+2), CAR 18 (+4)
 
 ## Citazione
 > "Alastro è il servitore corrotto di [[Marut]], il giovane contadino che ruba la forza vitale degli agricoltori e contamina i campi con le spore fungine."

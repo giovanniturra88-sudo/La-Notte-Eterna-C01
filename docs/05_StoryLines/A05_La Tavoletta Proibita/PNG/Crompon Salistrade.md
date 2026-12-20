@@ -56,7 +56,7 @@ Organizza in segreto delle aste private in una sala della [[Locanda delle Luccio
 - Agricoltori di [[Erala]]
 ### Nemici
 - [[Stolkra Camperk]]
-- Famiglia [[Camperk]]
+- Famiglia [[Famiglia Camperk|Camperk]]
 
 ## Punto Debole
 ### Aste illegali
@@ -72,29 +72,43 @@ Il suo amore per [[Erala]] lo rende vulnerabile a manipolazioni.
 ### S05 - Conclusione dell'Avventura
 [[Crompon Salistrade]] non è responsabile dell'inaridimento dei campi e del male che affligge i coltivatori.
 
-## Statistiche 5e
-- **Taglia:** Medio Umanoide (Progenie immonda)
-- **Allineamento:** Buono Neutrale
-- **Classe Armatura:** 15 (armatura di cuoio borchiato)
-- **Punti Ferita:** 27 (5d8 + 5)
-- **Velocità:** 9 m
-- **Tiri Salvezza:** Des +5, Car +6
-- **Abilità:** Inganno +8*, Intuito +2, Persuasione +6, Storia +4, Rapidità di mano +7*
-- **Resistenze ai danni:** Fuoco
-- **Sensi:** vede nel buio 18 metri, **Percepire:** 10
-- **Lingue:** Imperiale, Xaan, Elfico
-- **Grado sfida:** 2 (450 PE)
-- *Crompon raddoppia la sua competenza in queste abilità
-- **Presenza ispirante:** Ogni creatura alleata di [[Crompon Salistrade]] entro 3 m da lui può sommare un bonus di +2 alle sue prove. Le azioni che vanno contro il volere di [[Crompon Salistrade]] anche se fatte da alleati non godono di questo bonus.
-- **Incantatore:** [[Crompon Salistrade]] è un incantatore di 5° livello. La sua caratteristica da incantatore è Carisma (Difficoltà del Tiro Incantesimo 14, +6 al tiro attacco degli attacchi con incantesimo).
-  - Effetti minori (a volontà): colpo accurato, amicizia, messaggio
-  - 1° Livello (4 slot): eroismo, charme su persone, anacema, individuazione del magico, sussurri dissonanti
-  - 2° Livello (3 slot): riscaldare il metallo, zona di verità
-  - 3° Livello (2 slot): trama ipnotica
-- **Azioni:**
-  - **Attacchi Multipli - Azione:** Se [[Crompon Salistrade]] impugna due spade corte può effettuare un secondo attacco senza spendere un'azione.
-  - Spada corta. Attacco con Arma in Mischia: +5 al tiro attacco, portata 1,5 m, un bersaglio. Colpito: 6 (1d6 +3) danni fisici taglienti.
-- **Attributi:** FOR 12 (+1), DES 16 (+3), COS 12 (+1), INT 14 (+2), SAG 10 (+0), CAR 18 (+4)
+## Statistiche Daggerheart
+- **Rango:** 2 (Controparte / Incantatore)
+- **Difficoltà:** 14
+- **Soglie di Danno:** Minore: 5 | Maggiore: 10 | Grave: 20
+- **Punti Ferita:** 6 | **Stress:** 5
+- **Esperienza:** Ingaggio Politico +3
+- **Attacchi:** Spada corta (+2 vs Evasione, 2d6+2 danni fisici taglienti)
+- **Tratto da Incantatore:** Presenza (Difficoltà 14)
+- **Tratti e Capacità:**
+  - **Doppia Spada Corta - Azione:** Se [[Crompon Salistrade]] impugna due spade corte, effettua fino a 2 attacchi di spada corta.
+  - **Presenza Ispirante - Passiva:** Ogni creatura alleata di [[Crompon Salistrade]] entro distanza Prossima da lui ottiene vantaggio su un tiro di Tratto per scena. Le azioni che vanno contro il volere di [[Crompon Salistrade]], anche se compiute da alleati, non godono di questo vantaggio.
+  - **Incantesimi - Azione:** Effetti minori a volontà (colpo accurato, amicizia, messaggio); **Spendere 1 Paura** per incoraggiare un alleato, ammaliare una persona, anatema, individuazione del magico, sussurri dissonanti, riscaldare il metallo, zona di verità o trama ipnotica. Il bersaglio delle capacità evocative effettua un Tiro Reazione di Istinto (14).
+  - **Resistenza al Fuoco - Passiva:** Resiste ai danni magici da fuoco.
+
+> [!info]- Statistiche 5e (riferimento storico — consultabili)
+> - **Taglia:** Medio Umanoide (Progenie immonda)
+> - **Allineamento:** Buono Neutrale
+> - **Classe Armatura:** 15 (armatura di cuoio borchiato)
+> - **Punti Ferita:** 27 (5d8 + 5)
+> - **Velocità:** 9 m
+> - **Tiri Salvezza:** Des +5, Car +6
+> - **Abilità:** Inganno +8*, Intuito +2, Persuasione +6, Storia +4, Rapidità di mano +7*
+> - **Resistenze ai danni:** Fuoco
+> - **Sensi:** vede nel buio 18 metri, **Percepire:** 10
+> - **Lingue:** Imperiale, Xaan, Elfico
+> - **Grado sfida:** 2 (450 PE)
+> - *Crompon raddoppia la sua competenza in queste abilità
+> - **Presenza ispirante:** Ogni creatura alleata di [[Crompon Salistrade]] entro 3 m da lui può sommare un bonus di +2 alle sue prove. Le azioni che vanno contro il volere di [[Crompon Salistrade]] anche se fatte da alleati non godono di questo bonus.
+> - **Incantatore:** [[Crompon Salistrade]] è un incantatore di 5° livello. La sua caratteristica da incantatore è Carisma (Difficoltà del Tiro Incantesimo 14, +6 al tiro attacco degli attacchi con incantesimo).
+>   - Effetti minori (a volontà): colpo accurato, amicizia, messaggio
+>   - 1° Livello (4 slot): eroismo, charme su persone, anacema, individuazione del magico, sussurri dissonanti
+>   - 2° Livello (3 slot): riscaldare il metallo, zona di verità
+>   - 3° Livello (2 slot): trama ipnotica
+> - **Azioni:**
+>   - **Attacchi Multipli - Azione:** Se [[Crompon Salistrade]] impugna due spade corte può effettuare un secondo attacco senza spendere un'azione.
+>   - Spada corta. Attacco con Arma in Mischia: +5 al tiro attacco, portata 1,5 m, un bersaglio. Colpito: 6 (1d6 +3) danni fisici taglienti.
+> - **Attributi:** FOR 12 (+1), DES 16 (+3), COS 12 (+1), INT 14 (+2), SAG 10 (+0), CAR 18 (+4)
 
 ## Citazione
 > "Il reggente [[Crompon Salistrade]] è un progenie immonda dal fare molto pratico che adora la sua città."

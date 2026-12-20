@@ -101,36 +101,52 @@ Il nome di [[Marut]] tornerà a farsi vivo nelle Pianure di Xanesh.
 ### Altri Artefatti
 [[Marut]] ha disseminato altri artefatti in altre aree dello Xanesh.
 
-## Statistiche 5e
-- **Taglia:** Medio Umanoide (Progenie immonda)
-- **Allineamento:** di indole malvagia e disciplinata
-- **Classe Armatura:** 18 (armatura naturale)
-- **Punti Ferita:** 120 (16d8 + 48)
-- **Velocità:** 9 m
-- **Tiri Salvezza:** Cos +7, Car +9
-- **Abilità:** Religione +8, Inganno +9, Arcana +6, Percezione +8
-- **Resistenze ai danni:** Fuoco, necrotico
-- **Immunità ai danni:** Veleno
-- **Immunità alle condizioni:** Terrorizzato, Affascinato, Avvelenato
-- **Sensi:** vede nel buio 18 metri, **Percepire:** 18
-- **Lingue:** Imperiale, Xaan
-- **Sfida:** 12 (8.400 PE)
-- **Divoratore di anime:** Quando una creatura che possiede un'anima muore entro 12 m da [[Marut]], egli ne assorbe l'anima. Quando [[Marut]] assorbe un'anima ottiene punti ferita temporanei pari al livello o al grado sfida (per gradi sfida inferiori a 1 [[Marut]] ottiene 1 pf temporaneo) della creatura deceduta, inoltre ottiene un'abilità, senso o capacità a scelta che la creatura possedeva.
-- **Possessione a catena:** Quando [[Marut]] muore, a meno che non si trovi nel suo corpo originale il suo spirito fuoriesce dal corpo posseduto. Quando è in forma di spirito [[Marut]] utilizza le statistiche di un Wraith, e tenta di possedere un altro corpo. Un umanoide, entro 1,5 metri e visibile a [[Marut]], deve riuscire un Tiro Reazione di Carisma (Difficoltà 17) o venire posseduto da [[Marut]]; [[Marut]] poi scompare, e il bersaglio è inabile e perde il controllo del suo corpo. [[Marut]] ora controlla il corpo. La possessione dura finché il corpo scende a 0 punti ferita, [[Marut]] la termina senza spendere un'azione, o [[Marut]] viene scacciato o espulso da un effetto come l'incantesimo dissolvi il bene e il male. Quando la possessione termina, [[Marut]] riappare in uno spazio non occupato entro 1,5 metri dal corpo. Il bersaglio è immune alla Possessione di [[Marut]] per 24 ore dopo aver riuscito il Tiro Reazione o al termine della possessione.
-- **Incantatore:** [[Marut]] è un incantatore di 10° livello, la sua statistica da incantatore è il Carisma (+9 al bonus per colpire con incantesimi, Tiro Reazione contro incantesimi Difficoltà 17). [[Marut]] può scagliare le seguenti magie:
-  - Effetti minori (a volontà): fiamma sacra, mano magica, taumaturgia
-  - 1° Livello (4 slot): curare ferite, sortilegio, intimorire infernale, scudo della fede
-  - 2° Livello (3 slot): arma spirituale, oscurità, blocca persone
-  - 3° Livello (3 slot): controincantesimo, rinascita, tocco del vampiro
-  - 4° Livello (3 slot): porta dimensionale, interdizione alla morte
-  - 5° Livello (2 slot): dominare persone, scrutare
-- **Azioni:**
-  - **Attacchi Multipli - Azione:** [[Marut]] può effettuare due attacchi con raggio d'ombra.
-  - Raggio d'Ombra. Attacco con Incantesimo a Distanza: +9 al tiro attacco, gittata 27 m, un bersaglio. Colpito: 10 (3d6) danni magici necrotici.
-  - Ferire le Piaghe. Attacco con Incantesimo in Mischia: +9 al tiro attacco, un bersaglio. Colpito: 22 (4d10) danni magici necrotici.
-  - Dominio mentale (1/giorno). [[Marut]] tenta di vincolare una creatura che può vedere entro 12 m al suo volere. La creatura effettua un Tiro Reazione di Istinto (17) o venire affascinato da [[Marut]]. Una creatura affascinata in questo modo compie il volere di [[Marut]] al meglio delle sue capacità senza però effettuare azioni suicide o autolesioniste. Una creatura può ripetere il Tiro Reazione alla fine di un riposo lungo o se viene lanciato su di lei un incantesimo come rimuovi maledizione, terminando gli effetti su se stessa su un tiro superato. Una creatura che supera il Tiro Reazione è immune a questo effetto per 1 settimana.
-- **Equipaggiamento:** Tomo delle Conoscenze Antiche
-- **Attributi:** FOR 12 (+1), DES 14 (+2), COS 16 (+3), INT 14 (+2), SAG 18 (+4), CAR 20 (+5)
+## Statistiche Daggerheart
+- **Rango:** 3 (Solitario / Avversario Mitico)
+- **Difficoltà:** 18
+- **Soglie di Danno:** Minore: 10 | Maggiore: 20 | Grave: 38
+- **Punti Ferita:** 9 | **Stress:** 6
+- **Esperienza:** Divoratore di Anime +4, Conoscenze Antiche +3
+- **Attacchi:** Raggio d'Ombra (+3 vs Evasione, 3d8+4 danni magici necrotici, Lontana); Ferire le Piaghe (+3 vs Evasione, 3d12+4 danni magici necrotici, Mischia)
+- **Tratto da Incantatore:** Presenza (Difficoltà 17)
+- **Tratti e Capacità:**
+  - **Attacchi Multipli - Azione:** [[Marut]] effettua fino a 2 attacchi con raggio d'ombra.
+  - **Divoratore di Anime - Passiva:** Quando una creatura con un'anima muore entro distanza Ravvicinata da [[Marut]], egli ne assorbe l'anima e ottiene PF temporanei pari al livello o al grado sfida della creatura (1 PF per creature inferiori a 1) e un'abilità, senso o capacità a scelta della creatura.
+  - **Possessione a Catena - Reazione:** Quando [[Marut]] muore, se non si trova nel suo corpo originale, il suo spirito fuoriesce dal corpo posseduto in forma di Wraith e tenta di possedere un altro corpo. Un umanoide entro distanza Mischia e visibile a [[Marut]] deve superare un Tiro Reazione di Presenza (17) o essere posseduto: [[Marut]] scompare e controlla il corpo. La possessione dura finché il corpo scende a 0 PF, finché [[Marut]] non la termina senza spendere un'azione o finché non viene scacciato (es. dissolvi il bene e il male): al termine [[Marut]] riappare in uno spazio libero entro distanza Mischia dal corpo. Ogni volta che lo spirito si stacca o torna, infligge 2d8 danni magici all'ex corpo o al nuovo ospite. Il bersaglio è immune alla possessione per 24 ore.
+  - **Incantesimi - Azione:** Effetti minori a volontà (fiamma sacra, mano magica, taumaturgia); **Spendere 1 Paura** per curare ferite, sortilegio, intimorire infernale, scudo della fede, arma spirituale, oscurità, bloccare persone, controincantesimo, rinascita, tocco del vampiro, porta dimensionale, interdizione alla morte; **Spendere 2 Paure** per dominare persone o scrutare.
+  - **Dominio Mentale - Azione:** Una volta per scena, [[Marut]] tenta di vincolare una creatura visibile entro distanza Ravvicinata: la creatura effettua un Tiro Reazione di Istinto (17) o ne diventa affascinata e compie il volere di [[Marut]] al meglio delle proprie capacità, senza azioni suicide. Può ripetere il Tiro Reazione dopo un riposo lungo o con un effetto come rimuovi maledizione; chi supera il Tiro Reazione è immune per una settimana.
+  - **Resistenze - Passiva:** Resiste ai danni magici da fuoco e necrotici; immune ai danni magici da veleno e alle condizioni Avvelenato, Terrorizzato e Affascinato.
+
+> [!info]- Statistiche 5e (riferimento storico — consultabili)
+> - **Taglia:** Medio Umanoide (Progenie immonda)
+> - **Allineamento:** di indole malvagia e disciplinata
+> - **Classe Armatura:** 18 (armatura naturale)
+> - **Punti Ferita:** 120 (16d8 + 48)
+> - **Velocità:** 9 m
+> - **Tiri Salvezza:** Cos +7, Car +9
+> - **Abilità:** Religione +8, Inganno +9, Arcana +6, Percezione +8
+> - **Resistenze ai danni:** Fuoco, necrotico
+> - **Immunità ai danni:** Veleno
+> - **Immunità alle condizioni:** Terrorizzato, Affascinato, Avvelenato
+> - **Sensi:** vede nel buio 18 metri, **Percepire:** 18
+> - **Lingue:** Imperiale, Xaan
+> - **Sfida:** 12 (8.400 PE)
+> - **Divoratore di anime:** Quando una creatura che possiede un'anima muore entro 12 m da [[Marut]], egli ne assorbe l'anima. Quando [[Marut]] assorbe un'anima ottiene punti ferita temporanei pari al livello o al grado sfida (per gradi sfida inferiori a 1 [[Marut]] ottiene 1 pf temporaneo) della creatura deceduta, inoltre ottiene un'abilità, senso o capacità a scelta che la creatura possedeva.
+> - **Possessione a catena:** Quando [[Marut]] muore, a meno che non si trovi nel suo corpo originale il suo spirito fuoriesce dal corpo posseduto. Quando è in forma di spirito [[Marut]] utilizza le statistiche di un Wraith, e tenta di possedere un altro corpo. Un umanoide, entro 1,5 metri e visibile a [[Marut]], deve riuscire un Tiro Reazione di Carisma (Difficoltà 17) o venire posseduto da [[Marut]]; [[Marut]] poi scompare, e il bersaglio è inabile e perde il controllo del suo corpo. [[Marut]] ora controlla il corpo. La possessione dura finché il corpo scende a 0 punti ferita, [[Marut]] la termina senza spendere un'azione, o [[Marut]] viene scacciato o espulso da un effetto come l'incantesimo dissolvi il bene e il male. Quando la possessione termina, [[Marut]] riappare in uno spazio non occupato entro 1,5 metri dal corpo. Il bersaglio è immune alla Possessione di [[Marut]] per 24 ore dopo aver riuscito il Tiro Reazione o al termine della possessione.
+> - **Incantatore:** [[Marut]] è un incantatore di 10° livello, la sua statistica da incantatore è il Carisma (+9 al bonus per colpire con incantesimi, Tiro Reazione contro incantesimi Difficoltà 17). [[Marut]] può scagliare le seguenti magie:
+>   - Effetti minori (a volontà): fiamma sacra, mano magica, taumaturgia
+>   - 1° Livello (4 slot): curare ferite, sortilegio, intimorire infernale, scudo della fede
+>   - 2° Livello (3 slot): arma spirituale, oscurità, blocca persone
+>   - 3° Livello (3 slot): controincantesimo, rinascita, tocco del vampiro
+>   - 4° Livello (3 slot): porta dimensionale, interdizione alla morte
+>   - 5° Livello (2 slot): dominare persone, scrutare
+> - **Azioni:**
+>   - **Attacchi Multipli - Azione:** [[Marut]] può effettuare due attacchi con raggio d'ombra.
+>   - Raggio d'Ombra. Attacco con Incantesimo a Distanza: +9 al tiro attacco, gittata 27 m, un bersaglio. Colpito: 10 (3d6) danni magici necrotici.
+>   - Ferire le Piaghe. Attacco con Incantesimo in Mischia: +9 al tiro attacco, un bersaglio. Colpito: 22 (4d10) danni magici necrotici.
+>   - Dominio mentale (1/giorno). [[Marut]] tenta di vincolare una creatura che può vedere entro 12 m al suo volere. La creatura effettua un Tiro Reazione di Istinto (17) o venire affascinato da [[Marut]]. Una creatura affascinata in questo modo compie il volere di [[Marut]] al meglio delle sue capacità senza però effettuare azioni suicide o autolesioniste. Una creatura può ripetere il Tiro Reazione alla fine di un riposo lungo o se viene lanciato su di lei un incantesimo come rimuovi maledizione, terminando gli effetti su se stessa su un tiro superato. Una creatura che supera il Tiro Reazione è immune a questo effetto per 1 settimana.
+> - **Equipaggiamento:** Tomo delle Conoscenze Antiche
+> - **Attributi:** FOR 12 (+1), DES 14 (+2), COS 16 (+3), INT 14 (+2), SAG 18 (+4), CAR 20 (+5)
 
 ## Citazione
 > "Marut il divoratore di anime, stregone potente e tirannico, la cui ombra abita la [[Tavoletta Proibita]]."
