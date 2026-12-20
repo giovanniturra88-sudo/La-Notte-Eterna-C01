@@ -2,6 +2,7 @@
 type:
   - "[[Creatura]]"
   - "[[Bruto]]"
+Titolo Inglese: Outer Realms Abomination
 ---
 
 ## Abominio dei Regni Esterni

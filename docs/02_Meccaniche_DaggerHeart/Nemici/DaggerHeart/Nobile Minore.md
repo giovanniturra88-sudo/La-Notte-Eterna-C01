@@ -2,6 +2,7 @@
 type:
   - "[[Creatura]]"
   - "[[Controparte]]"
+Titolo Inglese: Petty Noble
 ---
 
 ## Nobile Minore

@@ -4,6 +4,7 @@ type:
   - "[[Base]]"
 aliases:
  - "Berserker Initiate"
+Titolo Inglese: Berserker Initiate
 ---
 
 ## Berserker Iniziato

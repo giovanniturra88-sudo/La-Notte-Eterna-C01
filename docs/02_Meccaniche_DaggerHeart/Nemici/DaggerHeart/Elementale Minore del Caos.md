@@ -2,6 +2,7 @@
 type:
   - "[[Creatura]]"
   - "[[Solitario]]"
+Titolo Inglese: Minor Chaos Elemental
 ---
 
 ## Elementale Minore del Caos

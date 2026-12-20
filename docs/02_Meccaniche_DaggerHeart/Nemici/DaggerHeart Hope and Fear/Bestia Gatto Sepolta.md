@@ -4,6 +4,7 @@ type:
   - "[[Solitario]]"
 aliases:
  - "Entombed Cat Beast"
+Titolo Inglese: Entombed Cat Beast
 ---
 
 ## Bestia Gatto Sepolta

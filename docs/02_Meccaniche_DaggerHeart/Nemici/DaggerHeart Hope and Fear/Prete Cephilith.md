@@ -4,6 +4,7 @@ type:
   - "[[Condottiero]]"
 aliases:
  - "Cephilith Priest"
+Titolo Inglese: Cephilith Priest
 ---
 
 ## Prete Cephilith

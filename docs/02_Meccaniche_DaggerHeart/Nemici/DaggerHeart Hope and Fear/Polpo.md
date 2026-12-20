@@ -4,6 +4,7 @@ type:
   - "[[Sicario]]"
 aliases:
  - "Octopus"
+Titolo Inglese: Octopus
 ---
 
 ## Polpo

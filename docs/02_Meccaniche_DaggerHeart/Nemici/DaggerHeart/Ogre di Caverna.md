@@ -2,6 +2,7 @@
 type:
   - "[[Creatura]]"
   - "[[Solitario]]"
+Titolo Inglese: Cave Ogre
 ---
 
 ## Ogre di Caverna

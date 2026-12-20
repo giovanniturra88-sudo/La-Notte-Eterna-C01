@@ -4,6 +4,7 @@ type:
   - "[[Solitario]]"
 aliases:
  - "Storm Titan"
+Titolo Inglese: Storm Titan
 ---
 
 ## Titano della Tempesta

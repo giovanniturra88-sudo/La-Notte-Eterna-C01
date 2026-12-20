@@ -4,6 +4,7 @@ type:
   - "[[Orda]]"
 aliases:
  - "Entombed Skin Beetles"
+Titolo Inglese: Entombed Skin Beetles
 ---
 
 ## Scarabei della Pelle Sepolti

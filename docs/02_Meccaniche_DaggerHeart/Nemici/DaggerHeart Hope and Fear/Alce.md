@@ -4,6 +4,7 @@ type:
   - "[[Sicario]]"
 aliases:
  - "Elk"
+Titolo Inglese: Elk
 ---
 
 ## Alce

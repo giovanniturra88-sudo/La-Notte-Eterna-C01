@@ -10,7 +10,7 @@ Titolo Inglese: Bustling Marketplace
 
 - **Impeti:** Comprare a basso prezzo e vendere a prezzo alto, stuzzicare e sedurre con merci da ogni dove
 - **Difficoltà:** 10
-- **Avversari Potenziali:** Guardie (Guardia con Lama, Capo delle Guardie), Ladro Mascherato, Mercante
+- **Avversari Potenziali:** Guardie (Guardia Armata, Capo delle Guardie), Ladro Mascherato, Mercante
 
 ### CARATTERISTICHE
 

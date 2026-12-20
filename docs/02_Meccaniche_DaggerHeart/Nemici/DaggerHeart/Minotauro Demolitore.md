@@ -2,6 +2,7 @@
 type:
   - "[[Creatura]]"
   - "[[Bruto]]"
+Titolo Inglese: Minotaur Wrecker
 ---
 
 ## Minotauro Demolitore

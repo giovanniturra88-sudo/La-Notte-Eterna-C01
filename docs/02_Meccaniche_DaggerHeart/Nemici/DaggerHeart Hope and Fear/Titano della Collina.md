@@ -4,6 +4,7 @@ type:
   - "[[Solitario]]"
 aliases:
  - "Hill Titan"
+Titolo Inglese: Hill Titan
 ---
 
 ## Titano della Collina

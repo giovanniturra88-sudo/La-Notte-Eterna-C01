@@ -4,6 +4,7 @@ type:
   - "[[Solitario]]"
 aliases:
  - "Water Mother"
+Titolo Inglese: Water Mother
 ---
 
 ## Madre dell'Acqua

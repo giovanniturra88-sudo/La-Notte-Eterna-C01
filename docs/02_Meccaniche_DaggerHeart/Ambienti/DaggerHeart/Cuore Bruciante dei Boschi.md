@@ -10,7 +10,7 @@ Titolo Inglese: Burning Heart of the Woods
 
 - **Impeti:** Battere un ritmo inquietante da seguire per tutti, corrompere i boschi
 - **Difficoltà:** 16
-- **Avversari Potenziali:** Bestie (Orso, Serpente di Vetro), Elementali (Scintilla Elementale), Difensori Silvani (Driade, Pastore di Alberi Quercia, Cavaliere del Cervo)
+- **Avversari Potenziali:** Bestie (Orso, Serpente di Vetro), Elementali (Tizzone Elementale), Difensori Silvani (Driade, Treant delle Querce, Cavaliere del Cervo)
 
 ### CARATTERISTICHE
 

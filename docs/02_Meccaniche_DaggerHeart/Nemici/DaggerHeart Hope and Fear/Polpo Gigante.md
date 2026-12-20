@@ -4,6 +4,7 @@ type:
   - "[[Solitario]]"
 aliases:
  - "Giant Octopus"
+Titolo Inglese: Giant Octopus
 ---
 
 ## Polpo Gigante

@@ -4,6 +4,7 @@ type:
   - "[[Controparte]]"
 aliases:
  - "Pain Priest"
+Titolo Inglese: Pain Priest
 ---
 
 ## Prete del Dolore

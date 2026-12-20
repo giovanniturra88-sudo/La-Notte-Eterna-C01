@@ -10,7 +10,7 @@ Titolo Inglese: Masquerade Ball
 
 - **Impeti:** Ballare fino a notte fonda, mangiare e gioire, stringere accordi segreti, scambiare informazioni preziose
 - **Difficoltà:** 14
-- **Avversari Potenziali:** Operativi (Ladro Mascherato, Maestro Assassino, Spia), Festaioli (Cortigiana, Barone Mercante, Consigliere Reale)
+- **Avversari Potenziali:** Operativi (Ladro Mascherato, Maestro Assassino, Spia), Festaioli (Dignitario, Magnate, Consigliere di Corte)
 
 ### CARATTERISTICHE
 

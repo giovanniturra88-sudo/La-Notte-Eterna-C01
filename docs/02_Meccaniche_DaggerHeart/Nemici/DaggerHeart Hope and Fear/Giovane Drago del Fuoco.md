@@ -4,6 +4,7 @@ type:
   - "[[Solitario]]"
 aliases:
  - "Young Fire Dragon"
+Titolo Inglese: Young Fire Dragon
 ---
 
 ## Giovane Drago del Fuoco

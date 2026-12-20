@@ -4,6 +4,7 @@ type:
   - "[[Solitario]]"
 aliases:
  - "Crimson Lepus"
+Titolo Inglese: Crimson Lepus
 ---
 
 ## Lepus Cremisi

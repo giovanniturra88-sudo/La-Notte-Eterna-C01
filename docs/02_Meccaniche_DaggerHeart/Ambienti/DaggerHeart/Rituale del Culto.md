@@ -10,7 +10,7 @@ Titolo Inglese: Cult Ritual
 
 - **Impeti:** Profanare la terra, unire il Regno Mortale ai Cerchi Sotto
 - **Difficoltà:** 14
-- **Avversari Potenziali:** Setta dei Caduti (Adepto Cultista, Zanna Cultista, Iniziato Cultista, Custode dei Segreti)
+- **Avversari Potenziali:** Setta dei Caduti (Adepto del Culto, Zanna del Culto, Iniziato del Culto, Custode dei Segreti)
 
 ### CARATTERISTICHE
 

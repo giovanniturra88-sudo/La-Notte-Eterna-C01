@@ -4,6 +4,7 @@ type:
   - "[[Supporto]]"
 aliases:
  - "Entombed Necropriest"
+Titolo Inglese: Entombed Necropriest
 ---
 
 ## Necro-prete Sepolto

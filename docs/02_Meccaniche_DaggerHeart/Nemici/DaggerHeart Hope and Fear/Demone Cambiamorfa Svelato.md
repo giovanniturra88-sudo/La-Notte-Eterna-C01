@@ -4,6 +4,7 @@ type:
   - "[[Solitario]]"
 aliases:
  - "Shapeshifting Fiend Revealed"
+Titolo Inglese: Shapeshifting Fiend Revealed
 ---
 
 ## Demone Cambiamorfa Svelato

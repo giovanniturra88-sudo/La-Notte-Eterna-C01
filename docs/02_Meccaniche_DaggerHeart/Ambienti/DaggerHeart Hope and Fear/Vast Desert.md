@@ -10,7 +10,7 @@ Titolo Inglese: Vast Desert
 
 - **Impeti:** Disidratare, mostrare una bellezza desolata, minacciare con pericoli all'orizzonte
 - **Difficoltà:** 14
-- **Avversari Potenziali:** Scavatore Acido, Predoni del Deserto (Banditi del Coltello Frastagliato), Squalo di Terra, Verme delle Sabbie
+- **Avversari Potenziali:** Sciogliterra, Predoni del Deserto (Banditi del Coltello Frastagliato), Squalo di Terra, Verme delle Sabbie
 
 ### CARATTERISTICHE
 

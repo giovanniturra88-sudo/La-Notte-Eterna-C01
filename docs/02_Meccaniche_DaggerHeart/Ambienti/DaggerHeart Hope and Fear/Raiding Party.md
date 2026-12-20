@@ -10,7 +10,7 @@ Titolo Inglese: Raiding Party
 
 - **Impeti:** Appiccare il fuoco, sopraffare con velocità e numero, portare via tutto ciò che non è inchiodato
 - **Difficoltà:** 11
-- **Avversari Potenziali:** Equipaggio della Nave (Capitano Pirata, Predoni Pirati, Pirata Duro)
+- **Avversari Potenziali:** Equipaggio della Nave (Capitano Pirata, Pirati Predoni, Pirata Duro)
 
 ### CARATTERISTICHE
 

@@ -2,6 +2,7 @@
 type:
   - "[[Creatura]]"
   - "[[Supporto]]"
+Titolo Inglese: Outer Realms Corruptor
 ---
 
 ## Corruttore dei Regni Esterni

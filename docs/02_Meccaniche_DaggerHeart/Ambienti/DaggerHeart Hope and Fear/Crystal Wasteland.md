@@ -9,7 +9,7 @@ Titolo Inglese: Crystal Wasteland
 
 **Impeti:** Colpirli nel profondo, fratturare le loro psiche, mostrare il loro vero riflesso
 **Difficoltà:** 16
-**Avversari Potenziali:** Falena Scintillante Adulta, Costrutti, Scintilla Elementale, Guardiani della Volta, Spettri Sussurranti
+**Avversari Potenziali:** Falena Scintillante Adulta, Costrutti, Tizzone Elementale, Guardiani della Volta, Spettri Sussurranti
 
 ## CARATTERISTICHE
 * **Risonanza Armonica - Passiva:** I cristalli qui riverberano di energia magica. Un PG può usare una mossa di interludio per cercare di *Sintonizzarsi* con l'ambiente con un Tiro Incantesimo riuscito. Mentre è *Sintonizzato*, il PG ha vantaggio sui Tiri Incantesimo all'interno della Terra Desolata di Cristallo. La condizione viene rimossa quando il PG lascia la Terra Desolata di Cristallo.

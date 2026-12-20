@@ -4,6 +4,7 @@ type:
   - "[[Sicario]]"
 aliases:
  - "Whisper Wraith"
+Titolo Inglese: Whisper Wraith
 ---
 
 ## Spettro del Sussurro

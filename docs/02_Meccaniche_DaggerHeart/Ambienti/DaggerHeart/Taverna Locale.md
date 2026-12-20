@@ -10,7 +10,7 @@ Titolo Inglese: Local Tavern
 
 - **Impeti:** Offrire opportunità agli avventurieri, alimentare la comunità
 - **Difficoltà:** 10
-- **Avversari Potenziali:** Guardie (Guardia con Lama, Capo delle Guardie), Mercenari (Devastatore, Mercenario, Lama Incantata, Maestro delle Armi), Mercante
+- **Avversari Potenziali:** Guardie (Guardia Armata, Capo delle Guardie), Mercenari (Schermagliatore, Mercenario, Duellante Arcano, Maestro d'Armi), Mercante
 
 ### CARATTERISTICHE
 

@@ -4,6 +4,7 @@ type:
   - "[[Seguace]]"
 aliases:
  - "Cephilith Novitiate"
+Titolo Inglese: Cephilith Novitiate
 ---
 
 ## Cephilith Novizio

@@ -4,6 +4,7 @@ type:
   - "[[Base]]"
 aliases:
  - "Common Ruffian"
+Titolo Inglese: Common Ruffian
 ---
 
 ## Ruffiano Comune

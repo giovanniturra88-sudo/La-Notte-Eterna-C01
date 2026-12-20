@@ -2,6 +2,7 @@
 type:
   - "[[Creatura]]"
   - "[[Seguace]]"
+Titolo Inglese: Giant Rat
 ---
 
 ## Ratto Gigante

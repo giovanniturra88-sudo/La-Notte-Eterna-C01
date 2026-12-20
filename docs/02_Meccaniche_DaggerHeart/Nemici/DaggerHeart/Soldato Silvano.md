@@ -2,6 +2,7 @@
 type:
   - "[[Creatura]]"
   - "[[Base]]"
+Titolo Inglese: Sylvan Soldier
 ---
 
 ## Soldato Silvano

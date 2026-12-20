@@ -10,7 +10,7 @@ Titolo Inglese: Mountain Pass
 
 - **Impeti:** Esigere un prezzo gelido in provviste e resistenza, rivelare manomissioni magiche, rallentare il viaggio
 - **Difficoltà:** 15
-- **Avversari Potenziali:** Bestie (Orso, Aquila Gigante, Serpente di Vetro), Teschio del Caos, Minotauro Demolitore, Cacciatore Mortale
+- **Avversari Potenziali:** Bestie (Orso, Aquila Gigante, Serpente di Vetro), Teschio del Caos, Minotauro Demolitore, Cacciatore di Mortali
 
 ### CARATTERISTICHE
 

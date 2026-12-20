@@ -4,6 +4,7 @@ type:
   - "[[Bruto]]"
 aliases:
  - "Dragon Knight"
+Titolo Inglese: Dragon Knight
 ---
 
 ## Cavaliere Drago

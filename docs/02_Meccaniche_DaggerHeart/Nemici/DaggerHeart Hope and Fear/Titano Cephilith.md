@@ -4,6 +4,7 @@ type:
   - "[[Solitario]]"
 aliases:
  - "Cephilith Titan"
+Titolo Inglese: Cephilith Titan
 ---
 
 ## Titano Cephilith

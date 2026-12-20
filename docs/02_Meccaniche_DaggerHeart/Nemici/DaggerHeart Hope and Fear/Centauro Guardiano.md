@@ -4,6 +4,7 @@ type:
   - "[[Tiratore]]"
 aliases:
  - "Centaur Warden"
+Titolo Inglese: Centaur Warden
 ---
 
 ## Centauro Guardiano

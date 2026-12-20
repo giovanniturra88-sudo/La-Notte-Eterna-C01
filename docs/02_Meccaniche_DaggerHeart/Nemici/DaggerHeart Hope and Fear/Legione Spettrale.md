@@ -4,6 +4,7 @@ type:
   - "[[Orda]]"
 aliases:
  - "Ghastly Legion"
+Titolo Inglese: Ghastly Legion
 ---
 
 ## Legione Spettrale

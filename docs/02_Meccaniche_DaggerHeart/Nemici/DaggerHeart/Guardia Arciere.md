@@ -2,6 +2,7 @@
 type:
   - "[[Creatura]]"
   - "[[Tiratore]]"
+Titolo Inglese: Archer Guard
 ---
 
 ## Guardia Arciere

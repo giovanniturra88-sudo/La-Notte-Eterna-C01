@@ -4,6 +4,7 @@ type:
   - "[[Sicario]]"
 aliases:
  - "Panther"
+Titolo Inglese: Panther
 ---
 
 ## Pantera

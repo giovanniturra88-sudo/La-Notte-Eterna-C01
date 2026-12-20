@@ -4,6 +4,7 @@ type:
   - "[[Tiratore]]"
 aliases:
  - "Phoenix"
+Titolo Inglese: Phoenix
 ---
 
 ## Fenice

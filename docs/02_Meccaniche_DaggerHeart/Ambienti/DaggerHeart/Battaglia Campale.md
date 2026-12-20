@@ -10,7 +10,7 @@ Titolo Inglese: Pitched Battle
 
 - **Impeti:** Impadronirsi di persone, terre e ricchezze, versare sangue per avidità e gloria
 - **Difficoltà:** 17
-- **Avversari Potenziali:** Mercenari (Mercenario, Devastatore, Lama Incantata, Maestro delle Armi), Forze Nobili (Squadrone di Arcieri, Coscritto, Soldato d'Elite, Cavaliere della Corona)
+- **Avversari Potenziali:** Mercenari (Mercenario, Schermagliatore, Duellante Arcano, Maestro d'Armi), Forze Nobili (Drappello di Arcieri, Coscritto, Soldato Scelto, Cavaliere del Reame)
 
 ### CARATTERISTICHE
 
@@ -20,4 +20,4 @@ Titolo Inglese: Pitched Battle
 
 **_Magia di Guerra - Azione:_** **Spendi una Paura** mentre un mago di una delle due fazioni scatena una magia distruttiva su larga scala. Scegli un punto del campo di battaglia entro distanza Remota dal mago. Tutti i bersagli entro distanza Ravvicinata da quel punto devono effettuare un Tiro Reazione di Agilità. I bersagli che falliscono subiscono **3d12+8** danni magici e devono marcare uno Stress. _Che forma assume l'attacco — palla di fuoco, pioggia d'acido, tempesta di lame? Quale obiettivo tattico dovrebbe raggiungere questo attacco e cosa succede dopo?_
 
-**_Rinforzi! - Azione:_** Evoca come rinforzi un Cavaliere della Corona, un numero di Seguaci di Rango 3 pari al numero di PG e due avversari a tua scelta entro distanza Lontana da un PG scelto. Il Cavaliere della Corona finisce immediatamente protagonista. _Qual è il loro primo bersaglio? Che formazione assumono?_
+**_Rinforzi! - Azione:_** Evoca come rinforzi un Cavaliere del Reame, un numero di Seguaci di Rango 3 pari al numero di PG e due avversari a tua scelta entro distanza Lontana da un PG scelto. Il Cavaliere del Reame finisce immediatamente protagonista. _Qual è il loro primo bersaglio? Che formazione assumono?_

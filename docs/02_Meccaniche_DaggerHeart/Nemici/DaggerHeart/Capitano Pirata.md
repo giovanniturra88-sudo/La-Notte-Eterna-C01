@@ -2,6 +2,7 @@
 type:
   - "[[Creatura]]"
   - "[[Condottiero]]"
+Titolo Inglese: Pirate Captain
 ---
 
 ## Capitano Pirata
@@ -15,7 +16,7 @@ type:
  * **Coltello da Pirata:** +4 | Ravvicinata | 1d12+2 fisico
 * **Tratti e Capacità:**
  * **Schermitore - Passiva:** Quando il Capitano subisce un attacco che gli fa marcare 2 PF o meno a causa di un'azione a distanza Ravvicinata, l'attaccante deve marcare uno Stress.
- * **Rinforzi - Azione:** Una volta per scena, **marcare uno Stress** per evocare un'Orda di Predoni Pirati, che appare a distanza Lontana.
+ * **Rinforzi - Azione:** Una volta per scena, **marcare uno Stress** per evocare un'Orda di Pirati Predoni, che appare a distanza Lontana.
  * **Nessun Quartiere - Azione:** **Spendere una Paura** per scegliere un bersaglio che abbia tre o più Pirati entro distanza Ravvicinata. Il Capitano guida i Pirati nel gettare minacce e promesse di morte in acqua. Il bersaglio deve effettuare un Tiro Reazione di Presenza. In caso di fallimento, il bersaglio marca **1d4+1** Stress. In caso di successo, deve marcare uno Stress.
  * **Impeto - Reazione:** Quando il Capitano effettua un attacco riuscito contro un PG, guadagni una Paura.
 
@@ -38,7 +39,7 @@ tratti:
     desc: "*- Passiva:* Quando il Capitano subisce un attacco che gli fa marcare 2 PF o meno a causa di un'azione a distanza Ravvicinata, l'attaccante deve marcare uno Stress."
 capacita_speciali:
   - name: "Rinforzi"
-    desc: "*- Azione:* Una volta per scena, marcare uno Stress per evocare un'Orda di Predoni Pirati, che appare a distanza Lontana."
+    desc: "*- Azione:* Una volta per scena, marcare uno Stress per evocare un'Orda di Pirati Predoni, che appare a distanza Lontana."
   - name: "Nessun Quartiere"
     desc: "*- Azione:* Spendere una Paura per scegliere un bersaglio che abbia tre o più Pirati entro distanza Ravvicinata. Il Capitano guida i Pirati nel gettare minacce e promesse di morte in acqua. Il bersaglio deve effettuare un Tiro Reazione di Presenza. In caso di fallimento, il bersaglio marca 1d4+1 Stress. In caso di successo, deve marcare uno Stress."
   - name: "Impeto"

@@ -4,6 +4,7 @@ type:
   - "[[Orda]]"
 aliases:
  - "Darkweave Swarmlings"
+Titolo Inglese: Darkweave Swarmlings
 ---
 
 ## Sciame Darkweave

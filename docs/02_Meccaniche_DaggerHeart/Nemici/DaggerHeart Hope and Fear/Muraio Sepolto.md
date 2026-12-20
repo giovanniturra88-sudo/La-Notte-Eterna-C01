@@ -4,6 +4,7 @@ type:
   - "[[Seguace]]"
 aliases:
  - "Entombed Stonemason"
+Titolo Inglese: Entombed Stonemason
 ---
 
 ## Muraio Sepolto

@@ -2,6 +2,7 @@
 type:
   - "[[Creatura]]"
   - "[[Solitario]]"
+Titolo Inglese: Minor Fire Elemental
 ---
 
 ## Elementale Minore del Fuoco

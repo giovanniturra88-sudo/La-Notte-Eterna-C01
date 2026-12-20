@@ -10,7 +10,7 @@ Titolo Inglese: Volcanic Eruption
 
 - **Impeti:** Creare panico ovunque, tagliare le vie di fuga, isolare, farli correre al riparo, dividere il gruppo
 - **Difficoltà:** 16
-- **Avversari Potenziali:** Scintilla Elementale, Elementale di Lava (Elementale della Terra Superiore), Drago Vulcanico
+- **Avversari Potenziali:** Tizzone Elementale, Elementale di Lava (Elementale della Terra Superiore), Drago Vulcanico
 
 ### CARATTERISTICHE
 

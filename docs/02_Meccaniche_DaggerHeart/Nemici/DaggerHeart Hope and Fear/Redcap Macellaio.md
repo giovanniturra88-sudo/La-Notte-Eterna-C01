@@ -4,6 +4,7 @@ type:
   - "[[Base]]"
 aliases:
  - "Redcap Butcher"
+Titolo Inglese: Redcap Butcher
 ---
 
 ## Redcap Macellaio

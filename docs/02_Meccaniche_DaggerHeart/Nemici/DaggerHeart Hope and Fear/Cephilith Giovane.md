@@ -4,6 +4,7 @@ type:
   - "[[Seguace]]"
 aliases:
  - "Cephilith Hatchling"
+Titolo Inglese: Cephilith Hatchling
 ---
 
 ## Cephilith Giovane

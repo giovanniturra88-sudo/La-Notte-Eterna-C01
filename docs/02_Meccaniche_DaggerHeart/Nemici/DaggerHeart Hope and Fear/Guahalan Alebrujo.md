@@ -2,6 +2,7 @@
 type:
   - "[[Creatura]]"
   - "[[Solitario]]"
+Titolo Inglese: Guahalan Alebrujo
 ---
 
 ## Guahalan Alebrujo

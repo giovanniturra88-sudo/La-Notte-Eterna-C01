@@ -4,6 +4,7 @@ type:
   - "[[Seguace]]"
 aliases:
  - "Fungispunj Sporeling"
+Titolo Inglese: Fungispunj Sporeling
 ---
 
 ## Sporeling Fungispunj

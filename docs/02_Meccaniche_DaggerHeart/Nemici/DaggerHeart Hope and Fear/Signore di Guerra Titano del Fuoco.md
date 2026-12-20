@@ -4,6 +4,7 @@ type:
   - "[[Condottiero]]"
 aliases:
  - "Fire Titan Warlord"
+Titolo Inglese: Fire Titan Warlord
 ---
 
 ## Signore di Guerra Titano del Fuoco

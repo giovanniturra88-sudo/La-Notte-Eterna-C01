@@ -2,6 +2,7 @@
 type:
   - "[[Creatura]]"
   - "[[Sicario]]"
+Titolo Inglese: Giant Eagle
 ---
 
 ## Aquila Gigante

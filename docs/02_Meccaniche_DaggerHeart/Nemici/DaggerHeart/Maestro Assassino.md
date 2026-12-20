@@ -2,6 +2,7 @@
 type:
   - "[[Creatura]]"
   - "[[Condottiero]]"
+Titolo Inglese: Master Assassin
 ---
 
 ## Maestro Assassino

@@ -4,6 +4,7 @@ type:
   - "[[Sicario]]"
 aliases:
  - "Harpy"
+Titolo Inglese: Harpy
 ---
 
 ## Arpia

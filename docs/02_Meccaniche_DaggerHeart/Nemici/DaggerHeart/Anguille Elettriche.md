@@ -2,6 +2,7 @@
 type:
   - "[[Creatura]]"
   - "[[Orda]]"
+Titolo Inglese: Electric Eels
 ---
 
 ## Anguille Elettriche

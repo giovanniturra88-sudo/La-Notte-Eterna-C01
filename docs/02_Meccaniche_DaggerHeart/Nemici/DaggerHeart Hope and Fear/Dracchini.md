@@ -4,6 +4,7 @@ type:
   - "[[Orda]]"
 aliases:
  - "Wyrmlings"
+Titolo Inglese: Wyrmlings
 ---
 
 ## Dracchini

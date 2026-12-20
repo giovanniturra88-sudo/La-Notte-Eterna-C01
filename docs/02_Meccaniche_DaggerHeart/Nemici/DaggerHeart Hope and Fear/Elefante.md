@@ -4,6 +4,7 @@ type:
   - "[[Bruto]]"
 aliases:
  - "Elephant"
+Titolo Inglese: Elephant
 ---
 
 ## Elefante

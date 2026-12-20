@@ -4,6 +4,7 @@ type:
   - "[[Condottiero]]"
 aliases:
  - "Deep Dweller"
+Titolo Inglese: Deep Dweller
 ---
 
 ## Abitante delle Profondità

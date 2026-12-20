@@ -4,6 +4,7 @@ type:
   - "[[Solitario]]"
 aliases:
  - "Soul-Shattered Mage"
+Titolo Inglese: Soul-Shattered Mage
 ---
 
 ## Mago dall'Anima Sfrantumata

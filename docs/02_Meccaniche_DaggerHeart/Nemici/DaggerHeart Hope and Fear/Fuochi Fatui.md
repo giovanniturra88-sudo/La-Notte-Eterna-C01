@@ -4,6 +4,7 @@ type:
   - "[[Orda]]"
 aliases:
  - "Will-O'-The-Wisps"
+Titolo Inglese: Will-O'-The-Wisps
 ---
 
 ## Fuochi Fatui

@@ -4,6 +4,7 @@ type:
   - "[[Seguace]]"
 aliases:
  - "Guahalan Spirit Beast"
+Titolo Inglese: Guahalan Spirit Beast
 ---
 
 ## Bestia Spirito Guahalan

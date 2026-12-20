@@ -4,6 +4,7 @@ type:
   - "[[Solitario]]"
 aliases:
  - "Stone Titan"
+Titolo Inglese: Stone Titan
 ---
 
 ## Titano di Pietra

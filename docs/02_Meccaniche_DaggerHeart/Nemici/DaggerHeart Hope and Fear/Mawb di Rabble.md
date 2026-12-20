@@ -4,6 +4,7 @@ type:
   - "[[Orda]]"
 aliases:
  - "Rabble Mawb"
+Titolo Inglese: Rabble Mawb
 ---
 
 ## Mawb di Rabble

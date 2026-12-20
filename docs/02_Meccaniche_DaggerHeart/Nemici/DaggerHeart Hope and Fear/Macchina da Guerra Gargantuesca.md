@@ -4,6 +4,7 @@ type:
   - "[[Solitario]]"
 aliases:
  - "Gargantuan War Machine"
+Titolo Inglese: Gargantuan War Machine
 ---
 
 ## Macchina da Guerra Gargantuesca

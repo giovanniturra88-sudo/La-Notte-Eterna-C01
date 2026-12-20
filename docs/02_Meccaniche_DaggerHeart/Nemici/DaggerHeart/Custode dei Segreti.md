@@ -2,6 +2,7 @@
 type:
   - "[[Creatura]]"
   - "[[Condottiero]]"
+Titolo Inglese: Secret-Keeper
 ---
 
 ## Custode dei Segreti

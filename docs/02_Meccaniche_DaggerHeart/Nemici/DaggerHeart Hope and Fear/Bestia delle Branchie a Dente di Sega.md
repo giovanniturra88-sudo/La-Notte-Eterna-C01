@@ -4,6 +4,7 @@ type:
   - "[[Base]]"
 aliases:
  - "Sawtoothed Gillbeast"
+Titolo Inglese: Sawtoothed Gillbeast
 ---
 
 ## Bestia delle Branchie a Dente di Sega

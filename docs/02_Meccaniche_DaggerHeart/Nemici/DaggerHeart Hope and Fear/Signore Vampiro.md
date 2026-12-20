@@ -4,6 +4,7 @@ type:
   - "[[Solitario]]"
 aliases:
  - "Vampire Lord"
+Titolo Inglese: Vampire Lord
 ---
 
 ## Signore Vampiro

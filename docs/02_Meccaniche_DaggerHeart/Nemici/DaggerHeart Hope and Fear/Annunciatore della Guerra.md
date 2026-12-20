@@ -4,6 +4,7 @@ type:
   - "[[Bruto]]"
 aliases:
  - "Harbinger of War"
+Titolo Inglese: Harbinger of War
 ---
 
 ## Annunciatore della Guerra

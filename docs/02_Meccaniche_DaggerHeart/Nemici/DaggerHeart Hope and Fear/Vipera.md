@@ -4,6 +4,7 @@ type:
   - "[[Seguace]]"
 aliases:
  - "Viper"
+Titolo Inglese: Viper
 ---
 
 ## Vipera

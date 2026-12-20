@@ -2,6 +2,7 @@
 type:
   - "[[Creatura]]"
   - "[[Bruto]]"
+Titolo Inglese: Greater Earth Elemental
 ---
 
 ## Elementale Maggiore della Terra

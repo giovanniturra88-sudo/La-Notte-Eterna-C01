@@ -4,6 +4,7 @@ type:
   - "[[Orda]]"
 aliases:
  - "Redcap Biters"
+Titolo Inglese: Redcap Biters
 ---
 
 ## Redcap Morditori

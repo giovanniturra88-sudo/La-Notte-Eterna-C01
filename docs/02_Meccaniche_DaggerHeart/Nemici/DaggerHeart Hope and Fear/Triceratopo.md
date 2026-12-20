@@ -4,6 +4,7 @@ type:
   - "[[Bruto]]"
 aliases:
  - "Triceratops"
+Titolo Inglese: Triceratops
 ---
 
 ## Triceratopo

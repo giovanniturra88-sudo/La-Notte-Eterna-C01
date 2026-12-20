@@ -4,6 +4,7 @@ type:
   - "[[Supporto]]"
 aliases:
  - "Harbinger of Famine"
+Titolo Inglese: Harbinger of Famine
 ---
 
 ## Annunciatore della Carestia

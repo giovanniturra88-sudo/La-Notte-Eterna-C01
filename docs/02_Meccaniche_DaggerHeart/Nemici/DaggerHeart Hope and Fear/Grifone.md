@@ -4,6 +4,7 @@ type:
   - "[[Base]]"
 aliases:
  - "Griffin"
+Titolo Inglese: Griffin
 ---
 
 ## Grifone

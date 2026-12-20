@@ -4,6 +4,7 @@ type:
   - "[[Orda]]"
 aliases:
  - "Night Children"
+Titolo Inglese: Night Children
 ---
 
 ## Figli della Notte

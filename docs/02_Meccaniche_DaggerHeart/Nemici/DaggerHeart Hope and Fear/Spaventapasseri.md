@@ -4,6 +4,7 @@ type:
   - "[[Base]]"
 aliases:
  - "Scarecrow"
+Titolo Inglese: Scarecrow
 ---
 
 ## Spaventapasseri

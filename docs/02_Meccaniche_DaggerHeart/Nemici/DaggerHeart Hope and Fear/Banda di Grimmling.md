@@ -4,6 +4,7 @@ type:
   - "[[Orda]]"
 aliases:
  - "Grimmling Warband"
+Titolo Inglese: Grimmling Warband
 ---
 
 ## Banda di Grimmling

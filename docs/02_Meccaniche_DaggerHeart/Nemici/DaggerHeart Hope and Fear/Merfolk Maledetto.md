@@ -4,6 +4,7 @@ type:
   - "[[Base]]"
 aliases:
  - "Cursed Merfolk"
+Titolo Inglese: Cursed Merfolk
 ---
 
 ## Merfolk Maledetto

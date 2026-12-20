@@ -4,6 +4,7 @@ type:
   - "[[Base]]"
 aliases:
  - "Guahalan Shifter"
+Titolo Inglese: Guahalan Shifter
 ---
 
 ## Cambiagui Guahalan

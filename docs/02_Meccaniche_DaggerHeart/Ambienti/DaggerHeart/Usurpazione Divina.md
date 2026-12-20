@@ -10,11 +10,11 @@ Titolo Inglese: Divine Usurpation
 
 - **Impeti:** Accumulare potere, incutere soggezione, mettere a tacere il dissenso
 - **Difficoltà:** 20
-- **Avversari Potenziali:** ArcoNecromante, Soldati d'Assalto Caduti, Cacciatore Mortale, Oracolo del Destino, Zombie Perfezionato
+- **Avversari Potenziali:** Arci-Negromante, Soldati d'Assalto Caduti, Cacciatore di Mortali, Oracolo del Fato, Zombi Perfezionato
 
 ### CARATTERISTICHE
 
-**_Preparativi Finali - Passiva:_** Quando l'ambiente finisce per la prima volta protagonista, designa un avversario come l'Usurpatore che cerca di rovesciare gli dèi. Attiva un Conto alla Rovescia a Lungo Termine (8) mentre l'Usurpatore raduna ciò che gli serve per condurre il rituale. Quando si attiva, metti questo ambiente protagonista per usare la caratteristica "L'Inizio della Fine". Finché questo ambiente resta in gioco, puoi trattenere fino a 15 Paure. _Cosa manca ancora all'Usurpatore: il cuore di un Alto Serafino? La calamita di un antico portale? La lealtà di due acerrimi nemici? Le lacrime straziate di un'anima pura?_
+**_Preparativi Finali - Passiva:_** Quando l'ambiente finisce per la prima volta protagonista, designa un avversario come l'Usurpatore che cerca di rovesciare gli dèi. Attiva un Conto alla Rovescia a Lungo Termine (8) mentre l'Usurpatore raduna ciò che gli serve per condurre il rituale. Quando si attiva, metti questo ambiente protagonista per usare la caratteristica "L'Inizio della Fine". Finché questo ambiente resta in gioco, puoi trattenere fino a 15 Paure. _Cosa manca ancora all'Usurpatore: il cuore di un Campione Consacrato? La calamita di un antico portale? La lealtà di due acerrimi nemici? Le lacrime straziate di un'anima pura?_
 
 **_Benedizione Divina - Passiva:_** Quando un PG ottiene un successo critico, può spendere 2 Speranze per ripristinare un'abilità normalmente limitata da un numero di usi (come una volta per riposo o una volta per sessione). _Quale dio ti concede il suo favore mentre combatti contro questa usurpazione? In che modo il tuo potere rinnovato riflette la sua influenza?_
 

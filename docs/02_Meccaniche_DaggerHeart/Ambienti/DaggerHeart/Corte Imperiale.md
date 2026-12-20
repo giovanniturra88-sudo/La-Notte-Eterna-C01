@@ -10,7 +10,7 @@ Titolo Inglese: Imperial Court
 
 - **Impeti:** Giustificare e perpetuare il dominio imperiale, sedurre i rivali con promesse di potere e benessere
 - **Difficoltà:** 20
-- **Avversari Potenziali:** Guardia con Lama, Cortigiana, Cavaliere della Corona, Monarca, Spia
+- **Avversari Potenziali:** Guardia Armata, Dignitario, Cavaliere del Reame, Monarca, Spia
 
 ### CARATTERISTICHE
 

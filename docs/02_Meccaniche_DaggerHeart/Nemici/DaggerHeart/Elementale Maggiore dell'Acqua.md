@@ -2,6 +2,7 @@
 type:
   - "[[Creatura]]"
   - "[[Supporto]]"
+Titolo Inglese: Greater Water Elemental
 ---
 
 ## Elementale Maggiore dell'Acqua

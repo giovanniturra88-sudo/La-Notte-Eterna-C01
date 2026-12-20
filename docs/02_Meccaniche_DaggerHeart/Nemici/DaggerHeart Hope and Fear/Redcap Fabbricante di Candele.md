@@ -4,6 +4,7 @@ type:
   - "[[Condottiero]]"
 aliases:
  - "Redcap Candlemaker"
+Titolo Inglese: Redcap Candlemaker
 ---
 
 ## Redcap Fabbricante di Candele

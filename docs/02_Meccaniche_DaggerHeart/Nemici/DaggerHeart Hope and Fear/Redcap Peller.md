@@ -4,6 +4,7 @@ type:
   - "[[Seguace]]"
 aliases:
  - "Redcap Skinner"
+Titolo Inglese: Redcap Skinner
 ---
 
 ## Redcap Peller

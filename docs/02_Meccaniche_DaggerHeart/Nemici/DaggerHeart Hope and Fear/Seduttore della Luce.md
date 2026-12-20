@@ -4,6 +4,7 @@ type:
   - "[[Sicario]]"
 aliases:
  - "Lamplight Beguiler"
+Titolo Inglese: Lamplight Beguiler
 ---
 
 ## Seduttore della Luce

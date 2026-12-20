@@ -2,6 +2,7 @@
 type:
   - "[[Creatura]]"
   - "[[Supporto]]"
+Titolo Inglese: Demon of Avarice
 ---
 
 ## Demone dell'Avarizia

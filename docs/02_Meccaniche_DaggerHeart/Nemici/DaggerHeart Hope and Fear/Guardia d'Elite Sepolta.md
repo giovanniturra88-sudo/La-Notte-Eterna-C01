@@ -4,6 +4,7 @@ type:
   - "[[Base]]"
 aliases:
  - "Entombed Elite Guard"
+Titolo Inglese: Entombed Elite Guard
 ---
 
 ## Guardia d'Elite Sepolta

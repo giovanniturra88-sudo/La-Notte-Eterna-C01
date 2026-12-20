@@ -10,7 +10,7 @@ Titolo Inglese: Necromancer's Ossuary
 
 - **Impeti:** Disorientare gli intrusi, scavare in segreti che sarebbe meglio lasciare sepolti, manifestare la non-morte, scatenare un'ondata di non morti
 - **Difficoltà:** 19
-- **Avversari Potenziali:** Schiera dell'ArcoNecromante (Zombie Perfezionato, Legione Zombie)
+- **Avversari Potenziali:** Schiera dell'Arci-Negromante (Zombi Perfezionato, Legione di Zombi)
 
 ### CARATTERISTICHE
 
@@ -22,4 +22,4 @@ Titolo Inglese: Necromancer's Ossuary
 
 **_Aura di Morte - Azione:_** Una volta per scena, tira un **d4**. Ogni non morto entro distanza Lontana dal Necromante può recuperare Punti Ferita e Stress pari al risultato ottenuto. I non morti possono scegliere come dividere quel numero tra Punti Ferita e Stress. _Come si manifesta il loro rinnovato vigore? Sembrano più vivi o, paradossalmente, sono più decomposti ma pieni di energia?_
 
-**_Continuano ad Arrivare! - Azione:_** **Spendi una Paura** per evocare **1d6** Zombie Marci, due Zombie Perfezionati o una Legione Zombie, che appaiono a distanza Ravvicinata da un PG scelto. _Chi erano queste persone prima di diventare le pedine del necromante? Quali vestigia di quelle vite restano visibili agli eroi?_
+**_Continuano ad Arrivare! - Azione:_** **Spendi una Paura** per evocare **1d6** Zombie Marci, due Zombie Perfezionati o una Legione di Zombi, che appaiono a distanza Ravvicinata da un PG scelto. _Chi erano queste persone prima di diventare le pedine del necromante? Quali vestigia di quelle vite restano visibili agli eroi?_

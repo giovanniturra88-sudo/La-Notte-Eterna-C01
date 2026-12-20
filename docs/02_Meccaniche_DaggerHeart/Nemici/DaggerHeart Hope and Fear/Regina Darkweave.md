@@ -4,6 +4,7 @@ type:
   - "[[Solitario]]"
 aliases:
  - "Darkweave Queen"
+Titolo Inglese: Darkweave Queen
 ---
 
 ## Regina Darkweave

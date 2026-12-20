@@ -4,6 +4,7 @@ type:
   - "[[Bruto]]"
 aliases:
  - "Chicken-Foot Hut"
+Titolo Inglese: Chicken-Foot Hut
 ---
 
 ## Capanna a Zampa di Pollo

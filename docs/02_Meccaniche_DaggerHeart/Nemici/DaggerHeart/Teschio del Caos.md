@@ -2,6 +2,7 @@
 type:
   - "[[Creatura]]"
   - "[[Tiratore]]"
+Titolo Inglese: Chaos Skull
 ---
 
 ## Teschio del Caos

@@ -4,6 +4,7 @@ type:
   - "[[Base]]"
 aliases:
  - "Rust eater"
+Titolo Inglese: Rust eater
 ---
 
 ## Mangiaruggine

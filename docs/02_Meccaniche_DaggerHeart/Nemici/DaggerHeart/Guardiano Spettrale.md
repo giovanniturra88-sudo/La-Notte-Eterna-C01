@@ -2,6 +2,7 @@
 type:
   - "[[Creatura]]"
   - "[[Base]]"
+Titolo Inglese: Spectral Guardian
 ---
 
 ## Guardiano Spettrale

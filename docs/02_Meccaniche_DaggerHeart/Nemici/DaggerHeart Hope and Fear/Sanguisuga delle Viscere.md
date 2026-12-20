@@ -4,6 +4,7 @@ type:
   - "[[Sicario]]"
 aliases:
  - "Viscera Sucker"
+Titolo Inglese: Viscera Sucker
 ---
 
 ## Sanguisuga delle Viscere

@@ -4,6 +4,7 @@ type:
   - "[[Bruto]]"
 aliases:
  - "Spellbound Armor"
+Titolo Inglese: Spellbound Armor
 ---
 
 ## Armatura Incantata

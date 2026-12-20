@@ -2,6 +2,7 @@
 type:
   - "[[Creatura]]"
   - "[[Bruto]]"
+Titolo Inglese: Giant Scorpion
 ---
 
 ## Scorpione Gigante

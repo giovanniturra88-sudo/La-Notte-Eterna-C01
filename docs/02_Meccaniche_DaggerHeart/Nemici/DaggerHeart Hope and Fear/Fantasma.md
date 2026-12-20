@@ -4,6 +4,7 @@ type:
   - "[[Base]]"
 aliases:
  - "Phantom"
+Titolo Inglese: Phantom
 ---
 
 ## Fantasma

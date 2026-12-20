@@ -10,7 +10,7 @@ Titolo Inglese: Cliffside Ascent
 
 - **Impeti:** Scagliare gli impreparati verso una fine rocciosa, attirare la gente con la promessa di ciò che si cela in cima
 - **Difficoltà:** 12
-- **Avversari Potenziali:** Costrutto, Difensore dalle Radici Profonde, Scorpione Gigante, Serpente di Vetro
+- **Avversari Potenziali:** Costrutto, Difensore delle Radici Profonde, Scorpione Gigante, Serpente di Vetro
 
 ### CARATTERISTICHE
 

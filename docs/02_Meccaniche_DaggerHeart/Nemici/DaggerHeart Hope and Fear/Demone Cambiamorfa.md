@@ -4,6 +4,7 @@ type:
   - "[[Controparte]]"
 aliases:
  - "Shapeshifting Fiend"
+Titolo Inglese: Shapeshifting Fiend
 ---
 
 ## Demone Cambiamorfa

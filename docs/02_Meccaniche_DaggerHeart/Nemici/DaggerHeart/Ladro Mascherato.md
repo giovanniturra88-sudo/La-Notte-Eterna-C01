@@ -2,6 +2,7 @@
 type:
   - "[[Creatura]]"
   - "[[Sicario]]"
+Titolo Inglese: Masked Thief
 ---
 
 ## Ladro Mascherato

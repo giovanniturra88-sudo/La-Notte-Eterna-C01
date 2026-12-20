@@ -10,7 +10,7 @@ Titolo Inglese: Alchemist's Abandoned Workshop
 
 - **Impeti:** Abbattere la barriera tra vita e morte, far scendere fulmini dal cielo, spingere oltre i limiti i macchinari
 - **Difficoltà:** 11
-- **Avversari Potenziali:** Avanzi di Laboratorio (*Costrutto, Elementale del Fuoco Minore, Colosso Zombie di Pezze, Sciame di Ratti*)
+- **Avversari Potenziali:** Avanzi di Laboratorio (*Costrutto, Elementale del Fuoco Minore, Colosso Zombie di Pezze, Branco di Ratti*)
 
 ### CARATTERISTICHE
 

@@ -4,6 +4,7 @@ type:
   - "[[Condottiero]]"
 aliases:
  - "Berserker Alpha"
+Titolo Inglese: Berserker Alpha
 ---
 
 ## Berserker Alfa

@@ -4,6 +4,7 @@ type:
   - "[[Bruto]]"
 aliases:
  - "Temporal Enforcer"
+Titolo Inglese: Temporal Enforcer
 ---
 
 ## Esecutore Temporale

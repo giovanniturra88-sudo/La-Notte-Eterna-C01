@@ -4,6 +4,7 @@ type:
   - "[[Sicario]]"
 aliases:
  - "Falcon"
+Titolo Inglese: Falcon
 ---
 
 ## Falco

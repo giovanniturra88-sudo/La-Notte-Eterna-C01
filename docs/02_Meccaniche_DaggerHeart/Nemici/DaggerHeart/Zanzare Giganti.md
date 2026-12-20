@@ -2,6 +2,7 @@
 type:
   - "[[Creatura]]"
   - "[[Orda]]"
+Titolo Inglese: Giant Mosquitoes
 ---
 
 ## Zanzare Giganti

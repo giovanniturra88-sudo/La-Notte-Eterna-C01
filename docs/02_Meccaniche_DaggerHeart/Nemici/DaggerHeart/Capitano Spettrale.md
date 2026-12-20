@@ -2,6 +2,7 @@
 type:
   - "[[Creatura]]"
   - "[[Condottiero]]"
+Titolo Inglese: Spectral Captain
 ---
 
 ## Capitano Spettrale

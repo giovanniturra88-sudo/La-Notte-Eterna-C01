@@ -4,6 +4,7 @@ type:
   - "[[Seguace]]"
 aliases:
  - "Darkweave Crawler"
+Titolo Inglese: Darkweave Crawler
 ---
 
 ## Rastrellatore Darkweave

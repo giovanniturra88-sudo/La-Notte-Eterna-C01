@@ -4,6 +4,7 @@ type:
   - "[[Orda]]"
 aliases:
  - "Vampire Bat Swarm"
+Titolo Inglese: Vampire Bat Swarm
 ---
 
 ## Sciame di Pipistrelli Vampiro

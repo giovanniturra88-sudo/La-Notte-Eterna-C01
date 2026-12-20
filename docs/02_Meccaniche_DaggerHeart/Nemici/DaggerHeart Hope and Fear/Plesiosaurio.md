@@ -4,6 +4,7 @@ type:
   - "[[Base]]"
 aliases:
  - "Plesiosaurus"
+Titolo Inglese: Plesiosaurus
 ---
 
 ## Plesiosaurio

@@ -4,6 +4,7 @@ type:
   - "[[Bruto]]"
 aliases:
  - "Tyrannosaurus"
+Titolo Inglese: Tyrannosaurus
 ---
 
 ## Tiranosauro

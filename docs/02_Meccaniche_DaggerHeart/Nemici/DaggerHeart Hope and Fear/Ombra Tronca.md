@@ -4,6 +4,7 @@ type:
   - "[[Seguace]]"
 aliases:
  - "Severed Shadow"
+Titolo Inglese: Severed Shadow
 ---
 
 ## Ombra Tronca

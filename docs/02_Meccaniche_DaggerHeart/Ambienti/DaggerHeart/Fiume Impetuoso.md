@@ -10,7 +10,7 @@ Titolo Inglese: Raging River
 
 - **Impeti:** Ostacolare l'attraversamento, trascinare via gli impreparati, dividere la terra
 - **Difficoltà:** 10
-- **Avversari Potenziali:** Bestie (Orso, Serpente di Vetro), Banditi della Lama Seghettata (Mago della Lama Seghettata, SpezzaGinocchia della Lama Seghettata, Seguace della Lama Seghettata, Tenente della Lama Seghettata, Ombra della Lama Seghettata, Cecchino della Lama Seghettata)
+- **Avversari Potenziali:** Bestie (Orso, Serpente di Vetro), Banditi della Lama Seghettata (Stregone dei Coltelli Seghettati, Picchiatore dei Coltelli Seghettati, Lacchè dei Coltelli Seghettati, Luogotenente dei Coltelli Seghettati, Ombra dei Coltelli Seghettati, Cecchino dei Coltelli Seghettati)
 
 ### CARATTERISTICHE
 

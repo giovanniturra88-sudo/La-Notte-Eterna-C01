@@ -4,6 +4,7 @@ type:
   - "[[Base]]"
 aliases:
  - "Basilisk"
+Titolo Inglese: Basilisk
 ---
 
 ## Basilisco

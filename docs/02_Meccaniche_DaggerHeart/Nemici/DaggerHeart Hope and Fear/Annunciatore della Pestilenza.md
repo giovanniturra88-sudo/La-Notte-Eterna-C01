@@ -4,6 +4,7 @@ type:
   - "[[Condottiero]]"
 aliases:
  - "Harbinger of Pestilence"
+Titolo Inglese: Harbinger of Pestilence
 ---
 
 ## Annunciatore della Pestilenza

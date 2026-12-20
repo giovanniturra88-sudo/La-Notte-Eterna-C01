@@ -4,6 +4,7 @@ type:
   - "[[Bruto]]"
 aliases:
  - "Redcap Breaker"
+Titolo Inglese: Redcap Breaker
 ---
 
 ## Redcap Frantumatore

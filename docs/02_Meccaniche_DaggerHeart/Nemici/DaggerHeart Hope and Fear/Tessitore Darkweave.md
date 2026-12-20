@@ -4,6 +4,7 @@ type:
   - "[[Base]]"
 aliases:
  - "Darkweave Spinner"
+Titolo Inglese: Darkweave Spinner
 ---
 
 ## Tessitore Darkweave

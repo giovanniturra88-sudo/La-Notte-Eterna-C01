@@ -4,6 +4,7 @@ type:
   - "[[Controparte]]"
 aliases:
  - "Cloud Titan"
+Titolo Inglese: Cloud Titan
 ---
 
 ## Titano delle Nuvole

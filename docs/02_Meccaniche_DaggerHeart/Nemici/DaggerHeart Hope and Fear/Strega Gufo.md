@@ -4,6 +4,7 @@ type:
   - "[[Supporto]]"
 aliases:
  - "Owl Witch"
+Titolo Inglese: Owl Witch
 ---
 
 ## Strega Gufo

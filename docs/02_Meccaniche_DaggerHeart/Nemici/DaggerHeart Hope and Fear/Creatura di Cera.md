@@ -4,6 +4,7 @@ type:
   - "[[Solitario]]"
 aliases:
  - "Waxwork Creation"
+Titolo Inglese: Waxwork Creation
 ---
 
 ## Creatura di Cera

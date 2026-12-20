@@ -10,7 +10,7 @@ Titolo Inglese: Outpost Town
 
 - **Impeti:** Spingere i disperati verso una fine certa, trarre profitto dalla speranza logora
 - **Difficoltà:** 12
-- **Avversari Potenziali:** Banditi della Lama Seghettata (Mago della Lama Seghettata, SpezzaGinocchia della Lama Seghettata, Seguace della Lama Seghettata, Tenente della Lama Seghettata, Ombra della Lama Seghettata, Cecchino della Lama Seghettata), Ladro Mascherato, Mercante
+- **Avversari Potenziali:** Banditi della Lama Seghettata (Stregone dei Coltelli Seghettati, Picchiatore dei Coltelli Seghettati, Lacchè dei Coltelli Seghettati, Luogotenente dei Coltelli Seghettati, Ombra dei Coltelli Seghettati, Cecchino dei Coltelli Seghettati), Ladro Mascherato, Mercante
 
 ### CARATTERISTICHE
 
@@ -27,4 +27,4 @@ Titolo Inglese: Outpost Town
 
 **_Sarebbe un Peccato se Succedesse Qualcosa al Tuo Negozio - Azione:_** I PG assistono mentre gli scagnozzi di un boss del crimine locale estorcono denaro a un negozio di generi vari. _Che guai provoca l'intervento dei PG?_
 
-**_Posto Sbagliato, Momento Sbagliato - Reazione:_** Di notte, o quando il gruppo è solo in un vicolo appartato, puoi **spendere una Paura** per introdurre un gruppo di ladri che tenta di derubarli. I ladri appaiono a distanza Ravvicinata da un PG scelto e includono uno SpezzaGinocchia della Lama Seghettata, tanti Seguaci della Lama Seghettata quanti sono i PG e un Tenente della Lama Seghettata. Per un gruppo più numeroso, aggiungi un Mago o un Cecchino della Lama Seghettata. _Quali dettagli mostrano al gruppo che queste persone sono ex avventurieri disperati?_
+**_Posto Sbagliato, Momento Sbagliato - Reazione:_** Di notte, o quando il gruppo è solo in un vicolo appartato, puoi **spendere una Paura** per introdurre un gruppo di ladri che tenta di derubarli. I ladri appaiono a distanza Ravvicinata da un PG scelto e includono uno Picchiatore dei Coltelli Seghettati, tanti Seguaci della Lama Seghettata quanti sono i PG e un Luogotenente dei Coltelli Seghettati. Per un gruppo più numeroso, aggiungi un Mago o un Cecchino dei Coltelli Seghettati. _Quali dettagli mostrano al gruppo che queste persone sono ex avventurieri disperati?_

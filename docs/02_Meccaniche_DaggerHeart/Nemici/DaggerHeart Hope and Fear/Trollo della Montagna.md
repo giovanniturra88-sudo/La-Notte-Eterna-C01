@@ -4,6 +4,7 @@ type:
   - "[[Solitario]]"
 aliases:
  - "Mountain Troll"
+Titolo Inglese: Mountain Troll
 ---
 
 ## Trollo della Montagna

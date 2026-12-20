@@ -4,6 +4,7 @@ type:
   - "[[Bruto]]"
 aliases:
  - "Dire Pangolati"
+Titolo Inglese: Dire Pangolati
 ---
 
 ## Pangolati Feroce

@@ -4,6 +4,7 @@ type:
   - "[[Solitario]]"
 aliases:
  - "Fire Titan"
+Titolo Inglese: Fire Titan
 ---
 
 ## Titano del Fuoco

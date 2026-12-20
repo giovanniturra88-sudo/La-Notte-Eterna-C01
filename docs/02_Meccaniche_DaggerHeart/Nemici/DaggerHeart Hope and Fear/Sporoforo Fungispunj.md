@@ -4,6 +4,7 @@ type:
   - "[[Condottiero]]"
 aliases:
  - "Fungispunj Sporophore"
+Titolo Inglese: Fungispunj Sporophore
 ---
 
 ## Sporoforo Fungispunj

@@ -4,6 +4,7 @@ type:
   - "[[Bruto]]"
 aliases:
  - "Cephilith Abomination"
+Titolo Inglese: Cephilith Abomination
 ---
 
 ## Abominio Cephilith

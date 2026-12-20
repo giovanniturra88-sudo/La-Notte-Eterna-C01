@@ -4,6 +4,7 @@ type:
   - "[[Base]]"
 aliases:
  - "Derisione Vorace"
+Titolo Inglese: Derisione Vorace
 ---
 
 ## Derisione Vorace

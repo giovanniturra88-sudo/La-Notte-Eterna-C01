@@ -4,6 +4,7 @@ type:
   - "[[Condottiero]]"
 aliases:
  - "Entombed Empress"
+Titolo Inglese: Entombed Empress
 ---
 
 ## Imperatrice Sepolta

@@ -4,6 +4,7 @@ type:
   - "[[Supporto]]"
 aliases:
  - "Fellmounted Shadow King"
+Titolo Inglese: Fellmounted Shadow King
 ---
 
 ## Re delle Ombre a Cavallo

@@ -4,6 +4,7 @@ type:
   - "[[Sicario]]"
 aliases:
  - "Harbinger of Death"
+Titolo Inglese: Harbinger of Death
 ---
 
 ## Annunciatore della Morte

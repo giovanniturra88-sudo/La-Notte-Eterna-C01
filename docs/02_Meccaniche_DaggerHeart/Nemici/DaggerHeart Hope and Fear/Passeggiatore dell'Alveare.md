@@ -4,6 +4,7 @@ type:
   - "[[Base]]"
 aliases:
  - "Hive Walker"
+Titolo Inglese: Hive Walker
 ---
 
 ## Passeggiatore dell'Alveare

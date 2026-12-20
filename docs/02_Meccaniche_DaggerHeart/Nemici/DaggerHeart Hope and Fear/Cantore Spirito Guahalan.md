@@ -4,6 +4,7 @@ type:
   - "[[Supporto]]"
 aliases:
  - "Guahalan Spirit Singer"
+Titolo Inglese: Guahalan Spirit Singer
 ---
 
 ## Cantore Spirito Guahalan

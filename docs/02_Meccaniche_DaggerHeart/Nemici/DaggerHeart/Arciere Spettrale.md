@@ -2,6 +2,7 @@
 type:
   - "[[Creatura]]"
   - "[[Tiratore]]"
+Titolo Inglese: Spectral Archer
 ---
 
 ## Arciere Spettrale

@@ -4,6 +4,7 @@ type:
   - "[[Solitario]]"
 aliases:
  - "Supreme Demiurge Adonix"
+Titolo Inglese: Supreme Demiurge Adonix
 ---
 
 ## Supremo Demiurgo Adonix

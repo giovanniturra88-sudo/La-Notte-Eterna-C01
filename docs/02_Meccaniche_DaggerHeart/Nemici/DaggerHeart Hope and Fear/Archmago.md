@@ -4,6 +4,7 @@ type:
   - "[[Solitario]]"
 aliases:
  - "Archmage"
+Titolo Inglese: Archmage
 ---
 
 ## Archmago

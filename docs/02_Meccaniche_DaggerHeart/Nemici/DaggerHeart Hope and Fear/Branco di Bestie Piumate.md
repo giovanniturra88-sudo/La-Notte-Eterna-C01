@@ -4,6 +4,7 @@ type:
   - "[[Orda]]"
 aliases:
  - "Flock of Feather Fiends"
+Titolo Inglese: Flock of Feather Fiends
 ---
 
 ## Branco di Bestie Piumate

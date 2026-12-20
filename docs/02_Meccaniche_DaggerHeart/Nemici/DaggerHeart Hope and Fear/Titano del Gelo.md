@@ -4,6 +4,7 @@ type:
   - "[[Bruto]]"
 aliases:
  - "Frost Titan"
+Titolo Inglese: Frost Titan
 ---
 
 ## Titano del Gelo

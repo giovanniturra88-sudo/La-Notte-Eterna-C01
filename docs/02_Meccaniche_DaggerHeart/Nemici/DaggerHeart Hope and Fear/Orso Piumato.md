@@ -4,6 +4,7 @@ type:
   - "[[Bruto]]"
 aliases:
  - "Fowlbear"
+Titolo Inglese: Fowlbear
 ---
 
 ## Orso Piumato

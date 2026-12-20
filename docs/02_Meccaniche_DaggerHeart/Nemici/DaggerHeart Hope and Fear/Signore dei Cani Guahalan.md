@@ -4,6 +4,7 @@ type:
   - "[[Condottiero]]"
 aliases:
  - "Guahalan Fang Lord"
+Titolo Inglese: Guahalan Fang Lord
 ---
 
 ## Signore dei Cani Guahalan

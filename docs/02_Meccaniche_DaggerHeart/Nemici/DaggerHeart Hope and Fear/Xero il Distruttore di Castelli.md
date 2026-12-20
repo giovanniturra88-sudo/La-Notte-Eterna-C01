@@ -4,6 +4,7 @@ type:
   - "[[Solitario]]"
 aliases:
  - "Xero the Castle Killer"
+Titolo Inglese: Xero the Castle Killer
 ---
 
 ## Xero il Distruttore di Castelli

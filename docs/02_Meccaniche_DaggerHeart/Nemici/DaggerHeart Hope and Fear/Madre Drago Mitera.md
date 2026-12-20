@@ -4,6 +4,7 @@ type:
   - "[[Solitario]]"
 aliases:
  - "Dragon Mother Mitera"
+Titolo Inglese: Dragon Mother Mitera
 ---
 
 ## Madre Drago Mitera

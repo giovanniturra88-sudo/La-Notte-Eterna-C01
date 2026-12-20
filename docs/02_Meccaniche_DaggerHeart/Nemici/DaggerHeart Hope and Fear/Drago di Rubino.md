@@ -4,6 +4,7 @@ type:
   - "[[Base]]"
 aliases:
  - "Ruby Dragon"
+Titolo Inglese: Ruby Dragon
 ---
 
 ## Drago di Rubino

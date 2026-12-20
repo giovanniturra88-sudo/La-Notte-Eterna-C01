@@ -4,6 +4,7 @@ type:
   - "[[Solitario]]"
 aliases:
  - "Demon Lord Berzug"
+Titolo Inglese: Demon Lord Berzug
 ---
 
 ## Signore Demone Berzug

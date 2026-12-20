@@ -10,7 +10,7 @@ Titolo Inglese: Convergence, the City of Portals
 
 - **Impeti:** Metterli di fronte a costumi alieni, abbagliarli con una varietà infinita, tentarli con l'impossibile
 - **Difficoltà:** 20
-- **Avversari Potenziali:** Grandi Manovratori (Archi-Necromante, Signore Demone Berzug, Signore della Guerra Titano del Fuoco, Alto Serafino, Monarca, Oracolo della Sventura, Signore Vampiro), Viaggiatori e Residenti (Qualsiasi)
+- **Avversari Potenziali:** Grandi Manovratori (Archi-Necromante, Signore Demone Berzug, Signore della Guerra Titano del Fuoco, Campione Consacrato, Monarca, Oracolo della Sventura, Signore Vampiro), Viaggiatori e Residenti (Qualsiasi)
 
 ### CARATTERISTICHE
 

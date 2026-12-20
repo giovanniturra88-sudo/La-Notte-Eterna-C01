@@ -4,6 +4,7 @@ type:
   - "[[Solitario]]"
 aliases:
  - "Gargantuan Sea Turtle"
+Titolo Inglese: Gargantuan Sea Turtle
 ---
 
 ## Tartaruga Gargantuesca

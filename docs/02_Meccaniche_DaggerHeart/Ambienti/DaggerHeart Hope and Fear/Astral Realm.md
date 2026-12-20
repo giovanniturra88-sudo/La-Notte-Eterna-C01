@@ -10,7 +10,7 @@ Titolo Inglese: Astral Realm
 
 - **Impeti:** Attaccare le loro psiche, evocare le loro paure inconsce, distorcere le loro percezioni
 - **Difficoltà:** 16
-- **Avversari Potenziali:** Demone della Disperazione, Scintilla Elementale, Sacerdote del Dolore, Vampiri Psichici (*Vampiro Capo, Figli della Notte*)
+- **Avversari Potenziali:** Demone della Disperazione, Tizzone Elementale, Sacerdote del Dolore, Vampiri Psichici (*Vampiro Capo, Figli della Notte*)
 
 ### CARATTERISTICHE
 
