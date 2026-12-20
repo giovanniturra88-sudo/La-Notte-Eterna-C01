@@ -1,3 +1,7 @@
+---
+type: StorylineConversione
+---
+
 ## Panoramica
 The Star Gazer (La Casa delle Cose Assurde) è un'avventura in due parti ambientata nel sonnecchioso villaggio di [[Exran]], nelle [[Pianure di Xanesh]]. L'avventura ruota attorno a tre minacce principali:
 - il massacro della festa di [[Zoroath Mastu]] nella "Casa delle Cose Assurde";

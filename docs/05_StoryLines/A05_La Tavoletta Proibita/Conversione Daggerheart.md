@@ -1,9 +1,13 @@
+---
+type: StorylineConversione
+---
+
 ## Panoramica
 La Tavoletta Proibita è un'avventura dark epic fantasy ambientata nel reame di [[Erala]], nelle Pianure di Xanesh.
 L'avventura ruota attorno a tre minacce principali:
 - la corruzione della [[Tavoletta Proibita]] e l'ombra di [[Marut]];
 - la "malattia della terra" e la morìa delle coltivazioni;
-- la lotta politica tra la famiglia [[Camperk]] e il reggente [[Crompon Salistrade]].
+- la lotta politica tra la famiglia [[Famiglia Camperk|Camperk]] e il reggente [[Crompon Salistrade]].
 
 ---
 # Fronti Narrativi
@@ -97,7 +101,7 @@ Il rituale non può essere completato e la [[Tavoletta Proibita]] resta attiva.
 - [[Stolkra Camperk]]
 - Fratelli e sorelle Camperk
 ## Archivisti
-- Gilda degli [[Archivisti]]
+- Gilda degli [[Gilda degli Archivisti|Archivisti]]
 - [[Mubunash]]
 ## Marut
 - [[Marut]]

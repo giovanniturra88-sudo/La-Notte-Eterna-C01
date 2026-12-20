@@ -1,3 +1,7 @@
+---
+type: Indice
+---
+
 # Indice dei Nemici
 
 Questa pagina elenca tutti i nemici presenti nel progetto, organizzati per fonte.

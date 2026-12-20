@@ -1,3 +1,7 @@
+---
+type: StorylineConversione
+---
+
 ## Panoramica
 When Angels Cry è un'avventura soprannaturale ambientata in due piani della [[Dimensione dello Spirito]]: il paradiso delle [[Isole dei Virtuosi]] e l'inferno di [[Merwet]].
 L'avventura ruota attorno a tre minacce principali:

@@ -59,4 +59,4 @@ La storyline canonicamente avviata è **[[A01_La_Morte_Strisciante]]**:
 - **Tono**: noir investigativo con sfumature di horror.
 - **Temi**: corruzione, necromanzia, giustizia in un sistema legale ingiusto.
 
-> 💡 **Suggerimento**: consulta [[06_Materiale_Notte_Eterna]] per il materiale homebrew adattato da DnD a DaggerHeart e [[02_Meccaniche_DaggerHeart]] per le regole ufficiali del sistema.
+> 💡 **Suggerimento**: consulta [[06_Materiale_Notte_Eterna]] per il materiale homebrew adattato da DnD a DaggerHeart e `02_Meccaniche_DaggerHeart` per le regole ufficiali del sistema.

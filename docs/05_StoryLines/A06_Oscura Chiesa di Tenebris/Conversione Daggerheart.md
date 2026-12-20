@@ -1,3 +1,7 @@
+---
+type: StorylineConversione
+---
+
 ## Panoramica
 L'Oscura Chiesa di Tenebris è un'avventura di discesa e assalto a un tempio sotterraneo dedicato al malvagio semidio Tenebris.
 L'avventura ruota attorno a tre minacce principali:
@@ -14,7 +18,7 @@ I personaggi riusciranno a penetrare l'[[Oscura Chiesa di Tenebris]] e a raggiun
 Ogni sala è difesa da trappole, mostri e servitori di Tenebris.
 ### Escalation
 1. Il portale si apre e l'allarme magico viene innescato.
-2. I [[Paladini di Tenebris]] e gli [[Adepti di Tenebris]] si dispongono in combattimento.
+2. I [[Paladini di Tenebris]] e gli [[Adepto di Tenebris|Adepti di Tenebris]] si dispongono in combattimento.
 3. Il [[Capitano dei Paladini di Tenebris]] e il [[Burocrate Infernale]] coordinano la difesa.
 4. Il [[Predatore Sotterraneo Corrotto]] e le mummie dei pontefici si scatenano.
 ### Risoluzione
@@ -91,8 +95,8 @@ Tenebris torna dal suo esilio e il tempio diventa un portale verso l'inferno.
 - [[Papa Eclipsius]]
 - [[Capitano dei Paladini di Tenebris]]
 - [[Paladini di Tenebris]]
-- [[Adepti di Tenebris]]
-- [[Assassini di Tenebris]]
+- [[Adepto di Tenebris]]
+- [[Assassino di Tenebris]]
 - [[Burocrate Infernale]]
 ## Autorità
 - Barone Hulbert

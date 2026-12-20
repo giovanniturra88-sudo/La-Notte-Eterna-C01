@@ -1,3 +1,7 @@
+---
+type: StorylineConversione
+---
+
 ## Panoramica
 Grosso Guaio a Varshold è un'avventura d'investigazione e d'azione ambientata nei sotterranei della città-fortezza di [[Varshold]].
 L'avventura ruota attorno a tre minacce principali:

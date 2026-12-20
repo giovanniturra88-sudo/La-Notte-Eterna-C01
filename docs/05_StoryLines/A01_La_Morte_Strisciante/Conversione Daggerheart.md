@@ -1,3 +1,7 @@
+---
+type: StorylineConversione
+---
+
 ## Panoramica
 La Morte Strisciante è un'avventura investigativa ambientata nei [[Bassifondi]] di [[Mendulia's Rock]].
 L'avventura ruota attorno a tre minacce principali:

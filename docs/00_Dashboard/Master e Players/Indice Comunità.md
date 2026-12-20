@@ -1,3 +1,6 @@
+---
+type: Indice
+---
 
 ```dataview
 TABLE file.frontmatter.source

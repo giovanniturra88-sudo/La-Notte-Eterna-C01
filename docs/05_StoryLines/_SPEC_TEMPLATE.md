@@ -33,7 +33,7 @@ type:
 <frase descrittiva breve dell'avventura>
 
 ## Capitolo
-- [[A0X_<Nome>]]
+- <A0X_Nome>
 
 ## Citata da
 ```dataview
@@ -71,15 +71,15 @@ aliases:
 status: Canonica
 livello_consigliato: <livelli>
 ambientazione:
- - "[[<Luogo>]]"
+ - "<Luogo>"
 ---
 ```
 Sezioni:
 - `# <Nome>`
 - `## Riassunto` (2-4 frasi)
-- `## PNG Principali` (lista [[...]])
-- `## Luoghi Principali` (lista [[...]])
-- `## Storyline` (lista [[S01 - ...]] ... [[SNN - ...]])
+- `## PNG Principali` (lista link)
+- `## Luoghi Principali` (lista link)
+- `## Storyline` (lista link S01..SNN)
 - `## Epilogo` (paragrafo)
 
 ## 4. `A0X_<Nome>/Conversione Daggerheart.md`
@@ -101,7 +101,7 @@ Frontmatter:
 ---
 type: StorylineScene
 storyline:
- - "[[<Nome>]]"
+ - "<Nome>"
 ---
 ```
 Sezioni (usare quelle pertinenti):
@@ -115,7 +115,7 @@ Sezioni (usare quelle pertinenti):
 - `## Segreti`
 - `## Atmosfera`
 - `## Ricompensa`
-- `## Prossime Scene` (lista [[SNN - ...]])
+- `## Prossime Scene` (lista link SNN)
 Trascrivere il contenuto della scena dal PDF in modo completo.
 
 ## 6. `A0X_<Nome>/PNG/<Nome PNG>.md`
@@ -125,9 +125,9 @@ Frontmatter:
 type:
  - "[[PNG]]"
 storyline:
- - "[[<Nome>]]"
+ - "<Nome>"
 luoghi:
- - "[[<Luogo>]]"
+ - "<Luogo>"
 ---
 ```
 Sezioni:
@@ -150,7 +150,7 @@ Frontmatter:
 type:
  - "[[Creatura]]"
 storyline:
- - "[[<Nome>]]"
+ - "<Nome>"
 ---
 ```
 Sezioni:
@@ -187,7 +187,7 @@ type:
  - "[[Creatura]]"
  - "[[Organizzazioni]]"
 storyline:
- - "[[<Nome>]]"
+ - "<Nome>"
 ---
 ```
 Sezioni:
@@ -204,7 +204,7 @@ Sezioni:
 
 ## Regole generali
 - Tutto in italiano.
-- Usare [[...]] per i link wiki tra entità (PNG, luoghi, creature, fazioni, storyline).
+- Usare i link wiki (doppie parentesi quadre) per le entità (PNG, luoghi, creature, fazioni, storyline).
 - Non inventare contenuti non presenti nel PDF; se un dato manca, omettere la sezione.
 - La trascrizione deve essere completa e fedele al PDF.
 - I file PNG/Creature/Scene/Luoghi/Gruppi vanno creati in base a ciò che il PDF contiene.

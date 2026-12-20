@@ -1,6 +1,5 @@
 ---
-type:
- - "[[Aggancio]]"
+type: Aggancio
 storyline:
  - "[[Interludio alla Follia]]"
 ---

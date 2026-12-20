@@ -1,3 +1,7 @@
+---
+type: StorylineConversione
+---
+
 ## Panoramica
 Pioggia di Fuoco è un modulo di avventura per La Notte Eterna che ruota attorno al ritorno dei draghi su Neir, centosessantuno anni dopo l'avvento della Notte Eterna. Il Consiglio dei Draghi ha deciso di tornare: i draghi non piomberanno sui regni come uno stormo di avvoltoi, ma volteggeranno i cieli come aquile pronte a forgiare il proprio destino.
 
@@ -150,7 +154,7 @@ Il blocco economico strangola le rotte commerciali della provincia.
 - [[Amarax]]
 - [[Düreferen]]
 - [[Azanzan]]
-- [[Hra Enterya Sumad]]
+- [[Enterya|Hra Enterya Sumad]]
 - Consiglio dei Draghi
 ## Vampiri
 - [[Morgan]]
@@ -176,8 +180,8 @@ Il blocco economico strangola le rotte commerciali della provincia.
 - [[Ducato di Öuin]]
 - [[Oasi di Zey]]
 - [[Pianure di Xanesh]]
-- [[Foresta Pietrificata]]
-- [[Regno di Uskar]]
+- Foresta Pietrificata
+- Regno di Uskar
 
 ---
 # Tematiche
@@ -288,7 +292,7 @@ Boss
 ### Tipo
 Demone · Immondo Corrotto
 ### Comportamento
-Il [[Jin Yetï]] pattuglia il [[Tunnel sottozero]] e ingaggerà un combattimento con gli avventurieri.
+Il [[Jin Yetï]] pattuglia il Tunnel sottozero e ingaggerà un combattimento con gli avventurieri.
 Preferisce:
 - usare il suo soffio di gelo
 - cadere in una furia cieca
@@ -301,7 +305,7 @@ Quando il GM spende Fear:
 ### Obiettivo
 Difendere il territorio della [[Regina del Gelo]].
 ### Sconfitta
-La sua caduta apre la strada ai [[Quartieri degli schiavi]].
+La sua caduta apre la strada ai Quartieri degli schiavi.
 
 ---
 ## Elementale del Ghiaccio

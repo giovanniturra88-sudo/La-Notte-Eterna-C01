@@ -1,3 +1,7 @@
+---
+type: StorylineConversione
+---
+
 ## Panoramica
 Interludio alla Follia è un'avventura di 7° livello ambientata nelle [[Favoleggiate Rovine di Gundazar]].
 L'avventura ruota attorno a tre minacce principali:

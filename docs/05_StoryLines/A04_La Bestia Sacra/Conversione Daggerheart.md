@@ -1,6 +1,10 @@
+---
+type: StorylineConversione
+---
+
 ## Panoramica
-La Bestia Sacra è un'avventura dark epic fantasy in cui gli avventurieri, a ovest della [[Baia di Redoro]], trovano [[Eneli]], una fanciulla di lignaggio celestiale e immondo nata dall'amore proibito tra l'angelo [[Seraphiel]] e il diavolo [[Moraxius]]. La sua esistenza la rende oggetto del desiderio di tre fazioni rivali — la [[Chiesa di Garod]], la [[Chiesa di Halthea]] e il [[Circolo dei Segreti]] — oltre che dell'enigmatico [[Saggio della Montagna]]. L'avventura ruota attorno a tre minacce principali:
-- la caccia di [[Alysara]] e della [[Chiesa di Halthea]] per fare di Eneli il Giudice dei Mondi;
+La Bestia Sacra è un'avventura dark epic fantasy in cui gli avventurieri, a ovest della [[Baia di Redoro]], trovano [[Eneli]], una fanciulla di lignaggio celestiale e immondo nata dall'amore proibito tra l'angelo Seraphiel e il diavolo Moraxius. La sua esistenza la rende oggetto del desiderio di tre fazioni rivali — la [[Chiesa di Garod]], la Chiesa di Halthea e il [[Circolo dei Segreti]] — oltre che dell'enigmatico [[S11 - Il Saggio della Montagna]]. L'avventura ruota attorno a tre minacce principali:
+- la caccia di [[Alysara]] e della Chiesa di Halthea per fare di Eneli il Giudice dei Mondi;
 - la caccia di [[Ghyzzman]] e della [[Chiesa di Garod]] per farne il Comandante delle Legioni Infernali;
 - la caccia del [[Circolo dei Segreti]] per distruggere Eneli con il Fuoco Segreto.
 
@@ -24,7 +28,7 @@ Eneli viene affidata al Saggio della Montagna o liberata prima del rituale.
 ---
 ## La Caccia di Garod
 ### Domanda
-[[Ghyzzman]] e i [[Prescelti dalle Tenebre]] cattureranno Eneli?
+[[Ghyzzman]] e i [[Prescelto dalle Tenebre|Prescelti dalle Tenebre]] cattureranno Eneli?
 ### Minaccia
 Garod ambisce a elevare Eneli a Comandante delle Legioni Infernali.
 ### Escalation
@@ -124,7 +128,7 @@ Eneli viene sacrificata al Fuoco Segreto.
 - [[Tempio di Halthea]]
 ## Chiesa di Garod
 - [[Ghyzzman]]
-- [[Prescelti dalle Tenebre]]
+- [[Prescelto dalle Tenebre|Prescelti dalle Tenebre]]
 - [[Zethan]]
 - [[Úrudrav]]
 ## Circolo dei Segreti
@@ -134,7 +138,7 @@ Eneli viene sacrificata al Fuoco Segreto.
 - [[Zarand]]
 - [[Custodi dei Segreti]]
 ## Neutrali
-- [[Saggio della Montagna]]
+- [[S11 - Il Saggio della Montagna]]
 - [[Tumbrod il Serpente]]
 
 ---
