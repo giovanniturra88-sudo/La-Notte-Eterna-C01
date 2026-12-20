@@ -46,23 +46,10 @@ Nei suoi seicento anni di esistenza, [[Carlus]] ha avuto numerosi proprietari, a
 Gli avventurieri risolvono l'indovinello e [[Carlus]] rimuove il glifo dalla porta, presentandosi come fedele servitore di [[Zoroath Mastu]].
 
 ## Statistiche Daggerheart
-### Tipo
-Costrutto
-### Allineamento
-Neutrale
-### Linguaggi
-Imperiale, Elfico, Wiloi, Xaan
-### Abilità
-- Inganno +5
-- Intuizione +6
-- Percezione +6
-- Persuasione +5
-- Religione +6
-- Storia +10
-### Poteri
-[[Carlus]] può utilizzare l'incantesimo Glifo di Interdizione una volta per scena.
-### Velocità
-3 m
+- **Tipo:** Costrutto senziente (specchio maggiordomo)
+- **Lingue:** Imperiale, Elfico, Wiloi, Xaan
+- **Esperienza:** Inganno +3, Intuizione +3, Percepire +3, Persuasione +3, Religione +3, Storia +5
+- **Capacità:** [[Carlus]] può utilizzare il Glifo di Interdizione una volta per scena.
 
 ## Citazione
 > "La festa era iniziata nel migliore dei modi, tutti gli invitati persone rispettabilissime… Se non fosse che, dopo aver bevuto qualche bicchiere di troppo, i saltimbanchi hanno iniziato a proporre giochi e scherzi sempre più spinti e pericolosi."

@@ -30,34 +30,19 @@ storyline:
 - [[Ghyzzman]]
 
 ## Statistiche Daggerheart
-### Statistiche Base
-- **Rango:** 3
+- **Rango:** 3 (Solitario)
 - **Difficoltà:** 15
-- **Punti Ferita:** 135
-- **Stress:** 8
-- **Soglie:**
-  - *Minor:* 1-5
-  - *Major:* 6-11
-  - *Severe:* 12+
-- **Velocità:** 9 m
-- **Tiri salvezza:** For +8, Cos +7, Sag +6
-- **Abilità:** Intimidazione +8, Percezione +6
-- **Resistenze ai Danni:** freddo, psichico, veleno; contundente, perforante e tagliente da attacchi non magici da armi non argentee
-- **Immunità alle condizioni:** Terrorizzato, Affascinato, Avvelenato
-- **Sensi:** vede nel buio (36 m), **Percepire:** 16
-- **Linguaggi:** Infernale, Xaan
-
-### Attacchi
-- **Alabarda:** +8 al tiro attacco, portata 3 m, un bersaglio. Colpito: 9 (1d10 + 4) danni fisici taglienti.
-- **Sguardo del Tiranno:** Úrudrav prende di mira una creatura entro 9 metri da lui. Il bersaglio deve superare un Tiro Reazione di Istinto (15) o essere spaventato per 1 minuto.
-- **Attacchi Multipli - Azione:** Úrudrav effettua tre attacchi: due con la sua alabarda e uno con Sguardo del Tiranno.
-
-### Capacità
-- **Vista del Diavolo:** Úrudrav è in grado di vedere anche attraverso l'oscurità magica.
-- **Resistenza Magica:** Úrudrav ha vantaggio ai Tiro Reazione contro incantesimi e altri effetti magici.
-- **Presenza Terrificante:** Ogni creatura scelta da Úrudrav entro 9 metri e che sia consapevole della sua presenza deve superare un Tiro Reazione di Istinto (15) o rimanere spaventata per 1 minuto.
-- **Tempra Infernale:** Quando Úrudrav viene ridotto a 0 punti ferita ma non viene ucciso sul colpo, può invece scegliere di scendere a 1 punto ferita.
-- **Evoca Rinforzi (1/giorno):** Úrudrav evoca magicamente 2d4 diavoli barbuti o 1d6 diavoli uncinati.
-
-### Reazioni
-- **Castigo infernale:** Quando Úrudrav subisce danni da una creatura entro 9 metri, può usare la sua reazione per effettuare un attacco con l'alabarda contro quella creatura.
+- **Soglie di Danno:** Minore: 10 | Maggiore: 20 | Grave: 32
+- **Punti Ferita:** 9 | **Stress:** 8
+- **Esperienza:** Intimidire +4, Percepire +3
+- **Attacchi:** Alabarda (+3 vs Evasione, Prossima, 3d8+3 danni fisici taglienti)
+- **Tratti e Capacità:**
+  - **Attacchi Multipli - Azione:** Úrudrav effettua fino a 3 attacchi: due con l'alabarda e uno con Sguardo del Tiranno.
+  - **Sguardo del Tiranno - Azione:** Úrudrav prende di mira una creatura entro distanza Ravvicinata. Il bersaglio deve superare un Tiro Reazione di Istinto (15) o è *Terrorizzato* per 1 minuto.
+  - **Vista del Diavolo - Passiva:** Úrudrav vede nel buio (36 m) e anche attraverso l'oscurità magica.
+  - **Resistenza Magica - Passiva:** Úrudrav ha vantaggio ai Tiri Reazione contro incantesimi e altri effetti magici.
+  - **Presenza Terrificante - Passiva:** Ogni creatura scelta da Úrudrav entro distanza Ravvicinata e consapevole della sua presenza deve superare un Tiro Reazione di Istinto (15) o rimanere *Terrorizzata* per 1 minuto.
+  - **Tempra Infernale - Passiva:** Quando Úrudrav verrebbe sconfitto ma non è ucciso sul colpo, può invece scegliere di restare in piedi con 1 Punto Ferita.
+  - **Evoca Rinforzi - Azione:** Una volta per scena, Úrudrav evoca magicamente 2d4 diavoli barbuti o 1d6 diavoli uncinati.
+  - **Castigo Infernale - Reazione:** Quando Úrudrav subisce danni da una creatura entro distanza Ravvicinata, può effettuare un attacco con l'alabarda contro quella creatura.
+  - **Sensi e Immunità - Passiva:** Percepire 16; si muove fino a distanza Ravvicinata; resistente ai danni magici da freddo, psichico e veleno e ai danni fisici da attacchi non magici con armi non argentate; immune alle condizioni Terrorizzato, Affascinato e Avvelenato.
