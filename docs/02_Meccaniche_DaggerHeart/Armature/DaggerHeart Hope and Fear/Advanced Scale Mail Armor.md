@@ -4,6 +4,8 @@ type:
 alias: ["Corazza a Scaglie Superiore"]
 tier: 3
 Titolo Inglese: Advanced Scale Mail Armor
+soglie: 13 / 30
+punteggio_armatura: 5
 ---
 
 # Corazza a Scaglie Superiore

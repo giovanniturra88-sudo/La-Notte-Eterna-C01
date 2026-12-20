@@ -13,7 +13,7 @@ Titolo Inglese: Gargoyle
 * **Punti Ferita:** 8 | **Stress:** 2
 * **Esperienza:** Camuffamento +4, Rovine +3
 * **Attacchi:**
- * **Artigli di Pietra:** +2 | Ravvicinata | 2d10+3 fisico
+ * **Artigli di Pietra:** +2 | Mischia | 2d10+3 fisico
 * **Tratti e Capacità:**
  * **Non-Morto - Passiva:** Il Gargoyle ha resistenza ai danni magici.
  * **Colpo in Tuffo - Azione:** Scegli un punto entro distanza Lontana. Il Gargoyle si muove a quel punto ed effettua un attacco standard contro un bersaglio lungo il suo percorso.
@@ -32,7 +32,7 @@ esperienza: "Camuffamento +4, Rovine +3"
 soglia_danni: "14/28"
 attacchi:
   - name: "Artigli di Pietra"
-    desc: "**+2** | Ravvicinata | **2d10+3** fisico"
+    desc: "**+2** | Mischia | **2d10+3** fisico"
 tratti:
   - name: "Non-Morto"
     desc: "*- Passiva:* Il Gargoyle ha resistenza ai danni magici."

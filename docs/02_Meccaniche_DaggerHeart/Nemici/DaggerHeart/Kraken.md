@@ -13,7 +13,7 @@ Titolo Inglese: Kraken
 * **Punti Ferita:** 11 | **Stress:** 8
 * **Esperienza:** Nuoto +3
 * **Attacchi:**
- * **Tentacoli:** +7 | Ravvicinata | 4d12+10 fisico
+ * **Tentacoli:** +7 | Prossima | 4d12+10 fisico
 * **Tratti e Capacità:**
  * **Inesorabile (3) - Passiva:** Il Kraken può diventare protagonista fino a tre volte per turno del GM. Spendere Paura come al solito per renderlo protagonista.
  * **Molti Tentacoli - Passiva:** Mentre il Kraken ha 7 PF marcati o meno, può effettuare il suo attacco standard contro due bersagli in portata.
@@ -34,7 +34,7 @@ esperienza: "Nuoto +3"
 soglia_danni: "35/70"
 attacchi:
   - name: "Tentacoli"
-    desc: "**+7** | Ravvicinata | **4d12+10** fisico"
+    desc: "**+7** | Prossima | **4d12+10** fisico"
 tratti:
   - name: "Inesorabile (3)"
     desc: "*- Passiva:* Il Kraken può diventare protagonista fino a tre volte per turno del GM. Spendere Paura come al solito per renderlo protagonista."

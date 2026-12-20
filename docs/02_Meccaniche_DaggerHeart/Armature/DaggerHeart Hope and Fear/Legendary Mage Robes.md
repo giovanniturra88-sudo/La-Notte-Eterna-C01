@@ -4,6 +4,8 @@ type:
 alias: ["Vesti del Mago Leggendarie"]
 tier: 4
 Titolo Inglese: Legendary Mage Robes
+soglie: 10 / 31
+punteggio_armatura: 5
 ---
 
 # Vesti del Mago Leggendarie

@@ -15,5 +15,5 @@ Titolo Inglese: Blessed Anlace
 
 ### EFFETTO
 
-**_Rigenerazione:_** Durante il riposo, elimina automaticamente un punto ferita.
+**_Guaritore:_** Durante il riposo, elimina automaticamente un punto ferita.
 ---

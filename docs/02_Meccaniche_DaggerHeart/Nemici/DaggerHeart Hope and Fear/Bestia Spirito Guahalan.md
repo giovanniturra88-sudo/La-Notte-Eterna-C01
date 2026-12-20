@@ -14,7 +14,7 @@ Titolo Inglese: Guahalan Spirit Beast
 * **Soglie di Danno:** Nessuna
 * **Punti Ferita:** 1 | **Stress:** 2
 * **Attacchi:**
- * **Morso e Artiglio:** +1 | Ravvicinata | 5 magico
+ * **Morso e Artiglio:** +1 | Mischia | 5 magico
 * **Tratti e Capacità:**
  * **Seguace (5) - Passiva:** La Bestia Spirito viene sconfitta quando subisce qualsiasi danno. Per ogni 5 danni che un PG infligge alla Bestia Spirito, il PG sconfigge un Seguace aggiuntivo entro portata contro cui l'attacco avrebbe successo.
  * **Forma Eterea - Passiva:** La Bestia Spirito ha resistenza ai danni fisici.
@@ -34,7 +34,7 @@ esperienza: ""
 soglia_danni: "Nessuna"
 attacchi:
   - name: "Morso e Artiglio"
-    desc: "**+1** | Ravvicinata | **5** magico"
+    desc: "**+1** | Mischia | **5** magico"
 tratti:
   - name: "Seguace (5)"
     desc: "*- Passiva:* La Bestia Spirito viene sconfitta quando subisce qualsiasi danno. Per ogni 5 danni che un PG infligge alla Bestia Spirito, il PG sconfigge un Seguace aggiuntivo entro portata contro cui l'attacco avrebbe successo."

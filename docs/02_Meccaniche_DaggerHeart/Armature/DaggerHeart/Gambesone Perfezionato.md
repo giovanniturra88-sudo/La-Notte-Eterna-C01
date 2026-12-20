@@ -3,6 +3,9 @@ type:
   - "[[Armatura]]"
 alias: ["Gambesone Perfezionato"]
 Titolo Inglese: Improved Gambeson Armor
+tier: 2
+soglie: 7 / 16
+punteggio_armatura: 4
 ---
 
 # Gambesone Perfezionato

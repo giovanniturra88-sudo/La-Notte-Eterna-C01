@@ -4,6 +4,8 @@ type:
 alias: ["Corazza a Scaglie Perfezionata"]
 tier: 2
 Titolo Inglese: Improved Scale Mail Armor
+soglie: 11 / 23
+punteggio_armatura: 4
 ---
 
 # Corazza a Scaglie Perfezionata

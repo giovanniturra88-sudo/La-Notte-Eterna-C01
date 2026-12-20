@@ -4,6 +4,8 @@ type:
 alias: ["Corazza a Scaglie Leggendaria"]
 tier: 4
 Titolo Inglese: Legendary Scale Mail Armor
+soglie: 15 / 39
+punteggio_armatura: 6
 ---
 
 # Corazza a Scaglie Leggendaria

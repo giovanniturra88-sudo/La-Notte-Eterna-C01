@@ -4,6 +4,8 @@ type:
 alias: ["Imbragatura Risonante"]
 tier: 4
 Titolo Inglese: Resonant Harness
+soglie: 15 / 40
+punteggio_armatura: 7
 ---
 
 # Imbragatura Risonante

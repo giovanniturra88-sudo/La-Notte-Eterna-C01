@@ -3,6 +3,9 @@ type:
   - "[[Armatura]]"
 alias: ["Corazza di Ossa Contorte"]
 Titolo Inglese: Harrowbone Armor
+tier: 2
+soglie: 9 / 21
+punteggio_armatura: 4
 ---
 
 # Corazza di Ossa Contorte
@@ -14,4 +17,4 @@ Titolo Inglese: Harrowbone Armor
 
 ### TRATTO DELL'ARMATURA
 
-**_Resiliente:_** Prima di marcare il tuo ultimo Slot dell'Armatura, tira un d6. Con un risultato di 6, riduci la gravità del danno di una soglia senza marcare uno Slot dell'Armatura.
+**_Resiliente:_** Prima di marcare l'ultima Casella Armatura, tira un d6. Con un risultato di 6, riduci la gravità del danno di una soglia senza marcare una Casella Armatura.

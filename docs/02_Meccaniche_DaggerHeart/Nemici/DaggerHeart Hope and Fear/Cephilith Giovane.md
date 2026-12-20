@@ -15,7 +15,7 @@ Titolo Inglese: Cephilith Hatchling
 * **Punti Ferita:** 1 | **Stress:** 1
 * **Esperienza:** Psicico +2
 * **Attacchi:**
- * **Ventose Spinose:** +3 | Ravvicinata | 9 fisico
+ * **Ventose Spinose:** +3 | Mischia | 9 fisico
 * **Tratti e Capacità:**
  * **Seguace (12) - Passiva:** Il Giovane viene sconfitto quando subisce qualsiasi danno. Per ogni 12 danni che un PG infligge al Giovane, il PG sconfigge un Seguace aggiuntivo entro portata contro cui l'attacco avrebbe successo.
  * **Comatizzare - Azione:** Spendere una Paura per far aggrappare il Giovane alla testa di un PG entro distanza Ravvicinata. Il PG deve marcare uno Stress mentre il Giovane inietta nel cervello del PG sostanze psico-chimiche, e deve marcare uno Stress aggiuntivo ogni volta che un PG fallisce un tiro con Paura. Il PG può rimuovere il Giovane spendendo un numero di Speranza pari al numero di Stress che ha marcato. Se un PG marca l'ultimo Stress mentre il Giovane è aggrappato, il PG deve effettuare una Mossa finale. Se il PG muore, puoi spendere una Paura per resuscitarlo come Cephilith Novizio.
@@ -34,7 +34,7 @@ esperienza: "Psicico +2"
 soglia_danni: "Nessuna"
 attacchi:
   - name: "Ventose Spinose"
-    desc: "**+3** | Ravvicinata | **9** fisico"
+    desc: "**+3** | Mischia | **9** fisico"
 tratti:
   - name: "Seguace (12)"
     desc: "*- Passiva:* Il Giovane viene sconfitto quando subisce qualsiasi danno. Per ogni 12 danni che un PG infligge al Giovane, il PG sconfigge un Seguace aggiuntivo entro portata contro cui l'attacco avrebbe successo."

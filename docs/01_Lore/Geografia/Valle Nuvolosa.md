@@ -108,7 +108,7 @@ Il culto di Fadranstaff è il più diffuso tra i nani sebbene anche la dea Iliar
 ## **LUOGHI RILEVANTI**
 - [[Ludreq]] (Capitale)
 - [[Pahr]]
-- [[selva Infestata di Mysteria]]
+- [[Selva Infestata di Mysteria]]
 - [[Campo Geyser]]
 
 ## Spunti per Avventure

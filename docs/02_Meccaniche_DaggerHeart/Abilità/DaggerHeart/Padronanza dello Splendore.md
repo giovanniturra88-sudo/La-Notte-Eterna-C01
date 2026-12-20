@@ -9,8 +9,8 @@ Titolo Inglese: Splendor-Touched
 
 Quando 4 o più delle carte del dominio nella tua dotazione appartengono al dominio Splendore, ottieni i seguenti vantaggi:
 
-- +3 bonus alla tua soglia danni Severi
+- Bonus +3 alla tua soglia di danno Grave.
 
-- Una volta per riposo breve, quando i danni in arrivo richiederebbero di marcare un certo numero di Punti Ferita, puoi scegliere di marcare quella quantità di Stress o spendere quella quantità di Speranza invece.
+- Una volta per ogni riposo lungo, quando subisci danni che richiederebbero di marcare un certo numero di Punti Ferita, puoi scegliere di marcare lo stesso numero di Stress o spendere lo stesso numero di Speranza.
 
 ![[SPLENDOR-TOUCHED.png]]

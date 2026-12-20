@@ -15,7 +15,7 @@ Titolo Inglese: Harbinger of Pestilence
 * **Punti Ferita:** 7 | **Stress:** 8
 * **Esperienza:** Putrefazione +3
 * **Attacchi:**
- * **Tocco della Corruzione:** +8 | Ravvicinata | 4d10+10 magico
+ * **Tocco della Corruzione:** +8 | Mischia | 4d10+10 magico
 * **Tratti e Capacità:**
  * **Aura di Contagio - Passiva:** L'Annunciatore è *Contagioso*. Quando un PG entro distanza Prossima di una creatura *Contagiosa* compie un'azione, il PG tira un d6. Su un risultato di 1, il PG diventa *Contagioso*. Mentre è *Contagioso*, un PG ha lo svantaggio sui tiri d'azione finché non spende 3 Speranze per rimuovere la condizione. I nemici *Contagiosi* non sono influenzati dalla condizione.
  * **Montura - Passiva:** Mentre l'Annunciatore è sulla sua montura, guadagna un bonus di +2 alla sua Difficoltà. Quando l'Annunciatore subisce danni Gravi, viene sbalzato dalla montura. Se l'Annunciatore viene smontato, la sua montura scompare finché non marchi uno Stress per evocarla di nuovo.
@@ -36,7 +36,7 @@ esperienza: "Putrefazione +3"
 soglia_danni: "37/70"
 attacchi:
   - name: "Tocco della Corruzione"
-    desc: "**+8** | Ravvicinata | **4d10+10** magico"
+    desc: "**+8** | Mischia | **4d10+10** magico"
 tratti:
   - name: "Aura di Contagio"
     desc: "*- Passiva:* L'Annunciatore è *Contagioso*. Quando un PG entro distanza Prossima di una creatura *Contagiosa* compie un'azione, il PG tira un d6. Su un risultato di 1, il PG diventa *Contagioso*. Mentre è *Contagioso*, un PG ha lo svantaggio sui tiri d'azione finché non spende 3 Speranze per rimuovere la condizione. I nemici *Contagiosi* non sono influenzati dalla condizione."

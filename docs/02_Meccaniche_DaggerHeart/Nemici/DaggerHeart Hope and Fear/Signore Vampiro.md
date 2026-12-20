@@ -15,7 +15,7 @@ Titolo Inglese: Vampire Lord
 * **Punti Ferita:** 7 | **Stress:** 7
 * **Esperienza:** Male +3, Nobile +3
 * **Attacchi:**
- * **Artigli:** +5 | Ravvicinata | 3d10+2 fisico
+ * **Artigli:** +5 | Mischia | 3d10+2 fisico
 * **Tratti e Capacità:**
  * **Inesorabile (3) - Passiva:** Il Signore Vampiro può diventare protagonista fino a tre volte per turno del GM. Spendere Paura come di consueto per renderlo protagonista.
  * **Cuore di Mezzanotte - Passiva:** Conto alla Rovescia a Lungo Termine (6). Il Signore Vampiro tiene il suo cuore nascosto in un luogo sicuro. Se viene distrutto, il Signore Vampiro muore. Altrimenti, quando il Signore Vampiro viene sconfitto, attiva il conto alla rovescia. Si riduce ogni volta che i PG completano un riposo lungo. Quando scatta, il Signore Vampiro rinasce entro distanza Ravvicinata del cuore, con tutti i PF e lo Stress rimossi.
@@ -41,7 +41,7 @@ esperienza: "Male +3, Nobile +3"
 soglia_danni: "24/45"
 attacchi:
   - name: "Artigli"
-    desc: "**+5** | Ravvicinata | **3d10+2** fisico"
+    desc: "**+5** | Mischia | **3d10+2** fisico"
 tratti:
   - name: "Inesorabile (3)"
     desc: "*- Passiva:* Il Signore Vampiro può diventare protagonista fino a tre volte per turno del GM. Spendere Paura come di consueto per renderlo protagonista."

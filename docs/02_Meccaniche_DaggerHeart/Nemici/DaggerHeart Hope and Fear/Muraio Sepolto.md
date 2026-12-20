@@ -15,7 +15,7 @@ Titolo Inglese: Entombed Stonemason
 * **Punti Ferita:** 1 | **Stress:** 1
 * **Esperienza:** Costruttore +2
 * **Attacchi:**
- * **Martello e Scalpello:** -1 | Ravvicinata | 5 fisico
+ * **Martello e Scalpello:** -1 | Mischia | 5 fisico
 * **Tratti e Capacità:**
  * **Seguace (5) - Passiva:** Il Muraio viene sconfitto quando subisce qualsiasi danno. Per ogni 5 danni che un PG infligge al Muraio, il PG sconfigge un Seguace aggiuntivo entro portata contro cui l'attacco avrebbe successo.
  * **Attacco di Gruppo - Azione:** Spendere una Paura per scegliere un bersaglio e rendere protagonisti tutti i Muraio Sepolti entro distanza Ravvicinata di esso. Quei Seguaci si muovono a distanza Ravvicinata del bersaglio ed effettuano un tiro d'attacco condiviso. In caso di successo, infliggono 5 danni fisici ciascuno. Combina questi danni.
@@ -34,7 +34,7 @@ esperienza: "Costruttore +2"
 soglia_danni: "Nessuna"
 attacchi:
   - name: "Martello e Scalpello"
-    desc: "**-1** | Ravvicinata | **5** fisico"
+    desc: "**-1** | Mischia | **5** fisico"
 capacita_speciali:
   - name: "Attacco di Gruppo"
     desc: "*- Azione:* Spendere una Paura per scegliere un bersaglio e rendere protagonisti tutti i Muraio Sepolti entro distanza Ravvicinata di esso. Quei Seguaci si muovono a distanza Ravvicinata del bersaglio ed effettuano un tiro d'attacco condiviso. In caso di successo, infliggono 5 danni fisici ciascuno. Combina questi danni."

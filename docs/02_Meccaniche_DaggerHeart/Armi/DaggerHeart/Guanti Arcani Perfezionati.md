@@ -1,7 +1,7 @@
 ---
 alias: ["Guanti Arcani Perfezionati"]
 categoria: equipaggiamento
-danno: 1d10+6
+danno: "d10+6"
 gittata: mischia
 ingombro: "due mani"
 ruolo: primaria

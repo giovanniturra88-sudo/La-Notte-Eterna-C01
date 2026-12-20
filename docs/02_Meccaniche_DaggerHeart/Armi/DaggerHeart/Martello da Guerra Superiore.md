@@ -15,5 +15,5 @@ Titolo Inglese: Advanced Warhammer
 
 ### EFFETTO
 
-**_Pesante:_** -1 alla all'Evasione
+**_Pesante:_** -1 all'Evasione
 ---

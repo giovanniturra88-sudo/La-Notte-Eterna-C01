@@ -4,6 +4,8 @@ type:
 alias: ["Corazza Brigandina Superiore"]
 tier: 3
 Titolo Inglese: Advanced Brigandine Armor
+soglie: 11 / 26
+punteggio_armatura: 5
 ---
 
 # Corazza Brigandina Superiore

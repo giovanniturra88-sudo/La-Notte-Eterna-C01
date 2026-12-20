@@ -3,6 +3,9 @@ type:
   - "[[Armatura]]"
 alias: ["Cotta di Maglia Perfezionata"]
 Titolo Inglese: Improved Chainmail Armor
+tier: 2
+soglie: 11 / 24
+punteggio_armatura: 5
 ---
 
 # Cotta di Maglia Perfezionata

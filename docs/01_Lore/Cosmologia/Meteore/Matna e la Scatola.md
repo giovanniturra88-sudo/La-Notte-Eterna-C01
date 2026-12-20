@@ -10,7 +10,7 @@ Sul luogo giunge Matna, un diavolo caduto come meteora molto tempo prima, sotto 
 
 Qualora dovesse essere sconfitto, Matna proverà a salvarsi la vita affermando di essere l'unico a conoscere il contenuto della scatola e di essere in grado di aprirla. Dice il vero: se dovesse morire, si perderebbe la sola conoscenza affidabile del rito di apertura.
 
-La scatola contiene la [[gemma del mana perpetuo]], un artefatto che conserva una riserva di tre gettoni di Speranza supplementari. Chi la porta può spendere questi gettoni al posto di Speranza dal proprio gruppo, rispettando il normale limite di risorse del sistema; la riserva recupera un gettone dopo ogni riposo lungo. La gemma può essere usata soltanto dalla persona che la tiene in quel momento.
+La scatola contiene la [[Gemma del Mana Perpetuo]], un artefatto che conserva una riserva di tre gettoni di Speranza supplementari. Chi la porta può spendere questi gettoni al posto di Speranza dal proprio gruppo, rispettando il normale limite di risorse del sistema; la riserva recupera un gettone dopo ogni riposo lungo. La gemma può essere usata soltanto dalla persona che la tiene in quel momento.
 
 Matna rivelerà senza difficoltà il contenuto, ma non il motivo del proprio interesse: nelle sue mani l'artefatto divino sprigionerà il proprio potere e si esaurirà in una sola volta, permettendo al diavolo di tornare alla [[Città Senza Nome]], dove potrà insidiare il potere di [[Tenebris]].
 

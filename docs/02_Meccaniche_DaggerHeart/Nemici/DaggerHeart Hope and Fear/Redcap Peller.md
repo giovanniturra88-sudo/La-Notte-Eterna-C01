@@ -15,7 +15,7 @@ Titolo Inglese: Redcap Skinner
 * **Punti Ferita:** 1 | **Stress:** 1
 * **Esperienza:** Pelletteria +3
 * **Attacchi:**
- * **Rasoio:** -1 | Ravvicinata | 2 fisico
+ * **Rasoio:** -1 | Mischia | 2 fisico
 * **Tratti e Capacità:**
  * **Seguace (4) - Passiva:** Il Peller viene sconfitto quando subisce qualsiasi danno. Per ogni 4 danni che un PG infligge al Peller, il PG sconfigge un Seguace aggiuntivo entro portata contro cui l'attacco avrebbe successo.
  * **Tagli Superficiali - Passiva:** Quando un PG fallisce un tiro, subisce 1 danno fisico per ogni Peller entro distanza Ravvicinata di esso. Combina questi danni.
@@ -34,7 +34,7 @@ esperienza: "Pelletteria +3"
 soglia_danni: "Nessuna"
 attacchi:
   - name: "Rasoio"
-    desc: "**-1** | Ravvicinata | **2** fisico"
+    desc: "**-1** | Mischia | **2** fisico"
 tratti:
   - name: "Seguace (4)"
     desc: "*- Passiva:* Il Peller viene sconfitto quando subisce qualsiasi danno. Per ogni 4 danni che un PG infligge al Peller, il PG sconfigge un Seguace aggiuntivo entro portata contro cui l'attacco avrebbe successo."

@@ -13,7 +13,7 @@ Titolo Inglese: Head Vampire
 * **Punti Ferita:** 6 | **Stress:** 6
 * **Esperienza:** Aristocratico +3
 * **Attacchi:**
- * **Rapiera:** +5 | Ravvicinata | 2d20+4 fisico
+ * **Rapiera:** +5 | Mischia | 2d20+4 fisico
 * **Tratti e Capacità:**
  * **Terrificante - Passiva:** Quando il Vampiro effettua un attacco riuscito, tutti i PG a distanza Lontana perdono una Speranza e tu guadagni una Paura.
  * **Guarda nei Miei Occhi - Passiva:** Una creatura che si sposta a distanza Ravvicinata del Vampiro deve effettuare un Tiro Reazione di Istinto. Se fallisce, guadagni **1d4** Paura.
@@ -34,7 +34,7 @@ esperienza: "Aristocratico +3"
 soglia_danni: "22/42"
 attacchi:
   - name: "Rapiera"
-    desc: "**+5** | Ravvicinata | **2d20+4** fisico"
+    desc: "**+5** | Mischia | **2d20+4** fisico"
 tratti:
   - name: "Terrificante"
     desc: "*- Passiva:* Quando il Vampiro effettua un attacco riuscito, tutti i PG a distanza Lontana perdono una Speranza e tu guadagni una Paura."

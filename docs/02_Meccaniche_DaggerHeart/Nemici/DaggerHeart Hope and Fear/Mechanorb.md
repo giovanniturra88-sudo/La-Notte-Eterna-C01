@@ -13,7 +13,7 @@ Titolo Inglese: Mechanorb
 * **Punti Ferita:** 4 | **Stress:** 3
 * **Esperienza:** Macchine +2
 * **Attacchi:**
- * **Ago:** +1 | Ravvicinata | 1d10+1 fisico
+ * **Ago:** +1 | Mischia | 1d10+1 fisico
 * **Tratti e Capacità:**
  * **Mente Collettiva - Passiva:** Il Mechanorb guadagna un bonus di +1 alla sua Difficoltà per ogni altro Mechanorb entro distanza Ravvicinata.
  * **Tattiche Adattive - Passiva: Riserva.** Quando il Mechanorb fallisce un tiro d'attacco, aggiungi un gettone alla Riserva del Mechanorb. Tutti i Mechanorb nella scena guadagnano un bonus ai tiri d'attacco pari al numero di gettoni nella Riserva del Mechanorb. Rimuovi tutti i gettoni quando un qualsiasi Mechanorb subisce danni Gravi o viene sconfitto.
@@ -31,7 +31,7 @@ esperienza: "Macchine +2"
 soglia_danni: "5/10"
 attacchi:
   - name: "Ago"
-    desc: "**+1** | Ravvicinata | **1d10+1** fisico"
+    desc: "**+1** | Mischia | **1d10+1** fisico"
 tratti:
   - name: "Mente Collettiva"
     desc: "*- Passiva:* Il Mechanorb guadagna un bonus di +1 alla sua Difficoltà per ogni altro Mechanorb entro distanza Ravvicinata."

@@ -13,7 +13,7 @@ Titolo Inglese: Sylvan Soldier
 * **Punti Ferita:** 4 | **Stress:** 2
 * **Esperienza:** Raggiungitore +2
 * **Attacchi:**
- * **Falce:** +0 | Ravvicinata | 1d8+1 fisico
+ * **Falce:** +0 | Mischia | 1d8+1 fisico
 * **Tratti e Capacità:**
  * **Tattiche di Branco - Passiva:** Se il Soldato effettua un attacco standard e un altro Soldato Silvano è a distanza Ravvicinata dal bersaglio, infligge **1d8+5** danni fisici invece del danno standard.
  * **Controllo della Foresta - Azione:** **Spendere una Paura** per far crollare un albero a distanza Ravvicinata. Una creatura colpita dall'albero deve superare un Tiro Reazione di Agilità (15) o subire **1d10** danni fisici.
@@ -32,7 +32,7 @@ esperienza: "Raggiungitore +2"
 soglia_danni: "6/11"
 attacchi:
   - name: "Falce"
-    desc: "**+0** | Ravvicinata | **1d8+1** fisico"
+    desc: "**+0** | Mischia | **1d8+1** fisico"
 tratti:
   - name: "Tattiche di Branco"
     desc: "*- Passiva:* Se il Soldato effettua un attacco standard e un altro Soldato Silvano è a distanza Ravvicinata dal bersaglio, infligge 1d8+5 danni fisici invece del danno standard."

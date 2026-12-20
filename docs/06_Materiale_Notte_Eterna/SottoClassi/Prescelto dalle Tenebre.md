@@ -3,7 +3,7 @@ type: Sottoclasse
 classe:
  - "[[Assassin]]"
 Dominio:
- - "[[Lama]]"
+ - "[[Lame]]"
  - "[[Mezzanotte]]"
 tratto_incantatore: Agilità
 source: La Notte Eterna

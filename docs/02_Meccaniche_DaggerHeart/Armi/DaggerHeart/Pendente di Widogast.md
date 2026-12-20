@@ -15,5 +15,5 @@ Titolo Inglese: Widogast Pendant
 
 ### EFFETTO
 
-**_Flessione del Tempo:_** Puoi scegliere il bersaglio del tuo attacco dopo aver effettuato il tiro attacco.
+**_Torcitempo:_** Puoi scegliere il bersaglio del tuo attacco dopo aver effettuato il tiro attacco.
 ---

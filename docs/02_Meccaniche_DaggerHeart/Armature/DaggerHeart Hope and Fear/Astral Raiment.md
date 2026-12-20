@@ -4,6 +4,8 @@ type:
 alias: ["Veste Astrale"]
 tier: 3
 Titolo Inglese: Astral Raiment
+soglie: 11 / 27
+punteggio_armatura: 5
 ---
 
 # Veste Astrale

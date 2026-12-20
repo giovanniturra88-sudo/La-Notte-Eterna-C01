@@ -1,6 +1,6 @@
 ---
 alias: ["Scettro Leggendario"]
-categoria: arma
+categoria: equipaggiamento
 danno: d6+9
 gittata: lontano
 ingombro: "due mani"
@@ -15,5 +15,5 @@ Titolo Inglese: Legendary Scepter
 
 ### EFFETTO
 
-**_Versatile:_** Questo'arma può essere impiegata anche con le seguenti statistiche—Presenza, Mischia, d8+6.
+**_Versatile:_** Quest'arma può essere impiegata anche con le seguenti statistiche—Presenza, Mischia, d8+6.
 ---

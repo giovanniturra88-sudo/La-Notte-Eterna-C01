@@ -3,7 +3,7 @@ type: Sottoclasse
 classe:
   - "[[Guerriero]]"
 Dominio:
-  - "[[Lama]]"
+  - "[[Lame]]"
   - "[[Ossa]]"
 tratto_incantatore: Forza
 source: La Notte Eterna

@@ -34,7 +34,7 @@ Una meteora resta utilizzabile solo dopo la rimozione dei residui legacy; fino a
 | **D%** | **METEORA** | **D%** | **METEORA** |
 | ------ | ------------------------------------- | ------ | ---------------------------------- |
 | 01 | [[Ali del Radioso Martirio]] | 47-48 | [[Infallibile Cristallo del Fato]] |
-| 02 | [[Amuleto dell'investigatore]] | 49-50 | [[La Senza Peso]] |
+| 02 | [[Amuleto dell'Investigatore]] | 49-50 | [[La Senza Peso]] |
 | 03 | [[Anelli degli Elementi]] | 51-52 | [[Kanptazu]] |
 | 04 | [[Balestre della Vita e della Morte]] | 53-54 | [[K'idusi Seyifi Mak'at'eli]] |
 | 05 | [[Bastone della Misericordia]] | 55-56 | [[Lacrime Celesti]] |
@@ -45,7 +45,7 @@ Una meteora resta utilizzabile solo dopo la rimozione dei residui legacy; fino a
 | 11-12 | [[Bracciale Sulfureo]] | 65-66 | [[Malia dell'Infido Gatto]] |
 | 13-14 | [[Chevya' La Bestia]] | 67-68 | [[Mano di Krea]] |
 | 15-16 | [[Collana del Distruttore]] | 69-70 | [[Mantello dei Venti]] |
-| 17-18 | [[Collana del Mutaforma]] | 71-72 | [[Mantello dell'inconsistenza]] |
+| 17-18 | [[Collana del Mutaforma]] | 71-72 | [[Mantello dell'Inconsistenza]] |
 | 19-20 | [[Cormaglo]] | 73-74 | [[Matna e la Scatola]] |
 | 21-22 | [[Cuore Divino]] | 75-76 | [[Nindja]] |
 | 23-24 | [[Demone X]] | 77-78 | [[Occhio del Demone]] |

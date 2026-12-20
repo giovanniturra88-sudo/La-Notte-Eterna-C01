@@ -15,5 +15,5 @@ Titolo Inglese: Curved Dagger
 
 ### EFFETTO
 
-**_Sehato:_** Quando ottieni un 1 su un dado del danno, questo infligge 8 danni invece.
+**_Seghettato:_** Quando ottieni un 1 su un dado del danno, questo infligge 8 danni invece.
 ---

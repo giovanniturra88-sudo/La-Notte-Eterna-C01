@@ -1,6 +1,6 @@
 ---
 alias: ["Lama Ritornante Perfezionata"]
-categoria: arma
+categoria: equipaggiamento
 danno: d8+3
 gittata: ravvicinato
 ingombro: "una mano"

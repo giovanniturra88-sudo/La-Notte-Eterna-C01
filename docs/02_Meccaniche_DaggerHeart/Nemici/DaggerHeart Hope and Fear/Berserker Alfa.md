@@ -15,7 +15,7 @@ Titolo Inglese: Berserker Alpha
 * **Punti Ferita:** 6 | **Stress:** 4
 * **Esperienza:** Caccia +3, Senso Acuto +2
 * **Attacchi:**
- * **Denti e Artigli:** +3 | Ravvicinata | 2d10+2 fisico
+ * **Denti e Artigli:** +3 | Mischia | 2d10+2 fisico
 * **Tratti e Capacità:**
  * **Furia del Branco - Passiva:** L'Alfa guadagna un bonus di +1 ai tiri d'attacco per ogni alleato entro distanza Prossima del bersaglio del suo attacco.
  * **Ululare alla Luna - Azione:** Una volta per scena, spendere una Paura per far rimuovere a ogni alleato entro distanza Ravvicinata dell'Alfa un PF e uno Stress.
@@ -34,7 +34,7 @@ esperienza: "Caccia +3, Senso Acuto +2"
 soglia_danni: "13/26"
 attacchi:
   - name: "Denti e Artigli"
-    desc: "**+3** | Ravvicinata | **2d10+2** fisico"
+    desc: "**+3** | Mischia | **2d10+2** fisico"
 tratti:
   - name: "Furia del Branco"
     desc: "*- Passiva:* L'Alfa guadagna un bonus di +1 ai tiri d'attacco per ogni alleato entro distanza Prossima del bersaglio del suo attacco."

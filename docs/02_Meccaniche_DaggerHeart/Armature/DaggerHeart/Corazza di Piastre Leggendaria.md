@@ -3,6 +3,9 @@ type:
   - "[[Armatura]]"
 alias: ["Corazza di Piastre Leggendaria"]
 Titolo Inglese: Legendary Full Plate Armor
+tier: 4
+soglie: 17 / 44
+punteggio_armatura: 7
 ---
 
 # Corazza di Piastre Leggendaria
@@ -14,4 +17,4 @@ Titolo Inglese: Legendary Full Plate Armor
 
 ### TRATTO DELL'ARMATURA
 
-**_Molto Pesante:_** -2 alla all'Evasione; -1 all'Agilità
+**_Molto Pesante:_** -2 all'Evasione; -1 all'Agilità

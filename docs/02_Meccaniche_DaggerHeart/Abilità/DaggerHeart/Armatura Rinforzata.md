@@ -1,7 +1,7 @@
 ---
 type: Abilità
 Livello: 4
-Dominio: "[[Lama]]"
+Dominio: "[[Lame]]"
 Costo di Richiamo: 0
 Tipologia Carta: "[[Abilità]]"
 Titolo Inglese: Fortified Armor

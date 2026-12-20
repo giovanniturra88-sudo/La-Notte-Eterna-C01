@@ -4,6 +4,8 @@ type:
 alias: ["Tunica di Seta di Ragno"]
 tier: 2
 Titolo Inglese: Spidersilk Tunic
+soglie: 9 / 20
+punteggio_armatura: 4
 ---
 
 # Tunica di Seta di Ragno

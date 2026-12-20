@@ -12,7 +12,7 @@ Titolo Inglese: Zombie Legion
 * **Soglie di Danno:** 25/45
 * **Punti Ferita:** 8 | **Stress:** 5
 * **Attacchi:**
- * **Mani Non Morti:** +2 | Ravvicinata | 4d6+10 fisico
+ * **Mani Non Morti:** +2 | Prossima | 4d6+10 fisico
 * **Tratti e Capacità:**
  * **Orda (2d6+5) - Passiva:** Quando la Legione ha marcato metà o più dei propri PF, il loro attacco standard infligge **2d6+5** danni fisici invece.
  * **Inesorabile - Passiva:** La Legione ha resistenza ai danni fisici.
@@ -31,7 +31,7 @@ stress: "5"
 soglia_danni: "25/45"
 attacchi:
   - name: "Mani Non Morti"
-    desc: "**+2** | Ravvicinata | **4d6+10** fisico"
+    desc: "**+2** | Prossima | **4d6+10** fisico"
 tratti:
   - name: "Orda (2d6+5)"
     desc: "*- Passiva:* Quando la Legione ha marcato metà o più dei propri PF, il loro attacco standard infligge 2d6+5 danni fisici invece."

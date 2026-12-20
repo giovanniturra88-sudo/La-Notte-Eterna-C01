@@ -1,6 +1,6 @@
 ---
 alias: ["Stiletto Superiore"]
-categoria: arma
+categoria: equipaggiamento
 danno: d8+4
 gittata: mischia
 ingombro: "una mano"

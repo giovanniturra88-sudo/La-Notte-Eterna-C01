@@ -1,6 +1,6 @@
 ---
 alias: ["Scudo Rotella"]
-categoria: scudo
+categoria: equipaggiamento
 danno: d4
 gittata: mischia
 ingombro: "una mano"
@@ -15,5 +15,5 @@ Titolo Inglese: Round Shield
 
 ### EFFETTO
 
-**_Protettivo:_** +1 al Punteggio di Armatura
+**_Protettore:_** +1 al Punteggio di Armatura
 ---

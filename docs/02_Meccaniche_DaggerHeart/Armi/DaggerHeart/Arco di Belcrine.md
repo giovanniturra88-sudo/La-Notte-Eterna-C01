@@ -1,7 +1,7 @@
 ---
 alias: ["Arco di Belcrine"]
 categoria: equipaggiamento
-danno: 1d6+5
+danno: "d6+5"
 gittata: "remoto"
 ingombro: "due mani"
 ruolo: primaria

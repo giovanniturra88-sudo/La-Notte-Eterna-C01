@@ -40,11 +40,11 @@ Quando utilizzi la tua caratteristica *Veilwalker*, puoi ora muoverti fino a una
 ### CARATTERISTICHE DI MAESTRIA
 
 #### Tempra dell'Orrore (Horror Honed)
-Sei immune alla condizione **Vulnerabile**, a meno che tutti i tuoi slot Stress non siano occupati.
+Sei immune alla condizione **Vulnerabile**, a meno che tutte le tue Caselle Stress non siano occupate.
 
 #### Forma Spettrale (Spectral Form)
 Una volta per riposo lungo, quando stai per marcare il tuo ultimo Punto Ferita, puoi invece **marcare 1 Stress** ed entrare nella tua *Forma Spettrale*. Mentre sei in questa forma:
 - Puoi muoverti liberamente attraverso la materia fisica.
 - Ottieni **resistenza ai danni fisici**.
 - Ogni volta che dovresti marcare un Punto Ferita, marchi invece **1 Stress**.
-- Esci da questa forma se il tuo ultimo slot Stress viene marcato o se recuperi un Punto Ferita.
+- Esci da questa forma se l'ultima Casella Stress viene marcata o se recuperi un Punto Ferita.

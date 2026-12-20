@@ -13,7 +13,7 @@ Titolo Inglese: Lamia
 * **Punti Ferita:** 6 | **Stress:** 5
 * **Esperienza:** Serpentina +3
 * **Attacchi:**
- * **Pugnale Curvo:** +3 | Ravvicinata | 3d8+4 fisico
+ * **Pugnale Curvo:** +3 | Mischia | 3d8+4 fisico
 * **Tratti e Capacità:**
  * **Costrizione - Azione:** Marcare uno Stress per far avvolgere alla Lamia la sua coda attorno a un PG entro distanza Ravvicinata e stringere. Il bersaglio deve superare un Tiro Reazione di Astuzia o diventare *Costritto* finché la Lamia non si muove o subisce danni Maggiori o superiori. Mentre è *Costritto*, il bersaglio è *Trattenuto* e deve marcare uno Stress quando la Lamia diventa protagonista.
  * **Dreno di Vita - Azione:** Marcare uno Stress per costringere un bersaglio *Vulnerabile* o *Trattenuto* entro distanza Ravvicinata a marcare 1d4-1 PF. La Lamia rimuove poi un numero uguale di PF.
@@ -32,7 +32,7 @@ esperienza: "Serpentina +3"
 soglia_danni: "18/35"
 attacchi:
   - name: "Pugnale Curvo"
-    desc: "**+3** | Ravvicinata | **3d8+4** fisico"
+    desc: "**+3** | Mischia | **3d8+4** fisico"
 tratti:
   - name: "Costrizione"
     desc: "*- Azione:* Marcare uno Stress per far avvolgere alla Lamia la sua coda attorno a un PG entro distanza Ravvicinata e stringere. Il bersaglio deve superare un Tiro Reazione di Astuzia o diventare *Costritto* finché la Lamia non si muove o subisce danni Maggiori o superiori. Mentre è *Costritto*, il bersaglio è *Trattenuto* e deve marcare uno Stress quando la Lamia diventa protagonista."

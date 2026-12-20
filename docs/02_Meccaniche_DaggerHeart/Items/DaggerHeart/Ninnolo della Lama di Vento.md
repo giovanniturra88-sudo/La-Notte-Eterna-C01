@@ -8,4 +8,4 @@ Titolo Inglese: Airblade Charm
 
 **_Ninnolo della Lama di Vento_**
 
-Puoi fissare questo amuleto a un'arma con il tratto distanza di Mischia. Tre volte per riposo, puoi attivare l'amuleto per effettuare un attacco a distanza Ravvicinata invece che Mischia.
+Puoi legare questo ninnolo a un'arma con portata di Mischia. Tre volte per riposo, puoi attivare il ninnolo per attaccare un bersaglio entro distanza Ravvicinata.

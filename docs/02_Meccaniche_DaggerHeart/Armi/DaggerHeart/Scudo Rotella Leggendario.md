@@ -1,6 +1,6 @@
 ---
 alias: ["Scudo Rotella Leggendario"]
-categoria: scudo
+categoria: equipaggiamento
 danno: d4+6
 gittata: mischia
 ingombro: "una mano"
@@ -15,5 +15,5 @@ Titolo Inglese: Legendary Round Shield
 
 ### EFFETTO
 
-**_Protettivo:_** +4 al Punteggio di Armatura
+**_Protettore:_** +4 al Punteggio di Armatura
 ---

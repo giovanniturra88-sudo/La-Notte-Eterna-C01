@@ -3,6 +3,9 @@ type:
   - "[[Armatura]]"
 alias: ["Armatura Fluttuante di Runetan"]
 Titolo Inglese: Runetan Floating Armor
+tier: 2
+soglie: 9 / 20
+punteggio_armatura: 4
 ---
 
 # Armatura Fluttuante di Runetan
@@ -14,4 +17,4 @@ Titolo Inglese: Runetan Floating Armor
 
 ### TRATTO DELL'ARMATURA
 
-**_Spostamento:_** Quando un attacco ti prende di mira, puoi marcare uno Slot dell'Armatura per infliggere svantaggio al tiro attacco contro di te.
+**_Semovente:_** Quando un attacco ti prende di mira, puoi marcare una Casella Armatura per infliggere svantaggio al tiro attacco contro di te.

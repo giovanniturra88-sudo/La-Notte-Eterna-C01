@@ -15,5 +15,5 @@ Titolo Inglese: Wand of Essek
 
 ### EFFETTO
 
-**_Piegatempo:_** Puoi scegliere il bersaglio del tuo attacco dopo aver effettuato il tiro d'attacco.
+**_Torcitempo:_** Puoi scegliere il bersaglio del tuo attacco dopo aver effettuato il tiro d'attacco.
 ---

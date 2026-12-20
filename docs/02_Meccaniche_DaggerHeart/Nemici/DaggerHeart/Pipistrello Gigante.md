@@ -13,7 +13,7 @@ Titolo Inglese: Dire Bat
 * **Punti Ferita:** 5 | **Stress:** 3
 * **Esperienza:** Sanguinario +3
 * **Attacchi:**
- * **Artigli e Denti:** +2 | Ravvicinata | 2d6+7 fisico
+ * **Artigli e Denti:** +2 | Mischia | 2d6+7 fisico
 * **Tratti e Capacità:**
  * **Volo - Passiva:** Mentre è in volo, il Pipistrello ottiene un bonus di +3 alla propria Difficoltà.
  * **Strillo - Azione:** **Marcare uno Stress** per inviare un forte strillo ad alta frequenza verso tutti i bersagli davanti al Pipistrello a distanza Lontana. Quei bersagli devono marcare **1d4** Stress.
@@ -32,7 +32,7 @@ esperienza: "Sanguinario +3"
 soglia_danni: "16/30"
 attacchi:
   - name: "Artigli e Denti"
-    desc: "**+2** | Ravvicinata | **2d6+7** fisico"
+    desc: "**+2** | Mischia | **2d6+7** fisico"
 tratti:
   - name: "Volo"
     desc: "*- Passiva:* Mentre è in volo, il Pipistrello ottiene un bonus di +3 alla propria Difficoltà."

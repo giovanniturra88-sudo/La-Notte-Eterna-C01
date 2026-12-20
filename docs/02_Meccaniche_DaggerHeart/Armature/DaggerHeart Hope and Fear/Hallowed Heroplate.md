@@ -4,6 +4,8 @@ type:
 alias: ["Corazza Sacra dell'Eroe"]
 tier: 4
 Titolo Inglese: Hallowed Heroplate
+soglie: 13 / 35
+punteggio_armatura: 7
 ---
 
 # Corazza Sacra dell'Eroe

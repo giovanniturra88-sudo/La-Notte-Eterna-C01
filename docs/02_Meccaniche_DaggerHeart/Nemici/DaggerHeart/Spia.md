@@ -13,7 +13,7 @@ Titolo Inglese: Spy
 * **Punti Ferita:** 4 | **Stress:** 3
 * **Esperienza:** Spionaggio +3
 * **Attacchi:**
- * **Pugnale:** -2 | Ravvicinata | 2d6+3 fisico
+ * **Pugnale:** -2 | Mischia | 2d6+3 fisico
 * **Tratti e Capacità:**
  * **Raccogliere Segreti - Azione:** **Spendere uno Stress** per descrivere come la Spia sa un segreto su un PG nella scena.
  * **Osservatore Silenzioso - Reazione:** Quando un PG o un gruppo discute qualcosa di sensibile, puoi **Marcare uno Stress** per rivelare che la Spia è presente nella scena, osservandoli. Se la Spia lascia la scena per riportare le sue scoperte, guadagni **1d4** Stress.
@@ -31,7 +31,7 @@ esperienza: "Spionaggio +3"
 soglia_danni: "8/17"
 attacchi:
   - name: "Pugnale"
-    desc: "**-2** | Ravvicinata | **2d6+3** fisico"
+    desc: "**-2** | Mischia | **2d6+3** fisico"
 capacita_speciali:
   - name: "Raccogliere Segreti"
     desc: "*- Azione:* Spendere uno Stress per descrivere come la Spia sa un segreto su un PG nella scena."

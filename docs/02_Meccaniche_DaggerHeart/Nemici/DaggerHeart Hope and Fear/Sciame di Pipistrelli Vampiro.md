@@ -15,7 +15,7 @@ Titolo Inglese: Vampire Bat Swarm
 * **Punti Ferita:** 8 | **Stress:** 3
 * **Esperienza:** Sangue +3
 * **Attacchi:**
- * **Zanne:** +1 | Ravvicinata | 3d6+6 fisico
+ * **Zanne:** +1 | Mischia | 3d6+6 fisico
 * **Tratti e Capacità:**
  * **Orda (2d6) - Passiva:** Quando lo Sciame ha marcato metà o più dei suoi PF, il suo attacco standard infligge 2d6 danni fisici.
  * **Multitudine Accecante - Passiva:** Lo Sciame è così denso da bloccare la vista di chiunque interagisca con esso. Le creature entro distanza Ravvicinata hanno svantaggio sugli attacchi effettuati contro avversari diversi dallo Sciame.
@@ -34,7 +34,7 @@ esperienza: "Sangue +3"
 soglia_danni: "16/30"
 attacchi:
   - name: "Zanne"
-    desc: "**+1** | Ravvicinata | **3d6+6** fisico"
+    desc: "**+1** | Mischia | **3d6+6** fisico"
 tratti:
   - name: "Orda (2d6)"
     desc: "*- Passiva:* Quando lo Sciame ha marcato metà o più dei suoi PF, il suo attacco standard infligge 2d6 danni fisici."

@@ -13,7 +13,7 @@ Titolo Inglese: Pirate Tough
 * **Punti Ferita:** 5 | **Stress:** 3
 * **Esperienza:** Marinaro +2
 * **Attacchi:**
- * **Pugni Giganti:** +1 | Ravvicinata | 2d6 fisico
+ * **Pugni Giganti:** +1 | Mischia | 2d6 fisico
 * **Tratti e Capacità:**
  * **Schianto - Passiva:** Quando il Resiliente marca 2 o meno PF da un attacco a distanza Ravvicinata, l'attaccante deve marcare uno Stress.
  * **Svuota il Ponte - Azione:** Effettua un attacco contro un bersaglio a distanza Prossima. In caso di successo, **Marcare uno Stress** per spostarti a distanza Ravvicinata del bersaglio, infliggendo **3d4** danni fisici e spingendo il bersaglio indietro a distanza Ravvicinata.
@@ -31,7 +31,7 @@ esperienza: "Marinaro +2"
 soglia_danni: "8/15"
 attacchi:
   - name: "Pugni Giganti"
-    desc: "**+1** | Ravvicinata | **2d6** fisico"
+    desc: "**+1** | Mischia | **2d6** fisico"
 tratti:
   - name: "Schianto"
     desc: "*- Passiva:* Quando il Resiliente marca 2 o meno PF da un attacco a distanza Ravvicinata, l'attaccante deve marcare uno Stress."

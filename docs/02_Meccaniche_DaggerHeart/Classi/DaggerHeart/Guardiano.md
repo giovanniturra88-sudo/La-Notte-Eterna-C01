@@ -11,7 +11,7 @@ I guardiani sono formidabili difensori, pronti a lanciarsi nel pericolo per asso
 > **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «GUARDIANO» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.3138-3211).
 
 ---
-- **DOMINI -** [[Valore]] & [[Lama]]
+- **DOMINI -** [[Valore]] & [[Lame]]
 - **EVASIONE INIZIALE -** 9
 - **PUNTI FERITA INIZIALI -** 7
 - **TRATTI SUGGERITI -** +1 Agilità, +2 Forza, -1 Astuzia, +0 Istinto, +1 Presenza, +0 Conoscenza

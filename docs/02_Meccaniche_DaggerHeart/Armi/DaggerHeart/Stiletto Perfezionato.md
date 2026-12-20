@@ -1,6 +1,6 @@
 ---
 alias: ["Stiletto Perfezionato"]
-categoria: arma
+categoria: equipaggiamento
 danno: d8+2
 gittata: mischia
 ingombro: "una mano"

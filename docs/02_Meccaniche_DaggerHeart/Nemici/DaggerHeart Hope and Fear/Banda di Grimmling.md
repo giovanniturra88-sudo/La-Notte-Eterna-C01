@@ -15,7 +15,7 @@ Titolo Inglese: Grimmling Warband
 * **Punti Ferita:** 3 | **Stress:** 2
 * **Esperienza:** Trappole +3
 * **Attacchi:**
- * **Forbici del Sarto:** +1 | Ravvicinata | 1d8+2 fisico
+ * **Forbici del Sarto:** +1 | Mischia | 1d8+2 fisico
 * **Tratti e Capacità:**
  * **Orda (1d4+1) - Passiva:** Quando la Banda ha marcato metà o più dei suoi PF, il suo attacco standard infligge 1d4+1 danni fisici.
  * **Codardo - Reazione:** Quando la Banda marca il suo ultimo Stress o un Condottiero alleato viene sconfitto, tira un d6. Su un risultato di 2 o inferiore, la Banda fugge dalla scena.
@@ -33,7 +33,7 @@ esperienza: "Trappole +3"
 soglia_danni: "5/11"
 attacchi:
   - name: "Forbici del Sarto"
-    desc: "**+1** | Ravvicinata | **1d8+2** fisico"
+    desc: "**+1** | Mischia | **1d8+2** fisico"
 tratti:
   - name: "Orda (1d4+1)"
     desc: "*- Passiva:* Quando la Banda ha marcato metà o più dei suoi PF, il suo attacco standard infligge 1d4+1 danni fisici."

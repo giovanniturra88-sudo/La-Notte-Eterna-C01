@@ -1,7 +1,7 @@
 ---
 alias: ["Pugnale da Parata"]
-categoria: arma
-danno: 1d6+2
+categoria: equipaggiamento
+danno: "d6+2"
 gittata: mischia
 ingombro: "una mano"
 ruolo: secondaria

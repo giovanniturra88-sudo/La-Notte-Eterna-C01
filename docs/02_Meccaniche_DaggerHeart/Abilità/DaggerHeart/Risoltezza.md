@@ -7,6 +7,6 @@ Tipologia Carta: "[[Abilità]]"
 Titolo Inglese: Brace
 ---
 
-Quando marchi una Fessura dell'Armatura per ridurre i danni in arrivo, puoi **marca uno Stress** per marcare una Fessura dell'Armatura aggiuntiva.
+Quando marchi una Casella Armatura per ridurre i danni in arrivo, puoi **marcare uno Stress** per marcare una Casella Armatura aggiuntiva.
 
 ![[BRACE.png]]

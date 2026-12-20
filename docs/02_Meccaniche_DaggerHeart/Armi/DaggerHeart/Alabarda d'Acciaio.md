@@ -15,5 +15,5 @@ Titolo Inglese: Steelforged Halberd
 
 ### EFFETTO
 
-**_Spaventoso:_** Quando colpisci con successo, il bersaglio deve marcare un punto di Stress.
+**_Spaventosa:_** Quando colpisci con successo, il bersaglio deve marcare un punto di Stress.
 ---

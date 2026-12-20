@@ -13,7 +13,7 @@ Titolo Inglese: Giant Scorpion
 * **Punti Ferita:** 6 | **Stress:** 3
 * **Esperienza:** Camuffamento +2
 * **Attacchi:**
- * **Pinzette:** +1 | Ravvicinata | 1d12+2 fisico
+ * **Pinzette:** +1 | Mischia | 1d12+2 fisico
 * **Tratti e Capacità:**
  * **Doppio Colpo - Azione:** **Marcare uno Stress** per effettuare un attacco standard contro due bersagli a distanza Ravvicinata.
  * **Veleno - Azione:** Effettua un attacco contro un bersaglio a distanza Prossima. In caso di successo, **Spendere una Paura** per infliggere **1d4+4** danni fisici e _Avvelenarlo_ fino al loro prossimo riposo o finché non riescono a superare un Tiro Conoscenza (16). Mentre è _Avvelenato_, il bersaglio deve lanciare un **d6** prima di effettuare un tiro d'azione. Su un risultato pari o inferiore a 4, deve marcare uno Stress.
@@ -32,7 +32,7 @@ esperienza: "Camuffamento +2"
 soglia_danni: "7/13"
 attacchi:
   - name: "Pinzette"
-    desc: "**+1** | Ravvicinata | **1d12+2** fisico"
+    desc: "**+1** | Mischia | **1d12+2** fisico"
 capacita_speciali:
   - name: "Doppio Colpo"
     desc: "*- Azione:* Marcare uno Stress per effettuare un attacco standard contro due bersagli a distanza Ravvicinata."

@@ -4,6 +4,8 @@ type:
 alias: ["Corazza Fasciata Perfezionata"]
 tier: 2
 Titolo Inglese: Improved Banded Armor
+soglie: 13 / 27
+punteggio_armatura: 5
 ---
 
 # Corazza Fasciata Perfezionata

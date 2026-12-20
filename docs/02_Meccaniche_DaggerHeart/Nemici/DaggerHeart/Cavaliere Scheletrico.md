@@ -12,7 +12,7 @@ Titolo Inglese: Skeleton Knight
 * **Soglie di Danno:** 7/13
 * **Punti Ferita:** 5 | **Stress:** 2
 * **Attacchi:**
- * **Grande Spada Rugginosa:** +2 | Ravvicinata | 1d10+2 fisico
+ * **Grande Spada Rugginosa:** +2 | Mischia | 1d10+2 fisico
 * **Tratti e Capacità:**
  * **Terrificante - Passiva:** Quando il Cavaliere effettua un attacco riuscito, tutti i PG entro distanza Ravvicinata perdono una Speranza e tu guadagni una Paura.
  * **Taglio fino alle Ossa - Azione:** **Marcare uno Stress** per effettuare un attacco contro tutti i bersagli entro distanza Prossima. I bersagli colpiti subiscono **1d8+2** danni fisici e devono marcare uno Stress.
@@ -30,7 +30,7 @@ stress: "2"
 soglia_danni: "7/13"
 attacchi:
   - name: "Grande Spada Rugginosa"
-    desc: "**+2** | Ravvicinata | **1d10+2** fisico"
+    desc: "**+2** | Mischia | **1d10+2** fisico"
 tratti:
   - name: "Terrificante"
     desc: "*- Passiva:* Quando il Cavaliere effettua un attacco riuscito, tutti i PG entro distanza Ravvicinata perdono una Speranza e tu guadagni una Paura."

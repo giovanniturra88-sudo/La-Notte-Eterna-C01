@@ -4,6 +4,8 @@ type:
 alias: ["Corazza di Corallo delle Profondità"]
 tier: 3
 Titolo Inglese: Deep-Forged Coral Armor
+soglie: 13 / 35
+punteggio_armatura: 6
 ---
 
 # Corazza di Corallo delle Profondità

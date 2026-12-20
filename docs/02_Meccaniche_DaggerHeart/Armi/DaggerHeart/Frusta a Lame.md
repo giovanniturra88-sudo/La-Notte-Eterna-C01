@@ -15,5 +15,5 @@ Titolo Inglese: Bladed Whip
 
 ### EFFETTO
 
-**_Rapida:_** Quando esegui un attacco, puoi marcare un punto di Stress per colpire un'altra creatura entro la gittata.
+**_Rapido:_** Quando esegui un attacco, puoi marcare un punto di Stress per colpire un'altra creatura entro la gittata.
 ---

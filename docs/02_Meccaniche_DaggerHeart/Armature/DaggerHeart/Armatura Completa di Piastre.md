@@ -3,6 +3,9 @@ type:
   - "[[Armatura]]"
 alias: ["Armatura Completa di Piastre"]
 Titolo Inglese: Full Fortified Armor
+tier: 4
+soglie: 15 / 40
+punteggio_armatura: 4
 ---
 
 # Armatura Completa di Piastre
@@ -14,4 +17,4 @@ Titolo Inglese: Full Fortified Armor
 
 ### TRATTO
 
-**_Rinforzata:_** Quando marchi uno Slot dell'Armatura, riduci la gravità di un attacco di due Soglie di Danno invece di una.
+**_Rinforzata:_** Quando marchi una Casella Armatura, riduci la gravità di un attacco di due Soglie di Danno invece di una.

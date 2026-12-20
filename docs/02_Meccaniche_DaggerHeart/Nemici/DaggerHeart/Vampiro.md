@@ -13,7 +13,7 @@ Titolo Inglese: Vampire
 * **Punti Ferita:** 5 | **Stress:** 4
 * **Esperienza:** Cacciatore Notturno +3
 * **Attacchi:**
- * **Rapiera:** +3 | Ravvicinata | 3d8 fisico
+ * **Rapiera:** +3 | Mischia | 3d8 fisico
 * **Tratti e Capacità:**
  * **Morso Sanguinario - Azione:** Effettua un attacco contro un bersaglio a distanza Ravvicinata. In caso di successo, infliggi **5d4** danni fisici. Un bersaglio che subisce PF da questo attacco perde una Speranza e deve marcare uno Stress. Il Vampiro poi elimina un PF.
  * **Forma Nebbia - Reazione:** Quando il Vampiro subisce danni fisici, puoi **Spendere una Paura** per subire metà dei danni.
@@ -31,7 +31,7 @@ esperienza: "Cacciatore Notturno +3"
 soglia_danni: "18/35"
 attacchi:
   - name: "Rapiera"
-    desc: "**+3** | Ravvicinata | **3d8** fisico"
+    desc: "**+3** | Mischia | **3d8** fisico"
 capacita_speciali:
   - name: "Morso Sanguinario"
     desc: "*- Azione:* Effettua un attacco contro un bersaglio a distanza Ravvicinata. In caso di successo, infliggi 5d4 danni fisici. Un bersaglio che subisce PF da questo attacco perde una Speranza e deve marcare uno Stress. Il Vampiro poi elimina un PF."

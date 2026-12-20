@@ -13,7 +13,7 @@ Titolo Inglese: Stag Knight
 * **Punti Ferita:** 7 | **Stress:** 5
 * **Esperienza:** Conoscenza della Foresta +3
 * **Attacchi:**
- * **Spada di Roveto:** +3 | Ravvicinata | 3d8+3 fisico
+ * **Spada di Roveto:** +3 | Mischia | 3d8+3 fisico
 * **Tratti e Capacità:**
  * **Dal Di Sopra - Passiva:** Quando il Cavaliere ha successo con un attacco standard dall'alto su una vittima, infligge **3d12+3** danni fisici invece dei danni standard.
  * **Lama della Foresta - Azione:** **Spendere una Paura** per effettuare un attacco contro tutti i bersagli entro distanza Prossima. I bersagli colpiti dal Cavaliere subiscono danni fisici pari a **3d4** + la soglia Maggiore del bersaglio.
@@ -32,7 +32,7 @@ esperienza: "Conoscenza della Foresta +3"
 soglia_danni: "19/36"
 attacchi:
   - name: "Spada di Roveto"
-    desc: "**+3** | Ravvicinata | **3d8+3** fisico"
+    desc: "**+3** | Mischia | **3d8+3** fisico"
 tratti:
   - name: "Dal Di Sopra"
     desc: "*- Passiva:* Quando il Cavaliere ha successo con un attacco standard dall'alto su una vittima, infligge 3d12+3 danni fisici invece dei danni standard."

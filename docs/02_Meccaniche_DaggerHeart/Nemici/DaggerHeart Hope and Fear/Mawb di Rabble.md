@@ -15,7 +15,7 @@ Titolo Inglese: Rabble Mawb
 * **Punti Ferita:** 4 | **Stress:** 2
 * **Esperienza:** Sottoterra +2
 * **Attacchi:**
- * **Morsicatura:** -2 | Ravvicinata | 1d6+3 fisico
+ * **Morsicatura:** -2 | Mischia | 1d6+3 fisico
 * **Tratti e Capacità:**
  * **Orda (1d4+1) - Passiva:** Quando il Mawb di Rabble ha marcato metà o più dei suoi PF, il suo attacco standard infligge 1d4+1 danni fisici.
  * **Tornare Peggio - Reazione:** Quando il Mawb di Rabble viene sconfitto, puoi spendere una Paura per riportarlo in vita, rimuovendo tutti i PF e lo Stress. Il Mawb di Rabble guadagna un bonus a tutti i tiri pari al numero di volte in cui questo tratto è stato usato da questo Mawb di Rabble.
@@ -33,7 +33,7 @@ esperienza: "Sottoterra +2"
 soglia_danni: "4/8"
 attacchi:
   - name: "Morsicatura"
-    desc: "**-2** | Ravvicinata | **1d6+3** fisico"
+    desc: "**-2** | Mischia | **1d6+3** fisico"
 tratti:
   - name: "Orda (1d4+1)"
     desc: "*- Passiva:* Quando il Mawb di Rabble ha marcato metà o più dei suoi PF, il suo attacco standard infligge 1d4+1 danni fisici."

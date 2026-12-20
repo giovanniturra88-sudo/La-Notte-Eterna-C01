@@ -15,7 +15,7 @@ Titolo Inglese: Darkweave Crawler
 * **Punti Ferita:** 1 | **Stress:** 1
 * **Esperienza:** Oscurità +3
 * **Attacchi:**
- * **Morso:** -2 | Ravvicinata | 2 fisico
+ * **Morso:** -2 | Mischia | 2 fisico
 * **Tratti e Capacità:**
  * **Seguace (3) - Passiva:** Il Rastrellatore viene sconfitto quando subisce qualsiasi danno. Per ogni 3 danni che un PG infligge al Rastrellatore, il PG sconfigge un Seguace aggiuntivo entro portata contro cui l'attacco avrebbe successo.
  * **Pelle Strisciante - Azione:** Spendere una Paura per costringere tutti i PG entro distanza Ravvicinata del Rastrellatore a marcare uno Stress.
@@ -35,7 +35,7 @@ esperienza: "Oscurità +3"
 soglia_danni: "Nessuna"
 attacchi:
   - name: "Morso"
-    desc: "**-2** | Ravvicinata | **2** fisico"
+    desc: "**-2** | Mischia | **2** fisico"
 capacita_speciali:
   - name: "Pelle Strisciante"
     desc: "*- Azione:* Spendere una Paura per costringere tutti i PG entro distanza Ravvicinata del Rastrellatore a marcare uno Stress."

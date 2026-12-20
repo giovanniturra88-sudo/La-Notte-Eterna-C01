@@ -1,5 +1,5 @@
 ---
-type: Abilità
+type: Incantesimo
 Livello: 5
 Dominio: "[[Mezzanotte]]"
 Costo di Richiamo: 2

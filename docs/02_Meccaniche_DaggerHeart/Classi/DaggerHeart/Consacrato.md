@@ -16,7 +16,7 @@ I serafini sono guerrieri celesti imbevuti di potere divino, scelti dalle divini
 - **PUNTI FERITA INIZIALI -** 7
 - **TRATTI SUGGERITI -** +0 Agilità, +2 Forza, +0 Astuzia, +1 Istinto, +1 Presenza, -1 Conoscenza
 - **ARMA PRIMARIA SUGGERITA -** Ascia Consacrata (Forza Mischia, d8+1 magici, Una Mano)
-- **ARMA SECONDARIA SUGGERITA -** Scudo Rotella (Forza Mischia, d4 fisici, Una Mano - Protettivo: +1 al punteggio di Armatura)
+- **ARMA SECONDARIA SUGGERITA -** Scudo Rotella (Forza Mischia, d4 fisici, Una Mano - Protettore: +1 al Punteggio di Armatura)
 - **ARMATURA SUGGERITA -** Cotta di Maglia (Soglie 7/15, Punteggio di Armatura 4 - Pesante: -1 all'Evasione)
 - **OGGETTI DI CLASSE -** Un fascio di offerte o un sigillo del tuo dio
 ---

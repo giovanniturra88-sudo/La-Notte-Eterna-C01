@@ -3,6 +3,9 @@ type:
   - "[[Armatura]]"
 alias: ["Cotta Elundriana"]
 Titolo Inglese: Elundrian Chain Armor
+tier: 2
+soglie: 9 / 21
+punteggio_armatura: 4
 ---
 
 # Cotta Elundriana
@@ -14,4 +17,4 @@ Titolo Inglese: Elundrian Chain Armor
 
 ### TRATTO DELL'ARMATURA
 
-**_Protettivo:_** Riduci il danno magico subito del tuo Punteggio di Armatura prima di applicarlo alle tue Soglie di Danno.
+**_Protetta:_** Riduci il danno magico subito del tuo Punteggio di Armatura prima di applicarlo alle tue Soglie di Danno.

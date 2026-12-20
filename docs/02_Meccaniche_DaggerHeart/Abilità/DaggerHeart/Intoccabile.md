@@ -7,6 +7,6 @@ Tipologia Carta: "[[Abilità]]"
 Titolo Inglese: Untouchable
 ---
 
-Ottieni un bonus alla Tua Elusione pari a metà della tua Agilità.
+Ottieni un bonus alla tua Evasione pari a metà della tua Agilità.
 
 ![[UNTOUCHABLE.png]]

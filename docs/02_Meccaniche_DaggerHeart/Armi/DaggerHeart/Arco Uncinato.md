@@ -1,6 +1,6 @@
 ---
 alias: ["Arco Uncinato"]
-categoria: arma
+categoria: equipaggiamento
 danno: d6+7
 gittata: "remoto"
 ingombro: "due mani"
@@ -15,5 +15,5 @@ Titolo Inglese: Spiked Bow
 
 ### EFFETTO
 
-**_Versatile:_** Questa arma può essere utilizzata anche con queste statistiche: Agilità, Corpo a corpo, d10+5.
+**_Versatile:_** Questa arma può essere utilizzata anche con queste statistiche: Agilità, Mischia, d10+5.
 ---

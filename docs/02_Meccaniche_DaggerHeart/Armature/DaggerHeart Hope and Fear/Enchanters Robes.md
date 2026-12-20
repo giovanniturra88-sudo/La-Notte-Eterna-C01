@@ -4,6 +4,8 @@ type:
 alias: ["Veste dell'Incantatore"]
 tier: 2
 Titolo Inglese: Enchanter's Robes
+soglie: 9 / 20
+punteggio_armatura: 4
 ---
 
 # Veste dell'Incantatore

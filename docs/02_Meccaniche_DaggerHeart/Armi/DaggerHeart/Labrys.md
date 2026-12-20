@@ -15,5 +15,5 @@ Titolo Inglese: Labrys Axe
 
 ### EFFETTO
 
-**_Protettivo:_** +1 al Punteggio di Armatura
+**_Protettore:_** +1 al Punteggio di Armatura
 ---

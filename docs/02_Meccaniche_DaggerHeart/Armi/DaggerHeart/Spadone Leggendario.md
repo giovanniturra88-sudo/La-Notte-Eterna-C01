@@ -1,7 +1,7 @@
 ---
 alias: ["Spadone Leggendario"]
 categoria: equipaggiamento
-danno: 1d10+12
+danno: "d10+12"
 gittata: mischia
 ingombro: "due mani"
 ruolo: primaria

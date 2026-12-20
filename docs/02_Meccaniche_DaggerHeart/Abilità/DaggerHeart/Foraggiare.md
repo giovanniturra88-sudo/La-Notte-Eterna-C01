@@ -7,12 +7,12 @@ Tipologia Carta: "[[Abilità]]"
 Titolo Inglese: Forager
 ---
 
-Come mossa di interludio aggiuntiva che puoi scegliere, tira un d6 per vedere cosa raccogli. Lavora con il GM per descriverlo e aggiungilo al tuo inventario come consumo. Il tuo gruppo può trasportare fino a cinque consumabili raccolti contemporaneamente.
-1. Un cibo unico (Rimuovi 2 Stress)
-2. Una bellissima reliquia (Guadagna 2 Speranze)
-3. Un rune arcana (+2 a un Tiro per Lanciare un Incantesimo)
-4. Una fiala curativa (Rimuovi 2 Punti Ferita)
-5. Una talismano della fortuna (Ritira qualsiasi dado)
+Come mossa di interludio aggiuntiva che puoi scegliere, tira un d6 per vedere cosa raccogli. Lavora con il GM per descriverlo e aggiungilo al tuo inventario come scorta. Il tuo personaggio può trasportare fino a cinque scorte di questo tipo alla volta.
+1. Un cibo unico (rimuovi 2 Stress)
+2. Una bella reliquia (ottieni 2 Speranze)
+3. Una runa arcana (+2 a un Tiro Incantesimo)
+4. Una fiala curativa (cura 2 Punti Ferita)
+5. Un portafortuna (ripeti qualsiasi tiro di dado)
 6. Scegli una delle opzioni sopra.
 
 ![[FORAGER.png]]

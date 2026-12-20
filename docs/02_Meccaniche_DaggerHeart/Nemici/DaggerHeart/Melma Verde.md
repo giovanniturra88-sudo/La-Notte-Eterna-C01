@@ -13,7 +13,7 @@ Titolo Inglese: Green Ooze
 * **Punti Ferita:** 5 | **Stress:** 2
 * **Esperienza:** Camuffamento +3
 * **Attacchi:**
- * **Appendice di Melma:** +1 | Ravvicinata | 1d6+1 magico
+ * **Appendice di Melma:** +1 | Mischia | 1d6+1 magico
 * **Tratti e Capacità:**
  * **Lento - Passiva:** Quando rendi protagonista la Melma e non ha un gettone sul suo blocco statistiche, non può agire ancora. Metti un gettone sul suo blocco statistiche e descrivi cosa sta preparando di fare. Quando rendi protagonista la Melma e ha un gettone sul suo blocco statistiche, rimuovi il gettone e può agire.
  * **Forma Acida - Passiva:** Quando la Melma effettua un attacco riuscito, la vittima deve marcare una Casella Armatura senza riceverne i benefici per questo attacco (può comunque usare l'armatura per ridurre il danno). Se non può marcare una Casella Armatura, deve marcare un PF aggiuntivo.
@@ -33,7 +33,7 @@ esperienza: "Camuffamento +3"
 soglia_danni: "5/10"
 attacchi:
   - name: "Appendice di Melma"
-    desc: "**+1** | Ravvicinata | **1d6+1** magico"
+    desc: "**+1** | Mischia | **1d6+1** magico"
 tratti:
   - name: "Lento"
     desc: "*- Passiva:* Quando rendi protagonista la Melma e non ha un gettone sul suo blocco statistiche, non può agire ancora. Metti un gettone sul suo blocco statistiche e descrivi cosa sta preparando di fare. Quando rendi protagonista la Melma e ha un gettone sul suo blocco statistiche, rimuovi il gettone e può agire."

@@ -15,7 +15,7 @@ Titolo Inglese: Entombed Elite Guard
 * **Punti Ferita:** 4 | **Stress:** 3
 * **Esperienza:** Soldato +3
 * **Attacchi:**
- * **Lama Ricurva:** +2 | Ravvicinata | 2d10+2 fisico
+ * **Lama Ricurva:** +2 | Mischia | 2d10+2 fisico
 * **Tratti e Capacità:**
  * **Formazione di Battaglia - Passiva:** La Guardia guadagna un bonus di +1 alla sua Difficoltà per ogni alleato entro distanza Prossima.
  * **Lancia - Azione:** Effettua un attacco contro un bersaglio entro distanza Remota. In caso di successo, infliggi 2d6+2 danni fisici.
@@ -33,7 +33,7 @@ esperienza: "Soldato +3"
 soglia_danni: "9/18"
 attacchi:
   - name: "Lama Ricurva"
-    desc: "**+2** | Ravvicinata | **2d10+2** fisico"
+    desc: "**+2** | Mischia | **2d10+2** fisico"
 tratti:
   - name: "Formazione di Battaglia"
     desc: "*- Passiva:* La Guardia guadagna un bonus di +1 alla sua Difficoltà per ogni alleato entro distanza Prossima."

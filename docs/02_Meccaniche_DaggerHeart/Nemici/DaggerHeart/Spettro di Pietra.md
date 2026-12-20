@@ -13,7 +13,7 @@ Titolo Inglese: Stonewraith
 * **Punti Ferita:** 6 | **Stress:** 3
 * **Esperienza:** Vista della pietra +3
 * **Attacchi:**
- * **Morso e Artigli:** +3 | Ravvicinata | 2d8+6 fisico
+ * **Morso e Artigli:** +3 | Mischia | 2d8+6 fisico
 * **Tratti e Capacità:**
  * **Camminatore di Pietra - Passiva:** Lo Spettro di Pietra può muoversi attraverso pietra e terra come se fosse aria. Mentre è all'interno di pietra o terra, è _Nascosto_ e immune a tutti i danni.
  * **Imboscata Rocciosa - Azione:** Mentre è _Nascosto_, **Marcare uno Stress** per saltare a distanza Ravvicinata con un bersaglio a distanza Prossima. Il bersaglio deve superare un Tiro Reazione di Agilità o Istinto (15) o subire **2d8** danni fisici e diventare temporaneamente _Trattenuto_.
@@ -33,7 +33,7 @@ esperienza: "Vista della pietra +3"
 soglia_danni: "11/22"
 attacchi:
   - name: "Morso e Artigli"
-    desc: "**+3** | Ravvicinata | **2d8+6** fisico"
+    desc: "**+3** | Mischia | **2d8+6** fisico"
 tratti:
   - name: "Camminatore di Pietra"
     desc: "*- Passiva:* Lo Spettro di Pietra può muoversi attraverso pietra e terra come se fosse aria. Mentre è all'interno di pietra o terra, è Nascosto e immune a tutti i danni."

@@ -1,7 +1,7 @@
 ---
 type: Abilità
 Livello: 9
-Dominio: "[[Lama]]"
+Dominio: "[[Lame]]"
 Costo di Richiamo: 2
 Tipologia Carta: "[[Abilità]]"
 Titolo Inglese: Gore and Glory

@@ -1,7 +1,7 @@
 ---
 alias: ["Lancia Superiore"]
 categoria: equipaggiamento
-danno: 1d8+9
+danno: "d8+9"
 gittata: "prossimo"
 ingombro: "due mani"
 ruolo: primaria

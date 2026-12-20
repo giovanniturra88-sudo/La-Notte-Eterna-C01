@@ -4,7 +4,7 @@ type: Indice
 
 # Domini delle Classi
 
-**Domini ufficiali.** Il Set Base comprende **nove domini**: [[Arcano]], [[Codice]], [[Grazia]], [[Lama]], [[Mezzanotte]], [[Ossa]], [[Saggezza]], [[Splendore]], [[Valore]]. Il decimo dominio, **[[Terrore]]** (EN *Dread*), arriva con l'espansione *Hope & Fear* ed è incluso nell'SRD 2.0. Il dominio **[[Sangue]]** appartiene invece a materiale di terze parti (*DaggerHeart Void*), non ufficiale: usarlo solo se il tavolo lo adotta esplicitamente.
+**Domini ufficiali.** Il Set Base comprende **nove domini**: [[Arcano]], [[Codice]], [[Grazia]], [[Lame]], [[Mezzanotte]], [[Ossa]], [[Saggezza]], [[Splendore]], [[Valore]]. Il decimo dominio, **[[Terrore]]** (EN *Dread*), arriva con l'espansione *Hope & Fear* ed è incluso nell'SRD 2.0. Il dominio **[[Sangue]]** appartiene invece a materiale di terze parti (*DaggerHeart Void*), non ufficiale: usarlo solo se il tavolo lo adotta esplicitamente.
 
 > **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «I Domini» e «Capitolo 1: Domini» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.1432-1447, r.1949-2030); il decimo dominio **Dread** è in *Daggerheart SRD 2.0* (EN), «DREAD DOMAIN» (`GdR_txt/DaggerHeart/DH_SRD_2_2026_08_25.txt`, r.28823-29040); il dominio **Sangue** è materiale di terze parti (*DaggerHeart Void*), il cui testo sorgente non è presente in `GdR_txt/`.
 

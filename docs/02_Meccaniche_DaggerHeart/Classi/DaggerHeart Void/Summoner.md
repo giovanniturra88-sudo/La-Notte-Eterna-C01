@@ -15,7 +15,7 @@ Gli Evocatori sono incantatori occulti che aprono varchi planari per evocare e c
 - **EVASIONE INIZIALE -** 10
 - **PUNTI FERITA INIZIALI -** 6
 - **TRATTI SUGGERITI -** +0 Agilità, -1 Forza, +1 Astuzia, +1 Istinto, +0 Presenza, +2 Conoscenza
-- **ARMA PRIMARIA SUGGERITA -** Bordone (Conoscenza Remoto, d6 magici, Due Mani - Potente: Al successo, lancia un dado danno aggiuntivo e scarta il risultato più basso)
+- **ARMA PRIMARIA SUGGERITA -** Bordone (Conoscenza Remota, d6 magici, Due Mani - Potente: Al successo, lancia un dado danno aggiuntivo e scarta il risultato più basso)
 - **ARMATURA SUGGERITA -** Corazza di Cuoio (Soglie 6/13, Punteggio di Armatura 3)
 - **OGGETTI DI CLASSE -** Un piccolo oggetto innocuo o un sasso divinatorio
 ---

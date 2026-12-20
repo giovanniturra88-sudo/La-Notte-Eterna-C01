@@ -1,6 +1,6 @@
 ---
 alias: ["Brocchiere"]
-categoria: scudo
+categoria: equipaggiamento
 danno: d4+4
 gittata: mischia
 ingombro: "una mano"
@@ -15,5 +15,5 @@ Titolo Inglese: Buckler
 
 ### EFFETTO
 
-**_Deviazione:_** Quando vieni attaccato, puoi marcare una Casella Armatura per ottenere un bonus alla tua Evasione pari al tuo Punteggio di Armatura disponibile contro l'attacco.
+**_Deflettente:_** Quando vieni attaccato, puoi marcare una Casella Armatura per ottenere un bonus alla tua Evasione pari al tuo Punteggio di Armatura disponibile contro l'attacco.
 ---

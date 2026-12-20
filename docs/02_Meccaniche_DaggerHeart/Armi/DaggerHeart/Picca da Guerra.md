@@ -1,6 +1,6 @@
 ---
 alias: ["Picca da Guerra"]
-categoria: arma
+categoria: equipaggiamento
 danno: d8+10
 gittata: "prossimo"
 ingombro: "due mani"
@@ -15,5 +15,5 @@ Titolo Inglese: Extended Polearm
 
 ### EFFETTO
 
-**_Lungo:_** L'attacco di quest'arma colpisce tutti gli avversari disposti in una linea entro la sua portata.
+**_Allungata:_** L'attacco di quest'arma colpisce tutti gli avversari disposti in una linea entro la sua portata.
 ---

@@ -15,7 +15,7 @@ Titolo Inglese: Centaur Warden
 * **Punti Ferita:** 5 | **Stress:** 3
 * **Esperienza:** Natura +2, Filosofia +2
 * **Attacchi:**
- * **Arco Ricurvo:** +2 | Lontano | 2d8+4 fisico
+ * **Arco Ricurvo:** +2 | Lontana | 2d8+4 fisico
 * **Tratti e Capacità:**
  * **Manovra di Flanco - Passiva:** Quando il Guardiano effettua un attacco standard contro un bersaglio entro distanza Ravvicinata di uno o più alleati del Guardiano, quest'ultimo guadagna un bonus di +2 al tiro d'attacco.
  * **Occhio del Saggio - Azione:** Marcare uno Stress per effettuare un attacco standard. Il Guardiano ha vantaggio sul tiro d'attacco e ottiene un successo critico con un risultato di 19-20.
@@ -35,7 +35,7 @@ esperienza: "Natura +2, Filosofia +2"
 soglia_danni: "10/19"
 attacchi:
   - name: "Arco Ricurvo"
-    desc: "**+2** | Lontano | **2d8+4** fisico"
+    desc: "**+2** | Lontana | **2d8+4** fisico"
 tratti:
   - name: "Manovra di Flanco"
     desc: "*- Passiva:* Quando il Guardiano effettua un attacco standard contro un bersaglio entro distanza Ravvicinata di uno o più alleati del Guardiano, quest'ultimo guadagna un bonus di +2 al tiro d'attacco."

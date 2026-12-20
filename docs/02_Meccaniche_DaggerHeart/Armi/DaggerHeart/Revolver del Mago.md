@@ -1,6 +1,6 @@
 ---
 alias: ["Revolver del Mago"]
-categoria: arma
+categoria: equipaggiamento
 danno: d6+13
 gittata: "remoto"
 ingombro: "una mano"

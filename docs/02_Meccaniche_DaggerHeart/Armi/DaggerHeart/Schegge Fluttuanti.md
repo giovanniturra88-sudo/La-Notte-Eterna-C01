@@ -15,5 +15,5 @@ Titolo Inglese: Floating Bladeshards
 
 ### EFFETTO
 
-**_Potente:_** Quando colpisci con un attacco, tira un dado del danno aggiuntivo e scarta il risultato più basso.
+**_Potenti:_** Quando colpisci con un attacco, tira un dado del danno aggiuntivo e scarta il risultato più basso.
 ---

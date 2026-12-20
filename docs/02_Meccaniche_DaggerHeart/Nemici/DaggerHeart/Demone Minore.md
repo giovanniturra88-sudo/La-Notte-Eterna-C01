@@ -12,7 +12,7 @@ Titolo Inglese: Minor Demon
 * **Soglie di Danno:** 8/15
 * **Punti Ferita:** 8 | **Stress:** 4
 * **Attacchi:**
- * **Artigli:** +3 | Ravvicinata | 1d8+6 fisico
+ * **Artigli:** +3 | Mischia | 1d8+6 fisico
 * **Tratti e Capacità:**
  * **Inesorabile (2) - Passiva:** Il Demone può diventare protagonista fino a due volte per turno del GM. Spendere Paura come di consueto per renderlo protagonista.
  * **Tutti Devono Cadere - Passiva:** Quando un PG tira un fallimento con Paura mentre si trova a distanza Ravvicinata del Demone, perde una Speranza.
@@ -32,7 +32,7 @@ stress: "4"
 soglia_danni: "8/15"
 attacchi:
   - name: "Artigli"
-    desc: "**+3** | Ravvicinata | **1d8+6** fisico"
+    desc: "**+3** | Mischia | **1d8+6** fisico"
 tratti:
   - name: "Inesorabile (2)"
     desc: "*- Passiva:* Il Demone può diventare protagonista fino a due volte per turno del GM. Spendere Paura come di consueto per renderlo protagonista."

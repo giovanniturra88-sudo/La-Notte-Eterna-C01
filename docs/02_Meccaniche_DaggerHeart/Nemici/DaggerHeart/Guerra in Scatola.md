@@ -13,7 +13,7 @@ Titolo Inglese: Battle Box
 * **Punti Ferita:** 8 | **Stress:** 6
 * **Esperienza:** Camuffamento +2
 * **Attacchi:**
- * **Colpo:** +2 | Ravvicinata | 2d6+3 fisico
+ * **Colpo:** +2 | Mischia | 2d6+3 fisico
 * **Tratti e Capacità:**
  * **Inesorabile (2) - Passiva:** La Scatola può diventare protagonista fino a due volte per turno del GM. Spendere Paura come al solito per renderla protagonista.
  * **Tattiche Casuali - Azione:** **Marcare uno Stress** e lanciare un **d6**. La Scatola utilizza la mossa corrispondente:
@@ -39,7 +39,7 @@ esperienza: "Camuffamento +2"
 soglia_danni: "10/20"
 attacchi:
   - name: "Colpo"
-    desc: "**+2** | Ravvicinata | **2d6+3** fisico"
+    desc: "**+2** | Mischia | **2d6+3** fisico"
 tratti:
   - name: "Inesorabile (2)"
     desc: "*- Passiva:* La Scatola può diventare protagonista fino a due volte per turno del GM. Spendere Paura come al solito per renderla protagonista."

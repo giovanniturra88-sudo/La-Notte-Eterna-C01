@@ -15,7 +15,7 @@ Titolo Inglese: Cephilith Novitiate
 * **Punti Ferita:** 1 | **Stress:** 1
 * **Esperienza:** Visioni +2
 * **Attacchi:**
- * **Potere Eldritch:** +2 | Ravvicinata | 12 fisico
+ * **Potere Eldritch:** +2 | Mischia | 12 fisico
 * **Tratti e Capacità:**
  * **Seguace (12) - Passiva:** Il Novizio viene sconfitto quando subisce qualsiasi danno. Per ogni 12 danni che un PG infligge al Novizio, il PG sconfigge un Seguace aggiuntivo entro portata contro cui l'attacco avrebbe successo.
  * **Attacco di Gruppo - Azione:** Spendere una Paura per scegliere un bersaglio e rendere protagonisti tutti i Cephilith Novizi entro distanza Ravvicinata di esso. Quei Seguaci si muovono a distanza Ravvicinata del bersaglio ed effettuano un tiro d'attacco condiviso. In caso di successo, infliggono 12 danni fisici ciascuno. Combina questi danni.
@@ -34,7 +34,7 @@ esperienza: "Visioni +2"
 soglia_danni: "Nessuna"
 attacchi:
   - name: "Potere Eldritch"
-    desc: "**+2** | Ravvicinata | **12** fisico"
+    desc: "**+2** | Mischia | **12** fisico"
 capacita_speciali:
   - name: "Attacco di Gruppo"
     desc: "*- Azione:* Spendere una Paura per scegliere un bersaglio e rendere protagonisti tutti i Cephilith Novizi entro distanza Ravvicinata di esso. Quei Seguaci si muovono a distanza Ravvicinata del bersaglio ed effettuano un tiro d'attacco condiviso. In caso di successo, infliggono 12 danni fisici ciascuno. Combina questi danni."

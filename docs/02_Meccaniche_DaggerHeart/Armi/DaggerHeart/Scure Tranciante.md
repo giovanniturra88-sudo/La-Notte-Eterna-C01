@@ -15,5 +15,5 @@ Titolo Inglese: Sledge Axe
 
 ### EFFETTO
 
-**_Distruttivo:_** -1 all'Agilità; in caso di attacco andato a segno, tutti gli avversari entro Distanza Prossima devono marcare uno Stress.
+**_Distruttiva:_** -1 all'Agilità; in caso di attacco andato a segno, tutti gli avversari entro Distanza Prossima devono marcare uno Stress.
 ---

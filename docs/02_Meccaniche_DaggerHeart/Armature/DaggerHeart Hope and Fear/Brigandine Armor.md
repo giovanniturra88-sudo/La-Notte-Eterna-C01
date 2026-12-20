@@ -4,6 +4,8 @@ type:
 alias: ["Corazza Brigandina"]
 tier: 1
 Titolo Inglese: Brigandine Armor
+soglie: 6 / 12
+punteggio_armatura: 3
 ---
 
 # Corazza Brigandina

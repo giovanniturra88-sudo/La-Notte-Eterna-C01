@@ -15,7 +15,7 @@ Titolo Inglese: Wyrmlings
 * **Punti Ferita:** 8 | **Stress:** 5
 * **Esperienza:** Legame Draconico +2
 * **Attacchi:**
- * **Piccole Mascelle e Artigli:** +2 | Ravvicinata | 4d6+10 fisico
+ * **Piccole Mascelle e Artigli:** +2 | Mischia | 4d6+10 fisico
 * **Tratti e Capacità:**
  * **Orda (2d6+5) - Passiva:** Quando i Dracchini hanno marcato metà o più dei loro PF, il loro attacco standard infligge 2d6+5 danni fisici.
  * **Vorace - Reazione:** Una volta per turno del GM, quando un PG marca un PF da un attacco effettuato dai Dracchini, puoi spendere una Paura per rendere di nuovo protagonisti i Dracchini.
@@ -34,7 +34,7 @@ esperienza: "Legame Draconico +2"
 soglia_danni: "25/45"
 attacchi:
   - name: "Piccole Mascelle e Artigli"
-    desc: "**+2** | Ravvicinata | **4d6+10** fisico"
+    desc: "**+2** | Mischia | **4d6+10** fisico"
 tratti:
   - name: "Orda (2d6+5)"
     desc: "*- Passiva:* Quando i Dracchini hanno marcato metà o più dei loro PF, il loro attacco standard infligge 2d6+5 danni fisici."

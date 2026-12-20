@@ -4,6 +4,8 @@ type:
 alias: ["Corazza Brigandina Perfezionata"]
 tier: 2
 Titolo Inglese: Improved Brigandine Armor
+soglie: 9 / 19
+punteggio_armatura: 4
 ---
 
 # Corazza Brigandina Perfezionata

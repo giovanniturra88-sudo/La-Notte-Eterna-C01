@@ -13,7 +13,7 @@ Titolo Inglese: Demonic Hound Pack
 * **Punti Ferita:** 6 | **Stress:** 3
 * **Esperienza:** Tracciamento con il Fiuto +3
 * **Attacchi:**
- * **Artigli e Zanne:** +0 | Ravvicinata | 2d8+2 fisico
+ * **Artigli e Zanne:** +0 | Mischia | 2d8+2 fisico
 * **Tratti e Capacità:**
  * **Orda (2d4+1) - Passiva:** Quando il Branco ha marcato metà o più dei propri PF, il suo attacco standard infligge **2d4+1** danni fisici.
  * **Urlo del Terrore - Azione:** **Marcare uno Stress** per far perdere a tutti i bersagli entro distanza Prossima una Speranza. Se un bersaglio non è in grado di perdere una Speranza, deve invece marcare 2 Stress.
@@ -32,7 +32,7 @@ esperienza: "Tracciamento con il Fiuto +3"
 soglia_danni: "11/23"
 attacchi:
   - name: "Artigli e Zanne"
-    desc: "**+0** | Ravvicinata | **2d8+2** fisico"
+    desc: "**+0** | Mischia | **2d8+2** fisico"
 tratti:
   - name: "Orda (2d4+1)"
     desc: "*- Passiva:* Quando il Branco ha marcato metà o più dei propri PF, il suo attacco standard infligge 2d4+1 danni fisici."

@@ -3,6 +3,9 @@ type:
   - "[[Armatura]]"
 alias: ["Corazza di Piastre"]
 Titolo Inglese: Full Plate Armor
+tier: 1
+soglie: 8 / 17
+punteggio_armatura: 4
 ---
 
 # Corazza di Piastre
@@ -14,4 +17,4 @@ Titolo Inglese: Full Plate Armor
 
 ### TRATTO DELL'ARMATURA
 
-**_Molto Pesante:_** -2 alla all'Evasione; -1 all'Agilità
+**_Molto Pesante:_** -2 all'Evasione; -1 all'Agilità

@@ -12,7 +12,7 @@ Titolo Inglese: Construct
 * **Soglie di Danno:** 7/15
 * **Punti Ferita:** 9 | **Stress:** 4
 * **Attacchi:**
- * **Pugno Schiacciante:** +4 | Ravvicinata | 1d20 fisico
+ * **Pugno Schiacciante:** +4 | Mischia | 1d20 fisico
 * **Tratti e Capacità:**
  * **Inesorabile (2) - Passiva:** Il Costrutto può diventare protagonista fino a due volte per turno del GM. Spendere Paura normalmente per renderlo protagonista.
  * **Struttura Fragile - Passiva:** Quando il Costrutto marca PF da danni fisici, deve marcare un PF aggiuntivo.
@@ -32,7 +32,7 @@ stress: "4"
 soglia_danni: "7/15"
 attacchi:
   - name: "Pugno Schiacciante"
-    desc: "**+4** | Ravvicinata | **1d20** fisico"
+    desc: "**+4** | Mischia | **1d20** fisico"
 tratti:
   - name: "Inesorabile (2)"
     desc: "*- Passiva:* Il Costrutto può diventare protagonista fino a due volte per turno del GM. Spendere Paura normalmente per renderlo protagonista."

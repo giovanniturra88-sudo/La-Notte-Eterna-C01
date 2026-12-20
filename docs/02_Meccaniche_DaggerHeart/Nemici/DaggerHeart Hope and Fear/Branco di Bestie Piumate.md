@@ -15,7 +15,7 @@ Titolo Inglese: Flock of Feather Fiends
 * **Punti Ferita:** 5 | **Stress:** 3
 * **Esperienza:** Volo +2, Sciame +2
 * **Attacchi:**
- * **Picchiare e Artigliare:** +0 | Ravvicinata | 2d6+2 magico
+ * **Picchiare e Artigliare:** +0 | Mischia | 2d6+2 magico
 * **Tratti e Capacità:**
  * **Orda (1d6+1) - Passiva:** Quando il Branco ha marcato metà o più dei suoi PF, il suo attacco standard infligge 1d6+1 danni magici.
  * **Cacofonia Folle - Azione:** Marcare uno Stress per costringere ogni PG entro distanza Prossima a effettuare un Tiro Reazione d'Istinto. I bersagli che falliscono devono spendere una Speranza o diventare *Vulnerabili* finché non infliggono danni al Branco o il Branco non viene sconfitto.
@@ -33,7 +33,7 @@ esperienza: "Volo +2, Sciame +2"
 soglia_danni: "10/20"
 attacchi:
   - name: "Picchiare e Artigliare"
-    desc: "**+0** | Ravvicinata | **2d6+2** magico"
+    desc: "**+0** | Mischia | **2d6+2** magico"
 tratti:
   - name: "Orda (1d6+1)"
     desc: "*- Passiva:* Quando il Branco ha marcato metà o più dei suoi PF, il suo attacco standard infligge 1d6+1 danni magici."

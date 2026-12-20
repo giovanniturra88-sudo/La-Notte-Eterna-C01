@@ -4,7 +4,7 @@ classe:
   - "[[Assassin]]"
 source: DaggerHeart Hope and Fear
 Dominio:
-  - "[[Lama]]"
+  - "[[Lame]]"
   - "[[Mezzanotte]]"
 tratto_incantatore: Agilità
 Titolo Inglese: Executioners Guild

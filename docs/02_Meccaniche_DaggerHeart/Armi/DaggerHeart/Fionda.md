@@ -1,6 +1,6 @@
 ---
 alias: ["Fionda"]
-categoria: arma
+categoria: equipaggiamento
 danno: d6+4
 gittata: "remoto"
 ingombro: "una mano"

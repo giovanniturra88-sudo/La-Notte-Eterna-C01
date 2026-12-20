@@ -23,7 +23,7 @@ Questo ordine incanala lo spirito e la maledizione del mannaro, consentendo al B
 ### CARATTERISTICHE DI FONDAZIONE
 
 #### Forma Ibrida (Hybrid Form)
-Puoi assumere una potente forma lupina ibrida. **Marca 1 Stress** per entrare in questa forma fino a quando tutti i tuoi slot Stress non sono pieni o la scena non termina. Mentre sei in questa forma:
+Puoi assumere una potente forma lupina ibrida. **Marca 1 Stress** per entrare in questa forma fino a quando tutte le tue Caselle Stress non sono piene o la scena non termina. Mentre sei in questa forma:
 - Ottieni un bonus di **+1d4** a tutti i tuoi Tiri d'Azione e ai tiri di danno.
 
 #### La Bestia Interiore (The Beast Within)

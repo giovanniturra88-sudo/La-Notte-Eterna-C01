@@ -13,7 +13,7 @@ Titolo Inglese: Rugaru
 * **Punti Ferita:** 8 | **Stress:** 4
 * **Esperienza:** Paludi +3
 * **Attacchi:**
- * **Mascelle Serrate:** +4 | Ravvicinata | 2d8+4 fisico
+ * **Mascelle Serrate:** +4 | Mischia | 2d8+4 fisico
 * **Tratti e Capacità:**
  * **Inesorabile (3) - Passiva:** Il Rugaru può diventare protagonista fino a tre volte per turno del GM. Spendere Paura come di consueto per renderlo protagonista.
  * **Figlio della Notte - Passiva:** Mentre è sotto la luce lunare, il Rugaru guadagna un bonus di +2 alla sua Difficoltà.
@@ -34,7 +34,7 @@ esperienza: "Paludi +3"
 soglia_danni: "7/14"
 attacchi:
   - name: "Mascelle Serrate"
-    desc: "**+4** | Ravvicinata | **2d8+4** fisico"
+    desc: "**+4** | Mischia | **2d8+4** fisico"
 tratti:
   - name: "Inesorabile (3)"
     desc: "*- Passiva:* Il Rugaru può diventare protagonista fino a tre volte per turno del GM. Spendere Paura come di consueto per renderlo protagonista."

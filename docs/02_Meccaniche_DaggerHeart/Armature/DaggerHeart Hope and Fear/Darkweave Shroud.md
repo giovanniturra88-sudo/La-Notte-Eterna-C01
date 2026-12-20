@@ -4,6 +4,8 @@ type:
 alias: ["Sudario di Trama Oscura"]
 tier: 4
 Titolo Inglese: Darkweave Shroud
+soglie: 13 / 36
+punteggio_armatura: 5
 ---
 
 # Sudario di Trama Oscura

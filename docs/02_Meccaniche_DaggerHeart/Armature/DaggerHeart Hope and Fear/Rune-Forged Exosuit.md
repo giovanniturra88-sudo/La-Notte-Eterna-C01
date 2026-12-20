@@ -4,6 +4,8 @@ type:
 alias: ["Esosuite Runefondata"]
 tier: 4
 Titolo Inglese: Rune-Forged Exosuit
+soglie: 12 / 39
+punteggio_armatura: 7
 ---
 
 # Esosuite Runefondata

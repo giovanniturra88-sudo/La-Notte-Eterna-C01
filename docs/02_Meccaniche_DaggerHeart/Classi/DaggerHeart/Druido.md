@@ -15,8 +15,8 @@ I druidi proteggono la natura selvaggia e ne traggono un potere magico immenso, 
 - **EVASIONE INIZIALE -** 10
 - **PUNTI FERITA INIZIALI -** 6
 - **TRATTI SUGGERITI -** +1 Agilità, +0 Forza, +1 Astuzia, +2 Istinto, -1 Presenza, +0 Conoscenza
-- **ARMA PRIMARIA SUGGERITA -** Verga (Istinto Ravvicinato, d8+1 magici, Una Mano)
-- **ARMA SECONDARIA SUGGERITA -** Scudo Rotella (Forza Mischia, d4 fisici, Una Mano - Protettivo: +1 al punteggio di Armatura)
+- **ARMA PRIMARIA SUGGERITA -** Verga (Istinto Ravvicinata, d8+1 magici, Una Mano)
+- **ARMA SECONDARIA SUGGERITA -** Scudo Rotella (Forza Mischia, d4 fisici, Una Mano - Protettore: +1 al Punteggio di Armatura)
 - **ARMATURA SUGGERITA -** Corazza di Cuoio (Soglie 6/13, Punteggio di Armatura 3)
 - **OGGETTI DI CLASSE -** Un sacchetto di pietre e ossa o uno strano pendaglio trovato nel fango
 ---

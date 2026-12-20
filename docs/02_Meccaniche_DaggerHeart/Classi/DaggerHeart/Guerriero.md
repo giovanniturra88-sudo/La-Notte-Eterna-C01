@@ -11,7 +11,7 @@ I guerrieri dedicano la vita allo studio e alla maestria delle armi da mischia. 
 > **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «GUERRIERO» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.3272-3321).
 
 ---
-- **DOMINI -** [[Lama]] & [[Ossa]]
+- **DOMINI -** [[Lame]] & [[Ossa]]
 - **EVASIONE INIZIALE -** 11
 - **PUNTI FERITA INIZIALI -** 6
 - **TRATTI SUGGERITI -** +2 Agilità, +1 Forza, +0 Astuzia, +1 Istinto, -1 Presenza, +0 Conoscenza

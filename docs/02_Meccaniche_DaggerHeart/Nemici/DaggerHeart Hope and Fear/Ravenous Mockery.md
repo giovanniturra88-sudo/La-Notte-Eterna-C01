@@ -15,7 +15,7 @@ Titolo Inglese: Derisione Vorace
 * **Punti Ferita:** 4 | **Stress:** 4
 * **Esperienza:** Mimica +5, Affamato +3
 * **Attacchi:**
- * **Denti Serrati:** +1 | Ravvicinata | 2d6+4 fisico
+ * **Denti Serrati:** +1 | Mischia | 2d6+4 fisico
 * **Tratti e Capacità:**
  * **Attacco della Lingua - Azione:** Marcare uno Stress per attaccare una creatura entro distanza Ravvicinata. In caso di successo, il bersaglio viene trattenuto a distanza Ravvicinata con la Derisione e *Trattenuto* finché non si libera con un Tiro Forza riuscito, e puoi spendere una Paura per attivare il tratto *Divorare* della Derisione contro il bersaglio.
  * **Divorare - Azione:** Attacca un bersaglio entro distanza Ravvicinata. In caso di successo, la Derisione *Ingoia* il bersaglio. Mentre è *Ingoiato*, il bersaglio è *Trattenuto* e marca un PF quando la Derisione diventa protagonista. La Derisione sputa tutte le creature *Ingoiate* quando subisce danni Maggiori o Gravi.
@@ -34,7 +34,7 @@ esperienza: "Mimica +5, Affamato +3"
 soglia_danni: "8/19"
 attacchi:
   - name: "Denti Serrati"
-    desc: "**+1** | Ravvicinata | **2d6+4** fisico"
+    desc: "**+1** | Mischia | **2d6+4** fisico"
 tratti:
   - name: "Attacco della Lingua"
     desc: "*- Azione:* Marcare uno Stress per attaccare una creatura entro distanza Ravvicinata. In caso di successo, il bersaglio viene trattenuto a distanza Ravvicinata con la Derisione e *Trattenuto* finché non si libera con un Tiro Forza riuscito, e puoi spendere una Paura per attivare il tratto *Divorare* della Derisione contro il bersaglio."

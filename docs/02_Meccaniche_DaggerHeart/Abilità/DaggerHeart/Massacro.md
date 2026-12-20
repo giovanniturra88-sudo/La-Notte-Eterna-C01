@@ -1,7 +1,7 @@
 ---
 type: Abilità
 Livello: 10
-Dominio: "[[Lama]]"
+Dominio: "[[Lame]]"
 Costo di Richiamo: 3
 Tipologia Carta: "[[Abilità]]"
 Titolo Inglese: Onslaught

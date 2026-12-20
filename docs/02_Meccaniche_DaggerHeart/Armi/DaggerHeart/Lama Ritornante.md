@@ -1,6 +1,6 @@
 ---
 alias: ["Lama Ritornante"]
-categoria: arma
+categoria: equipaggiamento
 danno: d8
 gittata: ravvicinato
 ingombro: "una mano"

@@ -3,11 +3,14 @@ type:
   - "[[Armatura]]"
 alias: ["Corazza di Ferrobrace"]
 Titolo Inglese: Emberwoven Armor
+tier: 4
+soglie: 13 / 36
+punteggio_armatura: 6
 ---
 
 # Corazza di Ferrobrace
 
-**_Grado 4_** _Armatura_
+**_Rango 4_** _Armatura_
 
 - **Soglie di Danno:** 13 / 36
 - **Punteggio di Armatura:** 6

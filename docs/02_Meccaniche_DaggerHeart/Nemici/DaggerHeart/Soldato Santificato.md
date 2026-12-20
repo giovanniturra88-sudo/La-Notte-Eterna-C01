@@ -12,7 +12,7 @@ Titolo Inglese: Hallowed Soldier
 * **Soglie di Danno:** Nessuna
 * **Punti Ferita:** 1 | **Stress:** 2
 * **Attacchi:**
- * **Spada e Scudo:** +2 | Ravvicinata | 10 fisico
+ * **Spada e Scudo:** +2 | Mischia | 10 fisico
 * **Tratti e Capacità:**
  * **Seguace (13) - Passiva:** Il Soldato è sconfitto quando subisce qualsiasi danno. Per ogni 13 danni che un PG infligge al Soldato, sconfiggi un Seguace aggiuntivo in portata del colpo.
  * **Volo Divino - Passiva:** Mentre il Soldato è in volo, **Spendere una Paura** per muoversi fino a distanza Lontana invece che a distanza Ravvicinata prima di compiere un'azione.
@@ -30,7 +30,7 @@ stress: "2"
 soglia_danni: "Nessuna"
 attacchi:
   - name: "Spada e Scudo"
-    desc: "**+2** | Ravvicinata | **10** fisico"
+    desc: "**+2** | Mischia | **10** fisico"
 tratti:
   - name: "Seguace (13)"
     desc: "*- Passiva:* Il Soldato è sconfitto quando subisce qualsiasi danno. Per ogni 13 danni che un PG infligge al Soldato, sconfiggi un Seguace aggiuntivo in portata del colpo."

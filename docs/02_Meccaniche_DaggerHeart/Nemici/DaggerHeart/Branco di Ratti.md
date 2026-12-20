@@ -12,7 +12,7 @@ Titolo Inglese: Swarm of Rats
 * **Soglie di Danno:** 6/10
 * **Punti Ferita:** 6 | **Stress:** 2
 * **Attacchi:**
- * **Artigli:** -3 | Ravvicinata | 1d8+2 fisico
+ * **Artigli:** -3 | Mischia | 1d8+2 fisico
 * **Tratti e Capacità:**
  * **Orda (1d4+1) - Passiva:** Quando lo Sciame ha marcato la metà o più dei suoi PF, il loro attacco standard infligge **1d4+1** danni fisici invece.
  * **In Faccia - Passiva:** Tutti i bersagli a distanza Ravvicinata hanno svantaggio sugli attacchi contro obiettivi diversi dallo Sciame.
@@ -29,7 +29,7 @@ stress: "2"
 soglia_danni: "6/10"
 attacchi:
   - name: "Artigli"
-    desc: "**-3** | Ravvicinata | **1d8+2** fisico"
+    desc: "**-3** | Mischia | **1d8+2** fisico"
 tratti:
   - name: "Orda (1d4+1)"
     desc: "*- Passiva:* Quando lo Sciame ha marcato la metà o più dei suoi PF, il loro attacco standard infligge 1d4+1 danni fisici invece."

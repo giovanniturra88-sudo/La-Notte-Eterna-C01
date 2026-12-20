@@ -1,6 +1,6 @@
 ---
 alias: ["Scudo Torre Superiore"]
-categoria: scudo
+categoria: equipaggiamento
 danno: d6+4
 gittata: mischia
 ingombro: "una mano"
@@ -15,5 +15,5 @@ Titolo Inglese: Advanced Tower Shield
 
 ### EFFETTO
 
-**_Barriera:_** +4 al Punteggio di Armatura; -1 alla all'Evasione
+**_Barriera:_** +4 al Punteggio di Armatura; -1 all'Evasione
 ---

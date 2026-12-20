@@ -1,7 +1,7 @@
 ---
 alias: ["Bordone Leggendario"]
 categoria: equipaggiamento
-danno: 1d6+9
+danno: "d6+9"
 gittata: "remoto"
 ingombro: "due mani"
 ruolo: primaria

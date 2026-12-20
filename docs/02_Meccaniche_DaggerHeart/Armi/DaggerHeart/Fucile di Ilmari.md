@@ -1,6 +1,6 @@
 ---
 alias: ["Fucile di Ilmari"]
-categoria: arma
+categoria: equipaggiamento
 danno: d6+6
 gittata: "remoto"
 ingombro: "una mano"

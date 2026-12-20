@@ -15,7 +15,7 @@ Titolo Inglese: Cephilith Priest
 * **Punti Ferita:** 7 | **Stress:** 5
 * **Esperienza:** Regni Esterni +4
 * **Attacchi:**
- * **Colpo Psicico:** +8 | Lontano | 4d10+10 magico
+ * **Colpo Psicico:** +8 | Lontana | 4d10+10 magico
 * **Tratti e Capacità:**
  * **Ondata Psicica - Azione:** Spendere una Paura per scegliere fino a tre PG entro distanza Ravvicinata e costringerli a effettuare un Tiro Reazione di Conoscenza. I bersagli che riescono subiscono 2d10+5 danni magici diretti. I bersagli che falliscono subiscono 4d10+10 danni magici diretti e sono *Vulnerabili* finché non diventano protagonisti.
  * **Incursione Cerebrale - Azione:** Spendere una Paura per scegliere un bersaglio *Vulnerabile* entro distanza Ravvicinata. Il Prete afferra il bersaglio e inserisce le sue dita allungate nelle orecchie, nel naso e nella bocca del bersaglio. Il bersaglio deve superare un Tiro Reazione di Forza o marcare 1d6 Stress, e il Prete rimuove lo stesso numero di Stress.
@@ -34,7 +34,7 @@ esperienza: "Regni Esterni +4"
 soglia_danni: "37/70"
 attacchi:
   - name: "Colpo Psicico"
-    desc: "**+8** | Lontano | **4d10+10** magico"
+    desc: "**+8** | Lontana | **4d10+10** magico"
 capacita_speciali:
   - name: "Ondata Psicica"
     desc: "*- Azione:* Spendere una Paura per scegliere fino a tre PG entro distanza Ravvicinata e costringerli a effettuare un Tiro Reazione di Conoscenza. I bersagli che riescono subiscono 2d10+5 danni magici diretti. I bersagli che falliscono subiscono 4d10+10 danni magici diretti e sono *Vulnerabili* finché non diventano protagonisti."

@@ -4,6 +4,8 @@ type:
 alias: ["Mantello Tessuto a Trifoglio"]
 tier: 3
 Titolo Inglese: Cloverweave Cloak
+soglie: 11 / 27
+punteggio_armatura: 5
 ---
 
 # Mantello Tessuto a Trifoglio

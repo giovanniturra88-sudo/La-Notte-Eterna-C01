@@ -1,5 +1,5 @@
 ---
-type: Abilità
+type: Incantesimo
 Livello: 9
 Dominio: "[[Mezzanotte]]"
 Costo di Richiamo: 2
@@ -7,6 +7,6 @@ Tipologia Carta: "[[Incantesimo]]"
 Titolo Inglese: Night Terror
 ---
 
-Una volta per riposo breve, scegli qualsiasi bersaglio nel raggio Prossimo per percepirti come un orrido incubo. I bersagli devono superare un Tiro Reazione (16) o diventano temporaneamente _Spaventati_. Mentre sono _Spaventati_, sono _Vulnerabili_. Ruba un numero di Paura dal GM uguale al numero di bersagli che sono _Spaventati_ (fino al numero di Paura disponibile nella riserva del GM). Lancia un numero di **d6** uguale al numero di Paura rubata e infliggi il danno totale a ciascun bersaglio _Spaventato_. Scarta la Paura rubata.
+Una volta per riposo lungo, scegli un qualsiasi numero di bersagli entro distanza Prossima per percepirti come un orrido incubo. I bersagli devono superare un Tiro Reazione (16) o diventano temporaneamente _Terrorizzati_. Mentre sono _Terrorizzati_, sono _Vulnerabili_. Ruba un numero di Paura dal GM uguale al numero di bersagli che sono _Terrorizzati_ (fino al numero di Paura disponibile nella riserva del GM). Lancia un numero di **d6** uguale al numero di Paura rubata e infliggi il danno totale a ciascun bersaglio _Terrorizzato_. Scarta la Paura rubata.
 
 ![[NIGHT TERROR.png]]

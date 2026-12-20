@@ -3,6 +3,9 @@ type:
   - "[[Armatura]]"
 alias: ["Corazza di Scaglie di Drago"]
 Titolo Inglese: Dragonscale Armor
+tier: 3
+soglie: 11 / 27
+punteggio_armatura: 5
 ---
 
 # Corazza di Scaglie di Drago
@@ -14,4 +17,4 @@ Titolo Inglese: Dragonscale Armor
 
 ### TRATTO DELL'ARMATURA
 
-**_Impermeabile:_** Una volta al riposo breve, quando saresti costretto a marcare il tuo ultimo Punto Ferita, puoi invece marcare un punto di Stress.
+**_Impenetrabile:_** Una volta al riposo breve, quando saresti costretto a marcare il tuo ultimo Punto Ferita, puoi invece marcare un punto di Stress.

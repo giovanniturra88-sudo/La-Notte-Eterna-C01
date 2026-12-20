@@ -13,7 +13,7 @@ Titolo Inglese: Valdenhax
 * **Punti Ferita:** 6 | **Stress:** 4
 * **Esperienza:** Stregoneria +3
 * **Attacchi:**
- * **Pestello di Pietra Gigante:** +2 | Ravvicinata | 2d8+2 fisico
+ * **Pestello di Pietra Gigante:** +2 | Mischia | 2d8+2 fisico
 * **Tratti e Capacità:**
  * **Da Me, Bellocci - Azione:** Una volta per scena, evoca 2d4 Orde di Rango 2, che appaiono a distanza Lontana. Guadagni una Paura per ogni Orda evocata in questo modo.
  * **Strangolatore d'Ombra - Azione:** Marcare uno Stress per attaccare un bersaglio entro distanza Lontana. In caso di successo, l'ombra della mano di Valdenhax si allunga attraverso il terreno finché non afferra l'ombra del bersaglio e ne drena l'essenza. Il bersaglio marca 1d4 Stress, e guadagni un numero uguale di Paura.
@@ -33,7 +33,7 @@ esperienza: "Stregoneria +3"
 soglia_danni: "12/24"
 attacchi:
   - name: "Pestello di Pietra Gigante"
-    desc: "**+2** | Ravvicinata | **2d8+2** fisico"
+    desc: "**+2** | Mischia | **2d8+2** fisico"
 capacita_speciali:
   - name: "Da Me, Bellocci"
     desc: "*- Azione:* Una volta per scena, evoca 2d4 Orde di Rango 2, che appaiono a distanza Lontana. Guadagni una Paura per ogni Orda evocata in questo modo."

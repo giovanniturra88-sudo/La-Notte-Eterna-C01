@@ -15,7 +15,7 @@ Titolo Inglese: Darkweave Spinner
 * **Punti Ferita:** 4 | **Stress:** 3
 * **Esperienza:** Buchi +2, Ragnatele +2
 * **Attacchi:**
- * **Zanne:** +1 | Ravvicinata | 1d8+1 fisico
+ * **Zanne:** +1 | Mischia | 1d8+1 fisico
 * **Tratti e Capacità:**
  * **Avvolgere nella Seta d'Ombra - Azione:** Marcare uno Stress per effettuare un attacco contro un bersaglio entro distanza Ravvicinata. In caso di successo, il bersaglio è *Vulnerabile* e *Trattenuto* finché non riesce su un Tiro Forza (10).
  * **Zanna d'Ombra - Reazione:** Quando il Tessitore effettua un attacco riuscito contro un bersaglio entro distanza Ravvicinata, puoi spendere una Paura per rendere il bersaglio tremante finché non riesce su un Tiro d'Istinto (10). Mentre è tremante, il bersaglio ha svantaggio sui tiri d'attacco.
@@ -33,7 +33,7 @@ esperienza: "Buchi +2, Ragnatele +2"
 soglia_danni: "6/9"
 attacchi:
   - name: "Zanne"
-    desc: "**+1** | Ravvicinata | **1d8+1** fisico"
+    desc: "**+1** | Mischia | **1d8+1** fisico"
 capacita_speciali:
   - name: "Avvolgere nella Seta d'Ombra"
     desc: "*- Azione:* Marcare uno Stress per effettuare un attacco contro un bersaglio entro distanza Ravvicinata. In caso di successo, il bersaglio è *Vulnerabile* e *Trattenuto* finché non riesce su un Tiro Forza (10)."

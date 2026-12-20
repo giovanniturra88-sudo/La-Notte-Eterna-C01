@@ -1,5 +1,5 @@
 ---
-type: Abilità
+type: Incantesimo
 Livello: 3
 Dominio: "[[Grazia]]"
 Costo di Richiamo: 1

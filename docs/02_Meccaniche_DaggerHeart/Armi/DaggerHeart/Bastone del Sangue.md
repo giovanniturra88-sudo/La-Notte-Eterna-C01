@@ -15,5 +15,5 @@ Titolo Inglese: Bloodstaff
 
 ### EFFETTO
 
-**_Dolente:_** Ogni volta che colpisci con successo, devi marcare uno Stress.
+**_Doloroso:_** Ogni volta che colpisci con successo, devi marcare uno Stress.
 ---

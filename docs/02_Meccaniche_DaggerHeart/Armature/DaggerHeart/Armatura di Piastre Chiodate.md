@@ -3,6 +3,9 @@ type:
   - "[[Armatura]]"
 alias: ["Armatura di Piastre Chiodate"]
 Titolo Inglese: Spiked Plate Armor
+tier: 3
+soglie: 10 / 25
+punteggio_armatura: 5
 ---
 
 # Armatura di Piastre Chiodate
@@ -14,4 +17,4 @@ Titolo Inglese: Spiked Plate Armor
 
 ### TRATTO DELL'ARMATURA
 
-**_Tagliente:_** Quando colpisci un bersaglio entro portata di Misura con un attacco, aggiungi 1d4 al lancio di danno.
+**_Affilata:_** Quando colpisci un bersaglio entro distanza di Mischia con un attacco, aggiungi 1d4 al lancio di danno.

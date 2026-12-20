@@ -15,7 +15,7 @@ Titolo Inglese: Whisper Wraith
 * **Punti Ferita:** 6 | **Stress:** 6
 * **Esperienza:** Sogni +4
 * **Attacchi:**
- * **Tocco d'Ombra:** +4 | Ravvicinata | 3d8+4 magico
+ * **Tocco d'Ombra:** +4 | Mischia | 3d8+4 magico
 * **Tratti e Capacità:**
  * **Grande Spettro - Passiva:** Lo Spettro ha resistenza ai danni fisici e può muoversi attraverso oggetti solidi.
  * **Spaventoso - Passiva:** Quando lo Spettro effettua un attacco riuscito, tutti i PG entro distanza Ravvicinata devono marcare uno Stress, e guadagni una Paura.
@@ -34,7 +34,7 @@ esperienza: "Sogni +4"
 soglia_danni: "20/32"
 attacchi:
   - name: "Tocco d'Ombra"
-    desc: "**+4** | Ravvicinata | **3d8+4** magico"
+    desc: "**+4** | Mischia | **3d8+4** magico"
 tratti:
   - name: "Grande Spettro"
     desc: "*- Passiva:* Lo Spettro ha resistenza ai danni fisici e può muoversi attraverso oggetti solidi."

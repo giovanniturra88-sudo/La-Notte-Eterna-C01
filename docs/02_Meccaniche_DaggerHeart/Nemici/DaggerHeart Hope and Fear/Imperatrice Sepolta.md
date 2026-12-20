@@ -15,7 +15,7 @@ Titolo Inglese: Entombed Empress
 * **Punti Ferita:** 6 | **Stress:** 5
 * **Esperienza:** Sovrana +4, Non-Morto +2
 * **Attacchi:**
- * **Sferzata:** +2 | Ravvicinata | 2d8+2 fisico
+ * **Sferzata:** +2 | Mischia | 2d8+2 fisico
 * **Tratti e Capacità:**
  * **Guscio Vuoto - Passiva:** L'Imperatrice ha resistenza ai danni fisici.
  * **Organi Mancanti - Passiva:** Gli organi interni dell'Imperatrice sono stati rimossi e posti in sei contenitori di cristallo nascosti in tutta la sua tomba. Ogni volta che i PG ne trovano e distruggono uno, l'Imperatrice marca un PF.
@@ -37,7 +37,7 @@ esperienza: "Sovrana +4, Non-Morto +2"
 soglia_danni: "12/24"
 attacchi:
   - name: "Sferzata"
-    desc: "**+2** | Ravvicinata | **2d8+2** fisico"
+    desc: "**+2** | Mischia | **2d8+2** fisico"
 tratti:
   - name: "Guscio Vuoto"
     desc: "*- Passiva:* L'Imperatrice ha resistenza ai danni fisici."

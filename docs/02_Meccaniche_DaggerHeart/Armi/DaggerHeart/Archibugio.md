@@ -1,6 +1,6 @@
 ---
 alias: ["Archibugio"]
-categoria: arma
+categoria: equipaggiamento
 danno: d8+6
 gittata: ravvicinato
 ingombro: "due mani"

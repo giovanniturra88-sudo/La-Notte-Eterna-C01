@@ -15,5 +15,5 @@ Titolo Inglese: Scepter
 
 ### EFFETTO
 
-**_Versatile:_** Questo oggetto può essere utilizzato anche con queste statistiche: Presenza, Corpo a corpo, d8.
+**_Versatile:_** Quest'arma può essere utilizzato anche con queste statistiche: Presenza, Mischia, d8.
 ---

@@ -13,7 +13,7 @@ Titolo Inglese: Failed Experiment
 * **Punti Ferita:** 3 | **Stress:** 3
 * **Esperienza:** Copiatore +3
 * **Attacchi:**
- * **Morso e Artiglio:** +1 | Ravvicinata | 2d6+5 fisico
+ * **Morso e Artiglio:** +1 | Mischia | 2d6+5 fisico
 * **Tratti e Capacità:**
  * **Fortezza Deformata - Passiva:** L'Esperimento è resistente ai danni fisici.
  * **Sovraccarico - Passiva:** Quando un bersaglio che l'Esperimento attacca ha altri avversari entro distanza Prossima, l'Esperimento infligge danno doppio.
@@ -32,7 +32,7 @@ esperienza: "Copiatore +3"
 soglia_danni: "12/23"
 attacchi:
   - name: "Morso e Artiglio"
-    desc: "**+1** | Ravvicinata | **2d6+5** fisico"
+    desc: "**+1** | Mischia | **2d6+5** fisico"
 tratti:
   - name: "Fortezza Deformata"
     desc: "*- Passiva:* L'Esperimento è resistente ai danni fisici."

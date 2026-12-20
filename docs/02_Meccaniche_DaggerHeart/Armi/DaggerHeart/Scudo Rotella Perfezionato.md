@@ -1,6 +1,6 @@
 ---
 alias: ["Scudo Rotella Perfezionato"]
-categoria: scudo
+categoria: equipaggiamento
 danno: d4+2
 gittata: mischia
 ingombro: "una mano"
@@ -15,5 +15,5 @@ Titolo Inglese: Improved Round Shield
 
 ### EFFETTO
 
-**_Protettivo:_** +2 al Punteggio di Armatura
+**_Protettore:_** +2 al Punteggio di Armatura
 ---

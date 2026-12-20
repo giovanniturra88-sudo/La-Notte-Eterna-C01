@@ -15,5 +15,5 @@ Titolo Inglese: Siphoning Gauntlets
 
 ### EFFETTO
 
-**_Assorbimento Vita:_** Quando colpisci con un attacco, tira un d6. Se ottieni un 6, elimina un punto di Ferita o elimina un punto Stress.
+**_Risucchio Vitale:_** Quando colpisci con un attacco, tira un d6. Se ottieni un 6, elimina un punto di Ferita o elimina un punto Stress.
 ---

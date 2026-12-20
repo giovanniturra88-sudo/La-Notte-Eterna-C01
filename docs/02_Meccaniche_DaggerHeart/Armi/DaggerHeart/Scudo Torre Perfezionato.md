@@ -1,6 +1,6 @@
 ---
 alias: ["Scudo Torre Perfezionato"]
-categoria: scudo
+categoria: equipaggiamento
 danno: d6+2
 gittata: mischia
 ingombro: "una mano"

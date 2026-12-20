@@ -4,7 +4,7 @@ source: DaggerHeart
 classe:
   - "[[Guerriero]]"
 Dominio:
-  - "[[Lama]]"
+  - "[[Lame]]"
   - "[[Ossa]]"
 tratto_incantatore:
 Titolo Inglese: Call of the Slayer

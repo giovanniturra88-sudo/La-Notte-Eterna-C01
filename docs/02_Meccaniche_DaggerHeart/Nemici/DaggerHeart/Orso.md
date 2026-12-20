@@ -13,7 +13,7 @@ Titolo Inglese: Bear
 * **Punti Ferita:** 7 | **Stress:** 2
 * **Esperienza:** Assalitore +3, Sensi Acuti +2
 * **Attacchi:**
- * **Artigli:** +1 | Ravvicinata | 1d8+3 fisico
+ * **Artigli:** +1 | Mischia | 1d8+3 fisico
 * **Tratti e Capacità:**
  * **Forza Sovrastante - Passiva:** I bersagli che marcano PF dall'attacco standard dell'Orso vengono spinti indietro a distanza Prossima.
  * **Morso - Azione:** **Marcare uno Stress** per effettuare un attacco contro un bersaglio a distanza Ravvicinata. In caso di successo, infliggi **3d4+10** danni fisici e il bersaglio è _Trattenuto_ finché non si libera con un tiro Forza riuscito.
@@ -32,7 +32,7 @@ esperienza: "Assalitore +3, Sensi Acuti +2"
 soglia_danni: "9/17"
 attacchi:
   - name: "Artigli"
-    desc: "**+1** | Ravvicinata | **1d8+3** fisico"
+    desc: "**+1** | Mischia | **1d8+3** fisico"
 tratti:
   - name: "Forza Sovrastante"
     desc: "*- Passiva:* I bersagli che marcano PF dall'attacco standard dell'Orso vengono spinti indietro a distanza Prossima."

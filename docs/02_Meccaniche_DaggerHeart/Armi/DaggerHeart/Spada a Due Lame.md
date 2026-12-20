@@ -15,5 +15,5 @@ Titolo Inglese: Dual-Ended Sword
 
 ### EFFETTO
 
-**_Veloce:_** Quando esegui un attacco, puoi marcare uno Stress per colpire un'altra creatura entro portata.
+**_Rapida:_** Quando esegui un attacco, puoi marcare uno Stress per colpire un'altra creatura entro portata.
 ---

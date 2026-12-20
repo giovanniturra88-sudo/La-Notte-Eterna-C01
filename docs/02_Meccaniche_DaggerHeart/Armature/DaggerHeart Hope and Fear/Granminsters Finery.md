@@ -4,6 +4,8 @@ type:
 alias: ["Ornamenti di Granminster"]
 tier: 3
 Titolo Inglese: Granminster's Finery
+soglie: 11 / 27
+punteggio_armatura: 2
 ---
 
 # Ornamenti di Granminster

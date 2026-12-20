@@ -13,7 +13,7 @@ Titolo Inglese: Banshee
 * **Punti Ferita:** 5 | **Stress:** 3
 * **Esperienza:** Vana +3, Sdegnata +3
 * **Attacchi:**
- * **Unghie:** +2 | Ravvicinata | 2d6+1 magico
+ * **Unghie:** +2 | Mischia | 2d6+1 magico
 * **Tratti e Capacità:**
  * **Spettro - Passiva:** La Banshee ha resistenza ai danni fisici. Marcare uno Stress per muoversi fino a distanza Ravvicinata attraverso oggetti solidi.
  * **Terrificante - Passiva:** Quando la Banshee effettua un attacco riuscito, tutti i PG entro distanza Ravvicinata perdono una Speranza, e guadagni una Paura.
@@ -33,7 +33,7 @@ esperienza: "Vana +3, Sdegnata +3"
 soglia_danni: "9/18"
 attacchi:
   - name: "Unghie"
-    desc: "**+2** | Ravvicinata | **2d6+1** magico"
+    desc: "**+2** | Mischia | **2d6+1** magico"
 tratti:
   - name: "Spettro"
     desc: "*- Passiva:* La Banshee ha resistenza ai danni fisici. Marcare uno Stress per muoversi fino a distanza Ravvicinata attraverso oggetti solidi."

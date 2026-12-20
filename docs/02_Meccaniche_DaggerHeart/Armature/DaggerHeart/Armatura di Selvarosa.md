@@ -3,6 +3,9 @@ type:
   - "[[Armatura]]"
 alias: ["Armatura di Selvarosa"]
 Titolo Inglese: Rosewild Armor
+tier: 2
+soglie: 11 / 23
+punteggio_armatura: 5
 ---
 
 # Armatura di Selvarosa
@@ -14,4 +17,4 @@ Titolo Inglese: Rosewild Armor
 
 ### TRATTO DELL'ARMATURA
 
-**_Speranzoso:_** Quando saresti dovuto spendere una Speranza, puoi invece marcare uno Slot dell'Armatura.
+**_Speranza:_** Quando saresti dovuto spendere una Speranza, puoi invece marcare una Casella Armatura.

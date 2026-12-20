@@ -12,7 +12,7 @@ Titolo Inglese: Skeleton Dredge
 * **Soglie di Danno:** Nessuna
 * **Punti Ferita:** 1 | **Stress:** 1
 * **Attacchi:**
- * **Artigli d'Ossa:** -1 | Ravvicinata | 1 fisico
+ * **Artigli d'Ossa:** -1 | Mischia | 1 fisico
 * **Tratti e Capacità:**
  * **Seguace (4) - Passiva:** Il Dragatore viene sconfitto quando subisce qualsiasi danno. Per ogni 4 danni che un PG infligge al Dragatore, sconfiggi un Seguace aggiuntivo in portata dell'attacco che avrebbe avuto successo.
  * **Attacco di Gruppo - Azione:** **Spendere una Paura** per scegliere un bersaglio e rendere protagonisti tutti i Dragatori a distanza Ravvicinata. Quei Seguaci si muovono a distanza Ravvicinata del bersaglio ed effettuano un solo tiro d'attacco condiviso. In caso di successo, infliggono 1 danno fisico ciascuno. Combina i danni.
@@ -29,7 +29,7 @@ stress: "1"
 soglia_danni: "Nessuna"
 attacchi:
   - name: "Artigli d'Ossa"
-    desc: "**-1** | Ravvicinata | **1** fisico"
+    desc: "**-1** | Mischia | **1** fisico"
 tratti:
   - name: "Seguace (4)"
     desc: "*- Passiva:* Il Dragatore viene sconfitto quando subisce qualsiasi danno. Per ogni 4 danni che un PG infligge al Dragatore, sconfiggi un Seguace aggiuntivo in portata dell'attacco che avrebbe avuto successo."

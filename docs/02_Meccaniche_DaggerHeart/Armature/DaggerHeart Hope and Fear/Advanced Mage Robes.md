@@ -4,6 +4,8 @@ type:
 alias: ["Vesti del Mago Superiori"]
 tier: 3
 Titolo Inglese: Advanced Mage Robes
+soglie: 8 / 22
+punteggio_armatura: 4
 ---
 
 # Vesti del Mago Superiori

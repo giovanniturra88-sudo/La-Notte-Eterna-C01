@@ -1,5 +1,5 @@
 ---
-type: Abilità
+type: Incantesimo
 Livello: 6
 Dominio: "[[Codice]]"
 Costo di Richiamo: 0

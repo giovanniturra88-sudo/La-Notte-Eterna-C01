@@ -1,6 +1,6 @@
 ---
 alias: ["Spada Corta Leggendaria"]
-categoria: arma
+categoria: equipaggiamento
 danno: d8+6
 gittata: mischia
 ingombro: "una mano"
@@ -15,5 +15,5 @@ Titolo Inglese: Legendary Shortsword
 
 ### EFFETTO
 
-**_Appaiato:_** +5 al danno dell'arma primaria contro i bersagli entro Distanza Mischia
+**_Accoppiata:_** +5 al danno dell'arma primaria contro i bersagli entro Distanza Mischia
 ---

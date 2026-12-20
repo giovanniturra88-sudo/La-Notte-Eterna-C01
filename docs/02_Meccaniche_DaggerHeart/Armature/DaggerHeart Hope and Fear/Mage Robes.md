@@ -4,6 +4,8 @@ type:
 alias: ["Vesti del Mago"]
 tier: 1
 Titolo Inglese: Mage Robes
+soglie: 4 / 10
+punteggio_armatura: 2
 ---
 
 # Vesti del Mago

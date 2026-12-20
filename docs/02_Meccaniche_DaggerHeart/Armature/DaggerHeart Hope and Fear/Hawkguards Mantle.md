@@ -4,6 +4,8 @@ type:
 alias: ["Manto del Falcoguardiano"]
 tier: 2
 Titolo Inglese: Hawkguard's Mantle
+soglie: 9 / 20
+punteggio_armatura: 4
 ---
 
 # Manto del Falcoguardiano

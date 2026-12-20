@@ -4,6 +4,8 @@ type:
 alias: ["Corazza Fasciata Leggendaria"]
 tier: 4
 Titolo Inglese: Legendary Banded Armor
+soglie: 17 / 43
+punteggio_armatura: 7
 ---
 
 # Corazza Fasciata Leggendaria

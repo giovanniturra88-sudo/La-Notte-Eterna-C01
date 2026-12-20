@@ -13,7 +13,7 @@ Titolo Inglese: Unicorn
 * **Punti Ferita:** 7 | **Stress:** 5
 * **Esperienza:** Magia +3, Natura +3
 * **Attacchi:**
- * **Zoccolo e Corno:** +3 | Ravvicinata | 3d10+3 magico
+ * **Zoccolo e Corno:** +3 | Mischia | 3d10+3 magico
 * **Tratti e Capacità:**
  * **Lancia Celeste - Passiva:** L'attacco standard dell'Unicorn infligge il doppio dei danni a una creatura che gli ha inflitto danni.
  * **Tocco Guaritore - Azione:** L'Unicorn tocca il suo corno a un alleato entro distanza Ravvicinata e incanala in lui energia curativa. Marcare un numero qualsiasi di Stress per rimuovere un numero uguale di PF dell'alleato.
@@ -33,7 +33,7 @@ esperienza: "Magia +3, Natura +3"
 soglia_danni: "19/36"
 attacchi:
   - name: "Zoccolo e Corno"
-    desc: "**+3** | Ravvicinata | **3d10+3** magico"
+    desc: "**+3** | Mischia | **3d10+3** magico"
 tratti:
   - name: "Lancia Celeste"
     desc: "*- Passiva:* L'attacco standard dell'Unicorn infligge il doppio dei danni a una creatura che gli ha inflitto danni."

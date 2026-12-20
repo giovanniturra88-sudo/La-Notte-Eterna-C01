@@ -13,7 +13,7 @@ Titolo Inglese: Huge Green Ooze
 * **Punti Ferita:** 7 | **Stress:** 4
 * **Esperienza:** Fondersi tra gli altri +3
 * **Attacchi:**
- * **Appendice Melma:** +3 | Ravvicinata | 3d8+1 magico
+ * **Appendice Melma:** +3 | Mischia | 3d8+1 magico
 * **Tratti e Capacità:**
  * **Lento - Passiva:** Quando rendi protagonista la Melma e non ha un gettone sul suo blocco statistiche, non può agire ancora. Posiziona un gettone sul suo blocco statistiche e descrivi cosa sta preparando di fare. Quando rendi protagonista la Melma e ha un gettone sul suo blocco statistiche, rimuovi il gettone e può agire.
  * **Forma Acida - Passiva:** Quando la Melma effettua un attacco riuscito, la vittima deve marcare una Casella Armatura senza riceverne i benefici per questo attacco (può comunque usare l'armatura per ridurre il danno). Se non può marcare una Casella Armatura, deve marcare un PF in più.
@@ -33,7 +33,7 @@ esperienza: "Fondersi tra gli altri +3"
 soglia_danni: "15/30"
 attacchi:
   - name: "Appendice Melma"
-    desc: "**+3** | Ravvicinata | **3d8+1** magico"
+    desc: "**+3** | Mischia | **3d8+1** magico"
 tratti:
   - name: "Lento"
     desc: "*- Passiva:* Quando rendi protagonista la Melma e non ha un gettone sul suo blocco statistiche, non può agire ancora. Posiziona un gettone sul suo blocco statistiche e descrivi cosa sta preparando di fare. Quando rendi protagonista la Melma e ha un gettone sul suo blocco statistiche, rimuovi il gettone e può agire."

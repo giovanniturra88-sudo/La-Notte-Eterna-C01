@@ -13,7 +13,7 @@ Titolo Inglese: Atototl
 * **Punti Ferita:** 5 | **Stress:** 3
 * **Esperienza:** Volo +3, Giungle +3
 * **Attacchi:**
- * **Artigli:** +1 | Ravvicinata | 1d8+1 fisico
+ * **Artigli:** +1 | Mischia | 1d8+1 fisico
 * **Tratti e Capacità:**
  * **Signore del Vento - Passiva:** Mentre l'Atototl è in volo, gli attacchi contro di esso vengono effettuati con svantaggio.
  * **Pietra dei Presagi - Passiva:** All'interno dell'Atototl c'è una pietra che predice fortuna buona o cattiva, a seconda del suo colore. Un PG che ispeziona le spoglie dell'Atototl trova la pietra ed effettua un tiro del destino. Con un risultato pari, il PG guadagna Speranza pari alla metà del risultato, che può distribuire tra i PG come preferisce. Con un risultato dispari, guadagni Paura pari alla metà del risultato.
@@ -32,7 +32,7 @@ esperienza: "Volo +3, Giungle +3"
 soglia_danni: "8/12"
 attacchi:
   - name: "Artigli"
-    desc: "**+1** | Ravvicinata | **1d8+1** fisico"
+    desc: "**+1** | Mischia | **1d8+1** fisico"
 tratti:
   - name: "Signore del Vento"
     desc: "*- Passiva:* Mentre l'Atototl è in volo, gli attacchi contro di esso vengono effettuati con svantaggio."

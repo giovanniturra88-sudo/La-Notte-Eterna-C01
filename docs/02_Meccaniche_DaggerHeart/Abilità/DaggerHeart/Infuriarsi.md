@@ -1,7 +1,7 @@
 ---
 type: Abilità
 Livello: 6
-Dominio: "[[Lama]]"
+Dominio: "[[Lame]]"
 Costo di Richiamo: 1
 Tipologia Carta: "[[Abilità]]"
 Titolo Inglese: Rage Up

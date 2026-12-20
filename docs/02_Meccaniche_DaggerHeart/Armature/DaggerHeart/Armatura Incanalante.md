@@ -3,15 +3,18 @@ type:
   - "[[Armatura]]"
 alias: ["Armatura Incanalante"]
 Titolo Inglese: Channeling Armor
+tier: 4
+soglie: 13 / 36
+punteggio_armatura: 5
 ---
 
 # Armatura Incanalante
 
-**_Grado 4_** _Armatura_
+**_Rango 4_** _Armatura_
 
 - **Soglie di Danno Base:** 13 / 36
 - **Punteggio di Armatura Base:** 5
 
 ### TRATTO DELL'ARMATURA
 
-**_Canalizzazione:_** +1 ai tiri per lanciare incantesimi
+**_Incanalante:_** +1 ai tiri per lanciare incantesimi

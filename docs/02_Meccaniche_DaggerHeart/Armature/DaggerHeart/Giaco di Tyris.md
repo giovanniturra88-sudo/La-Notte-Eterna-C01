@@ -3,6 +3,9 @@ type:
   - "[[Armatura]]"
 alias: ["Giaco di Tyris"]
 Titolo Inglese: Tyris Soft Armor
+tier: 2
+soglie: 8 / 18
+punteggio_armatura: 5
 ---
 
 # Giaco di Tyris

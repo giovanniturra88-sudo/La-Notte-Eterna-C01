@@ -14,7 +14,7 @@ Titolo Inglese: Jack-O'-Lantern
 * **Soglie di Danno:** Nessuna
 * **Punti Ferita:** 1 | **Stress:** 1
 * **Attacchi:**
- * **Morsicatura:** +2 | Ravvicinata | 6 fisico
+ * **Morsicatura:** +2 | Mischia | 6 fisico
 * **Tratti e Capacità:**
  * **Seguace (4) - Passiva:** La Lampiona viene sconfitta quando subisce qualsiasi danno. Per ogni 4 danni che un PG infligge alla Lampiona, il PG sconfigge un Seguace aggiuntivo entro portata contro cui l'attacco avrebbe successo.
  * **Attacco di Gruppo - Azione:** Spendere una Paura per scegliere un bersaglio e rendere protagonisti tutte le Lampiona entro distanza Ravvicinata di esso. Quei Seguaci si muovono a distanza Ravvicinata del bersaglio ed effettuano un tiro d'attacco condiviso. In caso di successo, infliggono 6 danni fisici ciascuno. Combina questi danni.
@@ -32,7 +32,7 @@ stress: "1"
 soglia_danni: "Nessuna"
 attacchi:
   - name: "Morsicatura"
-    desc: "**+2** | Ravvicinata | **6** fisico"
+    desc: "**+2** | Mischia | **6** fisico"
 tratti:
   - name: "Seguace (4)"
     desc: "*- Passiva:* La Lampiona viene sconfitta quando subisce qualsiasi danno. Per ogni 4 danni che un PG infligge alla Lampiona, il PG sconfigge un Seguace aggiuntivo entro portata contro cui l'attacco avrebbe successo."

@@ -12,7 +12,7 @@ Titolo Inglese: Perfected Zombie
 * **Soglie di Danno:** 40/70
 * **Punti Ferita:** 9 | **Stress:** 4
 * **Attacchi:**
- * **Ascia Grande:** +4 | Prossima | 4d12+15 fisico
+ * **Ascia Grande:** +4 | Ravvicinata | 4d12+15 fisico
 * **Tratti e Capacità:**
  * **Terrificante - Passiva:** Quando lo Zombie effettua un attacco riuscito, tutti i PG a distanza Lontana perdono una Speranza e tu guadagni una Paura.
  * **Presenza Timorosa - Passiva:** I PG non possono spendere Speranze per usare caratteristiche contro lo Zombie.
@@ -31,7 +31,7 @@ stress: "4"
 soglia_danni: "40/70"
 attacchi:
   - name: "Ascia Grande"
-    desc: "**+4** | Prossima | **4d12+15** fisico"
+    desc: "**+4** | Ravvicinata | **4d12+15** fisico"
 tratti:
   - name: "Terrificante"
     desc: "*- Passiva:* Quando lo Zombie effettua un attacco riuscito, tutti i PG a distanza Lontana perdono una Speranza e tu guadagni una Paura."

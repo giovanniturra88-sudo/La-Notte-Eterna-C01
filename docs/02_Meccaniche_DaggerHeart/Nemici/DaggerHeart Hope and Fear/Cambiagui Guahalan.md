@@ -15,7 +15,7 @@ Titolo Inglese: Guahalan Shifter
 * **Punti Ferita:** 4 | **Stress:** 3
 * **Esperienza:** Cacciatore +2, Trappista +2
 * **Attacchi:**
- * **Clava da Guerra:** +1 | Ravvicinata | 2d8+4 fisico
+ * **Clava da Guerra:** +1 | Mischia | 2d8+4 fisico
 * **Tratti e Capacità:**
  * **Scatenare la Bestia - Azione:** Spendere una Paura per far assumere al Cambiagui una forma più bestiale. Mentre è in questa forma, guadagna un bonus ai tiri d'attacco e sui danni pari al numero di Stress che ha marcato. Inoltre, può muoversi fino a distanza Lontana invece di distanza Ravvicinata prima di compiere un'azione.
  * **Attacco del Branco - Azione:** Marcare uno Stress per effettuare un attacco standard. In caso di successo, l'attacco guadagna un bonus ai danni pari al numero di altri Cambiagui entro distanza Prossima del bersaglio.
@@ -33,7 +33,7 @@ esperienza: "Cacciatore +2, Trappista +2"
 soglia_danni: "9/18"
 attacchi:
   - name: "Clava da Guerra"
-    desc: "**+1** | Ravvicinata | **2d8+4** fisico"
+    desc: "**+1** | Mischia | **2d8+4** fisico"
 tratti:
   - name: "Scatenare la Bestia"
     desc: "*- Azione:* Spendere una Paura per far assumere al Cambiagui una forma più bestiale. Mentre è in questa forma, guadagna un bonus ai tiri d'attacco e sui danni pari al numero di Stress che ha marcato. Inoltre, può muoversi fino a distanza Lontana invece di distanza Ravvicinata prima di compiere un'azione."

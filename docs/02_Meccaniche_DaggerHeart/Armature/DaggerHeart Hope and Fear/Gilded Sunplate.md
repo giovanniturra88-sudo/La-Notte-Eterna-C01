@@ -4,6 +4,8 @@ type:
 alias: ["Piastra Solare Dorata"]
 tier: 2
 Titolo Inglese: Gilded Sunplate
+soglie: 12 / 26
+punteggio_armatura: 5
 ---
 
 # Piastra Solare Dorata

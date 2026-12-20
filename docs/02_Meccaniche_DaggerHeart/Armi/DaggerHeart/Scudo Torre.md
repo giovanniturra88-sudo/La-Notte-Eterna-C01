@@ -1,6 +1,6 @@
 ---
 alias: ["Scudo Torre"]
-categoria: scudo
+categoria: equipaggiamento
 danno: d6
 gittata: mischia
 ingombro: "una mano"

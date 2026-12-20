@@ -1,6 +1,6 @@
 ---
 alias: ["Lama dell'Ego"]
-categoria: arma
+categoria: equipaggiamento
 danno: d12+4
 gittata: mischia
 ingombro: "una mano"
@@ -15,5 +15,5 @@ Titolo Inglese: Ego Blade
 
 ### EFFETTO
 
-**_Arrogante:_** Per utilizzare questa arma, il tuo valore di Presenza deve essere 0 o inferiore.
+**_Sfarzosa:_** Per utilizzare questa arma, il tuo valore di Presenza deve essere 0 o inferiore.
 ---

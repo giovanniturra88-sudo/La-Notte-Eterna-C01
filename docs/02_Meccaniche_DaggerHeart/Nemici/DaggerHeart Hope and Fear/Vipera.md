@@ -15,7 +15,7 @@ Titolo Inglese: Viper
 * **Punti Ferita:** 1 | **Stress:** 1
 * **Esperienza:** Radicato +4
 * **Attacchi:**
- * **Morso:** +3 | Ravvicinata | 1 fisico
+ * **Morso:** +3 | Mischia | 1 fisico
 * **Tratti e Capacità:**
  * **Seguace (4) - Passiva:** La Vipera viene sconfitta quando subisce qualsiasi danno. Per ogni 4 danni che un PG infligge alla Vipera, il PG sconfigge un Seguace aggiuntivo entro la portata contro cui l'attacco avrebbe successo.
  * **Velenosa - Passiva:** Quando la Vipera effettua un attacco standard riuscito, il bersaglio diventa temporaneamente *Avvelenato*. Mentre è *Avvelenato*, il bersaglio deve marcare uno Stress ogni volta che effettua un tiro d'azione.
@@ -34,7 +34,7 @@ esperienza: "Radicato +4"
 soglia_danni: "Nessuna"
 attacchi:
   - name: "Morso"
-    desc: "**+3** | Ravvicinata | **1** fisico"
+    desc: "**+3** | Mischia | **1** fisico"
 tratti:
   - name: "Seguace (4)"
     desc: "*- Passiva:* La Vipera viene sconfitta quando subisce qualsiasi danno. Per ogni 4 danni che un PG infligge alla Vipera, il PG sconfigge un Seguace aggiuntivo entro la portata contro cui l'attacco avrebbe successo."

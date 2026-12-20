@@ -13,7 +13,7 @@ Titolo Inglese: Giant Mosquitoes
 * **Punti Ferita:** 6 | **Stress:** 3
 * **Esperienza:** Camuffamento +2
 * **Attacchi:**
- * **Proboscide:** -2 | Ravvicinata | 1d8+3 fisico
+ * **Proboscide:** -2 | Mischia | 1d8+3 fisico
 * **Tratti e Capacità:**
  * **Orda (1d4+1) - Passiva:** Quando le Zanzare hanno marcato metà o più dei loro PF, il loro attacco standard infligge **1d4+1** danni fisici invece.
  * **Volante - Passiva:** Mentre volano, le Zanzare hanno un bonus di +2 alla loro Difficoltà.
@@ -32,7 +32,7 @@ esperienza: "Camuffamento +2"
 soglia_danni: "5/9"
 attacchi:
   - name: "Proboscide"
-    desc: "**-2** | Ravvicinata | **1d8+3** fisico"
+    desc: "**-2** | Mischia | **1d8+3** fisico"
 tratti:
   - name: "Orda (1d4+1)"
     desc: "*- Passiva:* Quando le Zanzare hanno marcato metà o più dei loro PF, il loro attacco standard infligge 1d4+1 danni fisici invece."

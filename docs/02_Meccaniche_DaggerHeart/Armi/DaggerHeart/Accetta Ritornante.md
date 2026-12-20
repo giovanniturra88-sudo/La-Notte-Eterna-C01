@@ -1,6 +1,6 @@
 ---
 alias: ["Accetta Ritornante"]
-categoria: arma
+categoria: equipaggiamento
 danno: d6+4
 gittata: ravvicinato
 ingombro: "una mano"

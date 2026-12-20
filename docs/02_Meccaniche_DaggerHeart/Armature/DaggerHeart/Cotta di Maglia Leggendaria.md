@@ -3,6 +3,9 @@ type:
   - "[[Armatura]]"
 alias: ["Cotta di Maglia Leggendaria"]
 Titolo Inglese: Legendary Chainmail Armor
+tier: 4
+soglie: 15 / 40
+punteggio_armatura: 7
 ---
 
 # Cotta di Maglia Leggendaria

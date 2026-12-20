@@ -15,7 +15,7 @@ Titolo Inglese: Viscera Sucker
 * **Punti Ferita:** 5 | **Stress:** 3
 * **Esperienza:** Volo +3
 * **Attacchi:**
- * **Unghie Lunghe:** +2 | Ravvicinata | 2d6+7 fisico
+ * **Unghie Lunghe:** +2 | Mischia | 2d6+7 fisico
 * **Tratti e Capacità:**
  * **Unirsi o Morire - Passiva:** La Sanguisuga delle Viscere muore se non ha ricollegato le sue metà superiore e inferiore entro l'alba.
  * **Viscere Intrappolanti - Azione:** Spendere una Paura per far sì che la Sanguisuga delle Viscere si aggrappi a un bersaglio entro distanza Prossima, rendendolo *Trattenuto* finché non ne sfugge con un tiro Forza riuscito (16).
@@ -34,7 +34,7 @@ esperienza: "Volo +3"
 soglia_danni: "16/30"
 attacchi:
   - name: "Unghie Lunghe"
-    desc: "**+2** | Ravvicinata | **2d6+7** fisico"
+    desc: "**+2** | Mischia | **2d6+7** fisico"
 tratti:
   - name: "Unirsi o Morire"
     desc: "*- Passiva:* La Sanguisuga delle Viscere muore se non ha ricollegato le sue metà superiore e inferiore entro l'alba."

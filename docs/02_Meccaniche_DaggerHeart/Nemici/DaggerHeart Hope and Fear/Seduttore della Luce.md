@@ -15,7 +15,7 @@ Titolo Inglese: Lamplight Beguiler
 * **Punti Ferita:** 6 | **Stress:** 5
 * **Esperienza:** Charm +3, Segreti +3
 * **Attacchi:**
- * **Mascelle:** +3 | Ravvicinata | 3d8+2 fisico
+ * **Mascelle:** +3 | Mischia | 3d8+2 fisico
 * **Tratti e Capacità:**
  * **Doppio Pendolo - Azione:** Il grappolo membranoso alla fine dello stelo cefalico del Seduttore può cambiare forma in qualsiasi forma umanoide. Marcare uno Stress per scegliere un PG entro distanza Ravvicinata. Il loro giocatore deve dirti chi il loro PG troverebbe più degno di fiducia. Lo stelo cefalico del Seduttore si trasforma in quella persona e guadagna la capacità di parlare con la sua voce.
  * **Tentare - Azione:** Spendere una Paura per far fare al Seduttore un'offerta allettante a un PG entro distanza Ravvicinata. Il PG deve superare un Tiro Reazione di Presenza (18) o muoversi a distanza Ravvicinata con il Seduttore. Se lo stelo cefalico del Seduttore è trasformato in una persona che il PG troverebbe degna di fiducia, ha lo svantaggio sul tiro reazione.
@@ -34,7 +34,7 @@ esperienza: "Charm +3, Segreti +3"
 soglia_danni: "16/32"
 attacchi:
   - name: "Mascelle"
-    desc: "**+3** | Ravvicinata | **3d8+2** fisico"
+    desc: "**+3** | Mischia | **3d8+2** fisico"
 tratti:
   - name: "Doppio Pendolo"
     desc: "*- Azione:* Il grappolo membranoso alla fine dello stelo cefalico del Seduttore può cambiare forma in qualsiasi forma umanoide. Marcare uno Stress per scegliere un PG entro distanza Ravvicinata. Il loro giocatore deve dirti chi il loro PG troverebbe più degno di fiducia. Lo stelo cefalico del Seduttore si trasforma in quella persona e guadagna la capacità di parlare con la sua voce."

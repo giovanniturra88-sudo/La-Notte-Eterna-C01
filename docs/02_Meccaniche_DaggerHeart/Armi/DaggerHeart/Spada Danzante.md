@@ -1,6 +1,6 @@
 ---
 alias: ["Spada Danzante"]
-categoria: arma
+categoria: equipaggiamento
 danno: d10+4
 gittata: mischia
 ingombro: "due mani"
@@ -15,5 +15,5 @@ Titolo Inglese: Casting Sword
 
 ### EFFETTO
 
-**_Versatile:_** Questa arma può essere utilizzata anche con queste statistiche—Sapere, Lontano, d6+3.
+**_Versatile:_** Questa arma può essere utilizzata anche con queste statistiche—Conoscenza, Lontana, d6+3.
 ---

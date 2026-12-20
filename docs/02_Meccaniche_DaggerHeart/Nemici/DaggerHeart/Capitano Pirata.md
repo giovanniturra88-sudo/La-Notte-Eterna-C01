@@ -13,7 +13,7 @@ Titolo Inglese: Pirate Captain
 * **Punti Ferita:** 7 | **Stress:** 5
 * **Esperienza:** Comandante +2, Marinaio +3
 * **Attacchi:**
- * **Coltello da Pirata:** +4 | Ravvicinata | 1d12+2 fisico
+ * **Coltello da Pirata:** +4 | Mischia | 1d12+2 fisico
 * **Tratti e Capacità:**
  * **Schermitore - Passiva:** Quando il Capitano subisce un attacco che gli fa marcare 2 PF o meno a causa di un'azione a distanza Ravvicinata, l'attaccante deve marcare uno Stress.
  * **Rinforzi - Azione:** Una volta per scena, **marcare uno Stress** per evocare un'Orda di Pirati Predoni, che appare a distanza Lontana.
@@ -33,7 +33,7 @@ esperienza: "Comandante +2, Marinaio +3"
 soglia_danni: "7/14"
 attacchi:
   - name: "Coltello da Pirata"
-    desc: "**+4** | Ravvicinata | **1d12+2** fisico"
+    desc: "**+4** | Mischia | **1d12+2** fisico"
 tratti:
   - name: "Schermitore"
     desc: "*- Passiva:* Quando il Capitano subisce un attacco che gli fa marcare 2 PF o meno a causa di un'azione a distanza Ravvicinata, l'attaccante deve marcare uno Stress."

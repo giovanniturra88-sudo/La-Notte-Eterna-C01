@@ -13,7 +13,7 @@ Titolo Inglese: Pirate Raiders
 * **Punti Ferita:** 4 | **Stress:** 3
 * **Esperienza:** Marinaro +3
 * **Attacchi:**
- * **Coltello da Pirata:** +1 | Ravvicinata | 1d8+2 fisico
+ * **Coltello da Pirata:** +1 | Mischia | 1d8+2 fisico
 * **Tratti e Capacità:**
  * **Orda (1d4+1) - Passiva:** Quando i Pirati Predoni hanno marcato la metà o più dei loro PF, il loro attacco standard infligge **1d4+1** danni fisici invece.
  * **Schermidore - Passiva:** Quando i Pirati Predoni marcano 2 PF o meno da un attacco a distanza Ravvicinata, l'attaccante deve marcare uno Stress.
@@ -31,7 +31,7 @@ esperienza: "Marinaro +3"
 soglia_danni: "5/11"
 attacchi:
   - name: "Coltello da Pirata"
-    desc: "**+1** | Ravvicinata | **1d8+2** fisico"
+    desc: "**+1** | Mischia | **1d8+2** fisico"
 tratti:
   - name: "Orda (1d4+1)"
     desc: "*- Passiva:* Quando i Pirati Predoni hanno marcato la metà o più dei loro PF, il loro attacco standard infligge 1d4+1 danni fisici invece."

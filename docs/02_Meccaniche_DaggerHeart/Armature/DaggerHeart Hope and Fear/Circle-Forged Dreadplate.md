@@ -4,6 +4,8 @@ type:
 alias: ["Corazza del Terrore Forgiata nel Cerchio"]
 tier: 4
 Titolo Inglese: Circle-Forged Dreadplate
+soglie: 14 / 38
+punteggio_armatura: 6
 ---
 
 # Corazza del Terrore Forgiata nel Cerchio

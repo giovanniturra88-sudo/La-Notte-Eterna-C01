@@ -1,5 +1,5 @@
 ---
-type: Abilità
+type: Incantesimo
 Livello: 6
 Dominio: "[[Splendore]]"
 Costo di Richiamo: 2

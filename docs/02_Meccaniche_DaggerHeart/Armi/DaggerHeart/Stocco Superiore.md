@@ -15,5 +15,5 @@ Titolo Inglese: Advanced Rapier
 
 ### EFFETTO
 
-**_Veloce:_** Quando esegui un attacco, puoi marcare uno Stress per prendere come bersaglio un'altra creatura entro portata.
+**_Rapido:_** Quando esegui un attacco, puoi marcare uno Stress per prendere come bersaglio un'altra creatura entro portata.
 ---

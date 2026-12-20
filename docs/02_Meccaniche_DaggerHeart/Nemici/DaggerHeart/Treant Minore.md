@@ -12,7 +12,7 @@ Titolo Inglese: Minor Treant
 * **Soglie di Danno:** Nessuna
 * **Punti Ferita:** 1 | **Stress:** 1
 * **Attacchi:**
- * **Ramo Artigliato:** -2 | Ravvicinata | 4 fisico
+ * **Ramo Artigliato:** -2 | Mischia | 4 fisico
 * **Tratti e Capacità:**
  * **Seguace (5) - Passiva:** Il Pastore di Alberi viene sconfitto quando subisce qualsiasi danno. Per ogni 5 danni che un PG infligge al Pastore di Alberi, sconfiggi un Seguace aggiuntivo entro portata dell'attacco che avrebbe avuto successo.
  * **Attacco di Gruppo - Azione:** **Spendere una Paura** per scegliere un bersaglio e rendere protagonisti tutti i Piccoli Pastori di Alberi a distanza Ravvicinata. Quei Seguaci si muovono a distanza Ravvicinata del bersaglio ed effettuano un solo tiro d'attacco condiviso. In caso di successo, infliggono 4 danni fisici ciascuno. Combina i danni.
@@ -29,7 +29,7 @@ stress: "1"
 soglia_danni: "Nessuna"
 attacchi:
   - name: "Ramo Artigliato"
-    desc: "**-2** | Ravvicinata | **4** fisico"
+    desc: "**-2** | Mischia | **4** fisico"
 tratti:
   - name: "Seguace (5)"
     desc: "*- Passiva:* Il Pastore di Alberi viene sconfitto quando subisce qualsiasi danno. Per ogni 5 danni che un PG infligge al Pastore di Alberi, sconfiggi un Seguace aggiuntivo entro portata dell'attacco che avrebbe avuto successo."

@@ -15,7 +15,7 @@ Titolo Inglese: Octopus
 * **Punti Ferita:** 2 | **Stress:** 3
 * **Esperienza:** Agilità +3, Acqua +3
 * **Attacchi:**
- * **Becco:** -1 | Ravvicinata | 1d6 fisico
+ * **Becco:** -1 | Mischia | 1d6 fisico
 * **Tratti e Capacità:**
  * **Aggancio - Azione:** Effettua un tiro d'attacco contro un bersaglio entro distanza Ravvicinata. In caso di successo, il bersaglio diventa *Trattenuto* e *Vulnerabile* finché non si libera con un Tiro Forza riuscito.
  * **Sputare Inchiostro - Azione:** Marcare uno Stress per far sputare inchiostro al Polpo. Sulla terraferma, l'inchiostro copre il terreno entro distanza Prossima. Ogni creatura che si muove attraverso quell'area deve superare un Tiro Reazione di Agilità o scivolare e cadere, diventando *Vulnerabile* finché non esce dall'area. Se questo tratto è usato mentre il Polpo è sott'acqua, crea invece una nube di oscurità che riempie un'area entro distanza Prossima e blocca la linea di vista.
@@ -33,7 +33,7 @@ esperienza: "Agilità +3, Acqua +3"
 soglia_danni: "3/Nessuna"
 attacchi:
   - name: "Becco"
-    desc: "**-1** | Ravvicinata | **1d6** fisico"
+    desc: "**-1** | Mischia | **1d6** fisico"
 tratti:
   - name: "Aggancio"
     desc: "*- Azione:* Effettua un tiro d'attacco contro un bersaglio entro distanza Ravvicinata. In caso di successo, il bersaglio diventa *Trattenuto* e *Vulnerabile* finché non si libera con un Tiro Forza riuscito."

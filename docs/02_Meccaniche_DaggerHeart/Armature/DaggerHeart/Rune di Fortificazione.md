@@ -3,15 +3,18 @@ type:
   - "[[Armatura]]"
 alias: ["Rune di Fortificazione"]
 Titolo Inglese: Runes of Fortification
+tier: 3
+soglie: 17 / 43
+punteggio_armatura: 6
 ---
 
 # Rune di Fortificazione
 
-**_Grado 3_** _Armatura_
+**_Rango 3_** _Armatura_
 
 - **Soglie di Danno:** 17 / 43
 - **Punteggio di Armatura:** 6
 
 ### TRATTO DELL'ARMATURA
 
-**_Doloroso:_** Ogni volta che marchi uno Slot dell'Armatura, devi marcare un punto di Stress.
+**_Dolorose:_** Ogni volta che marchi una Casella Armatura, devi marcare un punto di Stress.

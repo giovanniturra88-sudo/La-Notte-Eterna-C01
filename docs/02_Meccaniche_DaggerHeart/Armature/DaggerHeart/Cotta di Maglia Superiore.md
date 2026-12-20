@@ -3,6 +3,9 @@ type:
   - "[[Armatura]]"
 alias: ["Cotta di Maglia Superiore"]
 Titolo Inglese: Advanced Chainmail Armor
+tier: 3
+soglie: 13 / 31
+punteggio_armatura: 6
 ---
 
 # Cotta di Maglia Superiore

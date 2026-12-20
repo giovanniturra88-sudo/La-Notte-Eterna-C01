@@ -15,7 +15,7 @@ Titolo Inglese: Scarecrow
 * **Punti Ferita:** 4 | **Stress:** 3
 * **Esperienza:** Uccelli +2, Campi +2
 * **Attacchi:**
- * **Falce:** +1 | Ravvicinata | 2d6+1 fisico
+ * **Falce:** +1 | Mischia | 2d6+1 fisico
 * **Tratti e Capacità:**
  * **Fatto di Paglia - Passiva:** Lo Spaventapasseri ha resistenza ai danni fisici ma subisce il doppio dei danni magici da fuoco.
  * **Visione del Terrore - Azione:** Spendere una Paura per far fissare lo Spaventapasseri a un PG entro distanza Prossima, infliggendo 2d8 danni magici e rendendolo *Vulnerabile* finché non tira con Speranza.
@@ -33,7 +33,7 @@ esperienza: "Uccelli +2, Campi +2"
 soglia_danni: "7/15"
 attacchi:
   - name: "Falce"
-    desc: "**+1** | Ravvicinata | **2d6+1** fisico"
+    desc: "**+1** | Mischia | **2d6+1** fisico"
 tratti:
   - name: "Fatto di Paglia"
     desc: "*- Passiva:* Lo Spaventapasseri ha resistenza ai danni fisici ma subisce il doppio dei danni magici da fuoco."

@@ -4,6 +4,8 @@ type:
 alias: ["Corazza Laminare Divina"]
 tier: 4
 Titolo Inglese: Godbound Laminar
+soglie: 13 / 36
+punteggio_armatura: 6
 ---
 
 # Corazza Laminare Divina

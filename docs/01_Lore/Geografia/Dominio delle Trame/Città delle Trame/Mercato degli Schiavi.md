@@ -14,5 +14,5 @@ Il mercato degli schiavi dista appena un centinaio di metri dal Cancello. Ogni a
 | Maschio/Femmina [[Karevi]]       | Riserva di Sangue, Scriba, Servo                      | 200 mo |
 | Maschio/Femmina umano | Riserva di Sangue, Lavoratore                         | 75 mo  |
 Se lo schiavo è anziano o malato, il suo prezzo di partenza può ridursi notevolmente.
-Quando un [[hjilaki]] acquista uno schiavo, provvede subito a dominarne la mente come misura preventiva, ma soprattutto per ottenere un’obbedienza totale.
+Quando un [[Hjilaki]] acquista uno schiavo, provvede subito a dominarne la mente come misura preventiva, ma soprattutto per ottenere un’obbedienza totale.
 Al Mercato degli Schiavi si vendono anche quei beni di lusso che i vampiri apprezzano tanto. I vampiri sono soliti condurre i propri affari senza scendere dalla carrozza. 

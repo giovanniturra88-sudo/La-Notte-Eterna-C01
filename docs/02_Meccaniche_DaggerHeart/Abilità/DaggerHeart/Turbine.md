@@ -1,7 +1,7 @@
 ---
 type: Abilità
 Livello: 1
-Dominio: "[[Lama]]"
+Dominio: "[[Lame]]"
 Costo di Richiamo: 0
 Tipologia Carta: "[[Abilità]]"
 Titolo Inglese: Whirlwind

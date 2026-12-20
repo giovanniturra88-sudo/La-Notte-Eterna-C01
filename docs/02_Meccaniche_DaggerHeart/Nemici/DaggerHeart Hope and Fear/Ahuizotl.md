@@ -13,7 +13,7 @@ Titolo Inglese: Ahuizotl
 * **Punti Ferita:** 4 | **Stress:** 3
 * **Esperienza:** Furtività +2, Nuoto +2
 * **Attacchi:**
- * **Morso:** +2 | Ravvicinata | 1d6+2 fisico
+ * **Morso:** +2 | Mischia | 1d6+2 fisico
 * **Tratti e Capacità:**
  * **Attaccante Acquatico - Passiva:** Quando l'Ahuizotl attacca dall'acqua, ha vantaggio sull'attacco e infligge 1d6 danni aggiuntivi.
  * **Schiaffo della Coda - Azione:** Marca uno Stress per effettuare un attacco contro un bersaglio entro distanza Prossima. In caso di successo, infliggi 1d8+2 danni fisici.
@@ -32,7 +32,7 @@ esperienza: "Furtività +2, Nuoto +2"
 soglia_danni: "5/9"
 attacchi:
   - name: "Morso"
-    desc: "**+2** | Ravvicinata | **1d6+2** fisico"
+    desc: "**+2** | Mischia | **1d6+2** fisico"
 tratti:
   - name: "Attaccante Acquatico"
     desc: "*- Passiva:* Quando l'Ahuizotl attacca dall'acqua, ha vantaggio sull'attacco e infligge 1d6 danni aggiuntivi."

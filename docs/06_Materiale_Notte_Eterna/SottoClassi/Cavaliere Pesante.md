@@ -4,7 +4,7 @@ classe:
   - "[[Guardiano]]"
 Dominio:
   - "[[Valore]]"
-  - "[[Lama]]"
+  - "[[Lame]]"
 tratto_incantatore:
 source: La Notte Eterna
 status: Da verificare

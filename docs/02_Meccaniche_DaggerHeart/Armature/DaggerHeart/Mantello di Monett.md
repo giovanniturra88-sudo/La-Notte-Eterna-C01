@@ -3,6 +3,9 @@ type:
   - "[[Armatura]]"
 alias: ["Mantello di Monett"]
 Titolo Inglese: Monett's Cloak
+tier: 3
+soglie: 16 / 39
+punteggio_armatura: 6
 ---
 
 # Mantello di Monett
@@ -14,4 +17,4 @@ Titolo Inglese: Monett's Cloak
 
 ### TRATTO DELL'ARMATURA
 
-**_Magia:_** Non puoi marcare alcuno Slot dell'Armatura per ridurre i danni fisici.
+**_Magico:_** Non puoi marcare alcuna Casella Armatura per ridurre i danni fisici.

@@ -15,7 +15,7 @@ Titolo Inglese: Entombed Skin Beetles
 * **Punti Ferita:** 5 | **Stress:** 3
 * **Esperienza:** Tombe +3
 * **Attacchi:**
- * **Pinze:** +0 | Ravvicinata | 2d8+2 fisico
+ * **Pinze:** +0 | Mischia | 2d8+2 fisico
 * **Tratti e Capacità:**
  * **Orda (2d4+1) - Passiva:** Quando gli Scarabei hanno marcato metà o più dei loro PF, il loro attacco standard infligge 2d4+1 danni fisici.
  * **Omofago - Azione:** Marcare un PF per far infossare 5 Scarabei sotto la pelle di un PG entro distanza Ravvicinata, costringendolo a marcare uno Stress e *Infettandolo*. Mentre è *Infettato*, il bersaglio subisce 6 danni fisici diretti ogni volta che tira con Paura. Questa condizione viene rimossa quando il PG rimuove un PF o uno Stress.
@@ -34,7 +34,7 @@ esperienza: "Tombe +3"
 soglia_danni: "10/20"
 attacchi:
   - name: "Pinze"
-    desc: "**+0** | Ravvicinata | **2d8+2** fisico"
+    desc: "**+0** | Mischia | **2d8+2** fisico"
 tratti:
   - name: "Orda (2d4+1)"
     desc: "*- Passiva:* Quando gli Scarabei hanno marcato metà o più dei loro PF, il loro attacco standard infligge 2d4+1 danni fisici."

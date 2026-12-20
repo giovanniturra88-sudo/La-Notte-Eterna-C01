@@ -4,6 +4,8 @@ type:
 alias: ["Corazza Brigandina Leggendaria"]
 tier: 4
 Titolo Inglese: Legendary Brigandine Armor
+soglie: 13 / 35
+punteggio_armatura: 6
 ---
 
 # Corazza Brigandina Leggendaria

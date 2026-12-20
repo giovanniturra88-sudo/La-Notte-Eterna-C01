@@ -15,7 +15,7 @@ I ranger sono cacciatori provetti e maestri della sopravvivenza nelle terre selv
 - **EVASIONE INIZIALE -** 12
 - **PUNTI FERITA INIZIALI -** 6
 - **TRATTI SUGGERITI -** +2 Agilità, +0 Forza, +1 Astuzia, +1 Istinto, -1 Presenza, +0 Conoscenza
-- **ARMA PRIMARIA SUGGERITA -** Arco Corto (Agilità Lontano, d6+3 fisici, Due Mani)
+- **ARMA PRIMARIA SUGGERITA -** Arco Corto (Agilità Lontana, d6+3 fisici, Due Mani)
 - **ARMATURA SUGGERITA -** Corazza di Cuoio (Soglie 6/13, Punteggio di Armatura 3)
 - **OGGETTI DI CLASSE -** Un trofeo della tua prima uccisione o una bussola apparentemente rotta
 ---

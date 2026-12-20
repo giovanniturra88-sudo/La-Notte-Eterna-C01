@@ -13,7 +13,7 @@ Titolo Inglese: Tangle Bramble Swarm
 * **Punti Ferita:** 6 | **Stress:** 3
 * **Esperienza:** Camuffamento +2
 * **Attacchi:**
- * **Rami:** +0 | Ravvicinata | 1d6+3 fisico
+ * **Rami:** +0 | Mischia | 1d6+3 fisico
 * **Tratti e Capacità:**
  * **Orda (1d4+2) - Passiva:** Quando lo Sciame ha marcato metà o più dei suoi PF, il loro attacco standard infligge **1d4+2** danni fisici invece.
  * **Schiacciamento - Azione:** **Marcare uno Stress** per infliggere **2d6+8** danni fisici diretti a un bersaglio con 3 o più gettoni di rovine.
@@ -32,7 +32,7 @@ esperienza: "Camuffamento +2"
 soglia_danni: "6/11"
 attacchi:
   - name: "Rami"
-    desc: "**+0** | Ravvicinata | **1d6+3** fisico"
+    desc: "**+0** | Mischia | **1d6+3** fisico"
 tratti:
   - name: "Orda (1d4+2)"
     desc: "*- Passiva:* Quando lo Sciame ha marcato metà o più dei suoi PF, il loro attacco standard infligge 1d4+2 danni fisici invece."

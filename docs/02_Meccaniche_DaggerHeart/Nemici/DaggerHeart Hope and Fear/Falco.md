@@ -15,7 +15,7 @@ Titolo Inglese: Falcon
 * **Punti Ferita:** 3 | **Stress:** 3
 * **Esperienza:** Senso Acuto +4, Volo +3
 * **Attacchi:**
- * **Artigli:** +2 | Ravvicinata | 1d6+1 fisico
+ * **Artigli:** +2 | Mischia | 1d6+1 fisico
 * **Tratti e Capacità:**
  * **Volatile Agile - Passiva:** Mentre è in volo, il Falco guadagna un bonus di +3 alla sua Difficoltà.
  * **Tuffo - Azione:** Marcare uno Stress per effettuare un attacco standard contro un bersaglio dall'alto. Il Falco guadagna un bonus di +2 ai tiri d'attacco e di danno.
@@ -33,7 +33,7 @@ esperienza: "Senso Acuto +4, Volo +3"
 soglia_danni: "5/8"
 attacchi:
   - name: "Artigli"
-    desc: "**+2** | Ravvicinata | **1d6+1** fisico"
+    desc: "**+2** | Mischia | **1d6+1** fisico"
 tratti:
   - name: "Volatile Agile"
     desc: "*- Passiva:* Mentre è in volo, il Falco guadagna un bonus di +3 alla sua Difficoltà."

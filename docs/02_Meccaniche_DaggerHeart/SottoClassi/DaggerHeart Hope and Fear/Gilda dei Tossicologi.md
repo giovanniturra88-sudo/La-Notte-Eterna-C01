@@ -4,7 +4,7 @@ classe:
   - "[[Assassin]]"
 source: DaggerHeart Hope and Fear
 Dominio:
-  - "[[Lama]]"
+  - "[[Lame]]"
   - "[[Mezzanotte]]"
 tratto_incantatore: Conoscenza
 Titolo Inglese: Poisoners Guild

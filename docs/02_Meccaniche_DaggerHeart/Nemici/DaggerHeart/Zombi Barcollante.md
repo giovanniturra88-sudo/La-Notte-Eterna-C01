@@ -12,7 +12,7 @@ Titolo Inglese: Shambling Zombie
 * **Soglie di Danno:** 4/6
 * **Punti Ferita:** 4 | **Stress:** 1
 * **Attacchi:**
- * **Morso:** +0 | Ravvicinata | 1d6+1 fisico
+ * **Morso:** +0 | Mischia | 1d6+1 fisico
 * **Tratti e Capacità:**
  * **Troppi da Gestire - Passiva:** Quando lo Zombie è a distanza Ravvicinata di una creatura e almeno un altro Zombie è a distanza Ravvicinata, tutti gli attacchi contro quella creatura hanno vantaggio.
  * **Orribile - Passiva:** Chi marca PF dagli attacchi dello Zombie deve marcare anche uno Stress.
@@ -29,7 +29,7 @@ stress: "1"
 soglia_danni: "4/6"
 attacchi:
   - name: "Morso"
-    desc: "**+0** | Ravvicinata | **1d6+1** fisico"
+    desc: "**+0** | Mischia | **1d6+1** fisico"
 tratti:
   - name: "Troppi da Gestire"
     desc: "*- Passiva:* Quando lo Zombie è a distanza Ravvicinata di una creatura e almeno un altro Zombie è a distanza Ravvicinata, tutti gli attacchi contro quella creatura hanno vantaggio."

@@ -15,5 +15,5 @@ Titolo Inglese: Ghostblade
 
 ### EFFETTO
 
-**_Sovrannaturale:_** Quando realizzi un attacco con successo, puoi scegliere di infliggere danno fisico o magico.
+**_Ultraterreno:_** Quando realizzi un attacco con successo, puoi scegliere di infliggere danno fisico o magico.
 ---

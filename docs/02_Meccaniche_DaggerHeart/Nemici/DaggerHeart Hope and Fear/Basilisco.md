@@ -14,7 +14,7 @@ Titolo Inglese: Basilisk
 * **Soglie di Danno:** 8/19
 * **Punti Ferita:** 4 | **Stress:** 4
 * **Attacchi:**
- * **Mascelle e Artigli:** +1 | Ravvicinata | 2d6+4 fisico
+ * **Mascelle e Artigli:** +1 | Mischia | 2d6+4 fisico
 * **Tratti e Capacità:**
  * **Petrificare - Azione:** Spendere una Paura per costringere un PG entro distanza Lontana a effettuare un Tiro Reazione d'Istinto. In caso di successo, il bersaglio marca uno Stress. In caso di fallimento, il bersaglio diventa Rigido. Se il bersaglio è già Rigido, diventa Petrificato. Mentre è Rigido, il PG deve marcare uno Stress ogni volta che agisce, finché non effettua un riposo o il Basilisco non viene sconfitto. Mentre è Petrificato, il PG non può agire. La condizione Petrificato può essere rimossa solo applicando la saliva del Basilisco sul bersaglio.
  * **CRONCH! - Azione:** Marcare uno Stress per far mordere al Basilisco un PG Petrificato entro distanza Ravvicinata. Il bersaglio deve effettuare una Mossa finale.
@@ -31,7 +31,7 @@ stress: "4"
 soglia_danni: "8/19"
 attacchi:
   - name: "Mascelle e Artigli"
-    desc: "**+1** | Ravvicinata | **2d6+4** fisico"
+    desc: "**+1** | Mischia | **2d6+4** fisico"
 capacita_speciali:
   - name: "Petrificare"
     desc: "*- Azione:* Spendere una Paura per costringere un PG entro distanza Lontana a effettuare un Tiro Reazione d'Istinto. In caso di successo, il bersaglio marca uno Stress. In caso di fallimento, il bersaglio diventa Rigido. Se il bersaglio è già Rigido, diventa Petrificato. Mentre è Rigido, il PG deve marcare uno Stress ogni volta che agisce, finché non effettua un riposo o il Basilisco non viene sconfitto. Mentre è Petrificato, il PG non può agire. La condizione Petrificato può essere rimossa solo applicando la saliva del Basilisco sul bersaglio."

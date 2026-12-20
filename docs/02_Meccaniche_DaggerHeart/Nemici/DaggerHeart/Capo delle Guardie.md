@@ -13,7 +13,7 @@ Titolo Inglese: Head Guard
 * **Punti Ferita:** 7 | **Stress:** 3
 * **Esperienza:** Comandante +2, Conoscenza Locale +2
 * **Attacchi:**
- * **Mazza:** +4 | Ravvicinata | 1d10+4 fisico
+ * **Mazza:** +4 | Mischia | 1d10+4 fisico
 * **Tratti e Capacità:**
  * **Riunisci Guardie - Azione:** **Spendere 2 Paure** per rendere protagonista il Capo delle Guardie e fino a **2d4** alleati entro distanza Lontana.
  * **Al Mio Segnale - Reazione: Conto alla Rovescia (5):** Quando il Capo delle Guardie diventa protagonista per la prima volta, attiva il conto alla rovescia. Si riduce quando un PG effettua un tiro d'attacco. Quando scatta, tutte le Guardie Arciere entro distanza Lontana effettuano un attacco standard con vantaggio contro il bersaglio più vicino entro la loro portata. Se uno o più attacchi hanno successo sullo stesso bersaglio, combina i danni.
@@ -32,7 +32,7 @@ esperienza: "Comandante +2, Conoscenza Locale +2"
 soglia_danni: "7/13"
 attacchi:
   - name: "Mazza"
-    desc: "**+4** | Ravvicinata | **1d10+4** fisico"
+    desc: "**+4** | Mischia | **1d10+4** fisico"
 capacita_speciali:
   - name: "Riunisci Guardie"
     desc: "*- Azione:* Spendere 2 Paure per rendere protagonista il Capo delle Guardie e fino a 2d4 alleati entro distanza Lontana."

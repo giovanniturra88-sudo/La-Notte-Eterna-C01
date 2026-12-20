@@ -1,6 +1,6 @@
 ---
 alias: ["Scudo Rotella Superiore"]
-categoria: scudo
+categoria: equipaggiamento
 danno: d4+4
 gittata: mischia
 ingombro: "una mano"
@@ -15,5 +15,5 @@ Titolo Inglese: Advanced Round Shield
 
 ### EFFETTO
 
-**_Protettivo:_** +3 al Punteggio di Armatura
+**_Protettore:_** +3 al Punteggio di Armatura
 ---

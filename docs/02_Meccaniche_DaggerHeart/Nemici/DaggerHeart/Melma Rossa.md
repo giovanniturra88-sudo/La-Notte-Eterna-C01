@@ -13,7 +13,7 @@ Titolo Inglese: Red Ooze
 * **Punti Ferita:** 5 | **Stress:** 3
 * **Esperienza:** Camuffamento +3
 * **Attacchi:**
- * **Appendice Melma:** +1 | Ravvicinata | 1d8+3 magico
+ * **Appendice Melma:** +1 | Mischia | 1d8+3 magico
 * **Tratti e Capacità:**
  * **Fuoco Strisciante - Passiva:** La Melma può muoversi solo entro distanza Prossima, come movimento normale. Accende in fiamme qualsiasi oggetto infiammabile che tocca.
  * **Accendi - Azione:** Effettua un attacco contro un bersaglio a distanza Prossima. In caso di successo, il bersaglio subisce **1d8** danni magici e viene _Acceso_ fino a quando non viene estinto con un successo in un Tiro Astuzia (14). Mentre è _Acceso_, il bersaglio subisce **1d4** danni magici ogni volta che effettua un tiro d'azione.
@@ -32,7 +32,7 @@ esperienza: "Camuffamento +3"
 soglia_danni: "6/11"
 attacchi:
   - name: "Appendice Melma"
-    desc: "**+1** | Ravvicinata | **1d8+3** magico"
+    desc: "**+1** | Mischia | **1d8+3** magico"
 tratti:
   - name: "Fuoco Strisciante"
     desc: "*- Passiva:* La Melma può muoversi solo entro distanza Prossima, come movimento normale. Accende in fiamme qualsiasi oggetto infiammabile che tocca."

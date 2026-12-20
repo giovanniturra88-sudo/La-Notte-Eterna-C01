@@ -1,6 +1,6 @@
 ---
 alias: ["Spada Corta"]
-categoria: arma
+categoria: equipaggiamento
 danno: d8
 gittata: mischia
 ingombro: "una mano"

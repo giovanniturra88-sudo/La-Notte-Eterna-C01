@@ -12,7 +12,7 @@ Titolo Inglese: Tiny Red Ooze
 * **Soglie di Danno:** 5/Nessuna
 * **Punti Ferita:** 2 | **Stress:** 1
 * **Attacchi:**
- * **Appendice Melma:** -1 | Ravvicinata | 1d4+2 magico
+ * **Appendice Melma:** -1 | Mischia | 1d4+2 magico
 * **Tratti e Capacità:**
  * **Ustionante - Reazione:** Quando una creatura a distanza Ravvicinata infligge danni alla Melma, essa subisce **1d6** danni magici diretti.
 
@@ -28,7 +28,7 @@ stress: "1"
 soglia_danni: "5/Nessuna"
 attacchi:
   - name: "Appendice Melma"
-    desc: "**-1** | Ravvicinata | **1d4+2** magico"
+    desc: "**-1** | Mischia | **1d4+2** magico"
 capacita_speciali:
   - name: "Ustionante"
     desc: "*- Reazione:* Quando una creatura a distanza Ravvicinata infligge danni alla Melma, essa subisce 1d6 danni magici diretti."

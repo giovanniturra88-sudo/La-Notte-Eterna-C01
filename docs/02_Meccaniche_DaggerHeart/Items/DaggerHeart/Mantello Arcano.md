@@ -8,4 +8,4 @@ Titolo Inglese: Arcane Cloak
 
 **_Item_**
 
-Una creatura con il tratto Incantesimo che indossa questo mantello può regolare colore, consistenza e dimensioni a piacimento.
+Una creatura con tratto da Incantatore che indossa questo mantello può modificarne il colore, la consistenza e le dimensioni a piacimento.

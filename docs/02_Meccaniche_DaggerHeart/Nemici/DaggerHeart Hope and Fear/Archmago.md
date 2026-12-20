@@ -15,7 +15,7 @@ Titolo Inglese: Archmage
 * **Punti Ferita:** 5 | **Stress:** 8
 * **Esperienza:** Esoterica +4
 * **Attacchi:**
- * **Grande Bastone dell'Archmago:** +5 | Lontano | 3d10 magico
+ * **Grande Bastone dell'Archmago:** +5 | Lontana | 3d10 magico
 * **Tratti e Capacità:**
  * **Inesorabile (3) - Passiva:** L'Archmago può diventare protagonista fino a tre volte per turno del GM. Spendere Paura come di consueto per renderlo protagonista.
  * **Aegis Orbitante - Passiva:** Quando l'Archmago appare, evoca sei dischi di energia magica che orbitano attorno a lui. Posiziona un Dado di Aegis d6 su questa scheda con il valore 6 rivolto verso l'alto. Quando un PG effettua un attacco riuscito contro l'Archmago, tira un d6. Se il risultato è uguale o inferiore al valore del Dado di Aegis, riduci il Dado di Aegis e ignora i danni. Un PG può effettuare un Tiro Conoscenza per ridurre il Dado di Aegis di 1 in caso di successo o di 2 in caso di successo con Speranza.
@@ -36,7 +36,7 @@ esperienza: "Esoterica +4"
 soglia_danni: "24/45"
 attacchi:
   - name: "Grande Bastone dell'Archmago"
-    desc: "**+5** | Lontano | **3d10** magico"
+    desc: "**+5** | Lontana | **3d10** magico"
 tratti:
   - name: "Inesorabile (3)"
     desc: "*- Passiva:* L'Archmago può diventare protagonista fino a tre volte per turno del GM. Spendere Paura come di consueto per renderlo protagonista."

@@ -15,5 +15,5 @@ Titolo Inglese: Fusion Gloves
 
 ### EFFETTO
 
-**_Legame:_** Ottieni un bonus ai tuoi tiri di danno pari al tuo livello.
+**_Doppio Colpo:_** Ottieni un bonus ai tuoi tiri di danno pari al tuo livello.
 ---

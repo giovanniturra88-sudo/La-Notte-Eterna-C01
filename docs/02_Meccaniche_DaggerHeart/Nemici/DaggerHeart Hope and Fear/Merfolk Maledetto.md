@@ -15,7 +15,7 @@ Titolo Inglese: Cursed Merfolk
 * **Punti Ferita:** 5 | **Stress:** 4
 * **Esperienza:** Acquatico +3
 * **Attacchi:**
- * **Tridente Catene:** +3 | Lontano | 3d6 fisico
+ * **Tridente Catene:** +3 | Lontana | 3d6 fisico
 * **Tratti e Capacità:**
  * **Coda di Pesce - Passiva:** Il Merfolk è *Vulnerabile* fuori dall'acqua.
  * **Agguato di Gruppo - Passiva:** Il Merfolk guadagna un bonus di +2 ai tiri d'attacco contro bersagli entro distanza Ravvicinata di uno o più alleati.
@@ -34,7 +34,7 @@ esperienza: "Acquatico +3"
 soglia_danni: "18/35"
 attacchi:
   - name: "Tridente Catene"
-    desc: "**+3** | Lontano | **3d6** fisico"
+    desc: "**+3** | Lontana | **3d6** fisico"
 tratti:
   - name: "Coda di Pesce"
     desc: "*- Passiva:* Il Merfolk è *Vulnerabile* fuori dall'acqua."

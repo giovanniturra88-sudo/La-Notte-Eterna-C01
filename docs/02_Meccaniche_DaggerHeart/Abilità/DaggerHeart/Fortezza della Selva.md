@@ -1,5 +1,5 @@
 ---
-type: Abilità
+type: Incantesimo
 Livello: 5
 Dominio: "[[Saggezza]]"
 Costo di Richiamo: 1

@@ -13,7 +13,7 @@ Titolo Inglese: Cryptimoth
 * **Punti Ferita:** 5 | **Stress:** 3
 * **Esperienza:** Presagi Scuri +3
 * **Attacchi:**
- * **Artigli:** +2 | Ravvicinata | 3d8+5 fisico
+ * **Artigli:** +2 | Mischia | 3d8+5 fisico
 * **Tratti e Capacità:**
  * **Terrificante - Passiva:** Quando la Cryptimoth effettua un attacco riuscito, tutti i PG entro distanza Ravvicinata perdono una Speranza, e guadagni una Paura.
  * **Urlo Psicico - Azione:** Spendere 2 Paure per far scatenare alla Cryptimoth un'esplosione di energia psicica che fa subire a ogni PG entro distanza Lontana visioni del loro terrificante destino. Ogni bersaglio deve effettuare un Tiro Reazione di Intuizione (16). I bersagli che falliscono subiscono 3d8 danni magici diretti e diventano *Vulnerabili* finché non effettuano il prossimo riposo. I bersagli che riescono devono marcare uno Stress o subire la metà dei danni.
@@ -33,7 +33,7 @@ esperienza: "Presagi Scuri +3"
 soglia_danni: "16/30"
 attacchi:
   - name: "Artigli"
-    desc: "**+2** | Ravvicinata | **3d8+5** fisico"
+    desc: "**+2** | Mischia | **3d8+5** fisico"
 tratti:
   - name: "Terrificante"
     desc: "*- Passiva:* Quando la Cryptimoth effettua un attacco riuscito, tutti i PG entro distanza Ravvicinata perdono una Speranza, e guadagni una Paura."

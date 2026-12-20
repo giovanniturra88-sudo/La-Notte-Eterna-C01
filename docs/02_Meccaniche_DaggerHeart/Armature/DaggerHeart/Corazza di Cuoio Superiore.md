@@ -3,6 +3,9 @@ type:
   - "[[Armatura]]"
 alias: ["Corazza di Cuoio Superiore"]
 Titolo Inglese: Advanced Leather Armor
+tier: 3
+soglie: 11 / 27
+punteggio_armatura: 5
 ---
 
 # Corazza di Cuoio Superiore

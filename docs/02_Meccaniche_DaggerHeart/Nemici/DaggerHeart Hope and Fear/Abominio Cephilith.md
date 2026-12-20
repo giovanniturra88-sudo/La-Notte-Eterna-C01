@@ -15,7 +15,7 @@ Titolo Inglese: Cephilith Abomination
 * **Punti Ferita:** 7 | **Stress:** 5
 * **Esperienza:** Bruto +3
 * **Attacchi:**
- * **Pugni Muscolosi:** +4 | Ravvicinata | 4d10+10 fisico
+ * **Pugni Muscolosi:** +4 | Mischia | 4d10+10 fisico
 * **Tratti e Capacità:**
  * **Pelle Tossica - Passiva:** Un PG che entra in contatto fisico con l'Abominio deve tirare un d6. Con un risultato di 3 o inferiore, il PG deve marcare una Casella Armatura o 2 PF.
  * **Abbraccio dell'Orso - Azione:** Marcare uno Stress per effettuare un attacco standard contro un bersaglio entro distanza Ravvicinata. In caso di successo, il bersaglio subisce danni standard ed è *Fissato* finché non si libera con un Tiro Forza riuscito. Mentre è *Fissato*, il bersaglio è *Vulnerabile* e *Trattenuto*.
@@ -36,7 +36,7 @@ esperienza: "Bruto +3"
 soglia_danni: "35/70"
 attacchi:
   - name: "Pugni Muscolosi"
-    desc: "**+4** | Ravvicinata | **4d10+10** fisico"
+    desc: "**+4** | Mischia | **4d10+10** fisico"
 tratti:
   - name: "Pelle Tossica"
     desc: "*- Passiva:* Un PG che entra in contatto fisico con l'Abominio deve tirare un d6. Con un risultato di 3 o inferiore, il PG deve marcare una Casella Armatura o 2 PF."

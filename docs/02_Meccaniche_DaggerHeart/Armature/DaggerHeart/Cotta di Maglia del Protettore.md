@@ -3,6 +3,9 @@ type:
   - "[[Armatura]]"
 alias: ["Cotta di Maglia del Protettore"]
 Titolo Inglese: Savior Chainmail
+tier: 4
+soglie: 18 / 48
+punteggio_armatura: 8
 ---
 
 # Cotta di Maglia del Protettore
@@ -14,4 +17,4 @@ Titolo Inglese: Savior Chainmail
 
 ### TRATTO DELL'ARMATURA
 
-**_Difficile:_** -1 a tutti i Tratti del personaggio e all'Evasione
+**_Difficoltosa:_** -1 a tutti i Tratti del personaggio e all'Evasione

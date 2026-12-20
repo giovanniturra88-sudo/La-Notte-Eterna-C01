@@ -1,6 +1,6 @@
 ---
 alias: ["Guanto del Potere"]
-categoria: arma
+categoria: equipaggiamento
 danno: d6+4
 gittata: ravvicinato
 ingombro: "una mano"
@@ -15,5 +15,5 @@ Titolo Inglese: Powered Gauntlet
 
 ### EFFETTO
 
-**_Caricato:_** Marca uno Stress per ottenere un bonus +1 alla tua Perizia in un attacco con arma primaria.
+**_Infuso:_** Marca uno Stress per ottenere un bonus +1 alla tua Competenza in un attacco con arma primaria.
 ---

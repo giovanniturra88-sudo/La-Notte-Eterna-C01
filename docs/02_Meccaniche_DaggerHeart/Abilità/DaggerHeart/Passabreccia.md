@@ -1,5 +1,5 @@
 ---
-type: Abilità
+type: Incantesimo
 Livello: 6
 Dominio: "[[Arcano]]"
 Costo di Richiamo: 2

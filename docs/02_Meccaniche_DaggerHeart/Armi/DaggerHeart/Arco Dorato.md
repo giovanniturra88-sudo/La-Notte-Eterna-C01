@@ -15,5 +15,5 @@ Titolo Inglese: Gilded Bow
 
 ### EFFETTO
 
-**_Autocorrettivo:_** Quando ottieni un 1 su un dado del danno, questo infligge 6 danni al suo posto.
+**_Tracciante:_** Quando ottieni un 1 su un dado del danno, questo infligge 6 danni al suo posto.
 ---

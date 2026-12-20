@@ -15,5 +15,5 @@ Titolo Inglese: Swinging Ropeblade
 
 ### EFFETTO
 
-**_Aggancio:_** Se il tuo attacco colpisce, puoi spendere una Speranza per Immobilizzare il bersaglio o trascinarlo nella tua distanza di Mischia.
+**_Uncinante:_** Se il tuo attacco colpisce, puoi spendere una Speranza per Immobilizzare il bersaglio o trascinarlo nella tua distanza di Mischia.
 ---

@@ -13,7 +13,7 @@ Titolo Inglese: Wyrmfiend
 * **Punti Ferita:** 1 | **Stress:** 1
 * **Esperienza:** Legame Draconico +2
 * **Attacchi:**
- * **Armi dal Tesoro:** +3 | Ravvicinata | 11 fisico
+ * **Armi dal Tesoro:** +3 | Mischia | 11 fisico
 * **Tratti e Capacità:**
  * **Seguace (13) - Passiva:** Il Wyrmfiend viene sconfitto quando subisce qualsiasi danno. Per ogni 13 danni che un PG infligge al Wyrmfiend, il PG sconfigge un Seguace aggiuntivo entro la portata contro cui l'attacco avrebbe successo.
  * **Morso Velenoso - Azione:** Spendere una Paura per effettuare un attacco contro un PG a distanza Ravvicinata. In caso di successo, infliggi 4d4+4 danni fisici e *Avvelena* il bersaglio finché non supera un tiro Forza (20). Mentre è *Avvelenato*, il bersaglio deve tirare un d6 prima di effettuare un tiro d'azione. Su un risultato di 4 o inferiore, il bersaglio deve marcare uno Stress.
@@ -32,7 +32,7 @@ esperienza: "Legame Draconico +2"
 soglia_danni: "Nessuna"
 attacchi:
   - name: "Armi dal Tesoro"
-    desc: "**+3** | Ravvicinata | **11** fisico"
+    desc: "**+3** | Mischia | **11** fisico"
 tratti:
   - name: "Seguace (13)"
     desc: "*- Passiva:* Il Wyrmfiend viene sconfitto quando subisce qualsiasi danno. Per ogni 13 danni che un PG infligge al Wyrmfiend, il PG sconfigge un Seguace aggiuntivo entro la portata contro cui l'attacco avrebbe successo."

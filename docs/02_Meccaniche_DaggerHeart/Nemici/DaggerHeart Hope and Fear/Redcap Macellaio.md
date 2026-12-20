@@ -15,7 +15,7 @@ Titolo Inglese: Redcap Butcher
 * **Punti Ferita:** 4 | **Stress:** 3
 * **Esperienza:** Scatto +2
 * **Attacchi:**
- * **Coltello da Macello:** +1 | Ravvicinata | 1d8+1 fisico
+ * **Coltello da Macello:** +1 | Mischia | 1d8+1 fisico
 * **Tratti e Capacità:**
  * **Felice di Tagliare - Azione:** Marcare uno Stress per effettuare un attacco standard contro fino a tre bersagli. Per ogni bersaglio che marca PF, guadagni una Paura.
  * **Lanciatore di Coltelli - Azione:** Marcare uno Stress per effettuare un attacco standard contro un bersaglio entro distanza Lontana. Se il Macellaio è *Nascosto*, effettua l'attacco con il vantaggio.
@@ -33,7 +33,7 @@ esperienza: "Scatto +2"
 soglia_danni: "5/10"
 attacchi:
   - name: "Coltello da Macello"
-    desc: "**+1** | Ravvicinata | **1d8+1** fisico"
+    desc: "**+1** | Mischia | **1d8+1** fisico"
 tratti:
   - name: "Felice di Tagliare"
     desc: "*- Azione:* Marcare uno Stress per effettuare un attacco standard contro fino a tre bersagli. Per ogni bersaglio che marca PF, guadagni una Paura."

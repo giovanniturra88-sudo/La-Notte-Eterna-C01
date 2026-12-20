@@ -4,6 +4,8 @@ type:
 alias: ["Lamellata del Cielguardia"]
 tier: 3
 Titolo Inglese: Skywarden's Lamellar
+soglie: 11 / 27
+punteggio_armatura: 5
 ---
 
 # Lamellata del Cielguardia

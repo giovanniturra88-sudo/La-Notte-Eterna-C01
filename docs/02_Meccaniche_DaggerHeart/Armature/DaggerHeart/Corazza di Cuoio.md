@@ -3,6 +3,9 @@ type:
   - "[[Armatura]]"
 alias: ["Corazza di Cuoio"]
 Titolo Inglese: Leather Armor
+tier: 1
+soglie: 6 / 13
+punteggio_armatura: 3
 ---
 
 # Corazza di Cuoio

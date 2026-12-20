@@ -15,7 +15,7 @@ Titolo Inglese: Entombed Necropriest
 * **Punti Ferita:** 3 | **Stress:** 7
 * **Esperienza:** Magia Scura +4, Protezione +2
 * **Attacchi:**
- * **Proiettile della Morte:** +2 | Lontano | 2d6+2 magico
+ * **Proiettile della Morte:** +2 | Lontana | 2d6+2 magico
 * **Tratti e Capacità:**
  * **Rinvigorire - Azione:** Marcare uno Stress per scegliere fino a tre alleati entro distanza Lontana. Ciascuno di essi guadagna vantaggio sul suo prossimo tiro d'attacco.
  * **Ultima Presa - Azione:** Spendere una Paura per scegliere un PG entro distanza Lontana. Mani scheletriche spuntano dal terreno ai piedi del PG e lo rendono *Trattenuto* finché non si libera con un Tiro Forza riuscito. Quando un bersaglio *Trattenuto* in questo modo spende Speranza, guadagni una Paura.
@@ -34,7 +34,7 @@ esperienza: "Magia Scura +4, Protezione +2"
 soglia_danni: "8/16"
 attacchi:
   - name: "Proiettile della Morte"
-    desc: "**+2** | Lontano | **2d6+2** magico"
+    desc: "**+2** | Lontana | **2d6+2** magico"
 capacita_speciali:
   - name: "Rinvigorire"
     desc: "*- Azione:* Marcare uno Stress per scegliere fino a tre alleati entro distanza Lontana. Ciascuno di essi guadagna vantaggio sul suo prossimo tiro d'attacco."

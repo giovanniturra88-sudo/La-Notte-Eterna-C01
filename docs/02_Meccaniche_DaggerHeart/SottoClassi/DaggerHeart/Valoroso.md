@@ -5,7 +5,7 @@ classe:
   - "[[Guardiano]]"
 Dominio:
   - "[[Valore]]"
-  - "[[Lama]]"
+  - "[[Lame]]"
 tratto_incantatore:
 Titolo Inglese: Stalwart
 ---

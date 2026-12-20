@@ -4,6 +4,8 @@ type:
 alias: ["Corazza a Scaglie"]
 tier: 1
 Titolo Inglese: Scale Mail Armor
+soglie: 7 / 14
+punteggio_armatura: 3
 ---
 
 # Corazza a Scaglie

@@ -4,6 +4,8 @@ type:
 alias: ["Corazza a Stecche di Legno del Fato"]
 tier: 2
 Titolo Inglese: Wyrdwood Splint Armor
+soglie: 10 / 21
+punteggio_armatura: 5
 ---
 
 # Corazza a Stecche di Legno del Fato

@@ -13,7 +13,7 @@ Titolo Inglese: Masked Thief
 * **Punti Ferita:** 4 | **Stress:** 5
 * **Esperienza:** Acrobazie +3
 * **Attacchi:**
- * **Spada alla Schiena:** +3 | Ravvicinata | 2d8+3 fisico
+ * **Spada alla Schiena:** +3 | Mischia | 2d8+3 fisico
 * **Tratti e Capacità:**
  * **Mani Veloci - Azione:** Effettua un attacco contro un bersaglio a distanza Ravvicinata. In caso di successo, infliggi **1d8+2** danni fisici e il Ladro ruba un oggetto o un consumabile dall'inventario del bersaglio.
  * **Piano di Fuga - Azione:** **Marcare uno Stress** per rivelare una trappola invischiata da qualche parte sul campo di battaglia dal Ladro. Tutti i bersagli a distanza Prossima alla trappola devono superare un Tiro Reazione di Agilità (13) oppure essere tirati a terra e sospesi in posizione invertita. Un bersaglio è _Incatenato_ e _Vulnerabile_ finché non si libera, terminando entrambe le condizioni, con un successo su un Tiro Astuzia o Forza (13).
@@ -31,7 +31,7 @@ esperienza: "Acrobazie +3"
 soglia_danni: "8/17"
 attacchi:
   - name: "Spada alla Schiena"
-    desc: "**+3** | Ravvicinata | **2d8+3** fisico"
+    desc: "**+3** | Mischia | **2d8+3** fisico"
 capacita_speciali:
   - name: "Mani Veloci"
     desc: "*- Azione:* Effettua un attacco contro un bersaglio a distanza Ravvicinata. In caso di successo, infliggi 1d8+2 danni fisici e il Ladro ruba un oggetto o un consumabile dall'inventario del bersaglio."

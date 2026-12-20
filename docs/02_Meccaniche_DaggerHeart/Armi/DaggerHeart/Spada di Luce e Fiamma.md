@@ -15,5 +15,5 @@ Titolo Inglese: "Sword of Light & Flame"
 
 ### EFFETTO
 
-**_Calore:_** Questo manufatto incide e attraversa qualsiasi materiale solido.
+**_Calda:_** Questo manufatto incide e attraversa qualsiasi materiale solido.
 ---

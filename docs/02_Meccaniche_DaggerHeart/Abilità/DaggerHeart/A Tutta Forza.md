@@ -7,6 +7,6 @@ Tipologia Carta: "[[Abilità]]"
 Titolo Inglese: Full Surge
 ---
 
-Una volta per riposo lungo, **marca 3 Stress** per spingere il tuo corpo ai limiti. Ottieni un bonus di +2 a tutte le tue caratteristiche fino al prossimo riposo.
+Una volta per riposo lungo, **marca 3 Stress** per spingere il tuo corpo ai limiti. Ottieni un bonus di +2 a tutti i tuoi tratti fino al prossimo riposo.
 
 ![[FULL SURGE.png]]

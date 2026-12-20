@@ -1,7 +1,7 @@
 ---
 alias: ["Falce di Mida"]
 categoria: equipaggiamento
-danno: 1d10+9
+danno: "d10+9"
 gittata: mischia
 ingombro: "due mani"
 ruolo: primaria
@@ -15,5 +15,5 @@ Titolo Inglese: Midas Scythe
 
 ### EFFETTO
 
-**_Avido:_** Spendi una manciata d'oro per ottenere un bonus di +1 alla tua Perizia in un lancio di danno.
+**_Avido:_** Spendi una manciata d'oro per ottenere un bonus di +1 alla tua Competenza in un lancio di danno.
 ---

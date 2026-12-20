@@ -4,6 +4,8 @@ type:
 alias: ["Abito dal Filo di Tempesta"]
 tier: 2
 Titolo Inglese: Stormthread Habit
+soglie: 9 / 20
+punteggio_armatura: 4
 ---
 
 # Abito dal Filo di Tempesta

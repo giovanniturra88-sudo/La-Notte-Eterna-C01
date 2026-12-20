@@ -13,7 +13,7 @@ Titolo Inglese: Jagged Knife Kneebreaker
 * **Punti Ferita:** 7 | **Stress:** 4
 * **Esperienza:** Ladro +2, Minacce Rivelate +3
 * **Attacchi:**
- * **Mazzuolo:** -3 | Ravvicinata | 1d4+6 fisico
+ * **Mazzuolo:** -3 | Mischia | 1d4+6 fisico
 * **Tratti e Capacità:**
  * **Li Ho Serrati - Passiva:** Le creature _Trattenute_ dallo SpezzaGinocchia subiscono il doppio dei danni dagli attacchi di altri avversari.
  * **Tienili Sotto Controllo - Azione:** Effettua un attacco contro un bersaglio a distanza Ravvicinata. In caso di successo, il bersaglio non subisce danni ma è _Trattenuto_ e _Vulnerabile_. Il bersaglio può liberarsi, rimuovendo entrambe le condizioni, con un tiro Forza riuscito oppure viene liberato automaticamente se lo SpezzaGinocchia subisce danni Gravi o superiori.
@@ -31,7 +31,7 @@ esperienza: "Ladro +2, Minacce Rivelate +3"
 soglia_danni: "7/14"
 attacchi:
   - name: "Mazzuolo"
-    desc: "**-3** | Ravvicinata | **1d4+6** fisico"
+    desc: "**-3** | Mischia | **1d4+6** fisico"
 tratti:
   - name: "Li Ho Serrati"
     desc: "*- Passiva:* Le creature Trattenute dallo SpezzaGinocchia subiscono il doppio dei danni dagli attacchi di altri avversari."

@@ -1,6 +1,6 @@
 ---
 alias: ["Cannone Portatile"]
-categoria: arma
+categoria: equipaggiamento
 danno: d6+12
 gittata: "remoto"
 ingombro: "una mano"

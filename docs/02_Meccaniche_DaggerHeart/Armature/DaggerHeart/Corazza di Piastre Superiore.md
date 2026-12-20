@@ -3,11 +3,14 @@ type:
   - "[[Armatura]]"
 alias: ["Corazza di Piastre Superiore"]
 Titolo Inglese: Advanced Full Plate Armor
+tier: 3
+soglie: 15 / 35
+punteggio_armatura: 6
 ---
 
 # Corazza di Piastre Superiore
 
-**_Grado 3_** _Armatura_
+**_Rango 3_** _Armatura_
 
 - **Soglie di Danno Base:** 15 / 35
 - **Punteggio di Armatura Base:** 6

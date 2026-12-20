@@ -13,7 +13,7 @@ Titolo Inglese: Monarch
 * **Punti Ferita:** 6 | **Stress:** 5
 * **Esperienza:** Storia +3, Nobiltà +3
 * **Attacchi:**
- * **Mazza da Guerra:** +0 | Ravvicinata | 3d6+3 fisico
+ * **Mazza da Guerra:** +0 | Mischia | 3d6+3 fisico
 * **Tratti e Capacità:**
  * **Eseguiteli! - Azione:** **Spendere una Paura** per un PG nel gruppo per far sì che il gruppo venga condannato per crimini reali o immaginari. Un PG che supera un Tiro Presenza può chiedere un processo in combattimento o un'altra forma speciale di giudizio.
  * **Corte Reale - Azione:** Una volta per scena, **Marcare uno Stress** per evocare sei Servitori di Rango 3, che appaiono a distanza Ravvicinata per far rispettare la volontà del Monarca.
@@ -32,7 +32,7 @@ esperienza: "Storia +3, Nobiltà +3"
 soglia_danni: "16/32"
 attacchi:
   - name: "Mazza da Guerra"
-    desc: "**+0** | Ravvicinata | **3d6+3** fisico"
+    desc: "**+0** | Mischia | **3d6+3** fisico"
 capacita_speciali:
   - name: "Eseguiteli!"
     desc: "*- Azione:* Spendere una Paura per un PG nel gruppo per far sì che il gruppo venga condannato per crimini reali o immaginari. Un PG che supera un Tiro Presenza può chiedere un processo in combattimento o un'altra forma speciale di giudizio."

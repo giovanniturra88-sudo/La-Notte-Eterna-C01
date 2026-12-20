@@ -12,7 +12,7 @@ Titolo Inglese: Tangle Bramble
 * **Soglie di Danno:** Nessuna
 * **Punti Ferita:** 1 | **Stress:** 1
 * **Attacchi:**
- * **Rompighiaccio:** -1 | Ravvicinata | 2 fisico
+ * **Rompighiaccio:** -1 | Mischia | 2 fisico
 * **Tratti e Capacità:**
  * **Seguace (4) - Passiva:** I Grovigli Avviluppanti vengono sconfitti quando ricevono qualsiasi danno. Per ogni 4 danni che un PG infligge ai Grovigli Avviluppanti, sconfiggi un Seguace aggiuntivo entro portata dell'attacco che avrebbe avuto successo.
  * **Attacco di Gruppo - Azione:** **Spendere una Paura** per scegliere un bersaglio e rendere protagonisti tutti i Grovigli Avviluppanti a distanza Ravvicinata. Quei Seguaci si muovono a distanza Ravvicinata del bersaglio ed effettuano un solo tiro d'attacco condiviso. In caso di successo, infliggono 2 danni fisici ciascuno. Combina i danni.
@@ -30,7 +30,7 @@ stress: "1"
 soglia_danni: "Nessuna"
 attacchi:
   - name: "Rompighiaccio"
-    desc: "**-1** | Ravvicinata | **2** fisico"
+    desc: "**-1** | Mischia | **2** fisico"
 tratti:
   - name: "Seguace (4)"
     desc: "*- Passiva:* I Grovigli Avviluppanti vengono sconfitti quando ricevono qualsiasi danno. Per ogni 4 danni che un PG infligge ai Grovigli Avviluppanti, sconfiggi un Seguace aggiuntivo entro portata dell'attacco che avrebbe avuto successo."

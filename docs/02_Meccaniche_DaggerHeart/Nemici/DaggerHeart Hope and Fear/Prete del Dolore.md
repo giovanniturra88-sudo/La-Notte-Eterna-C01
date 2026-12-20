@@ -15,7 +15,7 @@ Titolo Inglese: Pain Priest
 * **Punti Ferita:** 6 | **Stress:** 5
 * **Esperienza:** Sperimentazione +4
 * **Attacchi:**
- * **Strumenti di Tortura:** +0 | Ravvicinata | 3d6+4 fisico
+ * **Strumenti di Tortura:** +0 | Mischia | 3d6+4 fisico
 * **Tratti e Capacità:**
  * **Camminare tra i Mondi - Azione:** Marcare uno Stress per posizionare il Prete in qualsiasi punto entro distanza Remota e renderlo immediatamente protagonista di nuovo.
  * **Piacere e Dolore - Reazione:** Quando un PG entro distanza Ravvicinata del Prete guadagna una Speranza o marca PF, tira un d8. Su un risultato di 8, il Prete apre un portale alla sua dimensione originale e fugge lì con il membro del gruppo più vicino. Guadagni 1d6 Paura. Il portale rimane aperto finché il Prete non viene sconfitto o reso protagonista di nuovo.
@@ -33,7 +33,7 @@ esperienza: "Sperimentazione +4"
 soglia_danni: "16/32"
 attacchi:
   - name: "Strumenti di Tortura"
-    desc: "**+0** | Ravvicinata | **3d6+4** fisico"
+    desc: "**+0** | Mischia | **3d6+4** fisico"
 tratti:
   - name: "Camminare tra i Mondi"
     desc: "*- Azione:* Marcare uno Stress per posizionare il Prete in qualsiasi punto entro distanza Remota e renderlo immediatamente protagonista di nuovo."

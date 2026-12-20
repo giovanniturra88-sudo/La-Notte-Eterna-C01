@@ -4,6 +4,8 @@ type:
 alias: ["Corazza Pelle di Troll"]
 tier: 2
 Titolo Inglese: Trollhide Cuirass
+soglie: 11 / 23
+punteggio_armatura: 5
 ---
 
 # Corazza Pelle di Troll

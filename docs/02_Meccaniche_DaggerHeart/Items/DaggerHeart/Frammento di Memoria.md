@@ -8,4 +8,4 @@ Titolo Inglese: Shard of Memory
 
 **_Item_**
 
-Una volta per riposo lungo, puoi spendere 2 Speranze per richiamare una carta di dominio dal tuo archivio invece di pagare il suo Costo di Richiamo.
+Una volta per riposo lungo, puoi spendere 2 Speranze per richiamare una carta di dominio dalla tua riserva invece di pagare il suo Costo di Richiamo.

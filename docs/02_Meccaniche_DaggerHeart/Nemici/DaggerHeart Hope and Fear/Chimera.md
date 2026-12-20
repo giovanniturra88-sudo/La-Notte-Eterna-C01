@@ -13,7 +13,7 @@ Titolo Inglese: Chimera
 * **Punti Ferita:** 9 | **Stress:** 5
 * **Esperienza:** Predatore +3
 * **Attacchi:**
- * **Artigli:** +5 | Ravvicinata | 3d12 fisico
+ * **Artigli:** +5 | Mischia | 3d12 fisico
 * **Tratti e Capacità:**
  * **Mascelle Strazianti - Passiva:** Quando la Chimera effettua un attacco riuscito contro un PG, il bersaglio deve marcare 2 Caselle Armatura per ridurre la gravità di una soglia.
  * **Doppio Artiglio - Azione:** Marcare uno Stress per effettuare due attacchi standard. Se entrambi gli attacchi riescono contro lo stesso bersaglio, combina i danni.
@@ -33,7 +33,7 @@ esperienza: "Predatore +3"
 soglia_danni: "22/40"
 attacchi:
   - name: "Artigli"
-    desc: "**+5** | Ravvicinata | **3d12** fisico"
+    desc: "**+5** | Mischia | **3d12** fisico"
 tratti:
   - name: "Mascelle Strazianti"
     desc: "*- Passiva:* Quando la Chimera effettua un attacco riuscito contro un PG, il bersaglio deve marcare 2 Caselle Armatura per ridurre la gravità di una soglia."

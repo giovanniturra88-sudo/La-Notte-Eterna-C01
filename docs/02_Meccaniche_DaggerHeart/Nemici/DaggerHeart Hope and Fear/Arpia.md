@@ -15,7 +15,7 @@ Titolo Inglese: Harpy
 * **Punti Ferita:** 3 | **Stress:** 3
 * **Esperienza:** Isole +3
 * **Attacchi:**
- * **Artigli:** +0 | Ravvicinata | 1d8+1 fisico
+ * **Artigli:** +0 | Mischia | 1d8+1 fisico
 * **Tratti e Capacità:**
  * **Aura Tossica - Passiva:** L'Arpia emana un fetore nauseante che rende *Vulnerabili* tutti i non-Arpie entro distanza Prossima.
  * **Attacco in Tuffo - Azione:** Marcare uno Stress per far muovere l'Arpia in linea retta verso un punto entro distanza Lontana ed effettuare un attacco contro un bersaglio lungo il suo percorso. In caso di successo, l'Arpia infligge 3d6 danni fisici.
@@ -33,7 +33,7 @@ esperienza: "Isole +3"
 soglia_danni: "3/7"
 attacchi:
   - name: "Artigli"
-    desc: "**+0** | Ravvicinata | **1d8+1** fisico"
+    desc: "**+0** | Mischia | **1d8+1** fisico"
 tratti:
   - name: "Aura Tossica"
     desc: "*- Passiva:* L'Arpia emana un fetore nauseante che rende *Vulnerabili* tutti i non-Arpie entro distanza Prossima."

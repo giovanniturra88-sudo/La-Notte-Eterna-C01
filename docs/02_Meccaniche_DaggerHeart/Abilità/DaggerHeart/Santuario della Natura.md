@@ -7,7 +7,7 @@ Tipologia Carta: "[[Abilità]]"
 Titolo Inglese: Fane of the Wilds
 ---
 
-Dopo un lungo riposo, posiziona un numero di gettoni uguale al numero delle carte di dominio [[Saggezza]] nella tua mano e cripta su questa carta.
+Dopo un lungo riposo, posiziona un numero di gettoni uguale al numero delle carte di dominio [[Saggezza]] nella tua dotazione e nella tua riserva su questa carta.
 
 Quando dovresti effettuare un Tiro Incantesimo, puoi spendere qualsiasi numero di gettoni dopo il lancio per ottenere un bonus di +1 per ogni gettone speso.
 

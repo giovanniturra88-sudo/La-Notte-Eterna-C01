@@ -4,6 +4,8 @@ type:
 alias: ["Corazza Fasciata Superiore"]
 tier: 3
 Titolo Inglese: Advanced Banded Armor
+soglie: 15 / 34
+punteggio_armatura: 6
 ---
 
 # Corazza Fasciata Superiore

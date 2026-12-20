@@ -15,7 +15,7 @@ Titolo Inglese: Night Children
 * **Punti Ferita:** 7 | **Stress:** 4
 * **Esperienza:** Terrorizzare +3
 * **Attacchi:**
- * **Zanne e Artigli:** +1 | Ravvicinata | 3d6+8 fisico
+ * **Zanne e Artigli:** +1 | Mischia | 3d6+8 fisico
 * **Tratti e Capacità:**
  * **Orda (2d6) - Passiva:** Quando i Figli della Notte hanno marcato metà o più dei loro PF, il loro attacco standard infligge 2d6+2 danni fisici.
  * **Rinforzare le File - Azione:** Una volta per scena, marcare un numero qualsiasi di Stress per far aprire ai Figli della Notte un portale che riversa rinforzi, ricolmando le file dell'Orda. Rimuovi un numero di PF pari al numero di Stress marcati.
@@ -34,7 +34,7 @@ esperienza: "Terrorizzare +3"
 soglia_danni: "17/32"
 attacchi:
   - name: "Zanne e Artigli"
-    desc: "**+1** | Ravvicinata | **3d6+8** fisico"
+    desc: "**+1** | Mischia | **3d6+8** fisico"
 tratti:
   - name: "Orda (2d6)"
     desc: "*- Passiva:* Quando i Figli della Notte hanno marcato metà o più dei loro PF, il loro attacco standard infligge 2d6+2 danni fisici."

@@ -1,6 +1,6 @@
 ---
 alias: ["Scettro Perfezionato"]
-categoria: arma
+categoria: equipaggiamento
 danno: d6+3
 gittata: lontano
 ingombro: "due mani"
@@ -15,5 +15,5 @@ Titolo Inglese: Improved Scepter
 
 ### EFFETTO
 
-**_Versatile:_** Questa arma può essere utilizzata anche con queste statistiche—Presenza, Corpo a corpo, d8+3.
+**_Versatile:_** Questa arma può essere utilizzata anche con queste statistiche—Presenza, Mischia, d8+3.
 ---

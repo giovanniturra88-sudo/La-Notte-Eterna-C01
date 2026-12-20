@@ -3,6 +3,9 @@ type:
   - "[[Armatura]]"
 alias: ["Gambesone"]
 Titolo Inglese: Gambeson Armor
+tier: 1
+soglie: 5 / 11
+punteggio_armatura: 3
 ---
 
 # Gambesone

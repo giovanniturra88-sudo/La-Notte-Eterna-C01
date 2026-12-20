@@ -1,6 +1,6 @@
 ---
 alias: ["Lama Ritornante Leggendaria"]
-categoria: arma
+categoria: equipaggiamento
 danno: d8+9
 gittata: ravvicinato
 ingombro: "una mano"

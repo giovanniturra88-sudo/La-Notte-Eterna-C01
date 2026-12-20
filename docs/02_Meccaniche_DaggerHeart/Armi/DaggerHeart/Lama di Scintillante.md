@@ -15,5 +15,5 @@ Titolo Inglese: Flickerfly Blade
 
 ### EFFETTO
 
-**_Ali Taglienti:_** Ottieni un bonus ai tiri di danno pari al tuo punteggio di Agilità.
+**_Ala tagliente:_** Ottieni un bonus ai tiri di danno pari al tuo punteggio di Agilità.
 ---

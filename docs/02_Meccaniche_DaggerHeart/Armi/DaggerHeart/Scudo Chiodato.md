@@ -1,6 +1,6 @@
 ---
 alias: ["Scudo Chiodato"]
-categoria: arma
+categoria: equipaggiamento
 danno: d6+2
 gittata: mischia
 ingombro: "una mano"

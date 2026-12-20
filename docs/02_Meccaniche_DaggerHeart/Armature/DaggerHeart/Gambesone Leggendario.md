@@ -3,6 +3,9 @@ type:
   - "[[Armatura]]"
 alias: ["Gambesone Leggendario"]
 Titolo Inglese: Legendary Gambeson Armor
+tier: 4
+soglie: 11 / 32
+punteggio_armatura: 6
 ---
 
 # Gambesone Leggendario

@@ -1,6 +1,6 @@
 ---
 alias: ["Revolver a Polvere Nera"]
-categoria: arma
+categoria: equipaggiamento
 danno: d6+8
 gittata: lontano
 ingombro: "una mano"

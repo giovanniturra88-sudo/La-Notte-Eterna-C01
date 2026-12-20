@@ -1,6 +1,6 @@
 ---
 alias: ["Scettro Superiore"]
-categoria: arma
+categoria: equipaggiamento
 danno: d6+6
 gittata: lontano
 ingombro: "due mani"

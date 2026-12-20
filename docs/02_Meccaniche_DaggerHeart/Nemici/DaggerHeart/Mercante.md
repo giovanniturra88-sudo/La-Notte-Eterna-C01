@@ -13,7 +13,7 @@ Titolo Inglese: Merchant
 * **Punti Ferita:** 3 | **Stress:** 3
 * **Esperienza:** Negoziatore Esperto +3
 * **Attacchi:**
- * **Club:** -4 | Ravvicinata | 1d4+1 fisico
+ * **Club:** -4 | Mischia | 1d4+1 fisico
 * **Tratti e Capacità:**
  * **Trattamento Preferenziale - Passiva:** Un PG che supera un Tiro Presenza contro il Mercante ottiene uno sconto sugli acquisti. Un PG che fallisce un Tiro Presenza contro il Mercante deve pagare di più e ha svantaggio sui futuri Tiri Presenza contro il Mercante.
  * **L'Imbroglio - Passiva:** Quando un PG tira 14 o meno su un Tiro Presenza effettuato contro il Mercante, deve marcare uno Stress.
@@ -31,7 +31,7 @@ esperienza: "Negoziatore Esperto +3"
 soglia_danni: "4/8"
 attacchi:
   - name: "Club"
-    desc: "**-4** | Ravvicinata | **1d4+1** fisico"
+    desc: "**-4** | Mischia | **1d4+1** fisico"
 tratti:
   - name: "Trattamento Preferenziale"
     desc: "*- Passiva:* Un PG che supera un Tiro Presenza contro il Mercante ottiene uno sconto sugli acquisti. Un PG che fallisce un Tiro Presenza contro il Mercante deve pagare di più e ha svantaggio sui futuri Tiri Presenza contro il Mercante."

@@ -1,6 +1,6 @@
 ---
 alias: ["Stiletto Leggendario"]
-categoria: arma
+categoria: equipaggiamento
 danno: d8+6
 gittata: mischia
 ingombro: "una mano"

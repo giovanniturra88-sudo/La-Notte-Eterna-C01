@@ -13,7 +13,7 @@ Titolo Inglese: Drake
 * **Punti Ferita:** 5 | **Stress:** 3
 * **Esperienza:** Feroce +3
 * **Attacchi:**
- * **Artigli e Denti:** +4 | Ravvicinata | 3d8+5 fisico
+ * **Artigli e Denti:** +4 | Mischia | 3d8+5 fisico
 * **Tratti e Capacità:**
  * **Inesorabile (2) - Passiva:** Il Drake può diventare protagonista fino a due volte per turno del GM. Spendere Paura come di consueto per renderlo protagonista.
  * **Cane da Guardia - Reazione:** Quando un PG sta per infliggere danni a una creatura entro distanza Ravvicinata, puoi marcare uno Stress per far muovere il Drake a intercettare l'attacco e subire i danni al posto di essa. Se l'attaccante è entro distanza Ravvicinata della nuova posizione del Drake, puoi rendere immediatamente protagonista il Drake senza spendere Paura.
@@ -31,7 +31,7 @@ esperienza: "Feroce +3"
 soglia_danni: "16/30"
 attacchi:
   - name: "Artigli e Denti"
-    desc: "**+4** | Ravvicinata | **3d8+5** fisico"
+    desc: "**+4** | Mischia | **3d8+5** fisico"
 tratti:
   - name: "Inesorabile (2)"
     desc: "*- Passiva:* Il Drake può diventare protagonista fino a due volte per turno del GM. Spendere Paura come di consueto per renderlo protagonista."

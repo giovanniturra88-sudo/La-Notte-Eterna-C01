@@ -4,6 +4,8 @@ type:
 alias: ["Vesti del Mago Perfezionate"]
 tier: 2
 Titolo Inglese: Improved Mage Robes
+soglie: 6 / 15
+punteggio_armatura: 3
 ---
 
 # Vesti del Mago Perfezionate

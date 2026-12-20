@@ -13,7 +13,7 @@ Titolo Inglese: Catrin
 * **Punti Ferita:** 5 | **Stress:** 6
 * **Esperienza:** Opulenza +2, Racconto +2
 * **Attacchi:**
- * **Fiamma Spirituale:** +3 | Lontano | 3d8+5 magico
+ * **Fiamma Spirituale:** +3 | Lontana | 3d8+5 magico
 * **Tratti e Capacità:**
  * **Attratta dalla Ricchezza - Passiva:** I PG che portano almeno una borsa d'oro hanno vantaggio sui Tiri Presenza effettuati per influenzare la Catrin.
  * **Il Peso dell'Opulenza - Azione:** Spendere una Paura per far volgere lo sguardo della Catrin verso il PG che porta più oro. Il bersaglio deve superare un Tiro Reazione d'Istinto o perdere una Speranza per ogni borsa d'oro che porta. Se il PG perde l'ultima Speranza o non ne ha da perdere, marca Stress invece.
@@ -32,7 +32,7 @@ esperienza: "Opulenza +2, Racconto +2"
 soglia_danni: "20/32"
 attacchi:
   - name: "Fiamma Spirituale"
-    desc: "**+3** | Lontano | **3d8+5** magico"
+    desc: "**+3** | Lontana | **3d8+5** magico"
 tratti:
   - name: "Attratta dalla Ricchezza"
     desc: "*- Passiva:* I PG che portano almeno una borsa d'oro hanno vantaggio sui Tiri Presenza effettuati per influenzare la Catrin."

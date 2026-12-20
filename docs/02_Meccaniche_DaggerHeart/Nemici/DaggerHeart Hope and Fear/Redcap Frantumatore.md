@@ -15,7 +15,7 @@ Titolo Inglese: Redcap Breaker
 * **Punti Ferita:** 6 | **Stress:** 3
 * **Esperienza:** Ossa +2
 * **Attacchi:**
- * **Mazza di Legno:** +1 | Ravvicinata | 1d12+2 fisico
+ * **Mazza di Legno:** +1 | Mischia | 1d12+2 fisico
 * **Tratti e Capacità:**
  * **Frantumatore di Schiene - Azione:** Marcare uno Stress per effettuare un attacco contro un bersaglio entro distanza Ravvicinata. In caso di successo, infliggi 3d4+10 danni fisici. Un bersaglio che marca PF da questo attacco è *Trattenuto* finché non rimuove un PF.
  * **Frantumatore di Ginocchia - Reazione:** Quando il Frantumatore effettua un attacco standard riuscito, puoi spendere una Paura per rendere il bersaglio temporaneamente *Vulnerabile*.
@@ -33,7 +33,7 @@ esperienza: "Ossa +2"
 soglia_danni: "8/15"
 attacchi:
   - name: "Mazza di Legno"
-    desc: "**+1** | Ravvicinata | **1d12+2** fisico"
+    desc: "**+1** | Mischia | **1d12+2** fisico"
 tratti:
   - name: "Frantumatore di Schiene"
     desc: "*- Azione:* Marcare uno Stress per effettuare un attacco contro un bersaglio entro distanza Ravvicinata. In caso di successo, infliggi 3d4+10 danni fisici. Un bersaglio che marca PF da questo attacco è *Trattenuto* finché non rimuove un PF."

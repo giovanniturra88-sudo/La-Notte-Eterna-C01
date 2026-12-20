@@ -15,5 +15,5 @@ Titolo Inglese: Urok Broadsword
 
 ### EFFETTO
 
-**_Mortale:_** Quando infliggi un danno Grave, il bersaglio deve marcare un Punto Ferita aggiuntivo.
+**_Letale:_** Quando infliggi un danno Grave, il bersaglio deve marcare un Punto Ferita aggiuntivo.
 ---

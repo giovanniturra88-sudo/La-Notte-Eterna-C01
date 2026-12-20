@@ -12,7 +12,7 @@ Titolo Inglese: Electric Eels
 * **Soglie di Danno:** 10/20
 * **Punti Ferita:** 5 | **Stress:** 3
 * **Attacchi:**
- * **Morso Paralizzante:** +0 | Ravvicinata | 2d6+4 fisico
+ * **Morso Paralizzante:** +0 | Mischia | 2d6+4 fisico
 * **Tratti e Capacità:**
  * **Orda (2d4+1) - Passiva:** Quando le Anguille hanno marcato metà o più dei loro PF, il loro attacco standard infligge **2d4+1** danni fisici.
  * **Scossa Paralizzante - Azione:** **Marcare uno Stress** per effettuare un attacco standard contro tutti i bersagli entro distanza Prossima. Guadagni una Paura per ogni bersaglio che marca PF.
@@ -29,7 +29,7 @@ stress: "3"
 soglia_danni: "10/20"
 attacchi:
   - name: "Morso Paralizzante"
-    desc: "**+0** | Ravvicinata | **2d6+4** fisico"
+    desc: "**+0** | Mischia | **2d6+4** fisico"
 tratti:
   - name: "Orda (2d4+1)"
     desc: "*- Passiva:* Quando le Anguille hanno marcato metà o più dei loro PF, il loro attacco standard infligge 2d4+1 danni fisici."
