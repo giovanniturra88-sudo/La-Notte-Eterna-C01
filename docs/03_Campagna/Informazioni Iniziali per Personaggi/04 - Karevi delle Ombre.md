@@ -1,14 +1,14 @@
 ---
 type: Informazioni Personaggio
 campagna: "[[La Notte Eterna]]"
-personaggio: "Karevi Slyborne, Rogue Ombra Notturna o ex Prescelto delle Tenebre"
+personaggio: "Karevi dei Bassifondi, Fuorilegge Ombra Notturna o ex Prescelto delle Tenebre"
 origine: "[[Impero delle Terre Nascoste]] o [[Mendulia's Rock]]"
 status: Condivisibile
 ---
 
 # Sopravvivere nel prezzo delle ombre
 
-Queste sono le informazioni iniziali disponibili al tuo personaggio, un **Karevi Slyborne** addestrato come **Rogue Ombra Notturna** oppure ex componente dei **Prescelti dalle Tenebre**.
+Queste sono le informazioni iniziali disponibili al tuo personaggio, un **Karevi dei Bassifondi** addestrato come **Fuorilegge Ombra Notturna** oppure ex componente dei **Prescelti dalle Tenebre**.
 
 ## Essere karevi
 
@@ -60,10 +60,10 @@ Se sei un ex Prescelto, decidi da chi sei fuggito: dalla Chiesa, dall'Imperatore
 
 Sono possibili due scelte:
 
-1. **Rogue – Ombra Notturna:** la tua Foundation è **Passo dell'Ombra**, che ti permette di attraversare le ombre marcando Stress.
+1. **Fuorilegge – Ombra Notturna:** la tua Foundation è **Passo dell'Ombra**, che ti permette di attraversare le ombre marcando Stress.
 2. **Assassin – Prescelto delle Tenebre:** la tua Foundation combina furtività e colpo necrotico legati alla religione di Garod.
 
-Se vuoi mantenere la classe Rogue ma avere un passato fra i Prescelti, usa **“ex Prescelto” come origine narrativa** senza adottarne automaticamente le capacità di sottoclasse.
+Se vuoi mantenere la classe Fuorilegge ma avere un passato fra i Prescelti, usa **“ex Prescelto” come origine narrativa** senza adottarne automaticamente le capacità di sottoclasse.
 
 ## Mendulia's Rock
 
@@ -77,7 +77,7 @@ Mendulia's Rock è una metropoli cosmopolita costruita sulle rovine di Nore Aad:
 - la società crede che ogni cosa abbia un prezzo;
 - il motto informale è: a Mendulia's Rock puoi trovare tutto ciò che la vita può offrire.
 
-Come Slyborne sei abituato a:
+Come abitante dei bassifondi sei abituato a:
 
 - falsificazioni, contrabbando, ricettazione e protezione;
 - accordi in cui la parola conta quanto la capacità di minacciarne la rottura;

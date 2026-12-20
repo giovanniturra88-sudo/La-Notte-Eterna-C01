@@ -1,14 +1,14 @@
 ---
 type: Informazioni Personaggio
 campagna: "[[La Notte Eterna]]"
-personaggio: "Galapa Slyborne, Druido Custode dei Segreti"
+personaggio: "Galapa dei Bassifondi, Druido Custode dei Segreti"
 origine: "[[Cenere di Lanie]]"
 status: Condivisibile
 ---
 
 # La memoria della cenere
 
-Queste sono le informazioni iniziali disponibili al tuo personaggio, una **Galapa Slyborne**, **Druido** del **Custode dei Segreti**, che conosce la [[Cenere di Lanie]] da prima dell'impatto o ne ha ereditato una memoria diretta attraverso il proprio circolo.
+Queste sono le informazioni iniziali disponibili al tuo personaggio, una **Galapa dei Bassifondi**, **Druido** del **Custode dei Segreti**, che conosce la [[Cenere di Lanie]] da prima dell'impatto o ne ha ereditato una memoria diretta attraverso il proprio circolo.
 
 ## La terra prima della meteora
 
@@ -62,11 +62,11 @@ Il tuo Circolo non protegge la Cenere come una semplice riserva naturale. Proteg
 
 Il giuramento del Circolo ti obbliga al silenzio. Non devi spiegare facilmente il Fuoco Segreto, ma puoi mostrare ciò che sai attraverso azioni, presagi e scelte.
 
-## Fondazione e vita da Slyborne
+## Fondazione e vita nei bassifondi
 
 - La tua **Foundation**, **Segreto del Fuoco**, si attiva entrando in Forma Bestiale: una volta per riposo lungo cancelli 2 Stress oppure guadagni 1 Speranza.
 - Come Galapa, sei un custode lento ma tenace della memoria; il tuo guscio può diventare letterale difesa contro la violenza dell'ars e del Cratere.
-- Essere Slyborne non significa necessariamente ladro: puoi essere contrabbandiere di ars, mediatore con bande urakian o custode di vie che nessuna mappa riconosce.
+- Appartenere ai bassifondi non significa necessariamente essere ladro: puoi essere contrabbandiere di ars, mediatore con bande urakian o custode di vie che nessuna mappa riconosce.
 - Conosci codici, scambi e bugie dei mercanti che parlano di “ricerca scientifica” per giustificare lo sfruttamento.
 
 ## Perché sei a Mendulia's Rock

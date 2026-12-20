@@ -1,14 +1,14 @@
 ---
 type: Informazioni Personaggio
 campagna: "[[La Notte Eterna]]"
-personaggio: "Mago wiloi Loreborne della Scuola della Conoscenza"
+personaggio: "Mago wiloi erudito della Scuola della Conoscenza"
 origine: "[[Magocrazia di Nü]]"
 status: Condivisibile
 ---
 
 # Il sapere portato da Nü
 
-Queste sono le informazioni iniziali disponibili al tuo personaggio, un **Wiloi Loreborne**, **Mago** della **Scuola della Conoscenza**, cresciuto nella [[Magocrazia di Nü]].
+Queste sono le informazioni iniziali disponibili al tuo personaggio, un **Wiloi erudito**, **Mago** della **Scuola della Conoscenza**, cresciuto nella [[Magocrazia di Nü]].
 
 ## Chi sei per il tuo popolo
 
