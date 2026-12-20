@@ -1,7 +1,27 @@
 ---
-type:
-  - "[[Creatura]]"
-  - "[[Sociale]]"
+category: Avversario
+type: "Sociale"
+status: Canonico
+source: "Daggerheart"
+statblock: true
+atlas-template: daggerheart-adversary-ekxd6e
+image: atlas-vtt/assets/dh-barone-mercante_1797070090726_6nbk2y.webp
+name: "Barone Mercante"
+tier: "2"
+description: "Un commerciante esperto con un'operazione di grandi dimensioni sotto il suo comando."
+motives_and_tactics: "-"
+difficulty: "15"
+thresholds: "9/19"
+atk: "**-2**"
+attack: "Rapiera"
+range: "Ravvicinata"
+damage: "**1d6+2** fisico"
+experience: "Nobiltà +2, Commercio +2"
+feats:
+  - text: "**Chiunque Ha un Prezzo** *- Azione:* Spendere una Paura per offrire a una vittima un affare pericoloso in cambio di qualcosa che desidera o necessita. Se utilizzato su un PG, deve effettuare un Tiro di Reazione di Presenza (17). In caso di fallimento, deve segnare 2 Stress oppure accettare l'offerta."
+  - text: "**La Migliore Forza Pagata con Soldi** *- Azione:* Una volta per scena, segnare uno Stress per evocare 1d4+1 avversari di Rango 1, che appaiono a portata Lontana, per far rispettare la volontà del Barone."
+hp: 5
+stress: 3
 ---
 
 ## Barone Mercante
@@ -16,24 +36,3 @@ type:
 * **Tratti e Capacità:**
  * **Chiunque Ha un Prezzo - Azione:** **Spendere una Paura** per offrire a una vittima un affare pericoloso in cambio di qualcosa che desidera o necessita. Se utilizzato su un PG, deve effettuare un Tiro di Reazione di Presenza (17). In caso di fallimento, deve segnare 2 Stress oppure accettare l'offerta.
  * **La Migliore Forza Pagata con Soldi - Azione:** Una volta per scena, **segnare uno Stress** per evocare **1d4+1** avversari di Rango 1, che appaiono a portata Lontana, per far rispettare la volontà del Barone.
-
-```statblock
-layout: DaggerHeart Nemici
-name: "Barone Mercante"
-description: "Un commerciante esperto con un'operazione di grandi dimensioni sotto il suo comando."
-tier: "2"
-ruolo: "Sociale"
-difficolta: "15"
-hp: "5"
-stress: "3"
-esperienza: "Nobiltà +2, Commercio +2"
-soglia_danni: "9/19"
-attacchi:
-  - name: "Rapiera"
-    desc: "**-2** | Ravvicinata | **1d6+2** fisico"
-capacita_speciali:
-  - name: "Chiunque Ha un Prezzo"
-    desc: "*- Azione:* Spendere una Paura per offrire a una vittima un affare pericoloso in cambio di qualcosa che desidera o necessita. Se utilizzato su un PG, deve effettuare un Tiro di Reazione di Presenza (17). In caso di fallimento, deve segnare 2 Stress oppure accettare l'offerta."
-  - name: "La Migliore Forza Pagata con Soldi"
-    desc: "*- Azione:* Una volta per scena, segnare uno Stress per evocare 1d4+1 avversari di Rango 1, che appaiono a portata Lontana, per far rispettare la volontà del Barone."
-```

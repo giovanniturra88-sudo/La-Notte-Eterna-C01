@@ -1,7 +1,27 @@
 ---
-type:
-  - "[[Creatura]]"
-  - "[[Standard]]"
+category: Avversario
+type: "Standard"
+status: Canonico
+source: "Daggerheart"
+statblock: true
+atlas-template: daggerheart-adversary-ekxd6e
+image: atlas-vtt/assets/dh-bandito-con-lama-seghettata_1797070090725_nd113u.webp
+name: "Bandito con Lama Seghettata"
+tier: "1"
+description: "Un criminale astuto in un mantello che porta uno dei coltelli iconici della banda."
+motives_and_tactics: "-"
+difficulty: "12"
+thresholds: "8/14"
+atk: "**+1**"
+attack: "Pugnali"
+range: "Ravvicinata"
+damage: "**1d8+1** fisico"
+experience: "Ladro +2"
+feats:
+  - text: "**Arrampicatore** *- Passiva:* Il Bandito si arrampica con la stessa facilità con cui corre."
+  - text: "**Dal Di Sopra** *- Passiva:* Quando il Bandito ha successo con un attacco standard dall'alto su una vittima, infligge 1d10+1 danni fisici invece dei danni standard."
+hp: 5
+stress: 3
 ---
 
 ## Bandito con Lama Seghettata
@@ -16,24 +36,3 @@ type:
 * **Tratti e Capacità:**
  * **Arrampicatore - Passiva:** Il Bandito si arrampica con la stessa facilità con cui corre.
  * **Dal Di Sopra - Passiva:** Quando il Bandito ha successo con un attacco standard dall'alto su una vittima, infligge **1d10+1** danni fisici invece dei danni standard.
-
-```statblock
-layout: DaggerHeart Nemici
-name: "Bandito con Lama Seghettata"
-description: "Un criminale astuto in un mantello che porta uno dei coltelli iconici della banda."
-tier: "1"
-ruolo: "Standard"
-difficolta: "12"
-hp: "5"
-stress: "3"
-esperienza: "Ladro +2"
-soglia_danni: "8/14"
-attacchi:
-  - name: "Pugnali"
-    desc: "**+1** | Ravvicinata | **1d8+1** fisico"
-tratti:
-  - name: "Arrampicatore"
-    desc: "*- Passiva:* Il Bandito si arrampica con la stessa facilità con cui corre."
-  - name: "Dal Di Sopra"
-    desc: "*- Passiva:* Quando il Bandito ha successo con un attacco standard dall'alto su una vittima, infligge 1d10+1 danni fisici invece dei danni standard."
-```

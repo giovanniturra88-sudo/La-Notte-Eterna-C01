@@ -1,7 +1,30 @@
 ---
-type:
-  - "[[Creatura]]"
-  - "[[Capo]]"
+category: Avversario
+type: "Capo"
+status: Canonico
+source: "Daggerheart"
+statblock: true
+atlas-template: daggerheart-adversary-ekxd6e
+image: atlas-vtt/assets/dh-demone-della-presunzione_1797070090745_ki3dam.webp
+name: "Demone della Presunzione"
+tier: "3"
+description: "Un demone perfettamente bello e infinitamente crudele, con una lancia lucente e vestiti eleganti."
+motives_and_tactics: "-"
+difficulty: "18"
+thresholds: "18/36"
+atk: "**+4**"
+attack: "Lancia Perfetta"
+range: "Prossima"
+damage: "**3d10** fisico"
+experience: "Manipolazione +2"
+feats:
+  - text: "**Terribile** *- Passiva:* Quando il Demone effettua un attacco riuscito, tutti i PG entro portata Lontana devono perdere una Speranza e tu guadagni una Paura."
+  - text: "**Doppio o Nulla** *- Passiva:* Quando un PG entro portata Lontana fallisce un tiro, può scegliere di rilanciare il Dado Paura e prendere il nuovo risultato. Se comunque fallisce, segna 2 Stress e il Demone elimina uno Stress."
+  - text: "**Abilità Senza Paragone** *- Azione:* Segnare uno Stress per infliggere i danni standard dell'attacco del Demone a un bersaglio entro portata Ravvicinata."
+  - text: "**Radice della Villania** *- Azione:* Spendere una Paura per mettere a fuoco due altri Demoni entro portata Lontana."
+  - text: "**Sei Pallido in Confronto** *- Reazione:* Quando un PG fallisce un tiro entro portata Ravvicinata al Demone, deve segnare uno Stress."
+hp: 7
+stress: 5
 ---
 
 ## Demone della Presunzione
@@ -19,31 +42,3 @@ type:
  * **Abilità Senza Paragone - Azione:** **Segnare uno Stress** per infliggere i danni standard dell'attacco del Demone a un bersaglio entro portata Ravvicinata.
  * **Radice della Villania - Azione:** **Spendere una Paura** per mettere a fuoco due altri Demoni entro portata Lontana.
  * **Sei Pallido in Confronto - Reazione:** Quando un PG fallisce un tiro entro portata Ravvicinata al Demone, deve segnare uno Stress.
-
-```statblock
-layout: DaggerHeart Nemici
-name: "Demone della Presunzione"
-description: "Un demone perfettamente bello e infinitamente crudele, con una lancia lucente e vestiti eleganti."
-tier: "3"
-ruolo: "Capo"
-difficolta: "18"
-hp: "7"
-stress: "5"
-esperienza: "Manipolazione +2"
-soglia_danni: "18/36"
-attacchi:
-  - name: "Lancia Perfetta"
-    desc: "**+4** | Prossima | **3d10** fisico"
-tratti:
-  - name: "Terribile"
-    desc: "*- Passiva:* Quando il Demone effettua un attacco riuscito, tutti i PG entro portata Lontana devono perdere una Speranza e tu guadagni una Paura."
-  - name: "Doppio o Nulla"
-    desc: "*- Passiva:* Quando un PG entro portata Lontana fallisce un tiro, può scegliere di rilanciare il Dado Paura e prendere il nuovo risultato. Se comunque fallisce, segna 2 Stress e il Demone elimina uno Stress."
-capacita_speciali:
-  - name: "Abilità Senza Paragone"
-    desc: "*- Azione:* Segnare uno Stress per infliggere i danni standard dell'attacco del Demone a un bersaglio entro portata Ravvicinata."
-  - name: "Radice della Villania"
-    desc: "*- Azione:* Spendere una Paura per mettere a fuoco due altri Demoni entro portata Lontana."
-  - name: "Sei Pallido in Confronto"
-    desc: "*- Reazione:* Quando un PG fallisce un tiro entro portata Ravvicinata al Demone, deve segnare uno Stress."
-```

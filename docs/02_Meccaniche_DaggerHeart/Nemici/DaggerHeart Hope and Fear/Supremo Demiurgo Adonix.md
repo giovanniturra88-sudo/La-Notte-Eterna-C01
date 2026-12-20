@@ -1,9 +1,32 @@
 ---
-type:
-  - "[[Creatura]]"
-  - "[[Solo]]"
+category: Avversario
+type: "Solo"
+status: Canonico
+source: "Daggerheart Hope and Fear"
 aliases:
  - "Supreme Demiurge Adonix"
+statblock: true
+atlas-template: daggerheart-adversary-ekxd6e
+image: atlas-vtt/assets/hf-supremo-demiurgo-adonix_1797070090956_67mesz.webp
+name: "Supremo Demiurgo Adonix"
+tier: "4"
+description: "L'angelo a quattro volti dai Sacri Confini Superiori, che si manifesta nel Regno Mortale come un tetraedro fluttuante con numerosi occhi e molteplici gruppi di ali metalliche piumate."
+motives_and_tactics: "-"
+difficulty: "20"
+thresholds: "35/70"
+atk: "**+8**"
+attack: "Colpo d'Ala"
+range: "Ravvicinata"
+damage: "**4d12+10** fisico"
+experience: "Onnipotenza +10, Non Avere Paura +5"
+feats:
+  - text: "**Inesorabile (4)** *- Passiva:* Adonix può essere messo a fuoco fino a quattro volte per turno del GM. Spendere Paura come di consueto per metterlo a fuoco."
+  - text: "**Arconte Elementale** *- Azione:* Segnare uno Stress per tirare un d4. Adonix attiva l'effetto corrispondente: 1. Raggio di Fuoco. 2. Tuono. 3. Fulmine. 4. Tempesta di Ghiaccio (vedi descrizione completa nel corpo del file)."
+  - text: "**Alfa a Omega (Evoluzione)** *- Evoluzione:* Quando Adonix viene sconfitto, risorge in forma Omega con tutti i PF e lo Stress rimossi. Ogni PG entro portata Remota deve superare un Tiro di Reazione di Presenza o perdere una Speranza. Guadagni una Paura per ogni Speranza persa. Adonix guadagna i tratti 'Abbandonato' e 'Armageddon'."
+  - text: "**Abbandonato** *- Azione:* Spendere una Paura per scegliere un PG e attivare un Conto alla rovescia dell'Abbandono (1d8) per lui. Si riduce quando Adonix viene messo a fuoco. Quando scatta, il PG deve segnare tutti i suoi PF. Il conto alla rovescia termina se Adonix subisce danni Gravi. Puoi avere solo un Conto alla rovescia dell'Abbandono attivo alla volta."
+  - text: "**Armageddon** *- Reazione:* Quando Adonix viene di nuovo sconfitto, scatena una tempesta della realtà che scuote i regni fino alle loro fondamenta. Tira un d6. Su un risultato di 5–6, ogni PG deve effettuare una Mossa finale."
+hp: 12
+stress: 10
 ---
 
 ## Supremo Demiurgo Adonix
@@ -25,31 +48,3 @@ aliases:
  * **Alfa a Omega - Evoluzione:** Quando Adonix viene sconfitto, risorge in forma Omega con tutti i PF e lo Stress rimossi. Ogni PG entro portata Remota deve superare un Tiro di Reazione di Presenza o perdere una Speranza. Guadagni una Paura per ogni Speranza persa in questo modo. Adonix guadagna i seguenti tratti in questa forma:
  * **Abbandonato - Azione:** Spendere una Paura per scegliere un PG e attivare un Conto alla rovescia dell'Abbandono (1d8) per lui. Si riduce quando Adonix viene messo a fuoco. Quando scatta, il PG deve segnare tutti i suoi PF. Il conto alla rovescia termina se Adonix subisce danni Gravi. Puoi avere solo un Conto alla rovescia dell'Abbandono attivo alla volta.
  * **Armageddon - Reazione:** Quando Adonix viene di nuovo sconfitto, scatena una tempesta della realtà che scuote i regni fino alle loro fondamenta. Tira un d6. Su un risultato di 5–6, ogni PG deve effettuare una Mossa finale.
-
-```statblock
-layout: DaggerHeart Nemici
-name: "Supremo Demiurgo Adonix"
-description: "L'angelo a quattro volti dai Sacri Confini Superiori, che si manifesta nel Regno Mortale come un tetraedro fluttuante con numerosi occhi e molteplici gruppi di ali metalliche piumate."
-tier: "4"
-ruolo: "Solo"
-difficolta: "20"
-hp: "12"
-stress: "10"
-esperienza: "Onnipotenza +10, Non Avere Paura +5"
-soglia_danni: "35/70"
-attacchi:
-  - name: "Colpo d'Ala"
-    desc: "**+8** | Ravvicinata | **4d12+10** fisico"
-tratti:
-  - name: "Inesorabile (4)"
-    desc: "*- Passiva:* Adonix può essere messo a fuoco fino a quattro volte per turno del GM. Spendere Paura come di consueto per metterlo a fuoco."
-capacita_speciali:
-  - name: "Arconte Elementale"
-    desc: "*- Azione:* Segnare uno Stress per tirare un d4. Adonix attiva l'effetto corrispondente: 1. Raggio di Fuoco. 2. Tuono. 3. Fulmine. 4. Tempesta di Ghiaccio (vedi descrizione completa nel corpo del file)."
-  - name: "Alfa a Omega (Evoluzione)"
-    desc: "*- Evoluzione:* Quando Adonix viene sconfitto, risorge in forma Omega con tutti i PF e lo Stress rimossi. Ogni PG entro portata Remota deve superare un Tiro di Reazione di Presenza o perdere una Speranza. Guadagni una Paura per ogni Speranza persa. Adonix guadagna i tratti 'Abbandonato' e 'Armageddon'."
-  - name: "Abbandonato"
-    desc: "*- Azione:* Spendere una Paura per scegliere un PG e attivare un Conto alla rovescia dell'Abbandono (1d8) per lui. Si riduce quando Adonix viene messo a fuoco. Quando scatta, il PG deve segnare tutti i suoi PF. Il conto alla rovescia termina se Adonix subisce danni Gravi. Puoi avere solo un Conto alla rovescia dell'Abbandono attivo alla volta."
-  - name: "Armageddon"
-    desc: "*- Reazione:* Quando Adonix viene di nuovo sconfitto, scatena una tempesta della realtà che scuote i regni fino alle loro fondamenta. Tira un d6. Su un risultato di 5–6, ogni PG deve effettuare una Mossa finale."
-```

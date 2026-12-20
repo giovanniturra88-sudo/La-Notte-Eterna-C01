@@ -1,7 +1,29 @@
 ---
-type:
-  - "[[Creatura]]"
-  - "[[Solo]]"
+category: Avversario
+type: "Solo"
+status: Canonico
+source: "Daggerheart"
+statblock: true
+atlas-template: daggerheart-adversary-ekxd6e
+image: atlas-vtt/assets/dh-agglomerato-di-carcasse-zombie_1797070090715_z7qoew.webp
+name: "Agglomerato di Carcasse Zombie"
+tier: "1"
+description: "Un'orda di cadaveri che si muovono come uno solo, con arti della grandezza del torso e pugni grandi quanto un halfling adulto."
+motives_and_tactics: "-"
+difficulty: "13"
+thresholds: "8/15"
+atk: "**+4**"
+attack: "Troppe Braccia"
+range: "Prossima"
+damage: "**1d20** fisico"
+experience: "Intimidazione +2, Strappare a Pezzi +2"
+feats:
+  - text: "**Distruttibile** *- Passiva:* Quando l'Agglomerato subisce danni Maggiori o superiori, segna un PF in più."
+  - text: "**Arti Sferzanti** *- Passiva:* Quando l'Agglomerato effettua un attacco standard, può attaccare tutti i bersagli entro portata Prossima."
+  - text: "**Un Altro per la Pila** *- Azione:* Quando l'Agglomerato si trova a Prossima da un cadavere, può incorporarlo in sé, rimuovendo un PF e uno Stress."
+  - text: "**Urla Tormentate** *- Azione:* Segnare uno Stress per far sì che tutti i PG entro portata Lontana facciano un Tiro di Reazione di Presenza (13). I bersagli che falliscono perdono una Speranza e tu guadagni una Paura per ognuno. I bersagli che riescono devono segnare uno Stress."
+hp: 10
+stress: 3
 ---
 
 ## Agglomerato di Carcasse Zombie
@@ -18,28 +40,3 @@ type:
  * **Arti Sferzanti - Passiva:** Quando l'Agglomerato effettua un attacco standard, può attaccare tutti i bersagli entro portata Prossima.
  * **Un Altro per la Pila - Azione:** Quando l'Agglomerato si trova a Prossima da un cadavere, può incorporarlo in sé, rimuovendo un PF e uno Stress.
  * **Urla Tormentate - Azione:** **Segnare uno Stress** per far sì che tutti i PG entro portata Lontana facciano un Tiro di Reazione di Presenza (13). I bersagli che falliscono perdono una Speranza e tu guadagni una Paura per ognuno. I bersagli che riescono devono segnare uno Stress.
-
-```statblock
-layout: DaggerHeart Nemici
-name: "Agglomerato di Carcasse Zombie"
-description: "Un'orda di cadaveri che si muovono come uno solo, con arti della grandezza del torso e pugni grandi quanto un halfling adulto."
-tier: "1"
-ruolo: "Solo"
-difficolta: "13"
-hp: "10"
-stress: "3"
-esperienza: "Intimidazione +2, Strappare a Pezzi +2"
-soglia_danni: "8/15"
-attacchi:
-  - name: "Troppe Braccia"
-    desc: "**+4** | Prossima | **1d20** fisico"
-capacita_speciali:
-  - name: "Distruttibile"
-    desc: "*- Passiva:* Quando l'Agglomerato subisce danni Maggiori o superiori, segna un PF in più."
-  - name: "Arti Sferzanti"
-    desc: "*- Passiva:* Quando l'Agglomerato effettua un attacco standard, può attaccare tutti i bersagli entro portata Prossima."
-  - name: "Un Altro per la Pila"
-    desc: "*- Azione:* Quando l'Agglomerato si trova a Prossima da un cadavere, può incorporarlo in sé, rimuovendo un PF e uno Stress."
-  - name: "Urla Tormentate"
-    desc: "*- Azione:* Segnare uno Stress per far sì che tutti i PG entro portata Lontana facciano un Tiro di Reazione di Presenza (13). I bersagli che falliscono perdono una Speranza e tu guadagni una Paura per ognuno. I bersagli che riescono devono segnare uno Stress."
-```

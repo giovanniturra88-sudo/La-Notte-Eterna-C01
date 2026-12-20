@@ -1,7 +1,28 @@
 ---
-type:
-  - "[[Creatura]]"
-  - "[[Orda]]"
+category: Avversario
+type: "Orda"
+status: Canonico
+source: "Daggerheart"
+statblock: true
+atlas-template: daggerheart-adversary-ekxd6e
+image: atlas-vtt/assets/dh-zanzare-giganti_1797070090837_0mnmuh.webp
+name: "Zanzare Giganti"
+tier: "1"
+description: "Dozzine di zanzare della grandezza di un pugno, che volano insieme per proteggersi."
+motives_and_tactics: "-"
+difficulty: "10"
+thresholds: "5/9"
+atk: "**-2**"
+attack: "Proboscide"
+range: "Ravvicinata"
+damage: "**1d8+3** fisico"
+experience: "Camuffamento +2"
+feats:
+  - text: "**Orda (1d4+1)** *- Passiva:* Quando le Zanzare hanno segnato metà o più dei loro PF, il loro attacco standard infligge 1d4+1 danni fisici invece."
+  - text: "**Volante** *- Passiva:* Mentre volano, le Zanzare hanno un bonus di +2 alla loro Difficoltà."
+  - text: "**Sanguisuga** *- Reazione:* Quando l'attacco delle Zanzare causa a un bersaglio di segnare PF, puoi Segnare uno Stress per costringere il bersaglio a segnare un PF aggiuntivo."
+hp: 6
+stress: 3
 ---
 
 ## Zanzare Giganti
@@ -17,27 +38,3 @@ type:
  * **Orda (1d4+1) - Passiva:** Quando le Zanzare hanno segnato metà o più dei loro PF, il loro attacco standard infligge **1d4+1** danni fisici invece.
  * **Volante - Passiva:** Mentre volano, le Zanzare hanno un bonus di +2 alla loro Difficoltà.
  * **Sanguisuga - Reazione:** Quando l'attacco delle Zanzare causa a un bersaglio di segnare PF, puoi **Segnare uno Stress** per costringere il bersaglio a segnare un PF aggiuntivo.
-
-```statblock
-layout: DaggerHeart Nemici
-name: "Zanzare Giganti"
-description: "Dozzine di zanzare della grandezza di un pugno, che volano insieme per proteggersi."
-tier: "1"
-ruolo: "Orda"
-difficolta: "10"
-hp: "6"
-stress: "3"
-esperienza: "Camuffamento +2"
-soglia_danni: "5/9"
-attacchi:
-  - name: "Proboscide"
-    desc: "**-2** | Ravvicinata | **1d8+3** fisico"
-tratti:
-  - name: "Orda (1d4+1)"
-    desc: "*- Passiva:* Quando le Zanzare hanno segnato metà o più dei loro PF, il loro attacco standard infligge 1d4+1 danni fisici invece."
-  - name: "Volante"
-    desc: "*- Passiva:* Mentre volano, le Zanzare hanno un bonus di +2 alla loro Difficoltà."
-capacita_speciali:
-  - name: "Sanguisuga"
-    desc: "*- Reazione:* Quando l'attacco delle Zanzare causa a un bersaglio di segnare PF, puoi Segnare uno Stress per costringere il bersaglio a segnare un PF aggiuntivo."
-```

@@ -1,7 +1,27 @@
 ---
-type:
-  - "[[Creatura]]"
-  - "[[Standard]]"
+category: Avversario
+type: "Standard"
+status: Canonico
+source: "Daggerheart"
+statblock: true
+atlas-template: daggerheart-adversary-ekxd6e
+image: atlas-vtt/assets/dh-guerriero-scheletrico_1797070090772_rhsdwi.webp
+name: "Guerriero Scheletrico"
+tier: "1"
+description: "Uno scheletro coperto di terra armato di una spada arrugginita."
+motives_and_tactics: "-"
+difficulty: "10"
+thresholds: "4/8"
+atk: "**+0**"
+attack: "Spada"
+range: "Ravvicinata"
+damage: "**1d6+2** fisico"
+experience: "-"
+feats:
+  - text: "**Solo Ossa** *- Passiva:* Il Guerriero è resistente ai danni fisici."
+  - text: "**Non Resta Morto** *- Reazione:* Quando il Guerriero viene sconfitto, puoi metterlo a fuoco e lanciare un d6. Su un risultato di 6, se ci sono altri avversari sul campo di battaglia, il Guerriero si riforma senza PF segnati."
+hp: 3
+stress: 2
 ---
 
 ## Guerriero Scheletrico
@@ -15,24 +35,3 @@ type:
 * **Tratti e Capacità:**
  * **Solo Ossa - Passiva:** Il Guerriero è resistente ai danni fisici.
  * **Non Resta Morto - Reazione:** Quando il Guerriero viene sconfitto, puoi metterlo a fuoco e lanciare un **d6**. Su un risultato di 6, se ci sono altri avversari sul campo di battaglia, il Guerriero si riforma senza PF segnati.
-
-```statblock
-layout: DaggerHeart Nemici
-name: "Guerriero Scheletrico"
-description: "Uno scheletro coperto di terra armato di una spada arrugginita."
-tier: "1"
-ruolo: "Standard"
-difficolta: "10"
-hp: "3"
-stress: "2"
-soglia_danni: "4/8"
-attacchi:
-  - name: "Spada"
-    desc: "**+0** | Ravvicinata | **1d6+2** fisico"
-tratti:
-  - name: "Solo Ossa"
-    desc: "*- Passiva:* Il Guerriero è resistente ai danni fisici."
-capacita_speciali:
-  - name: "Non Resta Morto"
-    desc: "*- Reazione:* Quando il Guerriero viene sconfitto, puoi metterlo a fuoco e lanciare un d6. Su un risultato di 6, se ci sono altri avversari sul campo di battaglia, il Guerriero si riforma senza PF segnati."
-```

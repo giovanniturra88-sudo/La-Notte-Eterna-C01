@@ -1,7 +1,27 @@
 ---
-type:
-  - "[[Creatura]]"
-  - "[[Picchiatore]]"
+category: Avversario
+type: "Picchiatore"
+status: Canonico
+source: "Daggerheart"
+statblock: true
+atlas-template: daggerheart-adversary-ekxd6e
+image: atlas-vtt/assets/dh-pirata-resiliente_1797070090804_1ousyc.webp
+name: "Pirata Resiliente"
+tier: "1"
+description: "Un pirata massiccio e tatuato con pugni della grandezza di un melone."
+motives_and_tactics: "-"
+difficulty: "13"
+thresholds: "8/15"
+atk: "**+1**"
+attack: "Pugni Giganti"
+range: "Ravvicinata"
+damage: "**2d6** fisico"
+experience: "Marinaro +2"
+feats:
+  - text: "**Schianto** *- Passiva:* Quando il Resiliente segna 2 o meno PF da un attacco in portata Ravvicinata, l'attaccante deve segnare uno Stress."
+  - text: "**Svuota il Ponte** *- Azione:* Effettua un attacco contro un bersaglio in portata Prossima. In caso di successo, Segnare uno Stress per spostarti in portata Ravvicinata del bersaglio, infliggendo 3d4 danni fisici e spingendo il bersaglio indietro a portata Ravvicinata."
+hp: 5
+stress: 3
 ---
 
 ## Pirata Resiliente
@@ -16,25 +36,3 @@ type:
 * **Tratti e Capacità:**
  * **Schianto - Passiva:** Quando il Resiliente segna 2 o meno PF da un attacco in portata Ravvicinata, l'attaccante deve segnare uno Stress.
  * **Svuota il Ponte - Azione:** Effettua un attacco contro un bersaglio in portata Prossima. In caso di successo, **Segnare uno Stress** per spostarti in portata Ravvicinata del bersaglio, infliggendo **3d4** danni fisici e spingendo il bersaglio indietro a portata Ravvicinata.
-
-```statblock
-layout: DaggerHeart Nemici
-name: "Pirata Resiliente"
-description: "Un pirata massiccio e tatuato con pugni della grandezza di un melone."
-tier: "1"
-ruolo: "Picchiatore"
-difficolta: "13"
-hp: "5"
-stress: "3"
-esperienza: "Marinaro +2"
-soglia_danni: "8/15"
-attacchi:
-  - name: "Pugni Giganti"
-    desc: "**+1** | Ravvicinata | **2d6** fisico"
-tratti:
-  - name: "Schianto"
-    desc: "*- Passiva:* Quando il Resiliente segna 2 o meno PF da un attacco in portata Ravvicinata, l'attaccante deve segnare uno Stress."
-capacita_speciali:
-  - name: "Svuota il Ponte"
-    desc: "*- Azione:* Effettua un attacco contro un bersaglio in portata Prossima. In caso di successo, Segnare uno Stress per spostarti in portata Ravvicinata del bersaglio, infliggendo 3d4 danni fisici e spingendo il bersaglio indietro a portata Ravvicinata."
-```

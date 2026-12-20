@@ -1,7 +1,28 @@
 ---
-type:
-  - "[[Creatura]]"
-  - "[[Orda]]"
+category: Avversario
+type: "Orda"
+status: Canonico
+source: "Daggerheart"
+statblock: true
+atlas-template: daggerheart-adversary-ekxd6e
+image: atlas-vtt/assets/dh-branco-demoniaco_1797070090727_6zgm65.webp
+name: "Branco Demoniaco"
+tier: "2"
+description: "Cani innaturali infiammati dall'interno dal fuoco dell'inferno."
+motives_and_tactics: "-"
+difficulty: "15"
+thresholds: "11/23"
+atk: "**+0**"
+attack: "Artigli e Zanne"
+range: "Ravvicinata"
+damage: "**2d8+2** fisico"
+experience: "Tracciamento con il Fiuto +3"
+feats:
+  - text: "**Orda (2d4+1)** *- Passiva:* Quando il Branco ha segnato metà o più dei propri PF, il suo attacco standard infligge 2d4+1 danni fisici."
+  - text: "**Urlo del Terrore** *- Azione:* Segnare uno Stress per far perdere a tutti i bersagli entro portata Prossima una Speranza. Se un bersaglio non è in grado di perdere una Speranza, deve invece segnare 2 Stress."
+  - text: "**Impeto** *- Reazione:* Quando il Branco effettua un attacco riuscito contro un PG, guadagni una Paura."
+hp: 6
+stress: 3
 ---
 
 ## Branco Demoniaco
@@ -17,27 +38,3 @@ type:
  * **Orda (2d4+1) - Passiva:** Quando il Branco ha segnato metà o più dei propri PF, il suo attacco standard infligge **2d4+1** danni fisici.
  * **Urlo del Terrore - Azione:** **Segnare uno Stress** per far perdere a tutti i bersagli entro portata Prossima una Speranza. Se un bersaglio non è in grado di perdere una Speranza, deve invece segnare 2 Stress.
  * **Impeto - Reazione:** Quando il Branco effettua un attacco riuscito contro un PG, guadagni una Paura.
-
-```statblock
-layout: DaggerHeart Nemici
-name: "Branco Demoniaco"
-description: "Cani innaturali infiammati dall'interno dal fuoco dell'inferno."
-tier: "2"
-ruolo: "Orda"
-difficolta: "15"
-hp: "6"
-stress: "3"
-esperienza: "Tracciamento con il Fiuto +3"
-soglia_danni: "11/23"
-attacchi:
-  - name: "Artigli e Zanne"
-    desc: "**+0** | Ravvicinata | **2d8+2** fisico"
-tratti:
-  - name: "Orda (2d4+1)"
-    desc: "*- Passiva:* Quando il Branco ha segnato metà o più dei propri PF, il suo attacco standard infligge 2d4+1 danni fisici."
-capacita_speciali:
-  - name: "Urlo del Terrore"
-    desc: "*- Azione:* Segnare uno Stress per far perdere a tutti i bersagli entro portata Prossima una Speranza. Se un bersaglio non è in grado di perdere una Speranza, deve invece segnare 2 Stress."
-  - name: "Impeto"
-    desc: "*- Reazione:* Quando il Branco effettua un attacco riuscito contro un PG, guadagni una Paura."
-```

@@ -1,9 +1,29 @@
 ---
-type:
-  - "[[Creatura]]"
-  - "[[Standard]]"
+category: Avversario
+type: "Standard"
+status: Canonico
+source: "Daggerheart Hope and Fear"
 aliases:
  - "Berserker Initiate"
+statblock: true
+atlas-template: daggerheart-adversary-ekxd6e
+image: atlas-vtt/assets/hf-berserker-iniziato_1797070090858_xi9tai.webp
+name: "Berserker Iniziato"
+tier: "2"
+description: "Un guerriero furioso che beve miscugli ritualistici per potenziare la propria forma con aspetti di una bestia predatrice."
+motives_and_tactics: "-"
+difficulty: "13"
+thresholds: "9/18"
+atk: "**+1**"
+attack: "Denti e Artigli"
+range: "Ravvicinata"
+damage: "**2d10** fisico"
+experience: "Caccia +3"
+feats:
+  - text: "**Furia del Branco** *- Passiva:* L'Iniziato guadagna un bonus di +1 ai tiri d'attacco per ogni alleato entro portata Prossima del bersaglio del suo attacco."
+  - text: "**Furia del Berserker** *- Reazione:* La prima volta in una scena in cui l'Iniziato segna l'ultimo Stress, guadagna un bonus di +4 ai tiri di danno."
+hp: 4
+stress: 3
 ---
 
 ## Berserker Iniziato
@@ -18,25 +38,3 @@ aliases:
 * **Tratti e Capacità:**
  * **Furia del Branco - Passiva:** L'Iniziato guadagna un bonus di +1 ai tiri d'attacco per ogni alleato entro portata Prossima del bersaglio del suo attacco.
  * **Furia del Berserker - Reazione:** La prima volta in una scena in cui l'Iniziato segna l'ultimo Stress, guadagna un bonus di +4 ai tiri di danno.
-
-```statblock
-layout: DaggerHeart Nemici
-name: "Berserker Iniziato"
-description: "Un guerriero furioso che beve miscugli ritualistici per potenziare la propria forma con aspetti di una bestia predatrice."
-tier: "2"
-ruolo: "Standard"
-difficolta: "13"
-hp: "4"
-stress: "3"
-esperienza: "Caccia +3"
-soglia_danni: "9/18"
-attacchi:
-  - name: "Denti e Artigli"
-    desc: "**+1** | Ravvicinata | **2d10** fisico"
-tratti:
-  - name: "Furia del Branco"
-    desc: "*- Passiva:* L'Iniziato guadagna un bonus di +1 ai tiri d'attacco per ogni alleato entro portata Prossima del bersaglio del suo attacco."
-capacita_speciali:
-  - name: "Furia del Berserker"
-    desc: "*- Reazione:* La prima volta in una scena in cui l'Iniziato segna l'ultimo Stress, guadagna un bonus di +4 ai tiri di danno."
-```

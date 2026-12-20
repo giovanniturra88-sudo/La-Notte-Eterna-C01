@@ -1,9 +1,29 @@
 ---
-type:
-  - "[[Creatura]]"
-  - "[[Furtivo]]"
+category: Avversario
+type: "Furtivo"
+status: Canonico
+source: "Daggerheart Hope and Fear"
 aliases:
  - "Elk"
+statblock: true
+atlas-template: daggerheart-adversary-ekxd6e
+image: atlas-vtt/assets/hf-alce_1797070090845_bm63qc.webp
+name: "Alce"
+tier: "1"
+description: "Un grande cervide."
+motives_and_tactics: "-"
+difficulty: "13"
+thresholds: "4/8"
+atk: "**+0**"
+attack: "Corna"
+range: "Ravvicinata"
+damage: "**1d8+1** fisico"
+experience: "Senso Acuto +3, Corsa +3"
+feats:
+  - text: "**Testata** *- Passiva:* Quando l'Alce si muove da portata Ravvicinata o oltre prima di effettuare un attacco standard, infligge 1d12+2 danni fisici invece dei suoi danni standard."
+  - text: "**Scatto** *- Reazione:* Quando l'Alce segna un PF o uno Stress, deve superare un Tiro di Reazione (10) o fuggire dalla scena."
+hp: 3
+stress: 2
 ---
 
 ## Alce
@@ -18,25 +38,3 @@ aliases:
 * **Tratti e Capacità:**
  * **Testata - Passiva:** Quando l'Alce si muove da portata Ravvicinata o oltre prima di effettuare un attacco standard, infligge 1d12+2 danni fisici invece dei suoi danni standard.
  * **Scatto - Reazione:** Quando l'Alce segna un PF o uno Stress, deve superare un Tiro di Reazione (10) o fuggire dalla scena.
-
-```statblock
-layout: DaggerHeart Nemici
-name: "Alce"
-description: "Un grande cervide."
-tier: "1"
-ruolo: "Furtivo"
-difficolta: "13"
-hp: "3"
-stress: "2"
-esperienza: "Senso Acuto +3, Corsa +3"
-soglia_danni: "4/8"
-attacchi:
-  - name: "Corna"
-    desc: "**+0** | Ravvicinata | **1d8+1** fisico"
-tratti:
-  - name: "Testata"
-    desc: "*- Passiva:* Quando l'Alce si muove da portata Ravvicinata o oltre prima di effettuare un attacco standard, infligge 1d12+2 danni fisici invece dei suoi danni standard."
-capacita_speciali:
-  - name: "Scatto"
-    desc: "*- Reazione:* Quando l'Alce segna un PF o uno Stress, deve superare un Tiro di Reazione (10) o fuggire dalla scena."
-```

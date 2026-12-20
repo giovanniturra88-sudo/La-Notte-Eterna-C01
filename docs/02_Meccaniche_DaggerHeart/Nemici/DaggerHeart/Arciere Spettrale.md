@@ -1,7 +1,27 @@
 ---
-type:
-  - "[[Creatura]]"
-  - "[[a Distanza]]"
+category: Avversario
+type: "a Distanza"
+status: Canonico
+source: "Daggerheart"
+statblock: true
+atlas-template: daggerheart-adversary-ekxd6e
+image: atlas-vtt/assets/dh-arciere-spettrale_1797070090721_orepss.webp
+name: "Arciere Spettrale"
+tier: "2"
+description: "Un combattente fantasma con un arco etereo, incapace di muoversi mentre il suo caricamento è vulnerabile."
+motives_and_tactics: "-"
+difficulty: "13"
+thresholds: "6/14"
+atk: "**+3**"
+attack: "Balestra"
+range: "Lontana"
+damage: "**2d10+2** fisico"
+experience: "Conoscenza Antica +2"
+feats:
+  - text: "**Fantasma** *- Passiva:* L'Arciere ha resistenza al danno fisico. Segnare uno Stress per muoversi fino a portata Ravvicinata attraverso oggetti solidi."
+  - text: "**Scegli la tua Vittima** *- Azione:* Spendere una Paura per fare un attacco entro portata Lontana contro un PG che si trova entro portata Ravvicinata ad almeno due altri PG. In caso di successo, la vittima subisce 2d8+12 danni fisici."
+hp: 3
+stress: 3
 ---
 
 ## Arciere Spettrale
@@ -16,25 +36,3 @@ type:
 * **Tratti e Capacità:**
  * **Fantasma - Passiva:** L'Arciere ha resistenza al danno fisico. **Segnare uno Stress** per muoversi fino a portata Ravvicinata attraverso oggetti solidi.
  * **Scegli la tua Vittima - Azione:** **Spendere una Paura** per fare un attacco entro portata Lontana contro un PG che si trova entro portata Ravvicinata ad almeno due altri PG. In caso di successo, la vittima subisce **2d8+12** danni fisici.
-
-```statblock
-layout: DaggerHeart Nemici
-name: "Arciere Spettrale"
-description: "Un combattente fantasma con un arco etereo, incapace di muoversi mentre il suo caricamento è vulnerabile."
-tier: "2"
-ruolo: "a Distanza"
-difficolta: "13"
-hp: "3"
-stress: "3"
-esperienza: "Conoscenza Antica +2"
-soglia_danni: "6/14"
-attacchi:
-  - name: "Balestra"
-    desc: "**+3** | Lontana | **2d10+2** fisico"
-tratti:
-  - name: "Fantasma"
-    desc: "*- Passiva:* L'Arciere ha resistenza al danno fisico. Segnare uno Stress per muoversi fino a portata Ravvicinata attraverso oggetti solidi."
-capacita_speciali:
-  - name: "Scegli la tua Vittima"
-    desc: "*- Azione:* Spendere una Paura per fare un attacco entro portata Lontana contro un PG che si trova entro portata Ravvicinata ad almeno due altri PG. In caso di successo, la vittima subisce 2d8+12 danni fisici."
-```

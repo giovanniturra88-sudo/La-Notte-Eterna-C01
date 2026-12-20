@@ -1,7 +1,27 @@
 ---
-type:
-  - "[[Creatura]]"
-  - "[[Standard]]"
+category: Avversario
+type: "Standard"
+status: Canonico
+source: "Daggerheart"
+statblock: true
+atlas-template: daggerheart-adversary-ekxd6e
+image: atlas-vtt/assets/dh-vampiro_1797070090835_8tm3jo.webp
+name: "Vampiro"
+tier: "3"
+description: "Un non-morto intelligente con labbra insanguinate e un sorriso da predatore."
+motives_and_tactics: "-"
+difficulty: "16"
+thresholds: "18/35"
+atk: "**+3**"
+attack: "Rapiera"
+range: "Ravvicinata"
+damage: "**3d8** fisico"
+experience: "Cacciatore Notturno +3"
+feats:
+  - text: "**Morso Sanguinario** *- Azione:* Effettua un attacco contro un bersaglio in portata Ravvicinata. In caso di successo, infliggi 5d4 danni fisici. Un bersaglio che subisce PF da questo attacco perde una Speranza e deve segnare uno Stress. Il Vampiro poi elimina un PF."
+  - text: "**Forma Nebbia** *- Reazione:* Quando il Vampiro subisce danni fisici, puoi Spendere una Paura per subire metà dei danni."
+hp: 5
+stress: 4
 ---
 
 ## Vampiro
@@ -16,24 +36,3 @@ type:
 * **Tratti e Capacità:**
  * **Morso Sanguinario - Azione:** Effettua un attacco contro un bersaglio in portata Ravvicinata. In caso di successo, infliggi **5d4** danni fisici. Un bersaglio che subisce PF da questo attacco perde una Speranza e deve segnare uno Stress. Il Vampiro poi elimina un PF.
  * **Forma Nebbia - Reazione:** Quando il Vampiro subisce danni fisici, puoi **Spendere una Paura** per subire metà dei danni.
-
-```statblock
-layout: DaggerHeart Nemici
-name: "Vampiro"
-description: "Un non-morto intelligente con labbra insanguinate e un sorriso da predatore."
-tier: "3"
-ruolo: "Standard"
-difficolta: "16"
-hp: "5"
-stress: "4"
-esperienza: "Cacciatore Notturno +3"
-soglia_danni: "18/35"
-attacchi:
-  - name: "Rapiera"
-    desc: "**+3** | Ravvicinata | **3d8** fisico"
-capacita_speciali:
-  - name: "Morso Sanguinario"
-    desc: "*- Azione:* Effettua un attacco contro un bersaglio in portata Ravvicinata. In caso di successo, infliggi 5d4 danni fisici. Un bersaglio che subisce PF da questo attacco perde una Speranza e deve segnare uno Stress. Il Vampiro poi elimina un PF."
-  - name: "Forma Nebbia"
-    desc: "*- Reazione:* Quando il Vampiro subisce danni fisici, puoi Spendere una Paura per subire metà dei danni."
-```

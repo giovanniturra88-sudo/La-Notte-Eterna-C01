@@ -1,7 +1,28 @@
 ---
-type:
-  - "[[Creatura]]"
-  - "[[Picchiatore]]"
+category: Avversario
+type: "Picchiatore"
+status: Canonico
+source: "Daggerheart Hope and Fear"
+statblock: true
+atlas-template: daggerheart-adversary-ekxd6e
+image: atlas-vtt/assets/hf-bugbear_1797070090863_bdibcp.webp
+name: "Bugbear"
+tier: "1"
+description: "Una grande creatura bipede, con un muso cornuto e pelame ruvido."
+motives_and_tactics: "-"
+difficulty: "13"
+thresholds: "8/15"
+atk: "**+1**"
+attack: "Mazza Chiodata"
+range: "Prossima"
+damage: "**1d8+6** fisico"
+experience: "Trappole +3"
+feats:
+  - text: "**Sorpresa!** *- Passiva:* Se il Bugbear effettua il suo primo attacco in una scena prima di segnare PF o Stress, ha il vantaggio sull'attacco e infligge 1d8 danni aggiuntivi."
+  - text: "**Brutale** *- Reazione:* Quando il Bugbear effettua un attacco standard riuscito, puoi segnare uno Stress per infliggere 1d6 danni aggiuntivi."
+  - text: "**Cuore da Guerra** *- Reazione:* Quando una condizione dovrebbe essere imposta al Bugbear, puoi spendere una Paura per annullarla."
+hp: 5
+stress: 3
 ---
 
 ## Bugbear
@@ -17,27 +38,3 @@ type:
  * **Sorpresa! - Passiva:** Se il Bugbear effettua il suo primo attacco in una scena prima di segnare PF o Stress, ha il vantaggio sull'attacco e infligge 1d8 danni aggiuntivi.
  * **Brutale - Reazione:** Quando il Bugbear effettua un attacco standard riuscito, puoi segnare uno Stress per infliggere 1d6 danni aggiuntivi.
  * **Cuore da Guerra - Reazione:** Quando una condizione dovrebbe essere imposta al Bugbear, puoi spendere una Paura per annullarla.
-
-```statblock
-layout: DaggerHeart Nemici
-name: "Bugbear"
-description: "Una grande creatura bipede, con un muso cornuto e pelame ruvido."
-tier: "1"
-ruolo: "Picchiatore"
-difficolta: "13"
-hp: "5"
-stress: "3"
-esperienza: "Trappole +3"
-soglia_danni: "8/15"
-attacchi:
-  - name: "Mazza Chiodata"
-    desc: "**+1** | Prossima | **1d8+6** fisico"
-tratti:
-  - name: "Sorpresa!"
-    desc: "*- Passiva:* Se il Bugbear effettua il suo primo attacco in una scena prima di segnare PF o Stress, ha il vantaggio sull'attacco e infligge 1d8 danni aggiuntivi."
-capacita_speciali:
-  - name: "Brutale"
-    desc: "*- Reazione:* Quando il Bugbear effettua un attacco standard riuscito, puoi segnare uno Stress per infliggere 1d6 danni aggiuntivi."
-  - name: "Cuore da Guerra"
-    desc: "*- Reazione:* Quando una condizione dovrebbe essere imposta al Bugbear, puoi spendere una Paura per annullarla."
-```

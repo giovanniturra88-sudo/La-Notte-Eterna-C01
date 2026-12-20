@@ -1,7 +1,29 @@
 ---
-type:
-  - "[[Creatura]]"
-  - "[[Capo]]"
+category: Avversario
+type: "Capo"
+status: Canonico
+source: "Daggerheart"
+statblock: true
+atlas-template: daggerheart-adversary-ekxd6e
+image: atlas-vtt/assets/dh-capitano-spettrale_1797070090730_da3qy2.webp
+name: "Capitano Spettrale"
+tier: "2"
+description: "Un comandante fantasma che guida le sue truppe oltre la morte."
+motives_and_tactics: "-"
+difficulty: "16"
+thresholds: "13/26"
+atk: "**+3**"
+attack: "Balestra Lunga"
+range: "Lontana"
+damage: "**2d10+3** fisico"
+experience: "Conoscenza Antica +3"
+feats:
+  - text: "**Fantasma** *- Passiva:* Il Capitano ha resistenza al danno fisico. Segnare uno Stress per muoversi fino a portata Ravvicinata attraverso oggetti solidi."
+  - text: "**Battaglia Infinita** *- Azione:* Spendere 2 Paura per far tornare fino a 1d4+1 alleati spettrali sconfitti alla battaglia nei punti in cui sono apparsi per la prima volta (senza PF o Stress segnati)."
+  - text: "**Resisti** *- Reazione:* Quando gli alleati spettrali del Capitano sono costretti a fare un tiro di reazione, puoi segnare uno Stress per dare a quegli alleati un bonus di +2 al tiro."
+  - text: "**Impeto** *- Reazione:* Quando il Capitano effettua un attacco riuscito contro un PG, guadagni una Paura."
+hp: 6
+stress: 4
 ---
 
 ## Capitano Spettrale
@@ -18,29 +40,3 @@ type:
  * **Battaglia Infinita - Azione:** **Spendere 2 Paura** per far tornare fino a **1d4+1** alleati spettrali sconfitti alla battaglia nei punti in cui sono apparsi per la prima volta (senza PF o Stress segnati).
  * **Resisti - Reazione:** Quando gli alleati spettrali del Capitano sono costretti a fare un tiro di reazione, puoi **segnare uno Stress** per dare a quegli alleati un bonus di +2 al tiro.
  * **Impeto - Reazione:** Quando il Capitano effettua un attacco riuscito contro un PG, guadagni una Paura.
-
-```statblock
-layout: DaggerHeart Nemici
-name: "Capitano Spettrale"
-description: "Un comandante fantasma che guida le sue truppe oltre la morte."
-tier: "2"
-ruolo: "Capo"
-difficolta: "16"
-hp: "6"
-stress: "4"
-esperienza: "Conoscenza Antica +3"
-soglia_danni: "13/26"
-attacchi:
-  - name: "Balestra Lunga"
-    desc: "**+3** | Lontana | **2d10+3** fisico"
-tratti:
-  - name: "Fantasma"
-    desc: "*- Passiva:* Il Capitano ha resistenza al danno fisico. Segnare uno Stress per muoversi fino a portata Ravvicinata attraverso oggetti solidi."
-capacita_speciali:
-  - name: "Battaglia Infinita"
-    desc: "*- Azione:* Spendere 2 Paura per far tornare fino a 1d4+1 alleati spettrali sconfitti alla battaglia nei punti in cui sono apparsi per la prima volta (senza PF o Stress segnati)."
-  - name: "Resisti"
-    desc: "*- Reazione:* Quando gli alleati spettrali del Capitano sono costretti a fare un tiro di reazione, puoi segnare uno Stress per dare a quegli alleati un bonus di +2 al tiro."
-  - name: "Impeto"
-    desc: "*- Reazione:* Quando il Capitano effettua un attacco riuscito contro un PG, guadagni una Paura."
-```

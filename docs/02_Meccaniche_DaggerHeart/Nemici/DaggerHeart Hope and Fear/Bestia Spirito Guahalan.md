@@ -1,9 +1,31 @@
 ---
-type:
-  - "[[Creatura]]"
-  - "[[Minion]]"
+category: Avversario
+type: "Minion"
+status: Canonico
+source: "Daggerheart Hope and Fear"
 aliases:
  - "Guahalan Spirit Beast"
+statblock: true
+atlas-template: daggerheart-adversary-ekxd6e
+image: atlas-vtt/assets/hf-bestia-spirito-guahalan_1797070090861_ka2790.webp
+name: "Bestia Spirito Guahalan"
+tier: "2"
+description: "Uno spirito dai colori vivaci, a forma di animale."
+motives_and_tactics: "-"
+difficulty: "13"
+thresholds: "Nessuna"
+atk: "**+1**"
+attack: "Morso e Artiglio"
+range: "Ravvicinata"
+damage: "**5** magico"
+experience: ""
+feats:
+  - text: "**Minion (5)** *- Passiva:* La Bestia Spirito viene sconfitta quando subisce qualsiasi danno. Per ogni 5 danni che un PG infligge alla Bestia Spirito, il PG sconfigge un Minion aggiuntivo entro portata contro cui l'attacco avrebbe successo."
+  - text: "**Forma Eterea** *- Passiva:* La Bestia Spirito ha resistenza ai danni fisici."
+  - text: "**Attacco di Gruppo** *- Azione:* Spendere una Paura per scegliere un bersaglio e mettere a fuoco tutte le Bestie Spirito Guahalan entro portata Ravvicinata di esso. Quei Minion si muovono in portata Ravvicinata del bersaglio ed effettuano un tiro d'attacco condiviso. In caso di successo, infliggono 5 danni magici ciascuno. Combina questi danni."
+  - text: "**Bomba Bestiale** *- Reazione:* Quando la Bestia Spirito viene sconfitta, esplode in fiamma bianca e infligge 5 danni magici alle creature entro portata Ravvicinata."
+hp: 1
+stress: 2
 ---
 
 ## Bestia Spirito Guahalan
@@ -19,29 +41,3 @@ aliases:
  * **Forma Eterea - Passiva:** La Bestia Spirito ha resistenza ai danni fisici.
  * **Attacco di Gruppo - Azione:** Spendere una Paura per scegliere un bersaglio e mettere a fuoco tutte le Bestie Spirito Guahalan entro portata Ravvicinata di esso. Quei Minion si muovono in portata Ravvicinata del bersaglio ed effettuano un tiro d'attacco condiviso. In caso di successo, infliggono 5 danni magici ciascuno. Combina questi danni.
  * **Bomba Bestiale - Reazione:** Quando la Bestia Spirito viene sconfitta, esplode in fiamma bianca e infligge 5 danni magici alle creature entro portata Ravvicinata.
-
-```statblock
-layout: DaggerHeart Nemici
-name: "Bestia Spirito Guahalan"
-description: "Uno spirito dai colori vivaci, a forma di animale."
-tier: "2"
-ruolo: "Minion"
-difficolta: "13"
-hp: "1"
-stress: "2"
-esperienza: ""
-soglia_danni: "Nessuna"
-attacchi:
-  - name: "Morso e Artiglio"
-    desc: "**+1** | Ravvicinata | **5** magico"
-tratti:
-  - name: "Minion (5)"
-    desc: "*- Passiva:* La Bestia Spirito viene sconfitta quando subisce qualsiasi danno. Per ogni 5 danni che un PG infligge alla Bestia Spirito, il PG sconfigge un Minion aggiuntivo entro portata contro cui l'attacco avrebbe successo."
-  - name: "Forma Eterea"
-    desc: "*- Passiva:* La Bestia Spirito ha resistenza ai danni fisici."
-capacita_speciali:
-  - name: "Attacco di Gruppo"
-    desc: "*- Azione:* Spendere una Paura per scegliere un bersaglio e mettere a fuoco tutte le Bestie Spirito Guahalan entro portata Ravvicinata di esso. Quei Minion si muovono in portata Ravvicinata del bersaglio ed effettuano un tiro d'attacco condiviso. In caso di successo, infliggono 5 danni magici ciascuno. Combina questi danni."
-  - name: "Bomba Bestiale"
-    desc: "*- Reazione:* Quando la Bestia Spirito viene sconfitta, esplode in fiamma bianca e infligge 5 danni magici alle creature entro portata Ravvicinata."
-```

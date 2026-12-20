@@ -1,7 +1,27 @@
 ---
-type:
-  - "[[Creatura]]"
-  - "[[a Distanza]]"
+category: Avversario
+type: "a Distanza"
+status: Canonico
+source: "Daggerheart"
+statblock: true
+atlas-template: daggerheart-adversary-ekxd6e
+image: atlas-vtt/assets/dh-arciere-maledetto_1797070090719_4u412q.webp
+name: "Arciere Maledetto"
+tier: "4"
+description: "Soldati dello spirito con archi santificati."
+motives_and_tactics: "-"
+difficulty: "19"
+thresholds: "25/45"
+atk: "**+4**"
+attack: "Arco Lungo Santificato"
+range: "Lontana"
+damage: "**4d8+8** fisico"
+experience: "-"
+feats:
+  - text: "**Punisci i Colpevoli** *- Passiva:* L'Arciere infligge danni doppi ai bersagli segnati come Colpevole da un Alto Serafino."
+  - text: "**Volata Divina** *- Azione:* Segnare uno Stress per effettuare un attacco standard contro fino a tre bersagli."
+hp: 3
+stress: 2
 ---
 
 ## Arciere Maledetto
@@ -15,24 +35,3 @@ type:
 * **Tratti e Capacità:**
  * **Punisci i Colpevoli - Passiva:** L'Arciere infligge danni doppi ai bersagli segnati come _Colpevole_ da un Alto Serafino.
  * **Volata Divina - Azione:** **Segnare uno Stress** per effettuare un attacco standard contro fino a tre bersagli.
-
-```statblock
-layout: DaggerHeart Nemici
-name: "Arciere Maledetto"
-description: "Soldati dello spirito con archi santificati."
-tier: "4"
-ruolo: "a Distanza"
-difficolta: "19"
-hp: "3"
-stress: "2"
-soglia_danni: "25/45"
-attacchi:
-  - name: "Arco Lungo Santificato"
-    desc: "**+4** | Lontana | **4d8+8** fisico"
-tratti:
-  - name: "Punisci i Colpevoli"
-    desc: "*- Passiva:* L'Arciere infligge danni doppi ai bersagli segnati come Colpevole da un Alto Serafino."
-capacita_speciali:
-  - name: "Volata Divina"
-    desc: "*- Azione:* Segnare uno Stress per effettuare un attacco standard contro fino a tre bersagli."
-```

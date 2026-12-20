@@ -1,7 +1,28 @@
 ---
-type:
-  - "[[Creatura]]"
-  - "[[Picchiatore]]"
+category: Avversario
+type: "Picchiatore"
+status: Canonico
+source: "Daggerheart"
+statblock: true
+atlas-template: daggerheart-adversary-ekxd6e
+image: atlas-vtt/assets/dh-scorpione-gigante_1797070090814_g0bj8k.webp
+name: "Scorpione Gigante"
+tier: "1"
+description: "Un artropode della dimensione di un umano con artigli che strappano e una coda pungente."
+motives_and_tactics: "-"
+difficulty: "13"
+thresholds: "7/13"
+atk: "**+1**"
+attack: "Pinzette"
+range: "Ravvicinata"
+damage: "**1d12+2** fisico"
+experience: "Camuffamento +2"
+feats:
+  - text: "**Doppio Colpo** *- Azione:* Segnare uno Stress per effettuare un attacco standard contro due bersagli in portata Ravvicinata."
+  - text: "**Veleno** *- Azione:* Effettua un attacco contro un bersaglio in portata Prossima. In caso di successo, Spendere una Paura per infliggere 1d4+4 danni fisici e Avvelenarlo fino al loro prossimo riposo o finché non riescono a superare un Tiro di Conoscenza (16). Mentre è Avvelenato, il bersaglio deve lanciare un d6 prima di effettuare un tiro d'azione. Su un risultato pari o inferiore a 4, deve segnare uno Stress."
+  - text: "**Impeto** *- Reazione:* Quando lo Scorpione infligge un attacco riuscito contro un PG, guadagni una Paura."
+hp: 6
+stress: 3
 ---
 
 ## Scorpione Gigante
@@ -17,26 +38,3 @@ type:
  * **Doppio Colpo - Azione:** **Segnare uno Stress** per effettuare un attacco standard contro due bersagli in portata Ravvicinata.
  * **Veleno - Azione:** Effettua un attacco contro un bersaglio in portata Prossima. In caso di successo, **Spendere una Paura** per infliggere **1d4+4** danni fisici e _Avvelenarlo_ fino al loro prossimo riposo o finché non riescono a superare un Tiro di Conoscenza (16). Mentre è _Avvelenato_, il bersaglio deve lanciare un **d6** prima di effettuare un tiro d'azione. Su un risultato pari o inferiore a 4, deve segnare uno Stress.
  * **Impeto - Reazione:** Quando lo Scorpione infligge un attacco riuscito contro un PG, guadagni una Paura.
-
-```statblock
-layout: DaggerHeart Nemici
-name: "Scorpione Gigante"
-description: "Un artropode della dimensione di un umano con artigli che strappano e una coda pungente."
-tier: "1"
-ruolo: "Picchiatore"
-difficolta: "13"
-hp: "6"
-stress: "3"
-esperienza: "Camuffamento +2"
-soglia_danni: "7/13"
-attacchi:
-  - name: "Pinzette"
-    desc: "**+1** | Ravvicinata | **1d12+2** fisico"
-capacita_speciali:
-  - name: "Doppio Colpo"
-    desc: "*- Azione:* Segnare uno Stress per effettuare un attacco standard contro due bersagli in portata Ravvicinata."
-  - name: "Veleno"
-    desc: "*- Azione:* Effettua un attacco contro un bersaglio in portata Prossima. In caso di successo, Spendere una Paura per infliggere 1d4+4 danni fisici e Avvelenarlo fino al loro prossimo riposo o finché non riescono a superare un Tiro di Conoscenza (16). Mentre è Avvelenato, il bersaglio deve lanciare un d6 prima di effettuare un tiro d'azione. Su un risultato pari o inferiore a 4, deve segnare uno Stress."
-  - name: "Impeto"
-    desc: "*- Reazione:* Quando lo Scorpione infligge un attacco riuscito contro un PG, guadagni una Paura."
-```

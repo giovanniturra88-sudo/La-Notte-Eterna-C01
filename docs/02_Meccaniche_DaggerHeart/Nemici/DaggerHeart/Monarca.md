@@ -1,7 +1,28 @@
 ---
-type:
-  - "[[Creatura]]"
-  - "[[Sociale]]"
+category: Avversario
+type: "Sociale"
+status: Canonico
+source: "Daggerheart"
+statblock: true
+atlas-template: daggerheart-adversary-ekxd6e
+image: atlas-vtt/assets/dh-monarca_1797070090793_dhn9yu.webp
+name: "Monarca"
+tier: "3"
+description: "Il sovrano governante di una nazione, avvolto nel privilegio della tradizione e che esercita un potere senza eguali nel proprio dominio."
+motives_and_tactics: "-"
+difficulty: "16"
+thresholds: "16/32"
+atk: "**+0**"
+attack: "Mazza da Guerra"
+range: "Ravvicinata"
+damage: "**3d6+3** fisico"
+experience: "Storia +3, Nobiltà +3"
+feats:
+  - text: "**Eseguiteli!** *- Azione:* Spendere una Paura per un PG nel gruppo per far sì che il gruppo venga condannato per crimini reali o immaginari. Un PG che supera un Tiro di Presenza può chiedere un processo in combattimento o un'altra forma speciale di giudizio."
+  - text: "**Corte Reale** *- Azione:* Una volta per scena, Segnare uno Stress per evocare sei Servitori di Rango 3, che appaiono in portata Ravvicinata per far rispettare la volontà del Monarca."
+  - text: "**Casus Belli** *- Reazione: Conto alla rovescia (8):* Spendere una Paura per attivare dopo che il desiderio di guerra del Monarca è stato rivelato per la prima volta. Quando scatta, il Monarca ha una ragione per radunare la nazione in guerra e il sostegno per agire su questa ragione. Guadagni 1d4 Paura."
+hp: 6
+stress: 5
 ---
 
 ## Monarca
@@ -17,26 +38,3 @@ type:
  * **Eseguiteli! - Azione:** **Spendere una Paura** per un PG nel gruppo per far sì che il gruppo venga condannato per crimini reali o immaginari. Un PG che supera un Tiro di Presenza può chiedere un processo in combattimento o un'altra forma speciale di giudizio.
  * **Corte Reale - Azione:** Una volta per scena, **Segnare uno Stress** per evocare sei Servitori di Rango 3, che appaiono in portata Ravvicinata per far rispettare la volontà del Monarca.
  * **Casus Belli - Reazione: Conto alla rovescia (8):** **Spendere una Paura** per attivare dopo che il desiderio di guerra del Monarca è stato rivelato per la prima volta. Quando scatta, il Monarca ha una ragione per radunare la nazione in guerra e il sostegno per agire su questa ragione. Guadagni **1d4** Paura.
-
-```statblock
-layout: DaggerHeart Nemici
-name: "Monarca"
-description: "Il sovrano governante di una nazione, avvolto nel privilegio della tradizione e che esercita un potere senza eguali nel proprio dominio."
-tier: "3"
-ruolo: "Sociale"
-difficolta: "16"
-hp: "6"
-stress: "5"
-esperienza: "Storia +3, Nobiltà +3"
-soglia_danni: "16/32"
-attacchi:
-  - name: "Mazza da Guerra"
-    desc: "**+0** | Ravvicinata | **3d6+3** fisico"
-capacita_speciali:
-  - name: "Eseguiteli!"
-    desc: "*- Azione:* Spendere una Paura per un PG nel gruppo per far sì che il gruppo venga condannato per crimini reali o immaginari. Un PG che supera un Tiro di Presenza può chiedere un processo in combattimento o un'altra forma speciale di giudizio."
-  - name: "Corte Reale"
-    desc: "*- Azione:* Una volta per scena, Segnare uno Stress per evocare sei Servitori di Rango 3, che appaiono in portata Ravvicinata per far rispettare la volontà del Monarca."
-  - name: "Casus Belli"
-    desc: "*- Reazione: Conto alla rovescia (8):* Spendere una Paura per attivare dopo che il desiderio di guerra del Monarca è stato rivelato per la prima volta. Quando scatta, il Monarca ha una ragione per radunare la nazione in guerra e il sostegno per agire su questa ragione. Guadagni 1d4 Paura."
-```

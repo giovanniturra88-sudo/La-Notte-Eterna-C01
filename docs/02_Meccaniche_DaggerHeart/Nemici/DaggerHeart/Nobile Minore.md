@@ -1,7 +1,28 @@
 ---
-type:
-  - "[[Creatura]]"
-  - "[[Sociale]]"
+category: Avversario
+type: "Sociale"
+status: Canonico
+source: "Daggerheart"
+statblock: true
+atlas-template: daggerheart-adversary-ekxd6e
+image: atlas-vtt/assets/dh-nobile-minore_1797070090794_jug221.webp
+name: "Nobile Minore"
+tier: "1"
+description: "Un aristocratico riccamente vestito e ornato pieno di superbia."
+motives_and_tactics: "-"
+difficulty: "14"
+thresholds: "6/10"
+atk: "**-3**"
+attack: "Rapiera"
+range: "Ravvicinata"
+damage: "**1d6+1** fisico"
+experience: "Aristocratico +3"
+feats:
+  - text: "**La Mia Terra, Le Mie Regole** *- Passiva:* Tutte le azioni sociali effettuate contro il Nobile sulla sua terra hanno svantaggio."
+  - text: "**Guardie, Catturati!** *- Azione:* Una volta per scena, Segnare uno Stress per evocare 1d4 Guardie, che appaiono in portata Lontana per far rispettare la volontà del Nobile."
+  - text: "**Esilio** *- Azione:* Spendere una Paura e scegliere un PG. Il Nobile proclama che il bersaglio e i suoi alleati sono esiliati dal territorio nobiliare. Mentre sono esiliati, il bersaglio e i suoi alleati hanno svantaggio durante le situazioni sociali all'interno del dominio del Nobile."
+hp: 3
+stress: 5
 ---
 
 ## Nobile Minore
@@ -17,27 +38,3 @@ type:
  * **La Mia Terra, Le Mie Regole - Passiva:** Tutte le azioni sociali effettuate contro il Nobile sulla sua terra hanno svantaggio.
  * **Guardie, Catturati! - Azione:** Una volta per scena, **Segnare uno Stress** per evocare **1d4** Guardie, che appaiono in portata Lontana per far rispettare la volontà del Nobile.
  * **Esilio - Azione:** **Spendere una Paura** e scegliere un PG. Il Nobile proclama che il bersaglio e i suoi alleati sono esiliati dal territorio nobiliare. Mentre sono esiliati, il bersaglio e i suoi alleati hanno svantaggio durante le situazioni sociali all'interno del dominio del Nobile.
-
-```statblock
-layout: DaggerHeart Nemici
-name: "Nobile Minore"
-description: "Un aristocratico riccamente vestito e ornato pieno di superbia."
-tier: "1"
-ruolo: "Sociale"
-difficolta: "14"
-hp: "3"
-stress: "5"
-esperienza: "Aristocratico +3"
-soglia_danni: "6/10"
-attacchi:
-  - name: "Rapiera"
-    desc: "**-3** | Ravvicinata | **1d6+1** fisico"
-tratti:
-  - name: "La Mia Terra, Le Mie Regole"
-    desc: "*- Passiva:* Tutte le azioni sociali effettuate contro il Nobile sulla sua terra hanno svantaggio."
-capacita_speciali:
-  - name: "Guardie, Catturati!"
-    desc: "*- Azione:* Una volta per scena, Segnare uno Stress per evocare 1d4 Guardie, che appaiono in portata Lontana per far rispettare la volontà del Nobile."
-  - name: "Esilio"
-    desc: "*- Azione:* Spendere una Paura e scegliere un PG. Il Nobile proclama che il bersaglio e i suoi alleati sono esiliati dal territorio nobiliare. Mentre sono esiliati, il bersaglio e i suoi alleati hanno svantaggio durante le situazioni sociali all'interno del dominio del Nobile."
-```

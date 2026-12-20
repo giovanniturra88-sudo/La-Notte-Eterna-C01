@@ -1,7 +1,28 @@
 ---
-type:
-  - "[[Creatura]]"
-  - "[[Picchiatore]]"
+category: Avversario
+type: "Picchiatore"
+status: Canonico
+source: "Daggerheart Hope and Fear"
+statblock: true
+atlas-template: daggerheart-adversary-ekxd6e
+image: atlas-vtt/assets/hf-gargoyle_1797070090890_08rd31.webp
+name: "Gargoyle"
+tier: "2"
+description: "Una statua animata magicamente, che somiglia a una bestia terrificante o a un demone."
+motives_and_tactics: "-"
+difficulty: "13"
+thresholds: "14/28"
+atk: "**+2**"
+attack: "Artigli di Pietra"
+range: "Ravvicinata"
+damage: "**2d10+3** fisico"
+experience: "Camuffamento +4, Rovine +3"
+feats:
+  - text: "**Non-Morto** *- Passiva:* Il Gargoyle ha resistenza ai danni magici."
+  - text: "**Colpo in Tuffo** *- Azione:* Scegli un punto entro portata Lontana. Il Gargoyle si muove a quel punto ed effettua un attacco standard contro un bersaglio lungo il suo percorso."
+  - text: "**Taglio Petrificante** *- Reazione:* Quando il Gargoyle infligge danni, il bersaglio deve superare un Tiro di Reazione di Forza o diventare *Vulnerabile*. Se il bersaglio è già *Vulnerabile*, diventa *Trattenuto*. Se il bersaglio è già *Vulnerabile* e *Trattenuto*, deve effettuare una Mossa finale. Il PG può spendere una Speranza per condizione per rimuoverla."
+hp: 8
+stress: 2
 ---
 
 ## Gargoyle
@@ -17,27 +38,3 @@ type:
  * **Non-Morto - Passiva:** Il Gargoyle ha resistenza ai danni magici.
  * **Colpo in Tuffo - Azione:** Scegli un punto entro portata Lontana. Il Gargoyle si muove a quel punto ed effettua un attacco standard contro un bersaglio lungo il suo percorso.
  * **Taglio Petrificante - Reazione:** Quando il Gargoyle infligge danni, il bersaglio deve superare un Tiro di Reazione di Forza o diventare *Vulnerabile*. Se il bersaglio è già *Vulnerabile*, diventa *Trattenuto*. Se il bersaglio è già *Vulnerabile* e *Trattenuto*, deve effettuare una Mossa finale. Il PG può spendere una Speranza per condizione per rimuoverla.
-
-```statblock
-layout: DaggerHeart Nemici
-name: "Gargoyle"
-description: "Una statua animata magicamente, che somiglia a una bestia terrificante o a un demone."
-tier: "2"
-ruolo: "Picchiatore"
-difficolta: "13"
-hp: "8"
-stress: "2"
-esperienza: "Camuffamento +4, Rovine +3"
-soglia_danni: "14/28"
-attacchi:
-  - name: "Artigli di Pietra"
-    desc: "**+2** | Ravvicinata | **2d10+3** fisico"
-tratti:
-  - name: "Non-Morto"
-    desc: "*- Passiva:* Il Gargoyle ha resistenza ai danni magici."
-capacita_speciali:
-  - name: "Colpo in Tuffo"
-    desc: "*- Azione:* Scegli un punto entro portata Lontana. Il Gargoyle si muove a quel punto ed effettua un attacco standard contro un bersaglio lungo il suo percorso."
-  - name: "Taglio Petrificante"
-    desc: "*- Reazione:* Quando il Gargoyle infligge danni, il bersaglio deve superare un Tiro di Reazione di Forza o diventare *Vulnerabile*. Se il bersaglio è già *Vulnerabile*, diventa *Trattenuto*. Se il bersaglio è già *Vulnerabile* e *Trattenuto*, deve effettuare una Mossa finale. Il PG può spendere una Speranza per condizione per rimuoverla."
-```

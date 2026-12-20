@@ -1,9 +1,33 @@
 ---
-type:
-  - "[[Creatura]]"
-  - "[[Solo]]"
+category: Avversario
+type: "Solo"
+status: Canonico
+source: "Daggerheart Hope and Fear"
 aliases:
  - "Dragon Mother Mitera"
+statblock: true
+atlas-template: daggerheart-adversary-ekxd6e
+image: atlas-vtt/assets/hf-madre-drago-mitera_1797070090907_tlhxi8.webp
+name: "Madre Drago Mitera"
+tier: "4"
+description: "Un drago gargantuesco a sette teste, con squame di diamante scintillanti che brillano con ogni colore dell'arcobaleno."
+motives_and_tactics: "-"
+difficulty: "16"
+thresholds: "35/65"
+atk: "**+8**"
+attack: "Morso e Taglio"
+range: "Ravvicinata"
+damage: "**4d10+10** fisico"
+experience: "Antico +5"
+feats:
+  - text: "**Inesorabile (3)** *- Passiva:* Mitera può essere messa a fuoco fino a tre volte per turno del GM. Spendere Paura come di consueto per metterla a fuoco."
+  - text: "**Pelle di Diamante** *- Passiva:* Conto alla rovescia (7). Quando Mitera appare per la prima volta, attiva il conto alla rovescia. Mitera guadagna un bonus alla sua Difficoltà pari al valore attuale del dado del conto alla rovescia. Si riduce tramite la capacità 'Sette Teste' di Mitera. Quando il conto alla rovescia scatta, Mitera diventa *Vulnerabile* e guadagna un bonus di +2 ai tiri d'attacco."
+  - text: "**Soffio Elementale** *- Azione:* Segnare uno Stress per far scatenare a Mitera energia elementale da una testa a tua scelta: Fuoco, Fulmine, Acido, Veleno, Ghiaccio, Oscurità, Luce."
+  - text: "**Sferzata della Coda** *- Azione:* Spendere una Paura per attaccare tutti i bersagli entro portata Ravvicinata. I bersagli contro cui l'attacco ha successo subiscono 2d20+10 danni fisici e vengono respinti in portata Lontana. I bersagli che segnano PF da questo attacco diventano *Vulnerabili* finché non rimuovono un PF. I bersagli contro cui l'attacco è fallito devono segnare uno Stress."
+  - text: "**Spaventosa** *- Reazione:* Quando Mitera effettua un tiro d'attacco riuscito contro un PG o un PG fallisce un tiro entro portata Lontana, guadagni una Paura."
+  - text: "**Sette Teste** *- Reazione:* Quando Mitera subisce danni, tira un d8. Rimuovi permanentemente l'opzione di 'Soffio Elementale' che corrisponde al risultato. Con un risultato di 8, o se l'opzione corrispondente è già stata rimossa, riduci il conto alla rovescia di Pelle di Diamante."
+hp: 12
+stress: 10
 ---
 
 ## Madre Drago Mitera
@@ -29,33 +53,3 @@ aliases:
  * **Sferzata della Coda - Azione:** Spendere una Paura per attaccare tutti i bersagli entro portata Ravvicinata. I bersagli contro cui l'attacco ha successo subiscono 2d20+10 danni fisici e vengono respinti in portata Lontana. I bersagli che segnano PF da questo attacco diventano *Vulnerabili* finché non rimuovono un PF. I bersagli contro cui l'attacco è fallito devono segnare uno Stress.
  * **Spaventosa - Reazione:** Quando Mitera effettua un tiro d'attacco riuscito contro un PG o un PG fallisce un tiro entro portata Lontana, guadagni una Paura.
  * **Sette Teste - Reazione:** Quando Mitera subisce danni, tira un d8. Rimuovi permanentemente l'opzione di "Soffio Elementale" che corrisponde al risultato. Con un risultato di 8, o se l'opzione corrispondente è già stata rimossa, riduci il conto alla rovescia di Pelle di Diamante (vedi "Pelle di Diamante").
-
-```statblock
-layout: DaggerHeart Nemici
-name: "Madre Drago Mitera"
-description: "Un drago gargantuesco a sette teste, con squame di diamante scintillanti che brillano con ogni colore dell'arcobaleno."
-tier: "4"
-ruolo: "Solo"
-difficolta: "16"
-hp: "12"
-stress: "10"
-esperienza: "Antico +5"
-soglia_danni: "35/65"
-attacchi:
-  - name: "Morso e Taglio"
-    desc: "**+8** | Ravvicinata | **4d10+10** fisico"
-tratti:
-  - name: "Inesorabile (3)"
-    desc: "*- Passiva:* Mitera può essere messa a fuoco fino a tre volte per turno del GM. Spendere Paura come di consueto per metterla a fuoco."
-  - name: "Pelle di Diamante"
-    desc: "*- Passiva:* Conto alla rovescia (7). Quando Mitera appare per la prima volta, attiva il conto alla rovescia. Mitera guadagna un bonus alla sua Difficoltà pari al valore attuale del dado del conto alla rovescia. Si riduce tramite la capacità 'Sette Teste' di Mitera. Quando il conto alla rovescia scatta, Mitera diventa *Vulnerabile* e guadagna un bonus di +2 ai tiri d'attacco."
-capacita_speciali:
-  - name: "Soffio Elementale"
-    desc: "*- Azione:* Segnare uno Stress per far scatenare a Mitera energia elementale da una testa a tua scelta: Fuoco, Fulmine, Acido, Veleno, Ghiaccio, Oscurità, Luce."
-  - name: "Sferzata della Coda"
-    desc: "*- Azione:* Spendere una Paura per attaccare tutti i bersagli entro portata Ravvicinata. I bersagli contro cui l'attacco ha successo subiscono 2d20+10 danni fisici e vengono respinti in portata Lontana. I bersagli che segnano PF da questo attacco diventano *Vulnerabili* finché non rimuovono un PF. I bersagli contro cui l'attacco è fallito devono segnare uno Stress."
-  - name: "Spaventosa"
-    desc: "*- Reazione:* Quando Mitera effettua un tiro d'attacco riuscito contro un PG o un PG fallisce un tiro entro portata Lontana, guadagni una Paura."
-  - name: "Sette Teste"
-    desc: "*- Reazione:* Quando Mitera subisce danni, tira un d8. Rimuovi permanentemente l'opzione di 'Soffio Elementale' che corrisponde al risultato. Con un risultato di 8, o se l'opzione corrispondente è già stata rimossa, riduci il conto alla rovescia di Pelle di Diamante."
-```

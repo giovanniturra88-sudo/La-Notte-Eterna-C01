@@ -1,9 +1,30 @@
 ---
-type:
-  - "[[Creatura]]"
-  - "[[Solo]]"
+category: Avversario
+type: "Solo"
+status: Canonico
+source: "Daggerheart Hope and Fear"
 aliases:
  - "Soul-Shattered Mage"
+statblock: true
+atlas-template: daggerheart-adversary-ekxd6e
+image: atlas-vtt/assets/hf-mago-dall-anima-sfrantumata_1797070090908_uazw0j.webp
+name: "Mago dall'Anima Sfrantumata"
+tier: "1"
+description: "Un incantatore la cui psiche è stata spezzata da una conoscenza che sarebbe meglio lasciare nascosta."
+motives_and_tactics: "-"
+difficulty: "12"
+thresholds: "8/15"
+atk: "**+2**"
+attack: "Bastone di Assenzio"
+range: "Lontana"
+damage: "**1d12** magico"
+experience: "Conoscenza Vietata +2"
+feats:
+  - text: "**Inesorabile (3)** *- Passiva:* Il Mago può essere messo a fuoco fino a tre volte per turno del GM. Spendere Paura come di consueto per metterlo a fuoco."
+  - text: "**Magia Spezzata** *- Azione:* Segnare uno Stress per tirare un d6. Il Mago usa la mossa corrispondente: 1-2 Fessura Dimensionale. 3-4 Dilatazione del Tempo. 5-6 Visioni Discordanti (vedi descrizione completa nel corpo del file)."
+  - text: "**Senti il Mio Dolore** *- Reazione:* Quando il Mago segna PF, tira un numero di d6 pari al numero di Stress che il Mago ha segnato. Il Mago infligge danni magici diretti pari al risultato totale a tutti i PG entro portata Prossima."
+hp: 6
+stress: 5
 ---
 
 ## Mago dall'Anima Sfrantumata
@@ -22,27 +43,3 @@ aliases:
  * **3-4: Dilatazione del Tempo.** Scegli un gruppo di PG entro portata Lontana. Ogni bersaglio è *Rallentato* finché non tira con Speranza. Mentre è *Rallentato*, un bersaglio è *Vulnerabile* e deve segnare uno Stress quando si muove.
  * **5-6: Visioni Discordanti.** Effettua un attacco contro fino a tre bersagli entro portata Ravvicinata. I bersagli contro cui il Mago ha successo subiscono 2d8 danni magici diretti.
  * **Senti il Mio Dolore - Reazione:** Quando il Mago segna PF, tira un numero di d6 pari al numero di Stress che il Mago ha segnato. Il Mago infligge danni magici diretti pari al risultato totale a tutti i PG entro portata Prossima.
-
-```statblock
-layout: DaggerHeart Nemici
-name: "Mago dall'Anima Sfrantumata"
-description: "Un incantatore la cui psiche è stata spezzata da una conoscenza che sarebbe meglio lasciare nascosta."
-tier: "1"
-ruolo: "Solo"
-difficolta: "12"
-hp: "6"
-stress: "5"
-esperienza: "Conoscenza Vietata +2"
-soglia_danni: "8/15"
-attacchi:
-  - name: "Bastone di Assenzio"
-    desc: "**+2** | Lontana | **1d12** magico"
-tratti:
-  - name: "Inesorabile (3)"
-    desc: "*- Passiva:* Il Mago può essere messo a fuoco fino a tre volte per turno del GM. Spendere Paura come di consueto per metterlo a fuoco."
-capacita_speciali:
-  - name: "Magia Spezzata"
-    desc: "*- Azione:* Segnare uno Stress per tirare un d6. Il Mago usa la mossa corrispondente: 1-2 Fessura Dimensionale. 3-4 Dilatazione del Tempo. 5-6 Visioni Discordanti (vedi descrizione completa nel corpo del file)."
-  - name: "Senti il Mio Dolore"
-    desc: "*- Reazione:* Quando il Mago segna PF, tira un numero di d6 pari al numero di Stress che il Mago ha segnato. Il Mago infligge danni magici diretti pari al risultato totale a tutti i PG entro portata Prossima."
-```

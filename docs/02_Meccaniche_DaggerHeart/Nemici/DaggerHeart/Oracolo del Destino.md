@@ -1,7 +1,31 @@
 ---
-type:
-  - "[[Creatura]]"
-  - "[[Solo]]"
+category: Avversario
+type: "Solo"
+status: Canonico
+source: "Daggerheart"
+statblock: true
+atlas-template: daggerheart-adversary-ekxd6e
+image: atlas-vtt/assets/dh-oracolo-del-destino_1797070090797_7nlbi0.webp
+name: "Oracolo del Destino"
+tier: "4"
+description: "Un immortale alto e incarnazione del destino, maledetto per vedere solo esiti catastrofici."
+motives_and_tactics: "-"
+difficulty: "20"
+thresholds: "38/68"
+atk: "**+8**"
+attack: "Attacco Psichico"
+range: "Lontana"
+damage: "**4d8+9** magico"
+experience: "Conoscenza Senza Fine +4"
+feats:
+  - text: "**Terrificante** *- Passiva:* Quando l'Oracolo effettua un attacco riuscito, tutti i PG in portata Lontana perdono una Speranza e tu guadagni una Paura."
+  - text: "**Muri che Si Chiudono** *- Passiva:* Quando una creatura effettua un fallimento mentre si trova in portata Lontana dall'Oracolo, deve segnare uno Stress."
+  - text: "**Pronuncia il Destino** *- Azione:* Spendere una Paura per presentare a un bersaglio in portata Lontana una visione del loro incubo personale. Il bersaglio deve effettuare un Tiro di Reazione di Conoscenza. Se fallisce, perde tutta la Speranza e subisce 2d20+4 danni magici diretti. Se ha successo, subisce metà danno e perde una Speranza."
+  - text: "**Evoca Tormentatori** *- Azione:* Una volta al giorno, Spendere 2 Paura per evocare 2d4 Servitori di Rango 2 o inferiore rilevanti per uno degli incubi personali dei PG. Appaiono in portata Ravvicinata rispetto a quel PG."
+  - text: "**Conoscenza Inquietante** *- Reazione:* Quando l'Oracolo vede una creatura mortale, sa istantaneamente uno dei suoi incubi personali."
+  - text: "**Destino Vendicativo** *- Reazione:* Quando l'Oracolo segna PF da un attacco in portata Prossima, puoi Segnare uno Stress per respingere l'attaccante a portata Lontana e infliggere 2d10+4 danni fisici."
+hp: 11
+stress: 10
 ---
 
 ## Oracolo del Destino
@@ -20,33 +44,3 @@ type:
  * **Evoca Tormentatori - Azione:** Una volta al giorno, **Spendere 2 Paura** per evocare **2d4** Servitori di Rango 2 o inferiore rilevanti per uno degli incubi personali dei PG. Appaiono in portata Ravvicinata rispetto a quel PG.
  * **Conoscenza Inquietante - Reazione:** Quando l'Oracolo vede una creatura mortale, sa istantaneamente uno dei suoi incubi personali.
  * **Destino Vendicativo - Reazione:** Quando l'Oracolo segna PF da un attacco in portata Prossima, puoi **Segnare uno Stress** per respingere l'attaccante a portata Lontana e infliggere **2d10+4** danni fisici.
-
-```statblock
-layout: DaggerHeart Nemici
-name: "Oracolo del Destino"
-description: "Un immortale alto e incarnazione del destino, maledetto per vedere solo esiti catastrofici."
-tier: "4"
-ruolo: "Solo"
-difficolta: "20"
-hp: "11"
-stress: "10"
-esperienza: "Conoscenza Senza Fine +4"
-soglia_danni: "38/68"
-attacchi:
-  - name: "Attacco Psichico"
-    desc: "**+8** | Lontana | **4d8+9** magico"
-tratti:
-  - name: "Terrificante"
-    desc: "*- Passiva:* Quando l'Oracolo effettua un attacco riuscito, tutti i PG in portata Lontana perdono una Speranza e tu guadagni una Paura."
-  - name: "Muri che Si Chiudono"
-    desc: "*- Passiva:* Quando una creatura effettua un fallimento mentre si trova in portata Lontana dall'Oracolo, deve segnare uno Stress."
-capacita_speciali:
-  - name: "Pronuncia il Destino"
-    desc: "*- Azione:* Spendere una Paura per presentare a un bersaglio in portata Lontana una visione del loro incubo personale. Il bersaglio deve effettuare un Tiro di Reazione di Conoscenza. Se fallisce, perde tutta la Speranza e subisce 2d20+4 danni magici diretti. Se ha successo, subisce metà danno e perde una Speranza."
-  - name: "Evoca Tormentatori"
-    desc: "*- Azione:* Una volta al giorno, Spendere 2 Paura per evocare 2d4 Servitori di Rango 2 o inferiore rilevanti per uno degli incubi personali dei PG. Appaiono in portata Ravvicinata rispetto a quel PG."
-  - name: "Conoscenza Inquietante"
-    desc: "*- Reazione:* Quando l'Oracolo vede una creatura mortale, sa istantaneamente uno dei suoi incubi personali."
-  - name: "Destino Vendicativo"
-    desc: "*- Reazione:* Quando l'Oracolo segna PF da un attacco in portata Prossima, puoi Segnare uno Stress per respingere l'attaccante a portata Lontana e infliggere 2d10+4 danni fisici."
-```

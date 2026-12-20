@@ -1,7 +1,29 @@
 ---
-type:
-  - "[[Creatura]]"
-  - "[[a Distanza]]"
+category: Avversario
+type: "a Distanza"
+status: Canonico
+source: "Daggerheart"
+statblock: true
+atlas-template: daggerheart-adversary-ekxd6e
+image: atlas-vtt/assets/dh-demone-di-gelosia_1797070090748_x8zqwp.webp
+name: "Demone di Gelosia"
+tier: "3"
+description: "Una creatura capricciosa di arti esili e desideri insaziabili."
+motives_and_tactics: "-"
+difficulty: "17"
+thresholds: "17/30"
+atk: "**+4**"
+attack: "Assalto Psichico"
+range: "Lontana"
+damage: "**3d8+3** magico"
+experience: "Manipolazione +3"
+feats:
+  - text: "**Mente Non Protetta** *- Passiva:* L'attacco standard del Demone infligge danni diretti."
+  - text: "**È Il Mio Turno** *- Reazione:* Quando il Demone segna PF da un attacco, spendere una quantità di Paura pari ai PF segnati dal Demone per costringere l'attaccante a segnare lo stesso numero di PF."
+  - text: "**Rivalità** *- Reazione:* Quando una creatura entro portata Ravvicinata subisce danni da un avversario diverso, puoi segnare uno Stress per aggiungere un d4 al lancio dei danni."
+  - text: "**Quello Che È Tuo È Mio** *- Reazione:* Quando un PG subisce danni Gravi entro portata Prossima al Demone, puoi spendere una Paura per costringere la vittima a effettuare un Tiro di Reazione di Astuzia. In caso di fallimento, il Demone si impossessa di un oggetto o consumabile a scelta dall'inventario della vittima."
+hp: 6
+stress: 6
 ---
 
 ## Demone di Gelosia
@@ -18,29 +40,3 @@ type:
  * **È Il Mio Turno - Reazione:** Quando il Demone segna PF da un attacco, **spendere una quantità di Paura pari ai PF segnati dal Demone** per costringere l'attaccante a segnare lo stesso numero di PF.
  * **Rivalità - Reazione:** Quando una creatura entro portata Ravvicinata subisce danni da un avversario diverso, puoi **segnare uno Stress** per aggiungere un **d4** al lancio dei danni.
  * **Quello Che È Tuo È Mio - Reazione:** Quando un PG subisce danni Gravi entro portata Prossima al Demone, puoi **spendere una Paura** per costringere la vittima a effettuare un Tiro di Reazione di Astuzia. In caso di fallimento, il Demone si impossessa di un oggetto o consumabile a scelta dall'inventario della vittima.
-
-```statblock
-layout: DaggerHeart Nemici
-name: "Demone di Gelosia"
-description: "Una creatura capricciosa di arti esili e desideri insaziabili."
-tier: "3"
-ruolo: "a Distanza"
-difficolta: "17"
-hp: "6"
-stress: "6"
-esperienza: "Manipolazione +3"
-soglia_danni: "17/30"
-attacchi:
-  - name: "Assalto Psichico"
-    desc: "**+4** | Lontana | **3d8+3** magico"
-tratti:
-  - name: "Mente Non Protetta"
-    desc: "*- Passiva:* L'attacco standard del Demone infligge danni diretti."
-capacita_speciali:
-  - name: "È Il Mio Turno"
-    desc: "*- Reazione:* Quando il Demone segna PF da un attacco, spendere una quantità di Paura pari ai PF segnati dal Demone per costringere l'attaccante a segnare lo stesso numero di PF."
-  - name: "Rivalità"
-    desc: "*- Reazione:* Quando una creatura entro portata Ravvicinata subisce danni da un avversario diverso, puoi segnare uno Stress per aggiungere un d4 al lancio dei danni."
-  - name: "Quello Che È Tuo È Mio"
-    desc: "*- Reazione:* Quando un PG subisce danni Gravi entro portata Prossima al Demone, puoi spendere una Paura per costringere la vittima a effettuare un Tiro di Reazione di Astuzia. In caso di fallimento, il Demone si impossessa di un oggetto o consumabile a scelta dall'inventario della vittima."
-```

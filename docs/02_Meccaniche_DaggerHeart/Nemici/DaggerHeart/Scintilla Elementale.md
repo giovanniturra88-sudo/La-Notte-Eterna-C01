@@ -1,7 +1,27 @@
 ---
-type:
-  - "[[Creatura]]"
-  - "[[Minion]]"
+category: Avversario
+type: "Minion"
+status: Canonico
+source: "Daggerheart"
+statblock: true
+atlas-template: daggerheart-adversary-ekxd6e
+image: atlas-vtt/assets/dh-scintilla-elementale_1797070090813_exnqm2.webp
+name: "Scintilla Elementale"
+tier: "3"
+description: "Una scintilla rovente di fuoco elementale."
+motives_and_tactics: "-"
+difficulty: "15"
+thresholds: "Nessuna"
+atk: "**+0**"
+attack: "Raffiche di Fuoco"
+range: "Ravvicinata"
+damage: "**5** magico"
+experience: "-"
+feats:
+  - text: "**Minion (9)** *- Passiva:* L'Elementale è sconfitto quando riceve qualsiasi danno. Per ogni 9 danni che un PG infligge all'Elementale, sconfiggi un Minion aggiuntivo entro portata che avrebbe potuto colpire."
+  - text: "**Attacco di Gruppo** *- Azione:* Spendere una Paura per scegliere un bersaglio e mettere a fuoco tutte le Scintille Elementali in portata Ravvicinata. Quei Minion si muovono in portata Ravvicinata del bersaglio ed effettuano un colpo condiviso. In caso di successo, infliggono 5 danni fisici ciascuno. Combina i danni."
+hp: 1
+stress: 1
 ---
 
 ## Scintilla Elementale
@@ -15,24 +35,3 @@ type:
 * **Tratti e Capacità:**
  * **Minion (9) - Passiva:** L'Elementale è sconfitto quando riceve qualsiasi danno. Per ogni 9 danni che un PG infligge all'Elementale, sconfiggi un Minion aggiuntivo entro portata che avrebbe potuto colpire.
  * **Attacco di Gruppo - Azione:** **Spendere una Paura** per scegliere un bersaglio e mettere a fuoco tutte le Scintille Elementali in portata Ravvicinata. Quei Minion si muovono in portata Ravvicinata del bersaglio ed effettuano un colpo condiviso. In caso di successo, infliggono 5 danni fisici ciascuno. Combina i danni.
-
-```statblock
-layout: DaggerHeart Nemici
-name: "Scintilla Elementale"
-description: "Una scintilla rovente di fuoco elementale."
-tier: "3"
-ruolo: "Minion"
-difficolta: "15"
-hp: "1"
-stress: "1"
-soglia_danni: "Nessuna"
-attacchi:
-  - name: "Raffiche di Fuoco"
-    desc: "**+0** | Ravvicinata | **5** magico"
-tratti:
-  - name: "Minion (9)"
-    desc: "*- Passiva:* L'Elementale è sconfitto quando riceve qualsiasi danno. Per ogni 9 danni che un PG infligge all'Elementale, sconfiggi un Minion aggiuntivo entro portata che avrebbe potuto colpire."
-capacita_speciali:
-  - name: "Attacco di Gruppo"
-    desc: "*- Azione:* Spendere una Paura per scegliere un bersaglio e mettere a fuoco tutte le Scintille Elementali in portata Ravvicinata. Quei Minion si muovono in portata Ravvicinata del bersaglio ed effettuano un colpo condiviso. In caso di successo, infliggono 5 danni fisici ciascuno. Combina i danni."
-```

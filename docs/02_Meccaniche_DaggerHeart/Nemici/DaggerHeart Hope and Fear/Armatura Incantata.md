@@ -1,9 +1,29 @@
 ---
-type:
-  - "[[Creatura]]"
-  - "[[Picchiatore]]"
+category: Avversario
+type: "Picchiatore"
+status: Canonico
+source: "Daggerheart Hope and Fear"
 aliases:
  - "Spellbound Armor"
+statblock: true
+atlas-template: daggerheart-adversary-ekxd6e
+image: atlas-vtt/assets/hf-armatura-incantata_1797070090851_h1q4iv.webp
+name: "Armatura Incantata"
+tier: "1"
+description: "Un'armatura di piastre vuota, che brilla con una debole corona di luce spettrale."
+motives_and_tactics: "-"
+difficulty: "10"
+thresholds: "9/17"
+atk: "**+0**"
+attack: "Zweihander"
+range: "Prossima"
+damage: "**1d10+1** fisico"
+experience: "Guardiano +2"
+feats:
+  - text: "**Inaffaticabile** *- Passiva:* L'Armatura non può essere costretta a segnare Stress. Quando un effetto dovrebbe farle segnare Stress, l'Armatura ignora quella parte dell'effetto."
+  - text: "**Sbattere e Ricomporre** *- Reazione:* Una volta per scena quando l'Armatura viene sconfitta, puoi spendere una Paura per riattivarla. Rimuovi 2 PF e mettila immediatamente a fuoco."
+hp: 6
+stress: 0
 ---
 
 ## Armatura Incantata
@@ -18,25 +38,3 @@ aliases:
 * **Tratti e Capacità:**
  * **Inaffaticabile - Passiva:** L'Armatura non può essere costretta a segnare Stress. Quando un effetto dovrebbe farle segnare Stress, l'Armatura ignora quella parte dell'effetto.
  * **Sbattere e Ricomporre - Reazione:** Una volta per scena quando l'Armatura viene sconfitta, puoi spendere una Paura per riattivarla. Rimuovi 2 PF e mettila immediatamente a fuoco.
-
-```statblock
-layout: DaggerHeart Nemici
-name: "Armatura Incantata"
-description: "Un'armatura di piastre vuota, che brilla con una debole corona di luce spettrale."
-tier: "1"
-ruolo: "Picchiatore"
-difficolta: "10"
-hp: "6"
-stress: "Nessuno"
-esperienza: "Guardiano +2"
-soglia_danni: "9/17"
-attacchi:
-  - name: "Zweihander"
-    desc: "**+0** | Prossima | **1d10+1** fisico"
-tratti:
-  - name: "Inaffaticabile"
-    desc: "*- Passiva:* L'Armatura non può essere costretta a segnare Stress. Quando un effetto dovrebbe farle segnare Stress, l'Armatura ignora quella parte dell'effetto."
-capacita_speciali:
-  - name: "Sbattere e Ricomporre"
-    desc: "*- Reazione:* Una volta per scena quando l'Armatura viene sconfitta, puoi spendere una Paura per riattivarla. Rimuovi 2 PF e mettila immediatamente a fuoco."
-```

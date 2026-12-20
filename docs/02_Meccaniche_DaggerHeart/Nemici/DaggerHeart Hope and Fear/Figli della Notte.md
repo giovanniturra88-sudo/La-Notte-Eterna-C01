@@ -1,9 +1,30 @@
 ---
-type:
-  - "[[Creatura]]"
-  - "[[Orda]]"
+category: Avversario
+type: "Orda"
+status: Canonico
+source: "Daggerheart Hope and Fear"
 aliases:
  - "Night Children"
+statblock: true
+atlas-template: daggerheart-adversary-ekxd6e
+image: atlas-vtt/assets/hf-figli-della-notte_1797070090888_c3sx9r.webp
+name: "Figli della Notte"
+tier: "3"
+description: "Un assortimento brulicante di demoni notturni sotto il giogo di un'antica malvagità."
+motives_and_tactics: "-"
+difficulty: "16"
+thresholds: "17/32"
+atk: "**+1**"
+attack: "Zanne e Artigli"
+range: "Ravvicinata"
+damage: "**3d6+8** fisico"
+experience: "Terrorizzare +3"
+feats:
+  - text: "**Orda (2d6)** *- Passiva:* Quando i Figli della Notte hanno segnato metà o più dei loro PF, il loro attacco standard infligge 2d6+2 danni fisici."
+  - text: "**Rinforzare le File** *- Azione:* Una volta per scena, segnare un numero qualsiasi di Stress per far aprire ai Figli della Notte un portale che riversa rinforzi, ricolmando le file dell'Orda. Rimuovi un numero di PF pari al numero di Stress segnati."
+  - text: "**Schiacciare** *- Reazione:* Quando i Figli della Notte segnano PF da un attacco entro portata Ravvicinata, puoi segnare uno Stress per effettuare un attacco standard contro l'attaccante."
+hp: 7
+stress: 4
 ---
 
 ## Figli della Notte
@@ -19,27 +40,3 @@ aliases:
  * **Orda (2d6) - Passiva:** Quando i Figli della Notte hanno segnato metà o più dei loro PF, il loro attacco standard infligge 2d6+2 danni fisici.
  * **Rinforzare le File - Azione:** Una volta per scena, segnare un numero qualsiasi di Stress per far aprire ai Figli della Notte un portale che riversa rinforzi, ricolmando le file dell'Orda. Rimuovi un numero di PF pari al numero di Stress segnati.
  * **Schiacciare - Reazione:** Quando i Figli della Notte segnano PF da un attacco entro portata Ravvicinata, puoi segnare uno Stress per effettuare un attacco standard contro l'attaccante.
-
-```statblock
-layout: DaggerHeart Nemici
-name: "Figli della Notte"
-description: "Un assortimento brulicante di demoni notturni sotto il giogo di un'antica malvagità."
-tier: "3"
-ruolo: "Orda"
-difficolta: "16"
-hp: "7"
-stress: "4"
-esperienza: "Terrorizzare +3"
-soglia_danni: "17/32"
-attacchi:
-  - name: "Zanne e Artigli"
-    desc: "**+1** | Ravvicinata | **3d6+8** fisico"
-tratti:
-  - name: "Orda (2d6)"
-    desc: "*- Passiva:* Quando i Figli della Notte hanno segnato metà o più dei loro PF, il loro attacco standard infligge 2d6+2 danni fisici."
-capacita_speciali:
-  - name: "Rinforzare le File"
-    desc: "*- Azione:* Una volta per scena, segnare un numero qualsiasi di Stress per far aprire ai Figli della Notte un portale che riversa rinforzi, ricolmando le file dell'Orda. Rimuovi un numero di PF pari al numero di Stress segnati."
-  - name: "Schiacciare"
-    desc: "*- Reazione:* Quando i Figli della Notte segnano PF da un attacco entro portata Ravvicinata, puoi segnare uno Stress per effettuare un attacco standard contro l'attaccante."
-```

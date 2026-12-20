@@ -1,7 +1,27 @@
 ---
-type:
-  - "[[Creatura]]"
-  - "[[Supporto]]"
+category: Avversario
+type: "Supporto"
+status: Canonico
+source: "Daggerheart"
+statblock: true
+atlas-template: daggerheart-adversary-ekxd6e
+image: atlas-vtt/assets/dh-corruttore-dei-regni-esterni_1797070090738_afzzsd.webp
+name: "Corruttore dei Regni Esterni"
+tier: "4"
+description: "Una massa senza forma, apparentemente composta di luce cromatica."
+motives_and_tactics: "-"
+difficulty: "19"
+thresholds: "27/47"
+atk: "**+7**"
+attack: "Pseudopodi Corrosivi"
+range: "Prossima"
+damage: "**4d8+5** magico"
+experience: "-"
+feats:
+  - text: "**Tocco che Frantuma la Volontà** *- Passiva:* Quando un PG subisce danni dal Corruttore, perde una Speranza."
+  - text: "**Espellere Rifiuti della Realtà** *- Azione:* Segnare uno Stress per scaricare porzioni parzialmente digerite di realtà consumate su tutti i bersagli entro portata Ravvicinata. I bersagli devono superare un Tiro di Reazione di Conoscenza o segnare 2 Stress."
+hp: 4
+stress: 3
 ---
 
 ## Corruttore dei Regni Esterni
@@ -15,24 +35,3 @@ type:
 * **Tratti e Capacità:**
  * **Tocco che Frantuma la Volontà - Passiva:** Quando un PG subisce danni dal Corruttore, perde una Speranza.
  * **Espellere Rifiuti della Realtà - Azione:** **Segnare uno Stress** per scaricare porzioni parzialmente digerite di realtà consumate su tutti i bersagli entro portata Ravvicinata. I bersagli devono superare un Tiro di Reazione di Conoscenza o segnare 2 Stress.
-
-```statblock
-layout: DaggerHeart Nemici
-name: "Corruttore dei Regni Esterni"
-description: "Una massa senza forma, apparentemente composta di luce cromatica."
-tier: "4"
-ruolo: "Supporto"
-difficolta: "19"
-hp: "4"
-stress: "3"
-soglia_danni: "27/47"
-attacchi:
-  - name: "Pseudopodi Corrosivi"
-    desc: "**+7** | Prossima | **4d8+5** magico"
-tratti:
-  - name: "Tocco che Frantuma la Volontà"
-    desc: "*- Passiva:* Quando un PG subisce danni dal Corruttore, perde una Speranza."
-capacita_speciali:
-  - name: "Espellere Rifiuti della Realtà"
-    desc: "*- Azione:* Segnare uno Stress per scaricare porzioni parzialmente digerite di realtà consumate su tutti i bersagli entro portata Ravvicinata. I bersagli devono superare un Tiro di Reazione di Conoscenza o segnare 2 Stress."
-```

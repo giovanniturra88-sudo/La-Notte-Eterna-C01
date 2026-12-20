@@ -1,9 +1,29 @@
 ---
-type:
-  - "[[Creatura]]"
-  - "[[Furtivo]]"
+category: Avversario
+type: "Furtivo"
+status: Canonico
+source: "Daggerheart Hope and Fear"
 aliases:
  - "Falcon"
+statblock: true
+atlas-template: daggerheart-adversary-ekxd6e
+image: atlas-vtt/assets/hf-falco_1797070090885_89bo7j.webp
+name: "Falco"
+tier: "1"
+description: "Un uccello rapace, con ali lunghe e appuntite e un becco dentato."
+motives_and_tactics: "-"
+difficulty: "12"
+thresholds: "5/8"
+atk: "**+2**"
+attack: "Artigli"
+range: "Ravvicinata"
+damage: "**1d6+1** fisico"
+experience: "Senso Acuto +4, Volo +3"
+feats:
+  - text: "**Volatile Agile** *- Passiva:* Mentre è in volo, il Falco guadagna un bonus di +3 alla sua Difficoltà."
+  - text: "**Tuffo** *- Azione:* Segnare uno Stress per effettuare un attacco standard contro un bersaglio dall'alto. Il Falco guadagna un bonus di +2 ai tiri d'attacco e di danno."
+hp: 3
+stress: 3
 ---
 
 ## Falco
@@ -18,25 +38,3 @@ aliases:
 * **Tratti e Capacità:**
  * **Volatile Agile - Passiva:** Mentre è in volo, il Falco guadagna un bonus di +3 alla sua Difficoltà.
  * **Tuffo - Azione:** Segnare uno Stress per effettuare un attacco standard contro un bersaglio dall'alto. Il Falco guadagna un bonus di +2 ai tiri d'attacco e di danno.
-
-```statblock
-layout: DaggerHeart Nemici
-name: "Falco"
-description: "Un uccello rapace, con ali lunghe e appuntite e un becco dentato."
-tier: "1"
-ruolo: "Furtivo"
-difficolta: "12"
-hp: "3"
-stress: "3"
-esperienza: "Senso Acuto +4, Volo +3"
-soglia_danni: "5/8"
-attacchi:
-  - name: "Artigli"
-    desc: "**+2** | Ravvicinata | **1d6+1** fisico"
-tratti:
-  - name: "Volatile Agile"
-    desc: "*- Passiva:* Mentre è in volo, il Falco guadagna un bonus di +3 alla sua Difficoltà."
-capacita_speciali:
-  - name: "Tuffo"
-    desc: "*- Azione:* Segnare uno Stress per effettuare un attacco standard contro un bersaglio dall'alto. Il Falco guadagna un bonus di +2 ai tiri d'attacco e di danno."
-```
