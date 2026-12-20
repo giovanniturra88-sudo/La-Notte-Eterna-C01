@@ -1,12 +1,39 @@
 ---
-type:
- - "[[PNG]]"
+category: PNG
+type: "Sociale / Furtivo"
+kind: ["[[PNG]]"]
+status: Canonico
 storyline:
- - "[[La Morte Strisciante]]"
+  - "[[La Morte Strisciante]]"
 luoghi:
- - "[[Obitorio]]"
- - "[[Vicolo dei Piaceri]]"
+  - "[[Obitorio]]"
+  - "[[Vicolo dei Piaceri]]"
+statblock: true
+atlas-template: daggerheart-adversary-ekxd6e
+image: atlas-vtt/assets/a01-claudius_1797080898019_9c1eb1.webp
+name: "Claudius"
+tier: "1"
+description: "Halfling imbalsamatore e servitore del culto, corrotto, superstite grazie a menzogne, riserbo e fortuna."
+motives_and_tactics: "Proteggere i propri comodi e il traffico di salme; evita il confronto, si nasconde tra alcol, registri e cadaveri, quindi cede quando la copertura di Zakara vacilla."
+difficulty: "12"
+thresholds: "3/6"
+atk: "**+2**"
+attack: "Coltello da Obitorio"
+range: "Ravvicinata"
+damage: "**1d4+2** fisici"
+experience: "Imbalsamazione +3, Inganno +3, Furtività +2, Percezione +3, Registri Mortuari +2"
+feats:
+  - text: "**Archivio Concessivo** *- Passiva:* Claudius ha vantaggio per leggere registri, alterare dettagli minori e individuare il nome associato a un cadavere."
+  - text: "**Fortunato e Agile** *- Passiva:* Quando Claudius fallisce un tiro d'azione, una volta per scena può ritirare i Dadi Dualità e usare il nuovo risultato. Contro effetti basati sulla paura, ottiene Vantaggio."
+  - text: "**Cedere alla Pressione** *- Azione:* Se un PG mostra una prova materiale o minaccia conseguenze concrete, Claudius deve segnare 1 Stress oppure rivelare un nome, un luogo o una irregolarità collegata a Grualk."
+  - text: "**Agguato nell'Obitorio** *- Azione:* Segna 1 Stress. Claudius si sposta fino a portata Prossima, diventa Nascosto e, se attacca prima di essere rivelato, ottiene Vantaggio."
+  - text: "**Pelo di Cane** *- Reazione:* Quando viene accusato direttamente, può spendere 1 Paura per accusare un'altra figura e imporre Svantaggio al prossimo tiro sociale contro di lui."
+  - text: "**Corpo Avvezzo al Veleno** *- Reazione:* Quando subisce danni magici da veleno, malattia o dissezione, può segnare 1 Stress per ridurre di 1 il numero di PF segnati."
+  - text: "**Sopravvivere per Inerzia** *- Reazione:* Due volte per scena, quando un effetto gli farebbe segnare 2 o più Stress, può ridurli a 1. Una volta usata, questa capacità termina per quella scena solo dopo due attivazioni."
+hp: 3
+stress: 4
 ---
+
 # Claudius 
 ## Ruolo 
 Imbalsamatore dell'[[Obitorio]] dei Bassifondi. 
@@ -74,3 +101,23 @@ Può rivelare informazioni importanti riguardo:
 ## Citazione 
 
 > "Tanto finiscono comunque sotto terra. Tanto vale che servano a qualcosa."
+
+## Scheda Atlas Daggerheart
+
+
+* **Descrizione:** Halfling imbalsamatore e servitore del culto, corrotto, superstite grazie a menzogne, riserbo e fortuna.
+* **Rango:** 1 (Sociale / Furtivo)
+* **Difficoltà:** 12
+* **Soglie di Danno:** 3/6
+* **Punti Ferita:** 3 | **Stress:** 4
+* **Esperienza:** Imbalsamazione +3, Inganno +3, Furtività +2, Percezione +3, Registri Mortuari +2
+* **Attacchi:**
+  * **Coltello da Obitorio:** **+2** | Ravvicinata | **1d4+2** fisici
+* **Tratti e Capacità:**
+  * **Archivio Concessivo - Passiva:** Claudius ha vantaggio per leggere registri, alterare dettagli minori e individuare il nome associato a un cadavere.
+  * **Fortunato e Agile - Passiva:** Quando Claudius fallisce un tiro d'azione, una volta per scena può ritirare i Dadi Dualità e usare il nuovo risultato. Contro effetti basati sulla paura, ottiene Vantaggio.
+  * **Cedere alla Pressione - Azione:** Se un PG mostra una prova materiale o minaccia conseguenze concrete, Claudius deve segnare 1 Stress oppure rivelare un nome, un luogo o una irregolarità collegata a Grualk.
+  * **Agguato nell'Obitorio - Azione:** Segna 1 Stress. Claudius si sposta fino a portata Prossima, diventa Nascosto e, se attacca prima di essere rivelato, ottiene Vantaggio.
+  * **Pelo di Cane - Reazione:** Quando viene accusato direttamente, può spendere 1 Paura per accusare un'altra figura e imporre Svantaggio al prossimo tiro sociale contro di lui.
+  * **Corpo Avvezzo al Veleno - Reazione:** Quando subisce danni magici da veleno, malattia o dissezione, può segnare 1 Stress per ridurre di 1 il numero di PF segnati.
+  * **Sopravvivere per Inerzia - Reazione:** Due volte per scena, quando un effetto gli farebbe segnare 2 o più Stress, può ridurli a 1. Una volta usata, questa capacità termina per quella scena solo dopo due attivazioni.

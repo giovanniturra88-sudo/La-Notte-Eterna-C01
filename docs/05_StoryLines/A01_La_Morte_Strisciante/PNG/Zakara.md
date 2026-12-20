@@ -1,11 +1,38 @@
 ---
-type:
- - "[[PNG]]"
+category: PNG
+type: "Leader / Sociale"
+kind: ["[[PNG]]"]
+status: Canonico
 storyline:
- - "[[La Morte Strisciante]]"
+  - "[[La Morte Strisciante]]"
 luoghi:
- - "[[Mendulia's Rock]]"
+  - "[[Mendulia's Rock]]"
+statblock: true
+atlas-template: daggerheart-adversary-ekxd6e
+image: atlas-vtt/assets/a01-zakara_1797080898025_b42fe3.webp
+name: "Zakara"
+tier: "1"
+description: "Ufficiale veterana della milizia, capace combattente e manipolatrice della scena investigativa, oltre che protettrice segreta di Silke."
+motives_and_tactics: "Proteggere Silke e la propria ascesa; usa autorità, catena di custodia e intimidazione per isolare i PG. Se costretta a combattere, colpisce rapidamente con lo spadone o controlla la fuga con la balestra."
+difficulty: "14"
+thresholds: "7/13"
+atk: "**+3** / **+2**"
+attack: "Spadone / Balestra Pesante"
+range: "Ravvicinata / Lontana"
+damage: "**1d10+3** fisici / **1d10** fisici"
+experience: "Milizia +3, Intimidazione +3, Atletica +3, Percezione +2, Intuizione +2, Depistaggio +2"
+feats:
+  - text: "**Addestramento d'Elite** *- Passiva:* Zakara ha Vantaggio sui tiri per intimorire, riconoscere dettagli sospetti, perseguire un bersaglio o coordinare guardie della milizia."
+  - text: "**Doppio Attacco** *- Azione:* Una volta per scena, segna 1 Stress per effettuare due attacchi standard, anche contro lo stesso bersaglio."
+  - text: "**Catena di Custodia** *- Passiva:* Zakara può sequestrare, ritardare o modificare il contesto ufficiale di una prova; i PG devono presentare una fonte indipendente per annullarne l'effetto."
+  - text: "**Separa e Interroga** *- Azione:* Sceglie un PG e impone Svantaggio al suo prossimo tiro sociale se non può consultare gli alleati. Il PG può segnare 1 Stress per ignorare l'effetto."
+  - text: "**Armatura del Magistrato** *- Reazione:* Quando subisce danni fisici, una volta per scena può segnare 1 Stress per ridurre di 1 il numero di PF segnati."
+  - text: "**Maschera della Legge** *- Reazione:* Quando viene accusata senza prova materiale, Zakara guadagna Vantaggio sul confronto e può spostare il sospetto su un terzo."
+  - text: "**Proteggere Silke** *- Reazione:* Quando il legame con Silke diventa evidente, sceglie: segnare 2 Stress per continuare la copertura, oppure rivelare il covo e tentare la fuga."
+hp: 7
+stress: 4
 ---
+
 ![[zakara_pic.png|900]]
 ## Ruolo 
 Ufficiale della milizia di [[Mendulia's Rock]]. 
@@ -132,4 +159,25 @@ Zakara è sconfitta socialmente quando i PG producono almeno una prova materiale
 - fuga dalla città;
 - confronto nel covo, senza trasformarla automaticamente in un combattente.
 
-In caso di scontro, usare una normale guardia o un leader della milizia del rango appropriato solo se Zakara è davvero messa con le spalle al muro; il suo ruolo principale resta quello di controllare informazioni e fiducia.
+Se Zakara è davvero messa con le spalle al muro, usa lo statblock sottostante per rappresentarne l'addestramento militare. Il combattimento resta comunque l'ultima risorsa: la sua priorità è proteggere Silke, i documenti compromettenti e una via di fuga.
+
+## Scheda Atlas Daggerheart
+
+
+* **Descrizione:** Ufficiale veterana della milizia, capace combattente e manipolatrice della scena investigativa, oltre che protettrice segreta di Silke.
+* **Rango:** 1 (Leader / Sociale)
+* **Difficoltà:** 14
+* **Soglie di Danno:** 7/13
+* **Punti Ferita:** 7 | **Stress:** 4
+* **Esperienza:** Milizia +3, Intimidazione +3, Atletica +3, Percezione +2, Intuizione +2, Depistaggio +2
+* **Attacchi:**
+  * **Spadone:** **+3** | Ravvicinata | **1d10+3** fisici
+  * **Balestra Pesante:** **+2** | Lontana | **1d10** fisici
+* **Tratti e Capacità:**
+  * **Addestramento d'Elite - Passiva:** Zakara ha Vantaggio sui tiri per intimorire, riconoscere dettagli sospetti, perseguire un bersaglio o coordinare guardie della milizia.
+  * **Doppio Attacco - Azione:** Una volta per scena, segna 1 Stress per effettuare due attacchi standard, anche contro lo stesso bersaglio.
+  * **Catena di Custodia - Passiva:** Zakara può sequestrare, ritardare o modificare il contesto ufficiale di una prova; i PG devono presentare una fonte indipendente per annullarne l'effetto.
+  * **Separa e Interroga - Azione:** Sceglie un PG e impone Svantaggio al suo prossimo tiro sociale se non può consultare gli alleati. Il PG può segnare 1 Stress per ignorare l'effetto.
+  * **Armatura del Magistrato - Reazione:** Quando subisce danni fisici, una volta per scena può segnare 1 Stress per ridurre di 1 il numero di PF segnati.
+  * **Maschera della Legge - Reazione:** Quando viene accusata senza prova materiale, Zakara guadagna Vantaggio sul confronto e può spostare il sospetto su un terzo.
+  * **Proteggere Silke - Reazione:** Quando il legame con Silke diventa evidente, sceglie: segnare 2 Stress per continuare la copertura, oppure rivelare il covo e tentare la fuga.

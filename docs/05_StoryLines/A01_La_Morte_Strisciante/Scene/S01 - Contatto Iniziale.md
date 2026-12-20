@@ -9,6 +9,18 @@ storyline:
 
 L'ufficiale [[Zakara]] avvicina i personaggi e li conduce dal [[Procurator Alexis]].
 
+## Antefatto
+
+Il 18 Radas, [[Roardus Masa]], conciatore di pelli dei [[Bassifondi]], è stato trovato morto nella sua bottega. Mani e piedi erano stati amputati e asportati. L'incasso della giornata era però ancora presente: 2 imperiali di platino, 23 d'oro, 75 d'argento e 86 di rame.
+
+![](../../../04_Risorse/Pictures/Tokens/A01/roardus-masa_token.png)
+
+L'omicidio di Masa è l'ottavo commesso nel distretto nell'ultimo mese. Anche alle vittime precedenti erano state rimosse parti del corpo: lingua, occhi, scalpo e gambe. Le vittime svolgevano professioni legate all'uccisione, alla scuoiatura e alla preparazione di animali; fra loro c'erano tre macellai, due allevatori e un cacciatore.
+
+In ognuno dei casi, gli assassini hanno lasciato nella bottega o nella casa della vittima l'incasso e gli altri beni. I miliziani lo hanno constato, ma hanno intascato i soldi trovati sulle scene del crimine. Per evitare il panico, hanno attribuito gli omicidi a comuni rapinatori dotati di un gusto del macabro.
+
+Questa copertura rende la versione della milizia direttamente contraddittoria con le prove disponibili e fornisce il motivo per cui [[Procurator Alexis]] cerca investigatori esterni.
+
 ## Obiettivo
 
 Convincere i personaggi a indagare sugli omicidi.

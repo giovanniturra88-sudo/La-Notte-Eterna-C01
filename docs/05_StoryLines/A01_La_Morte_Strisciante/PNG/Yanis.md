@@ -1,12 +1,39 @@
 ---
-type:
- - "[[PNG]]"
+category: PNG
+type: "Sociale / Artigiano"
+kind: ["[[PNG]]"]
+status: Canonico
 storyline:
- - "[[La Morte Strisciante]]"
+  - "[[La Morte Strisciante]]"
 luoghi:
- - "[[Vetreria]]"
- - "[[Mendulia's Rock]]"
+  - "[[Vetreria]]"
+  - "[[Mendulia's Rock]]"
+statblock: true
+atlas-template: daggerheart-adversary-ekxd6e
+image: atlas-vtt/assets/a01-yanis_1797080898024_6673b4.webp
+name: "Yanis"
+tier: "1"
+description: "Vetraio esperto, rispettabile in pubblico e crudele in privato, ricattato da Zakara e disposto a sacrificare chiunque per proteggere sé stesso."
+motives_and_tactics: "Conservare reputazione, apprendisti e segreti; usa la vetreria come leva, manda avanti Tyril e gli altri ragazzi, poi finge una resa quando il rischio diventa personale."
+difficulty: "13"
+thresholds: "5/9"
+atk: "**+2** / **+3**"
+attack: "Bastone Ferrato / Balestra da Caccia"
+range: "Ravvicinata / Lontana"
+damage: "**1d8+2** fisici / **1d6+2** fisici"
+experience: "Soffiare il Vetro +4, Intuizione +3, Percezione +3, Persuasione +3, Inganno +2"
+feats:
+  - text: "**Maestro della Vetreria** *- Passiva:* Yanis ha Vantaggio sui tiri legati a vetro, botteghe, utensili, commissioni e falsificazione di oggetti fragili."
+  - text: "**Facciata Rispettabile** *- Passiva:* Yanis ha Vantaggio quando nega fatti senza prove dirette o invoca la propria reputazione in Vetreria."
+  - text: "**Imporre Silenzio agli Apprendisti** *- Azione:* Segna 1 Stress per far compiere a Tyril o a un altro apprendista un tiro d'azione, una consegna o una bugia. Il gruppo deve prima spezzare quella presa sociale o convincere l'apprendista."
+  - text: "**Ricatto di Zakara** *- Azione:* Se un PG cita Zakara, Yanis può segnare 1 Stress e rivelare una consegna, una data o un nome legato alle spille."
+  - text: "**Frantumare il Vetro** *- Reazione:* Quando viene colpito nella Vetreria, segna 1 Stress e rovescia vetro, attrezzi o scaffali. Tutte le creature entro portata Prossima effettuano un Tiro di Reazione di Agilità contro Difficoltà 13; chi fallisce diventa Vulnerabile fino alla fine della propria prossima azione."
+  - text: "**Patto di Sopravvivenza** *- Reazione:* Quando Yanis segna 2 o più PF nello stesso effetto, può offrire informazioni, consegnare una spilla o indicare Grualk. Se accettato, il colpo che l’ha portato in quella condizione termina la minaccia immediata e Yanis diventa Trattenuto o sotto custodia."
+  - text: "**Crollare** *- Reazione:* Dopo che un alleato o testimone smentisce la sua versione, perde la propria difesa narrativa: il prossimo tiro sociale contro di lui ottiene Vantaggio."
+hp: 5
+stress: 5
 ---
+
 # Yanis 
 ## Ruolo 
 Proprietario della [[Vetreria]] dei Bassifondi. 
@@ -80,3 +107,24 @@ Quando la rete criminale comprende che gli investigatori sono sulle proprie trac
 ## Citazione
 
 > "La rispettabilità è solo un'altra maschera. Alcuni la indossano meglio di altri."
+
+## Scheda Atlas Daggerheart
+
+
+* **Descrizione:** Vetraio esperto, rispettabile in pubblico e crudele in privato, ricattato da Zakara e disposto a sacrificare chiunque per proteggere sé stesso.
+* **Rango:** 1 (Sociale / Artigiano)
+* **Difficoltà:** 13
+* **Soglie di Danno:** 5/9
+* **Punti Ferita:** 5 | **Stress:** 5
+* **Esperienza:** Soffiare il Vetro +4, Intuizione +3, Percezione +3, Persuasione +3, Inganno +2
+* **Attacchi:**
+  * **Bastone Ferrato:** **+2** | Ravvicinata | **1d8+2** fisici
+  * **Balestra da Caccia:** **+3** | Lontana | **1d6+2** fisici
+* **Tratti e Capacità:**
+  * **Maestro della Vetreria - Passiva:** Yanis ha Vantaggio sui tiri legati a vetro, botteghe, utensili, commissioni e falsificazione di oggetti fragili.
+  * **Facciata Rispettabile - Passiva:** Yanis ha Vantaggio quando nega fatti senza prove dirette o invoca la propria reputazione in Vetreria.
+  * **Imporre Silenzio agli Apprendisti - Azione:** Segna 1 Stress per far compiere a Tyril o a un altro apprendista un tiro d'azione, una consegna o una bugia. Il gruppo deve prima spezzare quella presa sociale o convincere l'apprendista.
+  * **Ricatto di Zakara - Azione:** Se un PG cita Zakara, Yanis può segnare 1 Stress e rivelare una consegna, una data o un nome legato alle spille.
+  * **Frantumare il Vetro - Reazione:** Quando viene colpito nella Vetreria, segna 1 Stress e rovescia vetro, attrezzi o scaffali. Tutte le creature entro portata Prossima effettuano un Tiro di Reazione di Agilità contro Difficoltà 13; chi fallisce diventa Vulnerabile fino alla fine della propria prossima azione.
+  * **Patto di Sopravvivenza - Reazione:** Quando Yanis segna 2 o più PF nello stesso effetto, può offrire informazioni, consegnare una spilla o indicare Grualk. Se accettato, il colpo che l’ha portato in quella condizione termina la minaccia immediata e Yanis diventa Trattenuto o sotto custodia.
+  * **Crollare - Reazione:** Dopo che un alleato o testimone smentisce la sua versione, perde la propria difesa narrativa: il prossimo tiro sociale contro di lui ottiene Vantaggio.

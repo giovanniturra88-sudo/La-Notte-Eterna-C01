@@ -1,11 +1,35 @@
 ---
-type:
- - "[[Creatura]]"
- - "[[Organizzazioni]]"
- - "[[Orda]]"
+category: Avversario
+type: "Orda"
+kind: ["[[Creatura]]", "[[Organizzazioni]]", "[[Orda]]"]
+status: Canonico
 storyline:
- - "[[La Morte Strisciante]]"
+  - "[[La Morte Strisciante]]"
+statblock: true
+atlas-template: daggerheart-adversary-ekxd6e
+image: atlas-vtt/assets/a01-scagnozzi-di-grualk_1797082583360_c56052.webp
+name: "Scagnozzi di Grualk"
+tier: "1"
+description: "Tre criminali improvvisati del sottobosco dei Bassifondi, coordinati da Grualk ma pronti a fuggire se il vantaggio crolla."
+motives_and_tactics: "Proteggere le uscite e la merce di Grualk; colpiscono dalla copertura, usano la balestra contro chi si avvicina e negoziano o fuggono appena il capo perde il controllo."
+difficulty: "11"
+thresholds: "5/10"
+atk: "**+3** / **+2**"
+attack: "Spada Corta / Balestra a Mano"
+range: "Ravvicinata / Lontana"
+damage: "**1d8+2** fisici / **1d6+2** fisici"
+experience: "Vicolo +3, Furtività +2"
+feats:
+  - text: "**Orda (3)** *- Passiva:* Gli Scagnozzi rappresentano fino a tre individui coordinati. Quando hanno segnato almeno metà dei loro PF, il loro attacco standard infligge 1d4+2 danni fisici e puoi descrivere un membro della banda come fuori combattimento."
+  - text: "**Copertura dei Vicoli** *- Passiva:* Quando attaccano da copertura o controllano un'uscita, gli Scagnozzi hanno Vantaggio sul primo attacco della messa a fuoco."
+  - text: "**Specializzazione nei Vicoli** *- Passiva:* Gli Scagnozzi hanno Vantaggio per seguire tracce, nascondersi o preparare un'imboscata nei Bassifondi."
+  - text: "**Pressione Coordinata** *- Azione:* Segna 1 Stress per effettuare due attacchi standard contro bersagli diversi oppure per rendere Trattenuto un bersaglio entro Ravvicinata finché supera un Tiro di Forza contro Difficoltà 11 o finché l'Orda si disperde."
+  - text: "**Colpo dalla Balestra** *- Azione:* Segna 1 Stress dopo aver colpito con la balestra: il bersaglio segna 1 Stress oppure arretra di una fascia di portata."
+  - text: "**Sopravvivenza Prima di Tutto** *- Reazione:* Quando Grualk viene sconfitto, catturato o abbandona la scena, gli Scagnozzi possono fuggire o negoziare. Se fuggono, il GM guadagna 1 Paura."
+hp: 5
+stress: 3
 ---
+
 # Scagnozzi di Grualk 
 ## Ruolo 
 Braccio armato di [[Grualk]]. 
@@ -62,48 +86,24 @@ Alcuni vengono sostituiti da servitori necromantici e non morti.
 > "Non abbastanza importanti da guidare il mondo. Abbastanza disperati da venderlo per qualche moneta."
 
 ---
-
 ## Statistiche Daggerheart
 
-* **Descrizione:** Ladri, picchiatori e contrabbandieri che combattono insieme finché Grualk sembra avere una via d'uscita.
-* **Rango:** 1 (Orda, 1d4+2)
+* **Descrizione:** Tre criminali improvvisati del sottobosco dei Bassifondi, coordinati da Grualk ma pronti a fuggire se il vantaggio crolla.
+* **Rango:** 1 (Orda)
 * **Difficoltà:** 11
 * **Soglie di Danno:** 5/10
 * **Punti Ferita:** 5 | **Stress:** 3
+* **Esperienza:** Vicolo +3, Furtività +2
 * **Attacchi:**
-  * **Armi da Quartiere:** +1 | Ravvicinata | 1d8+2 fisico
-* **Esperienza:** Vicoli dei Bassifondi +3
+  * **Spada Corta:** **+3** | Ravvicinata | **1d8+2** fisici
+  * **Balestra a Mano:** **+2** | Lontana | **1d6+2** fisici
 * **Tratti e Capacità:**
-  * **Orda (1d4+2) - Passiva:** Quando gli Scagnozzi hanno segnato metà o più dei loro PF, il danno del loro attacco standard diminuisce a 1d4+2.
-  * **Copertura dei Vicoli - Passiva:** Quando gli Scagnozzi attaccano da una copertura o controllano un'uscita, hanno vantaggio sull'attacco.
-  * **Pressione Coordinata - Azione:** **Segnare 1 Stress** per rendere _Trattenuto_ un bersaglio colto in portata Ravvicinata, finché il bersaglio non supera una prova o lo spazio viene spezzato.
-  * **Sopravvivenza Prima di Tutto - Reazione:** Quando Grualk viene sconfitto, catturato o abbandona la scena, gli Scagnozzi possono fuggire o cercare un accordo. Se tentano di fuggire, il GM guadagna una Paura.
-
-```statblock
-layout: DaggerHeart Nemici
-name: "Scagnozzi di Grualk"
-description: "Ladri, picchiatori e contrabbandieri che combattono insieme finché Grualk sembra avere una via d'uscita."
-tier: "1"
-ruolo: "Orda"
-difficolta: "11"
-hp: "5"
-stress: "3"
-esperienza: "Vicoli dei Bassifondi +3"
-soglia_danni: "5/10"
-attacchi:
-  - name: "Armi da Quartiere"
-    desc: "**+1** | Ravvicinata | **1d8+2** fisico"
-tratti:
-  - name: "Orda (1d4+2)"
-    desc: "*- Passiva:* Quando gli Scagnozzi hanno segnato metà o più dei loro PF, il danno del loro attacco standard diminuisce a 1d4+2."
-  - name: "Copertura dei Vicoli"
-    desc: "*- Passiva:* Quando gli Scagnozzi attaccano da una copertura o controllano un'uscita, hanno vantaggio sull'attacco."
-capacita_speciali:
-  - name: "Pressione Coordinata"
-    desc: "*- Azione:* Segnare 1 Stress per rendere Trattenuto un bersaglio colto in portata Ravvicinata, finché il bersaglio non supera una prova o lo spazio viene spezzato."
-  - name: "Sopravvivenza Prima di Tutto"
-    desc: "*- Reazione:* Quando Grualk viene sconfitto, catturato o abbandona la scena, gli Scagnozzi possono fuggire o cercare un accordo. Se tentano di fuggire, il GM guadagna una Paura."
-```
+  * **Orda (3) - Passiva:** Gli Scagnozzi rappresentano fino a tre individui coordinati. Quando hanno segnato almeno metà dei loro PF, il loro attacco standard infligge 1d4+2 danni fisici e puoi descrivere un membro della banda come fuori combattimento.
+  * **Copertura dei Vicoli - Passiva:** Quando attaccano da copertura o controllano un'uscita, gli Scagnozzi hanno Vantaggio sul primo attacco della messa a fuoco.
+  * **Specializzazione nei Vicoli - Passiva:** Gli Scagnozzi hanno Vantaggio per seguire tracce, nascondersi o preparare un'imboscata nei Bassifondi.
+  * **Pressione Coordinata - Azione:** Segna 1 Stress per effettuare due attacchi standard contro bersagli diversi oppure per rendere Trattenuto un bersaglio entro Ravvicinata finché supera un Tiro di Forza contro Difficoltà 11 o finché l'Orda si disperde.
+  * **Colpo dalla Balestra - Azione:** Segna 1 Stress dopo aver colpito con la balestra: il bersaglio segna 1 Stress oppure arretra di una fascia di portata.
+  * **Sopravvivenza Prima di Tutto - Reazione:** Quando Grualk viene sconfitto, catturato o abbandona la scena, gli Scagnozzi possono fuggire o negoziare. Se fuggono, il GM guadagna 1 Paura.
 
 ## Indicazioni di impiego
 

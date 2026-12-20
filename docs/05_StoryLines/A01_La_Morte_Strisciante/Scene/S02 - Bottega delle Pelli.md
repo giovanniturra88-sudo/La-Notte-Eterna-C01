@@ -6,20 +6,26 @@ storyline:
 # Bottega delle Pelli
 ## Scopo
 Prima scena investigativa dell'avventura.
-La bottega apparteneva a Roardus Masa, una delle vittime degli omicidi. I personaggi possono esaminare il luogo del delitto per raccogliere i primi indizi concreti e comprendere che dietro gli omicidi potrebbe esserci qualcosa di più di una semplice rapina.
+La bottega apparteneva a [[Roardus Masa]], ottava vittima della serie di omicidi. I personaggi possono esaminare il luogo del delitto per raccogliere i primi indizi concreti e comprendere che dietro gli omicidi potrebbe esserci qualcosa di più di una semplice rapina.
 ## Luogo
 [[Bottega delle Pelli]], Bassifondi di [[Mendulia's Rock]].
 L'ambiente è impregnato dall'odore di pelli, sangue e tannino. Dietro il bancone e nel retrobottega sono presenti attrezzi da conciatore e pelli animali in lavorazione.
 ## PNG Coinvolti
 ### Principali
+- [[Roardus Masa]] (vittima, non presente come PNG attivo)
 - [[Zakara]]
 ### Secondari
 - Guardie del XIX Distretto
 ## Cosa apprendono i PG
+- Masa è morto da poco; mani e piedi sono stati amputati e portati via.
+- Il sangue è ancora fresco e dimostra che l'omicidio è avvenuto poco prima dell'arrivo del gruppo.
+- L'incasso è rimasto intatto: 2 imperiali di platino, 23 d'oro, 75 d'argento e 86 di rame prima dell'eventuale intervento della milizia.
+- Le sette vittime precedenti hanno subito l'asportazione di altre parti corporee, fra cui lingua, occhi, scalpo e gambe.
 - L'ipotesi della rapina è poco credibile.
 - Alcune prove potrebbero essere state rimosse dalla scena del crimine.
 - Gli omicidi sembrano collegati a una rete più ampia e organizzata.
 - Esiste un possibile collegamento fra la vittima e l'[[Obitorio]] cittadino.
+- Tutte le vittime lavoravano nell'uccisione, nella scuoiatura o nella preparazione di animali.
 ## Indizi
 ### Monete e prove mancanti
 Alcune monete e materiali rimasti sul posto suggeriscono che qualcuno abbia alterato la scena del crimine dopo l'omicidio.
@@ -31,6 +37,7 @@ L'oggetto sembra provenire dalla [[Vetreria]] locale e costituisce la prima pist
 Una boccetta di unguento utilizzata per il trattamento dei cadaveri.
 Reca il marchio di [[Mendulia's Rock]] e suggerisce un collegamento diretto con l'[[Obitorio]].
 ## Collegamenti
+- [[Roardus Masa]]
 - [[Obitorio]]
 - [[Vetreria]]
 - [[Zakara]]
