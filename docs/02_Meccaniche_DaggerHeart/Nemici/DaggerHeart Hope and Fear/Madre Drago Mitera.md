@@ -60,3 +60,5 @@ capacita_speciali:
   - name: "Sette Teste"
     desc: "*- Reazione:* Quando Mitera subisce danni, tira un d8. Rimuovi permanentemente l'opzione di 'Soffio Elementale' che corrisponde al risultato. Con un risultato di 8, o se l'opzione corrispondente è già stata rimossa, riduci il conto alla rovescia di Pelle di Diamante."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.9348 (ATK), r.9347 (Difficoltà), TOC r.5984; *Daggerheart SRD 2.0* (EN), r.20842 (ATK), r.20841 (Difficoltà).

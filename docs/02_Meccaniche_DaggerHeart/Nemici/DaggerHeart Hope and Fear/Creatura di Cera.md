@@ -50,3 +50,5 @@ capacita_speciali:
   - name: "Aggancio Asfissiante"
     desc: "*- Reazione:* Quando la Creatura effettua un attacco standard riuscito contro un bersaglio a distanza Ravvicinata, puoi spendere una Paura per Fissare il bersaglio all'interno del corpo di cera della Creatura. Mentre è Fissato, il bersaglio è Trattenuto e deve marcare uno Stress e muoversi con la Creatura ogni volta che diventa protagonista. Una creatura Fissata viene liberata quando la Creatura subisce danni Maggiori o superiori."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.6848 (ATK), r.6847 (Difficoltà), TOC r.5892; *Daggerheart SRD 2.0* (EN), r.16688 (ATK), r.16687 (Difficoltà).

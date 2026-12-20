@@ -36,3 +36,5 @@ tratti:
   - name: "Orribile"
     desc: "*- Passiva:* Chi marca PF dagli attacchi dello Zombie deve marcare anche uno Stress."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.20482 (nome), r.20488-20489 (statblock); *Daggerheart SRD 2.0* (EN), r.16838 (nome), r.16876-16877 (statblock); *Daggerheart Core Book* (EN), r.21055 (nome), r.21087-21088 (statblock).

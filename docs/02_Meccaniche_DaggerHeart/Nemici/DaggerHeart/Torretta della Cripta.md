@@ -42,3 +42,5 @@ capacita_speciali:
   - name: "Detonazione"
     desc: "*- Reazione:* Quando la Torretta viene distrutta, esplode. Tutti i bersagli a distanza Ravvicinata devono effettuare un Tiro Reazione di Agilità. I bersagli che falliscono subiscono 3d20 danni fisici. I bersagli che riescono subiscono metà danno."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.21925 (nome), r.21932-21933 (statblock); *Daggerheart SRD 2.0* (EN), r.20319 (nome), r.20324-20325 (statblock); *Daggerheart Core Book* (EN), r.22588 (nome), r.22593-22594 (statblock).

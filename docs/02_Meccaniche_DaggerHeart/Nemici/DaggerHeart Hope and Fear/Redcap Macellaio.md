@@ -40,3 +40,5 @@ tratti:
   - name: "Lanciatore di Coltelli"
     desc: "*- Azione:* Marcare uno Stress per effettuare un attacco standard contro un bersaglio entro distanza Lontana. Se il Macellaio è *Nascosto*, effettua l'attacco con il vantaggio."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.6610 (ATK), r.6609 (Difficoltà), TOC r.5884; *Daggerheart SRD 2.0* (EN), r.16273 (ATK), r.16272 (Difficoltà).

@@ -39,3 +39,5 @@ capacita_speciali:
   - name: "Attacco di Gruppo"
     desc: "*- Azione:* Spendere una Paura per scegliere un bersaglio e rendere protagonisti tutti gli Assassini Apprendisti entro distanza Ravvicinata. Quei Seguaci si muovono a distanza Ravvicinata verso il bersaglio ed effettuano un solo tiro d'attacco condiviso. In caso di successo, infliggono 4 danni fisici ciascuno. Combina i danni."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.20576 (nome), r.20593-20594 (statblock); *Daggerheart SRD 2.0* (EN), r.16948 (nome), r.16953-16954 (statblock); *Daggerheart Core Book* (EN), r.21125 (nome), r.21140-21141 (statblock).

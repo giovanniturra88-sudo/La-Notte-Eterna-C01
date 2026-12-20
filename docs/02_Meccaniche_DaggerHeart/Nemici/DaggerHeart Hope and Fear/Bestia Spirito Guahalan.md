@@ -46,3 +46,5 @@ capacita_speciali:
   - name: "Bomba Bestiale"
     desc: "*- Reazione:* Quando la Bestia Spirito viene sconfitta, esplode in fiamma bianca e infligge 5 danni magici alle creature entro distanza Ravvicinata."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.7652 (ATK), r.7651 (Difficoltà), TOC r.5922; *Daggerheart SRD 2.0* (EN), r.18111 (ATK), r.18110 (Difficoltà).

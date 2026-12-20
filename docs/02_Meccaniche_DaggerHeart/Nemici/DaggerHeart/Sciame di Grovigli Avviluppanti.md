@@ -42,3 +42,5 @@ capacita_speciali:
   - name: "Infastidimento"
     desc: "*- Reazione:* Quando lo Sciame ha successo in un attacco, assegna al bersaglio un gettone di rovine. Se un bersaglio ha qualsiasi gettone di rovine, è Trattenuto. Se un bersaglio ha 3 o più gettoni di rovine, è anche Vulnerabile. Tutti i gettoni di rovine possono essere rimossi riuscendo in un Tiro Astuzia (12 + il numero di gettoni di rovine) o infliggendo danni Maggiori o superiori allo Sciame. Se i gettoni di rovine vengono rimossi da un bersaglio utilizzando un Tiro Astuzia, un numero di Minori Rovine Avvolgenti si genera a distanza Ravvicinata uguale al numero di gettoni rimossi."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.19827 (nome), r.19832-19833 (statblock); *Daggerheart SRD 2.0* (EN), r.16603 (nome), r.16616-16617 (statblock); *Daggerheart Core Book* (EN), r.20920 (nome), r.20926-20927 (statblock).

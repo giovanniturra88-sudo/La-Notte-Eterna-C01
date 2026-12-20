@@ -37,3 +37,5 @@ capacita_speciali:
   - name: "Sovrastima"
     desc: "*- Reazione:* Quando i Zombie marcano PF da un attacco entro distanza Ravvicinata, puoi marcare uno Stress per effettuare un attacco standard contro l'aggressore."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.20452 (nome), r.20467-20468 (statblock); *Daggerheart SRD 2.0* (EN), r.16886 (nome), r.16891-16892 (statblock); *Daggerheart Core Book* (EN), r.21097 (nome), r.21102-21103 (statblock).

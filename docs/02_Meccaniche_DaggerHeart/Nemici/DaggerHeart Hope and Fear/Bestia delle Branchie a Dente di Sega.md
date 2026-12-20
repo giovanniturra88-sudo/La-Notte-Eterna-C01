@@ -43,3 +43,5 @@ tratti:
   - name: "Scamosciata"
     desc: "*- Reazione:* Quando la Bestia dovrebbe marcare un qualsiasi numero di PF, tira un d6. Su un risultato di 6, puoi marcare uno Stress al suo posto."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.6732 (ATK), r.6731 (Difficoltà), TOC r.5888; *Daggerheart SRD 2.0* (EN), r.16377 (ATK), r.16376 (Difficoltà).

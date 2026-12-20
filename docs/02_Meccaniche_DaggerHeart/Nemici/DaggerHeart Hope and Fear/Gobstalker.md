@@ -53,3 +53,5 @@ capacita_speciali:
   - name: "Leccata della Sanguisuga"
     desc: "*- Reazione:* In caso di attacco standard riuscito, puoi spendere una Paura per rimuovere un numero di Stress pari al numero di PF marcati dal bersaglio."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.7490 (ATK), r.7489 (Difficoltà), TOC r.5918; *Daggerheart SRD 2.0* (EN), r.17938 (ATK), r.17937 (Difficoltà).

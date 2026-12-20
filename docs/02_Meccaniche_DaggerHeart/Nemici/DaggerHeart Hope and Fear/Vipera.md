@@ -44,3 +44,5 @@ capacita_speciali:
   - name: "Attacco di Gruppo"
     desc: "*- Azione:* Spendere una Paura per scegliere un bersaglio e rendere protagonisti tutte le Viper entro distanza Ravvicinata di esso. Quei Seguaci si muovono a distanza Ravvicinata del bersaglio ed effettuano un tiro d'attacco condiviso. In caso di successo, infliggono 1 danno fisico ciascuno. Combina questi danni."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.6792 (ATK), r.6791 (Difficoltà), TOC r.5891; *Daggerheart SRD 2.0* (EN), r.16663 (ATK), r.16662 (Difficoltà).

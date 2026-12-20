@@ -37,3 +37,5 @@ capacita_speciali:
   - name: "Attacco di Gruppo"
     desc: "*- Azione:* Spendere una Paura per scegliere un bersaglio e rendere protagonisti tutti i Servi dei Regni Esterni a distanza Ravvicinata. Quei Seguaci si muovono a distanza Ravvicinata del bersaglio ed effettuano un solo tiro d'attacco condiviso. In caso di successo, infliggono 11 danni fisici ciascuno. Combina i danni."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.22708 (nome), r.22715-22716 (statblock); *Daggerheart SRD 2.0* (EN), r.21503 (nome), r.21508-21509 (statblock); *Daggerheart Core Book* (EN), r.23044 (nome), r.23049-23050 (statblock).

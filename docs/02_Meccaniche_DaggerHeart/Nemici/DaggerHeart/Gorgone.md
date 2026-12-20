@@ -48,3 +48,5 @@ capacita_speciali:
   - name: "Slancio"
     desc: "*- Reazione:* Quando la Gorgone effettua un attacco riuscito contro un PG, guadagni una Paura."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.21074 (nome), r.21082-21083 (statblock); *Daggerheart SRD 2.0* (EN), r.17984 (nome), r.17997-17998 (statblock); *Daggerheart Core Book* (EN), r.21586 (nome).

@@ -47,3 +47,5 @@ capacita_speciali:
   - name: "Senti il Mio Dolore"
     desc: "*- Reazione:* Quando il Mago marca PF, tira un numero di d6 pari al numero di Stress che il Mago ha marcato. Il Mago infligge danni magici diretti pari al risultato totale a tutti i PG entro distanza Prossima."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.6674 (ATK), r.6673 (Difficoltà), TOC r.5889; *Daggerheart SRD 2.0* (EN), r.16500 (ATK), r.16499 (Difficoltà).

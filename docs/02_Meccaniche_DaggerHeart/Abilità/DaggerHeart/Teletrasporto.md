@@ -15,3 +15,5 @@ Una volta per riposo lungo, puoi teletrasportarti istantaneamente insieme a qual
 In caso di successo, appari nel luogo che intendevi raggiungere. In caso di fallimento, appari fuori strada, con la portata del fallimento che determina quanto ti allontani dal percorso previsto.
 
 ![[TELEPORT.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.31298,31300-31321; *Daggerheart SRD 2.0* (EN), r.28683; *Daggerheart Core Book* (EN), r.32170.

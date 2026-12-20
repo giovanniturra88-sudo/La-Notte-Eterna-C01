@@ -45,3 +45,5 @@ capacita_speciali:
   - name: "Quello Che È Tuo È Mio"
     desc: "*- Reazione:* Quando un PG subisce danni Gravi entro distanza Prossima al Demone, puoi spendere una Paura per costringere la vittima a effettuare un Tiro Reazione di Astuzia. In caso di fallimento, il Demone si impossessa di un oggetto o consumabile a scelta dall'inventario della vittima."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.21656 (nome), r.21671-21672 (statblock); *Daggerheart SRD 2.0* (EN), r.19244 (nome), r.19257-19258 (statblock); *Daggerheart Core Book* (EN), r.22183 (nome), r.22189-22190 (statblock).

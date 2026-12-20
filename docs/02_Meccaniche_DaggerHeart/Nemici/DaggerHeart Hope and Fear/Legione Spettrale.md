@@ -44,3 +44,5 @@ capacita_speciali:
   - name: "Atto Finale"
     desc: "*- Reazione:* Quando la Legione viene sconfitta, effettua un attacco standard contro tutti i bersagli entro distanza Ravvicinata prima di essere dissipata."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.9521 (ATK), r.9520 (Difficoltà), TOC r.5987; *Daggerheart SRD 2.0* (EN), r.21075 (ATK), r.21074 (Difficoltà).

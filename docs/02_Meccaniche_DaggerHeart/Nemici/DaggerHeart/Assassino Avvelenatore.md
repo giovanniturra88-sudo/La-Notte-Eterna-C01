@@ -42,3 +42,5 @@ capacita_speciali:
   - name: "Fumigazione"
     desc: "*- Azione:* Lascia cadere una bomba fumogena che riempie l'aria entro distanza Ravvicinata di fumo, rendendo Confusi tutti i bersagli in quell'area. I bersagli Confusi subiscono svantaggio sul loro prossimo tiro d'azione, poi eliminano questa condizione."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.20645 (nome), r.20651-20652 (statblock); *Daggerheart SRD 2.0* (EN), r.16968 (nome), r.16973-16974 (statblock); *Daggerheart Core Book* (EN), r.21172 (nome), r.21177-21178 (statblock).

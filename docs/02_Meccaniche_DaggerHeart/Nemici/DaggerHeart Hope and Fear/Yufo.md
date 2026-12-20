@@ -45,3 +45,5 @@ capacita_speciali:
   - name: "Corrosione Temporale"
     desc: "*- Reazione:* Quando lo Yufo ha successo su un attacco standard, puoi marcare uno Stress per far sì che lo Yufo secerni un acido entropico attraverso la sua pelle, infliggendo al bersaglio una penalità di -2 alle sue soglie di danno finché non usa una mossa di interludio per riparare la sua armatura."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.6851 (ATK), r.6850 (Difficoltà), TOC r.5894; *Daggerheart SRD 2.0* (EN), r.16795 (ATK), r.16794 (Difficoltà).

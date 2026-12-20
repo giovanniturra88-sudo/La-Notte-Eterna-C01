@@ -45,3 +45,5 @@ capacita_speciali:
   - name: "Sangue e Anime"
     desc: "*- Reazione: Conto alla Rovescia (Ciclo 6):* Si attiva la prima volta che il Demone diventa protagonista. Si riduce quando un PG compie un'azione violenta. Quando scatta, evoca 1d4 Demoni Minori, che appaiono entro distanza Ravvicinata."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.21658 (nome), r.21692-21693 (statblock); *Daggerheart SRD 2.0* (EN), r.19276 (nome), r.19281-19282 (statblock); *Daggerheart Core Book* (EN), r.22128-22129 (nome), r.22135-22136 (statblock).

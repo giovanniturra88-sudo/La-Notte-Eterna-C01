@@ -45,3 +45,5 @@ capacita_speciali:
   - name: "Colpo del Serpente"
     desc: "*- Reazione:* Quando un PG entro distanza Ravvicinata bersaglia la Chimera con un attacco, puoi marcare uno Stress per attaccare il PG per primo. In caso di successo, infliggi 4d4+10 danni fisici e *Avvelena* il bersaglio finché non effettua il prossimo riposo o non riesce su un Tiro Conoscenza (20). Mentre è *Avvelenato*, il bersaglio deve tirare un d6 prima di effettuare un tiro di azione. Con un risultato di 3 o inferiore, deve marcare uno Stress."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.8153 (ATK), r.8152 (Difficoltà), TOC r.5943; *Daggerheart SRD 2.0* (EN), r.19019 (ATK), r.19018 (Difficoltà).

@@ -18,3 +18,5 @@ Quando scegli questa carta, ottieni permanentemente due dei seguenti vantaggi:
 Poi metti questa carta nella tua riserva permanentemente.
 
 ![[VITALITY.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.31788,31797-31804,31833-31834; *Daggerheart SRD 2.0* (EN), r.28119; *Daggerheart Core Book* (EN), r.31467.

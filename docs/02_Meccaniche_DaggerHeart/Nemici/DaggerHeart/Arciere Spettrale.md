@@ -39,3 +39,5 @@ capacita_speciali:
   - name: "Scegli la tua Vittima"
     desc: "*- Azione:* Spendere una Paura per fare un attacco entro distanza Lontana contro un PG che si trova entro distanza Ravvicinata ad almeno due altri PG. In caso di successo, la vittima subisce 2d8+12 danni fisici."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.21357 (nome), r.21376-21377 (statblock); *Daggerheart SRD 2.0* (EN), r.18619 (nome), r.18626-18627 (statblock); *Daggerheart Core Book* (EN), r.21813 (nome), r.21892-21893 (statblock).

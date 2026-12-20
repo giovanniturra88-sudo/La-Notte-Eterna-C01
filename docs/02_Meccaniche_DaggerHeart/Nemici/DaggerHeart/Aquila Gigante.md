@@ -43,3 +43,5 @@ capacita_speciali:
   - name: "Lancio Mortale"
     desc: "*- Azione:* Mentre vola, l'Aquila può lasciar cadere un bersaglio Trattenuto che sta tenendo. Quando viene lasciato cadere, il bersaglio non è più Trattenuto, ma inizia a cadere. Se la caduta non viene impedita durante l'azione successiva dei PG, il bersaglio subisce 2d20 danni fisici al momento dell'atterraggio."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.20604 (nome), r.20610-20611 (statblock); *Daggerheart SRD 2.0* (EN), r.17853 (nome), r.17858-17859 (statblock); *Daggerheart Core Book* (EN), r.21528 (nome), r.21533-21534 (statblock).

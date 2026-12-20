@@ -50,3 +50,5 @@ capacita_speciali:
   - name: "Ritorsione Feroce"
     desc: "*- Reazione:* Quando la Bestia Gatto subisce danni da un attacco effettuato da un PG entro distanza Prossima, puoi marcare uno Stress per effettuare un attacco standard contro quel PG."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.7169 (ATK), r.7168 (Difficoltà), TOC r.5906; *Daggerheart SRD 2.0* (EN), r.17465 (ATK), r.17464 (Difficoltà).

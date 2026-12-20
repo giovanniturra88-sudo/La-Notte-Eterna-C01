@@ -39,3 +39,5 @@ capacita_speciali:
   - name: "Tienili Sotto Controllo"
     desc: "*- Azione:* Effettua un attacco contro un bersaglio a distanza Ravvicinata. In caso di successo, il bersaglio non subisce danni ma è Trattenuto e Vulnerabile. Il bersaglio può liberarsi, rimuovendo entrambe le condizioni, con un tiro Forza riuscito oppure viene liberato automaticamente se lo SpezzaGinocchia subisce danni Gravi o superiori."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.19512-19513 (nome), r.19518-19519 (statblock); *Daggerheart SRD 2.0* (EN), r.15551 (nome), r.15566-15567 (statblock); *Daggerheart Core Book* (EN), r.20368 (nome), r.20373-20374 (statblock).

@@ -45,3 +45,5 @@ capacita_speciali:
   - name: "Sguardo Paranoico"
     desc: "*- Azione:* Spendere una Paura per far fissare la Cryptimoth negli occhi di un PG entro distanza Ravvicinata e renderlo *Paranoico*. Mentre è *Paranoico*, il PG è sospettoso verso gli altri PG e non può *Aiutare un Alleato* né partecipare a Tiri Combinati. Per rimuovere questa condizione, il PG deve superare un Tiro di Intuizione (16) o partecipare alla mossa di interludio *Prepara* con uno o più membri del suo gruppo durante un riposo."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.8242 (ATK), r.8241 (Difficoltà), TOC r.5945; *Daggerheart SRD 2.0* (EN), r.19022 (ATK), r.19021 (Difficoltà).

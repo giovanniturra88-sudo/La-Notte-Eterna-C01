@@ -41,3 +41,5 @@ capacita_speciali:
   - name: "Sbattere e Ricomporre"
     desc: "*- Reazione:* Una volta per scena quando l'Armatura viene sconfitta, puoi spendere una Paura per riattivarla. Rimuovi 2 PF e renderla immediatamente protagonista."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.6762 (ATK), r.6761 (Difficoltà), TOC r.5890; *Daggerheart SRD 2.0* (EN), r.16531 (ATK), r.16530 (Difficoltà).

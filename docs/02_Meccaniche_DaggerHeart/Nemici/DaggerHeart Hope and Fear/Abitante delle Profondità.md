@@ -46,3 +46,5 @@ capacita_speciali:
   - name: "Contaminazione Mucoide"
     desc: "*- Azione:* Effettua un tiro d'attacco contro un PG entro distanza Prossima. In caso di successo, l'Abitante delle Profondità usa i suoi tentacoli per immobilizzare il bersaglio, rivestendolo di fango tossico. Il bersaglio è *Trattenuto* finché non si libera o non scivola fuori con un Tiro Forza o di Astuzia riuscito. Ogni volta che l'Abitante delle Profondità diventa protagonista, tutti i PG *Trattenuti* in questo modo subiscono 3d8 danni fisici diretti. L'Abitante delle Profondità libera tutte le creature *Trattenute* da esso quando viene sconfitto o subisce danni Gravi."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.8292 (ATK), r.8291 (Difficoltà), TOC r.5947; *Daggerheart SRD 2.0* (EN), r.19145 (ATK), r.19144 (Difficoltà).

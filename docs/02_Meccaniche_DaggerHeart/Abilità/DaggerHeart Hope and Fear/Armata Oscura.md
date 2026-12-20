@@ -10,3 +10,5 @@ Effettua un **Tiro Incantesimo (14)**. Una volta per riposo lungo con un success
 Quando effettui un riposo, rimuovi tutti i gettoni non spesi.
 
 ![[DARK ARMY.png]]
+
+> **Fonte:** *Daggerheart SRD 2.0* (EN), «DREAD DOMAIN» r.28823-29050 (carte aggiornate); *Daggerheart: Hope & Fear* (EN), r.18879-19178; terminologia ITA: *Daggerheart — Manuale Base 1.2* (ITA), «DISTANZE» r.6443-6488.

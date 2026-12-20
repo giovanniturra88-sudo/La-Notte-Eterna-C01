@@ -18,3 +18,5 @@ punteggio_armatura: 4
 ### TRATTO DELL'ARMATURA
 
 **_Protetta:_** Riduci il danno magico subito del tuo Punteggio di Armatura prima di applicarlo alle tue Soglie di Danno.
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.10925-10932; *Daggerheart Core Book* (EN), r.11231.

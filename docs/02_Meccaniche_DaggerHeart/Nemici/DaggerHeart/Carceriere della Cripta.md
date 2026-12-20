@@ -37,3 +37,5 @@ capacita_speciali:
   - name: "Chiudi in Prigione"
     desc: "*- Azione:* Marcare uno Stress per effettuare un attacco contro una creatura entro distanza Prossima. In caso di successo, la creatura è Trattenuta all'interno del Carceriere fino a quando non viene liberata con un tiro Forza riuscito (18). Mentre è Trattenuta, la creatura può solo attaccare il Carceriere."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.21840 (nome), r.21880-21881 (statblock); *Daggerheart SRD 2.0* (EN), r.20264 (nome), r.20270-20271 (statblock); *Daggerheart Core Book* (EN), r.22544 (nome), r.22550-22551 (statblock).

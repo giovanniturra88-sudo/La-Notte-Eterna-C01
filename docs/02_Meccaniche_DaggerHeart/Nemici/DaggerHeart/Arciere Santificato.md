@@ -37,3 +37,5 @@ capacita_speciali:
   - name: "Volata Divina"
     desc: "*- Azione:* Marcare uno Stress per effettuare un attacco standard contro fino a tre bersagli."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.22730 (nome), r.22736-22737 (statblock); *Daggerheart SRD 2.0* (EN), r.21146 (nome), r.21151-21152 (statblock); *Daggerheart Core Book* (EN), r.22854 (nome), r.22867-22868 (statblock).

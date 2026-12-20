@@ -43,3 +43,5 @@ capacita_speciali:
   - name: "Pressione Telecinetica"
     desc: "*- Reazione:* Quando il Prete effettua un attacco standard riuscito contro un PG, puoi marcare uno Stress per rendere il bersaglio *Trattenuto* finché non spende una Speranza."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.9157 (ATK), r.9156 (Difficoltà), TOC r.5979; *Daggerheart SRD 2.0* (EN), r.20656 (ATK), r.20655 (Difficoltà).

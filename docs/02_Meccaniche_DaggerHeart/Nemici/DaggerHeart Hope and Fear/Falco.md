@@ -41,3 +41,5 @@ capacita_speciali:
   - name: "Tuffo"
     desc: "*- Azione:* Marcare uno Stress per effettuare un attacco standard contro un bersaglio dall'alto. Il Falco guadagna un bonus di +2 ai tiri d'attacco e di danno."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.6241 (ATK), r.6240 (Difficoltà), TOC r.5870; *Daggerheart SRD 2.0* (EN), r.15362 (ATK), r.15361 (Difficoltà).

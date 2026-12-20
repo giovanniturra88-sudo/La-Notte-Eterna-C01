@@ -53,3 +53,5 @@ capacita_speciali:
   - name: "Cuore Ardente"
     desc: "*- Reazione:* Quando il Titano marca metà o più dei suoi PF, puoi spendere una Paura e marcare qualsiasi numero di Stress per rimuovere un numero di PF pari al numero di Stress marcati."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.8410 (ATK), r.8409 (Difficoltà), TOC r.5951; *Daggerheart SRD 2.0* (EN), r.19461 (ATK), r.19460 (Difficoltà).

@@ -40,3 +40,5 @@ capacita_speciali:
   - name: "Assorbi e Moltiplicati"
     desc: "*- Reazione:* Quando un attacco dei Grovigli Avviluppanti causa al bersaglio di marcare PF e ci sono tre o più Seguaci Grovigli Avviluppanti a distanza Ravvicinata, puoi combinare i Seguaci in una Sciame di Grovigli Avviluppanti. I PF della Sciagura corrispondono al numero di Seguace combinati."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.19766 (nome), r.19771-19772 (statblock); *Daggerheart SRD 2.0* (EN), r.16636 (nome), r.16641-16642 (statblock); *Daggerheart Core Book* (EN), r.20879 (nome), r.20952-20953 (statblock).

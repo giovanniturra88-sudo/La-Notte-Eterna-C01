@@ -54,3 +54,5 @@ capacita_speciali:
   - name: "Portatore di Morte"
     desc: "*- Reazione:* Quando un bersaglio marca PF da un attacco del Campione Imbattibile, tutti i PG a distanza Lontana dal bersaglio perdono una Speranza."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.22344-22345 (nome), r.22399-22400 (statblock); *Daggerheart SRD 2.0* (EN), r.20948-20949 (nome), r.20966-20967 (statblock); *Daggerheart Core Book* (EN), r.22769-22770 (nome), r.22787-22788 (statblock).

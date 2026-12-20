@@ -38,3 +38,5 @@ capacita_speciali:
   - name: "Afferra e Trascina"
     desc: "*- Azione:* Effettua un attacco contro un bersaglio entro distanza Ravvicinata. In caso di successo, spendere una Paura per trarlo a distanza Ravvicinata, infliggere 1d6+2 danni fisici e renderlo Trattenuto fino a quando il Difensore non subisce danni Gravi."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.19640 (nome), r.19645-19646 (statblock); *Daggerheart SRD 2.0* (EN), r.15255 (nome), r.15260-15261 (statblock); *Daggerheart Core Book* (EN), r.20108 (nome), r.20113-20114 (statblock).

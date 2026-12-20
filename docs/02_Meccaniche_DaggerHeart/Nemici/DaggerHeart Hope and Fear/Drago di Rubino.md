@@ -50,3 +50,5 @@ capacita_speciali:
   - name: "Sangue Caldo"
     desc: "*- Reazione:* Quando una creatura effettua un attacco riuscito contro il Drago entro distanza Prossima, il sangue del Drago irrompe dalla ferita e brucia l'attaccante, costringendolo a marcare una Casella Armatura. Se non può marcare una Casella Armatura, marca 1d4 PF."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.9772 (ATK), r.9771 (Difficoltà), TOC r.5995; *Daggerheart SRD 2.0* (EN), r.21545 (ATK), r.21544 (Difficoltà).

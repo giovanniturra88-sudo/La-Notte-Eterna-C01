@@ -43,3 +43,5 @@ capacita_speciali:
   - name: "Schiacciamento"
     desc: "*- Reazione:* Quando la Legione subisce danni Minori da un attacco a distanza Ravvicinata, puoi marcare uno Stress per effettuare un attacco standard con vantaggio contro l'attaccante."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.22806 (nome), r.22820-22821 (statblock); *Daggerheart SRD 2.0* (EN), r.21979 (nome), r.22008-22009 (statblock); *Daggerheart Core Book* (EN), r.23223 (nome), r.23228-23229 (statblock).

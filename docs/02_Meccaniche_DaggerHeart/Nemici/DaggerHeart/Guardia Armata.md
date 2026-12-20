@@ -39,3 +39,5 @@ capacita_speciali:
   - name: "Trattenere"
     desc: "*- Azione:* Effettua un attacco contro un bersaglio entro distanza Prossima. In caso di successo, marcare uno Stress per Tenere Sotto Controllo il bersaglio fino a quando non si libera con un attacco riuscito, un Tiro Astuzia o un Tiro Forza."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.19802 (nome), r.19809-19810 (statblock); *Daggerheart SRD 2.0* (EN), r.15399 (nome), r.15450-15451 (statblock); *Daggerheart Core Book* (EN), r.20192 (nome), r.20244-20245 (statblock).

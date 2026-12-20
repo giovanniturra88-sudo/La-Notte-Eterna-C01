@@ -42,3 +42,5 @@ capacita_speciali:
   - name: "Flagello dell'Archiere"
     desc: "*- Reazione:* Quando una creatura oltre distanza Prossima sta per infliggere danni all'Atototl con un attacco con arma, puoi spendere una Paura per effettuare un tiro d'attacco contro di essa. In caso di successo, venti vorticosi riflettono l'attacco e restituiscono i danni dell'attaccante a quest'ultimo."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.6047 (ATK), r.6046 (Difficoltà), TOC r.5862; *Daggerheart SRD 2.0* (EN), r.14977 (ATK), r.14976 (Difficoltà).

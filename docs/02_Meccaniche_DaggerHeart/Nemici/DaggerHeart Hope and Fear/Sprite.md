@@ -42,3 +42,5 @@ capacita_speciali:
   - name: "Veleno del Fiore del Sogno"
     desc: "*- Azione:* Quando lo Sprite ha successo su un attacco standard, puoi spendere una Paura per rendere il bersaglio *Sonnecchioso* finché non subisce danni. Mentre è *Sonnecchioso*, il bersaglio deve effettuare un Tiro Reazione di Presenza prima di effettuare un tiro d'azione. In caso di fallimento, deve marcare 2 Stress o addormentarsi finché non subisce danni."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.7922 (ATK), r.7921 (Difficoltà), TOC r.5933; *Daggerheart SRD 2.0* (EN), r.18645 (ATK), r.18644 (Difficoltà).

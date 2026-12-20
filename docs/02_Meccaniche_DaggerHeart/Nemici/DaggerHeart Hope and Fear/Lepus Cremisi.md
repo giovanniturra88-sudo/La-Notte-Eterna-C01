@@ -53,3 +53,5 @@ capacita_speciali:
   - name: "Scappa!"
     desc: "*- Reazione:* Quando un PG senza Speranza diventa protagonista entro distanza Remota dal Lepus, il PG deve superare un Tiro Reazione di Presenza o usare la sua azione per fuggire dal campo di battaglia finché non spende una Speranza per tornare."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.8194 (ATK), r.8193 (Difficoltà), TOC r.5944; *Daggerheart SRD 2.0* (EN), r.19079 (ATK), r.19078 (Difficoltà).

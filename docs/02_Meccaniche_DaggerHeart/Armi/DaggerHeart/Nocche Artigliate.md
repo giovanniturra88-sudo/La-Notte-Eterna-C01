@@ -17,3 +17,5 @@ Titolo Inglese: Knuckle Claws
 
 **_Raddoppio:_** Quando esegui un attacco con la tua arma principale, puoi infliggere danno a un altro bersaglio entro portata in mischia.
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.10670-10682; *Daggerheart Core Book* (EN), r.11100-11101.

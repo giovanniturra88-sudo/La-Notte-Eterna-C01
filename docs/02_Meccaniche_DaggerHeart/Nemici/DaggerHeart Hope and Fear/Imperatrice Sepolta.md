@@ -53,3 +53,5 @@ capacita_speciali:
   - name: "Trasformazione Finale (Cambio di Fase)"
     desc: "*- Reazione:* Quando l'Imperatrice marca l'ultimo PF, sostituiscila con la Bestia Gatto Sepolta e renderla immediatamente protagonista."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.7214 (ATK), r.7213 (Difficoltà), TOC r.5908; *Daggerheart SRD 2.0* (EN), r.17548 (ATK), r.17547 (Difficoltà).

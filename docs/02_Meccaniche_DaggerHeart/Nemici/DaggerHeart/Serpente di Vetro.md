@@ -40,3 +40,5 @@ capacita_speciali:
   - name: "Sputatore"
     desc: "*- Azione:* Spendere una Paura per introdurre un dado d6 Sputatore. Quando il Serpente è protagonista, tira questo dado. Su un risultato di 5 o più, tutti i bersagli davanti al Serpente a distanza Lontana devono superare un Tiro Reazione di Agilità oppure subire 1d4 danni fisici. Il Serpente può diventare protagonista nuovamente in questa mossa del GM."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.20357 (nome), r.20364-20365 (statblock); *Daggerheart SRD 2.0* (EN), r.15397 (nome), r.15412-15413 (statblock); *Daggerheart Core Book* (EN), r.20190 (nome), r.20205-20206 (statblock).

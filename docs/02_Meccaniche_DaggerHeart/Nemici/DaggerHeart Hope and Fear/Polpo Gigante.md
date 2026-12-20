@@ -47,3 +47,5 @@ capacita_speciali:
   - name: "Schiacciare"
     desc: "*- Azione:* Marcare uno Stress per infliggere 3d8 danni fisici diretti a un bersaglio *Fissato* dal Polpo."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.7485 (ATK), r.7484 (Difficoltà), TOC r.5917; *Daggerheart SRD 2.0* (EN), r.17899 (ATK), r.17898 (Difficoltà).

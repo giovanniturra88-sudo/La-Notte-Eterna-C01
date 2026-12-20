@@ -53,3 +53,5 @@ capacita_speciali:
   - name: "Taglio e Bruciatura"
     desc: "*- Reazione:* Quando il Drago effettua un attacco standard riuscito, guadagni una Paura e puoi marcare uno Stress per far sì che l'attacco infligga 10 danni magici in più."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.9047 (ATK), r.9046 (Difficoltà), TOC r.5973; *Daggerheart SRD 2.0* (EN), r.20439 (ATK), r.20438 (Difficoltà).

@@ -42,3 +42,5 @@ capacita_speciali:
   - name: "Radicarsi"
     desc: "*- Azione:* Marcare uno Stress per Radicare il Pastore di Alberi sul posto. Il Pastore di Alberi è Trattenuto mentre è Radicato, e può terminare questo effetto invece di muoversi quando è reso protagonista. Mentre è Radicato, il Pastore di Alberi ha resistenza ai danni fisici."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.22143 (nome), r.22159-22160 (statblock); *Daggerheart SRD 2.0* (EN), r.20074 (nome), r.20089-20090 (statblock); *Daggerheart Core Book* (EN), r.22453 (nome), r.22466-22467 (statblock).

@@ -44,3 +44,5 @@ capacita_speciali:
   - name: "Vieni Qui!"
     desc: "*- Reazione:* Quando il Merfolk effettua un attacco standard riuscito contro un bersaglio oltre distanza Ravvicinata, puoi marcare uno Stress per trarlo a distanza Ravvicinata. Se lo fai, puoi spendere una Paura per effettuare un attacco standard con vantaggio contro il bersaglio."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.8222 (ATK), r.8221 (Difficoltà), TOC r.5946; *Daggerheart SRD 2.0* (EN), r.19118 (ATK), r.19117 (Difficoltà).

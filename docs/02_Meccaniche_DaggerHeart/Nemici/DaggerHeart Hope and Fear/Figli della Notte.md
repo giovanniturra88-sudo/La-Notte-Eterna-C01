@@ -44,3 +44,5 @@ capacita_speciali:
   - name: "Schiacciare"
     desc: "*- Reazione:* Quando i Figli della Notte marcano PF da un attacco entro distanza Ravvicinata, puoi marcare uno Stress per effettuare un attacco standard contro l'attaccante."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.8601 (ATK), r.8600 (Difficoltà), TOC r.5957; *Daggerheart SRD 2.0* (EN), r.19804 (ATK), r.19803 (Difficoltà).

@@ -18,3 +18,5 @@ punteggio_armatura: 6
 ### TRATTO DELL'ARMATURA
 
 **_Cercatrice di Verità:_** Questa armatura si illumina quando un'altra creatura entro distanza Ravvicinata pronuncia una menzogna.
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.11157-11164; *Daggerheart Core Book* (EN), r.11467.

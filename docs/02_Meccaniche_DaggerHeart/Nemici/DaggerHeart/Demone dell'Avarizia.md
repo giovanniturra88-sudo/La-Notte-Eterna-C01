@@ -42,3 +42,5 @@ capacita_speciali:
   - name: "Il Denaro è Tempo"
     desc: "*- Azione:* Spendere 3 manciate d'oro (o una Paura) per rendere protagonisti 1d4+1 alleati."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.21605 (nome), r.21611-21612 (statblock); *Daggerheart SRD 2.0* (EN), r.19196 (nome), r.19209-19210 (statblock); *Daggerheart Core Book* (EN), r.22075 (nome), r.22081-22082 (statblock).

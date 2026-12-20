@@ -43,3 +43,5 @@ capacita_speciali:
   - name: "Sifone Magia"
     desc: "*- Azione:* Spendere una Paura per effettuare un attacco contro un PG con la caratteristica Tiro Incantesimo a distanza Prossima. In caso di successo, il bersaglio marca 1d4 Stress e il Cranio elimina lo stesso numero di Stress. Inoltre, in caso di successo, il Cranio può essere immediatamente reso protagonista di nuovo."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.21470 (nome), r.21496-21497 (statblock); *Daggerheart SRD 2.0* (EN), r.17174 (nome), r.17186-17187 (statblock); *Daggerheart Core Book* (EN), r.21228 (nome), r.21233-21234 (statblock).

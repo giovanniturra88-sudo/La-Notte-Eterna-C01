@@ -44,3 +44,5 @@ capacita_speciali:
   - name: "Cani Demoni"
     desc: "*- Reazione:* Una volta per scena, quando il Custode dei Segreti marca 2 o più PF, puoi marcare uno Stress per evocare una Mandria di Cani Demoni, che appare a distanza Ravvicinata e viene immediatamente reso protagonista."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.20893 (nome), r.20899-20900 (statblock); *Daggerheart SRD 2.0* (EN), r.18502 (nome), r.18530-18531 (statblock); *Daggerheart Core Book* (EN), r.21811 (nome), r.21825-21826 (statblock).

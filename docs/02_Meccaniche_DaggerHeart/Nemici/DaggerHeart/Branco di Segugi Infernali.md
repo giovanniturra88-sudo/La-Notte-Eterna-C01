@@ -42,3 +42,5 @@ capacita_speciali:
   - name: "Impeto"
     desc: "*- Reazione:* Quando il Branco effettua un attacco riuscito contro un PG, guadagni una Paura."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.20704 (nome), r.20710-20711 (statblock); *Daggerheart SRD 2.0* (EN), r.17329 (nome), r.17334-17335 (statblock); *Daggerheart Core Book* (EN), r.21363 (nome), r.21368-21369 (statblock).

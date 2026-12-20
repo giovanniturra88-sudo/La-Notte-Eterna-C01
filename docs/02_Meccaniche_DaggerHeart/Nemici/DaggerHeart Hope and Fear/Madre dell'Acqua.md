@@ -47,3 +47,5 @@ capacita_speciali:
   - name: "Ondata di Veleno"
     desc: "*- Reazione:* Quando la Madre dell'Acqua effettua un attacco standard riuscito, puoi spendere una Paura per rendere il bersaglio Vulnerabile fino alla fine della scena."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.9918 (ATK), r.9917 (Difficoltà), TOC r.5999; *Daggerheart SRD 2.0* (EN), r.21856 (ATK), r.21855 (Difficoltà).

@@ -39,3 +39,5 @@ capacita_speciali:
   - name: "Svuota il Ponte"
     desc: "*- Azione:* Effettua un attacco contro un bersaglio a distanza Prossima. In caso di successo, Marcare uno Stress per spostarti a distanza Ravvicinata del bersaglio, infliggendo 3d4 danni fisici e spingendo il bersaglio indietro a distanza Ravvicinata."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.20124 (nome), r.20138-20139 (statblock); *Daggerheart SRD 2.0* (EN), r.16188 (nome), r.16193-16194 (statblock); *Daggerheart Core Book* (EN), r.20717 (nome), r.20735-20736 (statblock).

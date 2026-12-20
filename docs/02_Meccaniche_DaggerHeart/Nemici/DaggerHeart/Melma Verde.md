@@ -45,3 +45,5 @@ capacita_speciali:
   - name: "Divisione"
     desc: "*- Reazione:* Quando la Melma ha 3 o più PF marcati, puoi Spendere una Paura per dividerla in due Melme Verdi Piccole (senza PF o Stress marcati). Rendi immediatamente protagoniste entrambe."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.19895 (nome), r.19901-19902 (statblock); *Daggerheart SRD 2.0* (EN), r.15951 (nome), r.15957-15958 (statblock); *Daggerheart Core Book* (EN), r.20532 (nome), r.20583-20584 (statblock).

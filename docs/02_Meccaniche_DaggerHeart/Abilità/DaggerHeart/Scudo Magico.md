@@ -12,3 +12,5 @@ Titolo Inglese: Shield Aura
 Puoi mantenere Scudo Magico su una sola creatura alla volta.
 
 ![[SHIELD AURA.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.33247,33251-33261,33249-33250; *Daggerheart SRD 2.0* (EN), r.30048; *Daggerheart Core Book* (EN), r.33603.

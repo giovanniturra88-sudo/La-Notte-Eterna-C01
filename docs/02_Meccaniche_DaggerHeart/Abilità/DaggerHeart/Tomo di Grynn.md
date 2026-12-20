@@ -15,3 +15,5 @@ Scegli un oggetto entro distanza Lontana. Quell'oggetto si ferma nel tempo e nel
 Effettua un **Tiro Incantesimo (15)**. In caso di successo, crea un muro temporaneo di fiamme magiche tra due punti entro distanza Lontana. Tutte le creature nel suo percorso devono scegliere su quale lato stare, e qualsiasi cosa che successivamente attraversi il muro subisce **4d10+3** danni magici.
 
 ![[BOOK OF GRYNN.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.31184,31190-31209,31278-31279; *Daggerheart SRD 2.0* (EN), r.28642; *Daggerheart Core Book* (EN), r.32141.

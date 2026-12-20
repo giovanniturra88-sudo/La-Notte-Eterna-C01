@@ -51,3 +51,5 @@ capacita_speciali:
   - name: "Terremoto della Morte"
     desc: "*- Reazione:* Quando la Scatola marca l'ultimo PF, la magia che lo alimenta esplode con forza. Tutti i bersagli a distanza Ravvicinata devono superare un Tiro Reazione di Istinto o subire 2d8+1 danni magici."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.21037 (nome), r.21054-21055 (statblock); *Daggerheart SRD 2.0* (EN), r.17084 (nome), r.17090-17091 (statblock); *Daggerheart Core Book* (EN), r.21238 (nome), r.21244-21245 (statblock).

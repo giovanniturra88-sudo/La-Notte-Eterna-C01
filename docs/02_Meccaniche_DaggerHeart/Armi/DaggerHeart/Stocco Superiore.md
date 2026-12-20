@@ -17,3 +17,5 @@ Titolo Inglese: Advanced Rapier
 
 **_Rapido:_** Quando esegui un attacco, puoi marcare uno Stress per prendere come bersaglio un'altra creatura entro portata.
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.8850-8861; *Daggerheart Core Book* (EN), r.9090-9091.

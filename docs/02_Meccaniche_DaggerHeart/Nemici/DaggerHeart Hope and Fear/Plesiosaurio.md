@@ -41,3 +41,5 @@ capacita_speciali:
   - name: "Parete d'Acqua"
     desc: "*- Azione:* Marcare uno Stress per far emergere e schiantare il Plesiosaurio, scatenando una parete d'acqua da un lato del suo corpo. Ogni PG entro distanza Lontana su quel lato del Plesiosaurio deve superare un Tiro Reazione di Agilità (18) o subire 3d10 danni fisici ed essere respinto a distanza Lontana."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.8630 (ATK), r.8629 (Difficoltà), TOC r.5960; *Daggerheart SRD 2.0* (EN), r.19879 (ATK), r.19878 (Difficoltà).

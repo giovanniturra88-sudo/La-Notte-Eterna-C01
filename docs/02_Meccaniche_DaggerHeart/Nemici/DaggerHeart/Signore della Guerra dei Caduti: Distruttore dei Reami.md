@@ -51,3 +51,5 @@ capacita_speciali:
   - name: "Non Ho Mai Conosciuto la Sconfitta (Cambio di Fase)"
     desc: "*- Reazione:* Quando il Frantumatore di Reami marca l'ultimo PF, sostituiscilo con il Campione Imbattibile e renderlo immediatamente protagonista."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.22341-22342 (nome), r.22358-22359 (statblock); *Daggerheart SRD 2.0* (EN), r.20945-20946 (nome), r.20963-20964 (statblock); *Daggerheart Core Book* (EN), r.22766-22767 (nome), r.22784-22785 (statblock).

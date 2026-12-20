@@ -50,3 +50,5 @@ capacita_speciali:
   - name: "Soffio di Vapore"
     desc: "*- Azione:* Spendere 2 Paure per far rilasciare alla Tartaruga un getto di vapore surriscaldato che bersaglia tutti i PG davanti a lei entro distanza Ravvicinata. Ogni bersaglio deve effettuare un Tiro Reazione di Agilità. I bersagli che falliscono subiscono 4d8 danni magici e diventano temporaneamente *Vulnerabili*. I bersagli che riescono devono scegliere di marcare uno Stress o subire la metà dei danni."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.8413 (ATK), r.8412 (Difficoltà), TOC r.5953; *Daggerheart SRD 2.0* (EN), r.19561 (ATK), r.19560 (Difficoltà).

@@ -38,3 +38,5 @@ capacita_speciali:
   - name: "Esca"
     desc: "*- Azione:* Spendere una Paura e scegliere un PG. Il Cortigiano convince una folla o un individuo influente che il bersaglio è la causa del loro attuale conflitto o sfortuna."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.19585 (nome), r.19592-19593 (statblock); *Daggerheart SRD 2.0* (EN), r.15139 (nome), r.15144-15145 (statblock); *Daggerheart Core Book* (EN), r.20063 (nome), r.20077-20078 (statblock).

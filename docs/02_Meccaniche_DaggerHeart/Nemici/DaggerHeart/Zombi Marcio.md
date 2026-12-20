@@ -37,3 +37,5 @@ capacita_speciali:
   - name: "Attacco di Gruppo"
     desc: "*- Azione:* Spendere una Paura per scegliere un bersaglio e rendere protagonisti tutti gli Zombi Marci a distanza Ravvicinata. Quei Seguaci si muovono a distanza Ravvicinata del bersaglio ed effettuano un solo tiro d'attacco condiviso. In caso di successo, infliggono 2 danni fisici ciascuno. Combina i danni."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.20515 (nome), r.20520-20521 (statblock); *Daggerheart SRD 2.0* (EN), r.16866 (nome), r.16871-16872 (statblock); *Daggerheart Core Book* (EN), r.21012 (nome), r.21041-21042 (statblock).

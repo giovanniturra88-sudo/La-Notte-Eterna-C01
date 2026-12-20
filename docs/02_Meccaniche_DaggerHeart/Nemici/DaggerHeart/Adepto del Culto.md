@@ -44,3 +44,5 @@ capacita_speciali:
   - name: "La Paura è Carburante"
     desc: "*- Reazione:* Due volte per scena, quando un PG fallisce con Paura, cancella uno Stress."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.20833 (nome), r.20839-20840 (statblock); *Daggerheart SRD 2.0* (EN), r.17216 (nome), r.17239-17240 (statblock); *Daggerheart Core Book* (EN), r.21335 (nome), r.21344-21345 (statblock).

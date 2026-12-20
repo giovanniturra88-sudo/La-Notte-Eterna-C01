@@ -41,3 +41,5 @@ capacita_speciali:
   - name: "Taglio in Tuffo"
     desc: "*- Azione:* Muoversi fino a distanza Lontana ed effettuare un attacco standard contro un bersaglio lungo il percorso."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.9542 (ATK), r.9541 (Difficoltà), TOC r.5988; *Daggerheart SRD 2.0* (EN), r.21096 (ATK), r.21095 (Difficoltà).

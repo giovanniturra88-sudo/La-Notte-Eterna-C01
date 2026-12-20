@@ -41,3 +41,5 @@ capacita_speciali:
   - name: "Formarsi"
     desc: "*- Azione:* Spendere una Paura per combinare tre Sporeling in un'area Ravvicinata e sostituirli con uno Sporoforo Fungispunj."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.7354 (ATK), r.7353 (Difficoltà), TOC r.5914; *Daggerheart SRD 2.0* (EN), r.17673 (ATK), r.17672 (Difficoltà).

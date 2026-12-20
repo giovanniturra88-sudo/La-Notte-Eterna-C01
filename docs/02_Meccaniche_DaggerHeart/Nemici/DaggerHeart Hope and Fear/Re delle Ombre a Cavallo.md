@@ -50,3 +50,5 @@ capacita_speciali:
   - name: "Sostegno Aereo"
     desc: "*- Reazione:* Tre volte per scena, puoi spendere una Paura per far rifare a un alleato entro distanza Lontana un attacco fallito con vantaggio."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.8365 (ATK), r.8364 (Difficoltà), TOC r.5950; *Daggerheart SRD 2.0* (EN), r.19389 (ATK), r.19388 (Difficoltà).

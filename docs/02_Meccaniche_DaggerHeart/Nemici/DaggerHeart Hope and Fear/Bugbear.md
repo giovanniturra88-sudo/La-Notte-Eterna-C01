@@ -42,3 +42,5 @@ capacita_speciali:
   - name: "Cuore da Guerra"
     desc: "*- Reazione:* Quando una condizione dovrebbe essere imposta al Bugbear, puoi spendere una Paura per annullarla."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.6068 (ATK), r.6067 (Difficoltà), TOC r.5863; *Daggerheart SRD 2.0* (EN), r.15056 (ATK), r.15055 (Difficoltà).

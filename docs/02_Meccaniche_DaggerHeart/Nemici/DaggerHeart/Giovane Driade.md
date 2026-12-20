@@ -41,3 +41,5 @@ capacita_speciali:
   - name: "Impeto"
     desc: "*- Reazione:* Quando la Driade effettua un attacco riuscito contro un PG, guadagni una Paura."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.19737 (nome), r.19752-19753 (statblock); *Daggerheart SRD 2.0* (EN), r.16768 (nome), r.16773-16774 (statblock); *Daggerheart Core Book* (EN), r.20990 (nome), r.20995-20996 (statblock).

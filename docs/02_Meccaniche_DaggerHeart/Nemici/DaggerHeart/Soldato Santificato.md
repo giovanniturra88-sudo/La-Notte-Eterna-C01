@@ -40,3 +40,5 @@ capacita_speciali:
   - name: "Attacco di Gruppo"
     desc: "*- Azione:* Spendere una Paura per scegliere un bersaglio e rendere protagonisti tutti i Soldati Maledetti a distanza Ravvicinata. Quei Seguaci si muovono a distanza Ravvicinata del bersaglio ed effettuano un solo tiro attacco condiviso. In caso di successo, infliggono 10 danni fisici ciascuno. Combina i danni."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.22782 (nome), r.22788-22789 (statblock); *Daggerheart SRD 2.0* (EN), r.21193 (nome), r.21198-21199 (statblock); *Daggerheart Core Book* (EN), r.22876 (nome), r.22881-22882 (statblock).

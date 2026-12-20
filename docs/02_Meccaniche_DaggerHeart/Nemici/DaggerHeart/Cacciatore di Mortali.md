@@ -45,3 +45,5 @@ capacita_speciali:
   - name: "Razziata"
     desc: "*- Reazione: Conto alla Rovescia (Ciclo 1d6):* Quando il Cacciatore diventa protagonista per la prima volta, attiva il conto alla rovescia. Quando scatta, sposta il Cacciatore in linea retta verso un punto entro distanza Lontana ed effettua un attacco contro tutti i bersagli sul suo percorso. I bersagli colpiti subiscono 2d8+2 danni fisici."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.20722 (nome), r.20728-20729 (statblock); *Daggerheart SRD 2.0* (EN), r.18333 (nome), r.18367-18368 (statblock); *Daggerheart Core Book* (EN), r.21686 (nome).

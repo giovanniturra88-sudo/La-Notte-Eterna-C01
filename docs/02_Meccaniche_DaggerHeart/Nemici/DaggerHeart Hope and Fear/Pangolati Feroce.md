@@ -47,3 +47,5 @@ capacita_speciali:
   - name: "Squame di Cheratina"
     desc: "*- Reazione:* Quando il Pangolati sta per marcare PF da un attacco, puoi marcare uno Stress per ridurre di 1 il numero di PF che marca."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.7078 (ATK), r.7077 (Difficoltà), TOC r.5902; *Daggerheart SRD 2.0* (EN), r.17390 (ATK), r.17389 (Difficoltà).

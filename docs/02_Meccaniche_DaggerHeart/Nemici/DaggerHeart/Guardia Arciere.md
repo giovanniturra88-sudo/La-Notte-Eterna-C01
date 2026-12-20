@@ -35,3 +35,5 @@ capacita_speciali:
   - name: "Colpo Zoppicante"
     desc: "*- Azione:* Effettua un attacco contro un bersaglio entro distanza Lontana. In caso di successo, marcare uno Stress per infliggere 1d12+3 danni fisici. Se il bersaglio marca PF da questo attacco, ha svantaggio sui Tiri Agilità fino a quando non ripristina almeno 1 PF."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.19739 (nome), r.19791-19792 (statblock); *Daggerheart SRD 2.0* (EN), r.15486 (nome), r.15493-15494 (statblock); *Daggerheart Core Book* (EN), r.20240 (nome), r.20286-20287 (statblock).

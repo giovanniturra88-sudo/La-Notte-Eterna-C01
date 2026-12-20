@@ -47,3 +47,5 @@ capacita_speciali:
   - name: "Eruzione Violenta"
     desc: "*- Azione:* Il Colosso irrompe dal terreno, costringendo ogni PG entro distanza Prossima a superare un Tiro Reazione di Agilità o essere atterrato, diventando *Vulnerabile* finché non effettua un tiro d'azione. Per ogni PG reso *Vulnerabile* in questo modo, guadagni una Paura."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.7848 (ATK), r.7847 (Difficoltà), TOC r.5928; *Daggerheart SRD 2.0* (EN), r.18309 (ATK), r.18308 (Difficoltà).

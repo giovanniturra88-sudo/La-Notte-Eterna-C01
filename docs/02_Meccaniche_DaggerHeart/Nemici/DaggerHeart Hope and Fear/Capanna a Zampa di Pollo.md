@@ -44,3 +44,5 @@ capacita_speciali:
   - name: "Fissare"
     desc: "*- Reazione:* Quando la Capanna effettua un attacco standard riuscito, puoi marcare uno Stress per rendere il bersaglio *Trattenuto* temporaneamente. La Capanna trascina il bersaglio Trattenuto quando si muove."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.7040 (ATK), r.7039 (Difficoltà), TOC r.5901; *Daggerheart SRD 2.0* (EN), r.17225 (ATK), r.17224 (Difficoltà).

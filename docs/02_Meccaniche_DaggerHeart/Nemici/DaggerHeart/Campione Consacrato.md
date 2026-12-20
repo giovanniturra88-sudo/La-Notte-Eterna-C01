@@ -48,3 +48,5 @@ capacita_speciali:
   - name: "Siamo Uno"
     desc: "*- Azione:* Una volta per scena, spendere una Paura per rendere protagonisti tutti gli altri avversari entro distanza Lontana. Gli attacchi che effettuano mentre sono protagonisti in questo modo infliggono metà danno."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.22684 (nome), r.22751-22752 (statblock); *Daggerheart SRD 2.0* (EN), r.21359 (nome), r.21365-21366 (statblock); *Daggerheart Core Book* (EN), r.22856 (nome), r.22900-22901 (statblock).

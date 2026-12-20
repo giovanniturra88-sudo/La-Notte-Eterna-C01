@@ -39,3 +39,5 @@ capacita_speciali:
   - name: "Cane da Guardia"
     desc: "*- Reazione:* Quando un PG sta per infliggere danni a una creatura entro distanza Ravvicinata, puoi marcare uno Stress per far muovere il Drake a intercettare l'attacco e subire i danni al posto di essa. Se l'attaccante è entro distanza Ravvicinata della nuova posizione del Drake, puoi rendere immediatamente protagonista il Drake senza spendere Paura."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.8324 (ATK), r.8323 (Difficoltà), TOC r.5948; *Daggerheart SRD 2.0* (EN), r.19324 (ATK), r.19323 (Difficoltà).

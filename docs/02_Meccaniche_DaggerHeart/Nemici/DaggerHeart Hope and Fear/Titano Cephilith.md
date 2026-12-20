@@ -53,3 +53,5 @@ capacita_speciali:
   - name: "È Qui..."
     desc: "*- Evoluzione:* Quando il Titano ha marcato metà dei suoi PF, si manifesta nella sua forma completa, rimuovendo tutti i PF e perdendo la capacità 'Semplicemente una Proiezione'. Mentre il Titano è in questa forma, una creatura che marca PF dall'attacco standard del Titano deve marcare un PF aggiuntivo."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.9221 (ATK), r.9220 (Difficoltà), TOC r.5980; *Daggerheart SRD 2.0* (EN), r.20627 (ATK), r.20626 (Difficoltà).

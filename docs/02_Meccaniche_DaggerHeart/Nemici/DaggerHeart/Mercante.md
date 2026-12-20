@@ -38,3 +38,5 @@ tratti:
   - name: "L'Imbroglio"
     desc: "*- Passiva:* Quando un PG tira 14 o meno su un Tiro Presenza effettuato contro il Mercante, deve marcare uno Stress."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.19983 (nome), r.19999-20000 (statblock); *Daggerheart SRD 2.0* (EN), r.15778 (nome), r.15784-15785 (statblock); *Daggerheart Core Book* (EN), r.20447 (nome), r.20453-20454 (statblock).

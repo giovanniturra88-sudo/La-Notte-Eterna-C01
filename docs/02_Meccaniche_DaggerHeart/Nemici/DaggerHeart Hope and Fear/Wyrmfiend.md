@@ -42,3 +42,5 @@ capacita_speciali:
   - name: "Attacco di Gruppo"
     desc: "*- Azione:* Spendere una Paura per scegliere un bersaglio e rendere protagonisti tutti i Wyrmfiend entro distanza Ravvicinata di esso. Quei Seguaci si muovono a distanza Ravvicinata del bersaglio ed effettuano un tiro d'attacco condiviso. In caso di successo, infliggono 11 danni fisici ciascuno. Combina questi danni."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.9963 (ATK), r.9962 (Difficoltà), TOC r.6000; *Daggerheart SRD 2.0* (EN), r.21912 (ATK), r.21911 (Difficoltà).

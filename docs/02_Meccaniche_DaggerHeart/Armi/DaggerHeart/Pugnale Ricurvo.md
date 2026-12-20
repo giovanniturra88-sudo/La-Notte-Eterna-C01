@@ -17,3 +17,5 @@ Titolo Inglese: Curved Dagger
 
 **_Seghettato:_** Quando ottieni un 1 su un dado del danno, questo infligge 8 danni invece.
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.9379-9390; *Daggerheart Core Book* (EN), r.9860.

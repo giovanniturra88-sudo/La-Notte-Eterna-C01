@@ -12,3 +12,5 @@ Quando subisci danni magici, posiziona [[Gettone|gettoni]] pari al numero di Pun
 Quando effettui un attacco riuscito contro un bersaglio, puoi spendere qualsiasi numero di [[Gettone|gettone]] per aggiungere un D6 per ogni [[Gettone|gettone]] speso al tuo tiro di danno.
 
 ![[SPELLCHARGE.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.32240,32242-32251; *Daggerheart SRD 2.0* (EN), r.29496; *Daggerheart Core Book* (EN), r.32866.

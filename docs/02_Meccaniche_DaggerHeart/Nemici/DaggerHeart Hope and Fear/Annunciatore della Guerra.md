@@ -50,3 +50,5 @@ capacita_speciali:
   - name: "Ariete"
     desc: "*- Reazione:* Quando un PG fallisce un tiro d'azione entro distanza Ravvicinata, puoi spendere una Paura per muoverti a distanza Ravvicinata con il PG ed effettuare un attacco standard con il vantaggio contro di lui. In caso di successo, il PG subisce danni standard e diventa *Vulnerabile* finché non diventa protagonista."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.9714 (ATK), r.9713 (Difficoltà), TOC r.5993; *Daggerheart SRD 2.0* (EN), r.21303 (ATK), r.21302 (Difficoltà).

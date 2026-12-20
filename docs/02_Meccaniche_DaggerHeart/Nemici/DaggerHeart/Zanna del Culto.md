@@ -37,3 +37,5 @@ capacita_speciali:
   - name: "Elimina il Rimanente"
     desc: "*- Azione:* Marcare uno Stress per far effettuare a un bersaglio a distanza Ravvicinata un Tiro Reazione d'Istinto. In caso di fallimento, il bersaglio deve marcare 2 Stress e viene teletrasportato insieme alla Zanna in un'ombra a distanza Lontana, rendendolo temporaneamente Vulnerabile. In caso di successo, il bersaglio deve marcare uno Stress."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.20874 (nome), r.20879-20880 (statblock); *Daggerheart SRD 2.0* (EN), r.17281 (nome), r.17287-17288 (statblock); *Daggerheart Core Book* (EN), r.21374 (nome), r.21393-21394 (statblock).

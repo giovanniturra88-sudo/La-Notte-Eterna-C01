@@ -13,3 +13,5 @@ Effettua un **Tiro Incantesimo (13)**. Se ha successo, **spendi qualsiasi numero
 Uno spiritello scompare dopo aver fornito un vantaggio o subito qualsiasi danno.
 
 ![[FOREST SPRITES.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.32818,32895-32911,32893-32894; *Daggerheart SRD 2.0* (EN), r.29782; *Daggerheart Core Book* (EN), r.33226,39973.

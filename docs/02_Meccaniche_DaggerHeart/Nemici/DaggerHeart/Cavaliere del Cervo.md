@@ -42,3 +42,5 @@ capacita_speciali:
   - name: "Armatura di Spine"
     desc: "*- Reazione:* Quando il Cavaliere subisce danni da un attacco entro distanza Ravvicinata, puoi marcare uno Stress per infliggere 1d10+5 danni fisici all'attaccante."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.21546 (nome), r.21553-21554 (statblock); *Daggerheart SRD 2.0* (EN), r.19954 (nome), r.19989-19990 (statblock); *Daggerheart Core Book* (EN), r.22424 (nome), r.22431-22432 (statblock).

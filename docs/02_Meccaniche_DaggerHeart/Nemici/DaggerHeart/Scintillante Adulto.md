@@ -52,3 +52,5 @@ capacita_speciali:
   - name: "Riflessi Inquietanti"
     desc: "*- Reazione:* Quando la Lucciola subisce danni da un attacco a distanza Ravvicinata, puoi marcare uno Stress per subire solo metà dei danni."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.22026 (nome), r.22046-22047 (statblock); *Daggerheart SRD 2.0* (EN), r.18902 (nome), r.18915-18916 (statblock); *Daggerheart Core Book* (EN), r.22035 (nome), r.22041-22042 (statblock).

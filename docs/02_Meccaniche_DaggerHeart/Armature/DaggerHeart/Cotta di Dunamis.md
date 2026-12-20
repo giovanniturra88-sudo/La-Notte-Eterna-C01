@@ -18,3 +18,5 @@ punteggio_armatura: 7
 ### TRATTO DELL'ARMATURA
 
 **_Fermatempo:_** Marca una Casella Armatura per lanciare un d4 e aggiungere il risultato come bonus alla tua Evasione contro un attacco in arrivo.
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.11139-11146; *Daggerheart Core Book* (EN), r.11435.

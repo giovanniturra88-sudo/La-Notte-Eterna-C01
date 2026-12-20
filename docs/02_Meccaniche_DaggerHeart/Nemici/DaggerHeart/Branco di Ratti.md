@@ -36,3 +36,5 @@ tratti:
   - name: "In Faccia"
     desc: "*- Passiva:* Tutti i bersagli a distanza Ravvicinata hanno svantaggio sugli attacchi contro obiettivi diversi dallo Sciame."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.19355 (nome), r.19369-19370 (statblock); *Daggerheart SRD 2.0* (EN), r.16542 (nome), r.16548-16549 (statblock); *Daggerheart Core Book* (EN), r.20877 (nome), r.20890-20891 (statblock).

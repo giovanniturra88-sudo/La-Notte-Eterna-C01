@@ -48,3 +48,5 @@ capacita_speciali:
   - name: "In Coppia"
     desc: "*- Reazione:* Quando il Masque Muerte infligge danni a un PG, puoi spendere una Paura per far apparire un lottatore spettrale che *Fissa* il bersaglio finché non si libera con un Tiro Forza riuscito. Mentre è *Fissato*, il bersaglio è *Trattenuto* e subisce 1d12 danni magici aggiuntivi dagli attacchi del Masque Muerte."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.6330 (ATK), r.6329 (Difficoltà), TOC r.5874; *Daggerheart SRD 2.0* (EN), r.15710 (ATK), r.15709 (Difficoltà).

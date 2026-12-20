@@ -46,3 +46,5 @@ capacita_speciali:
   - name: "Slancio"
     desc: "*- Reazione:* Quando l'Elementale effettua un attacco riuscito contro un PG, guadagni una Paura."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.19682 (nome), r.19687-19688 (statblock); *Daggerheart SRD 2.0* (EN), r.15798 (nome), r.15803-15804 (statblock); *Daggerheart Core Book* (EN), r.20410 (nome), r.20469-20470 (statblock).

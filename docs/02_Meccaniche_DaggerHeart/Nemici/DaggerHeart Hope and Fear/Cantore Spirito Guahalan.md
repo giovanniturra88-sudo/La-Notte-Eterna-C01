@@ -46,3 +46,5 @@ tratti:
   - name: "Sacrificio Spirituale"
     desc: "*- Reazione:* Quando il Cantore Spirito dovrebbe subire danni mentre è entro distanza Prossima di una Bestia Spirito Guahalan, puoi spendere una Paura per sacrificare la Bestia Spirito e annullare i danni."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.7691 (ATK), r.7690 (Difficoltà), TOC r.5923; *Daggerheart SRD 2.0* (EN), r.18154 (ATK), r.18153 (Difficoltà).

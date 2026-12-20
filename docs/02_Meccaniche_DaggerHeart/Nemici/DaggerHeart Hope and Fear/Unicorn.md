@@ -45,3 +45,5 @@ capacita_speciali:
   - name: "Teletrasporto"
     desc: "*- Azione:* Marcare uno Stress per far teletrasportare l'Unicorn fino a distanza Remota. L'Unicorn può portare con sé fino a tre alleati entro distanza Prossima."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.8876 (ATK), r.8875 (Difficoltà), TOC r.5966; *Daggerheart SRD 2.0* (EN), r.20110 (ATK), r.20109 (Difficoltà).

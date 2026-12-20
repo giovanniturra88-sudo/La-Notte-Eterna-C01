@@ -44,3 +44,5 @@ capacita_speciali:
   - name: "Raugurio Spaventoso"
     desc: "*- Azione:* Spendere una Paura per far scatenare all'Orso Piumato un ruggito terrificante e assordante. Ogni PG entro distanza Ravvicinata deve effettuare un Tiro Reazione di Presenza. I bersagli che falliscono devono marcare uno Stress, allontanarsi dall'Orso Piumato fino a distanza Lontana e diventare *Vulnerabili* finché l'Orso Piumato non infligge loro danni. I bersagli che riescono devono marcare uno Stress o allontanarsi dall'Orso Piumato fino a distanza Lontana."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.7395 (ATK), r.7394 (Difficoltà), TOC r.5913; *Daggerheart SRD 2.0* (EN), r.17733 (ATK), r.17732 (Difficoltà).

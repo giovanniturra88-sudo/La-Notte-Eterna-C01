@@ -41,3 +41,5 @@ capacita_speciali:
   - name: "Il Lavoro Non Finisce Mai"
     desc: "*- Reazione:* Quando il Muraio viene sconfitto da un attacco che infligge danni fisici, puoi spendere una Paura per rimuovere i PF e lo Stress del Muraio."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.7279 (ATK), r.7278 (Difficoltà), TOC r.5911; *Daggerheart SRD 2.0* (EN), r.17616 (ATK), r.17615 (Difficoltà).

@@ -40,3 +40,5 @@ tratti:
   - name: "Pesantelli"
     desc: "*- Passiva:* Un PG deve marcare uno Stress per muoversi fuori dalla distanza Ravvicinata dei Morditori."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.6548 (ATK), r.6547 (Difficoltà), TOC r.5882; *Daggerheart SRD 2.0* (EN), r.16223 (ATK), r.16222 (Difficoltà).

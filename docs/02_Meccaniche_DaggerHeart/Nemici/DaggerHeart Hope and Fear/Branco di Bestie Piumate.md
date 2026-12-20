@@ -41,3 +41,5 @@ capacita_speciali:
   - name: "Cacofonia Folle"
     desc: "*- Azione:* Marcare uno Stress per costringere ogni PG entro distanza Prossima a effettuare un Tiro Reazione d'Istinto. I bersagli che falliscono devono spendere una Speranza o diventare *Vulnerabili* finché non infliggono danni al Branco o il Branco non viene sconfitto."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.7351 (ATK), r.7350 (Difficoltà), TOC r.5912; *Daggerheart SRD 2.0* (EN), r.17714 (ATK), r.17713 (Difficoltà).

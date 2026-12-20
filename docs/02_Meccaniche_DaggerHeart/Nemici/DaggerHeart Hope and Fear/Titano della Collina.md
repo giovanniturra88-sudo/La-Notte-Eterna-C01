@@ -50,3 +50,5 @@ capacita_speciali:
   - name: "Quantità di Moto"
     desc: "*- Reazione:* Quando il Titano effettua un attacco riuscito contro un PG, guadagni una Paura."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.7694 (ATK), r.7693 (Difficoltà), TOC r.5924; *Daggerheart SRD 2.0* (EN), r.18132 (ATK), r.18131 (Difficoltà).

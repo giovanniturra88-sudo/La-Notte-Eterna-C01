@@ -40,3 +40,5 @@ capacita_speciali:
   - name: "Zanna d'Ombra"
     desc: "*- Reazione:* Quando il Tessitore effettua un attacco riuscito contro un bersaglio entro distanza Ravvicinata, puoi spendere una Paura per rendere il bersaglio tremante finché non riesce su un Tiro d'Istinto (10). Mentre è tremante, il bersaglio ha svantaggio sui tiri d'attacco."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.6169 (ATK), r.6168 (Difficoltà), TOC r.5867; *Daggerheart SRD 2.0* (EN), r.15221 (ATK), r.15220 (Difficoltà).

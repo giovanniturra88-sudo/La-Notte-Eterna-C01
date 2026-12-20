@@ -43,3 +43,5 @@ tratti:
   - name: "Resurrezione"
     desc: "*- Evoluzione:* Quando la Fenice viene sconfitta, diventa una nuvola di cenere che si disperde rivelando un Uovo Bruciante. L'Uovo ha immunità a tutti i danni e ha un'aura di calore che infligge 3d4 danni magici diretti a chiunque lo tocchi. L'Uovo si schiude in una nuova Fenice, con tutti i PF e lo Stress rimossi, in 7 giorni."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.8705 (ATK), r.8704 (Difficoltà), TOC r.5959; *Daggerheart SRD 2.0* (EN), r.19856 (ATK), r.19855 (Difficoltà).

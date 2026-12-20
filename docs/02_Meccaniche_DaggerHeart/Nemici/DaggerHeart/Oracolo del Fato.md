@@ -51,3 +51,5 @@ capacita_speciali:
   - name: "Destino Vendicativo"
     desc: "*- Reazione:* Quando l'Oracolo marca PF da un attacco a distanza Prossima, puoi Marcare uno Stress per respingere l'attaccante a distanza Lontana e infliggere 2d10+4 danni fisici."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.22641 (nome), r.22648-22649 (statblock); *Daggerheart SRD 2.0* (EN), r.21432 (nome), r.21439-21440 (statblock); *Daggerheart Core Book* (EN), r.22963 (nome), r.22977-22978 (statblock).

@@ -38,3 +38,5 @@ capacita_speciali:
   - name: "Piano di Fuga"
     desc: "*- Azione:* Marcare uno Stress per rivelare una trappola invischiata da qualche parte sul campo di battaglia dal Ladro. Tutti i bersagli a distanza Prossima alla trappola devono superare un Tiro Reazione di Agilità (13) oppure essere tirati a terra e sospesi in posizione invertita. Un bersaglio è Incatenato e Vulnerabile finché non si libera, terminando entrambe le condizioni, con un successo su un Tiro Astuzia o Forza (13)."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.21156 (nome), r.21169-21170 (statblock); *Daggerheart SRD 2.0* (EN), r.18331 (nome), r.18344-18345 (statblock); *Daggerheart Core Book* (EN), r.21684 (nome).

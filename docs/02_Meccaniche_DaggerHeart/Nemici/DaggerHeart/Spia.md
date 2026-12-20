@@ -38,3 +38,5 @@ capacita_speciali:
   - name: "Osservatore Silenzioso"
     desc: "*- Reazione:* Quando un PG o un gruppo discute qualcosa di sensibile, puoi Marcare uno Stress per rivelare che la Spia è presente nella scena, osservandoli. Se la Spia lascia la scena per riportare le sue scoperte, guadagni 1d4 Stress."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.21468 (nome), r.21481-21482 (statblock); *Daggerheart SRD 2.0* (EN), r.18687 (nome), r.18694-18695 (statblock); *Daggerheart Core Book* (EN), r.21943 (nome), r.21959-21960 (statblock).

@@ -44,3 +44,5 @@ capacita_speciali:
   - name: "Slancio"
     desc: "*- Reazione:* Quando gli Scarabei effettuano un attacco riuscito contro un PG, guadagni una Paura."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.7254 (ATK), r.7253 (Difficoltà), TOC r.5910; *Daggerheart SRD 2.0* (EN), r.17551 (ATK), r.17550 (Difficoltà).

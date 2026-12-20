@@ -46,3 +46,5 @@ capacita_speciali:
   - name: "Debolezza Magica"
     desc: "*- Reazione:* Quando l'Idra subisce danni magici, diventa Confusa fino al prossimo tiro con Paura. Mentre è Confusa, non può usare la sua azione di Rigenerazione ma è immune ai danni magici."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.21956 (nome), r.21963-21964 (statblock); *Daggerheart SRD 2.0* (EN), r.19652 (nome), r.19658-19659 (statblock); *Daggerheart Core Book* (EN), r.22381 (nome), r.22387-22388 (statblock).

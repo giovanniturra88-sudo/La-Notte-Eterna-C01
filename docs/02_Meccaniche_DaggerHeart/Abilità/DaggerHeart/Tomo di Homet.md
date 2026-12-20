@@ -13,3 +13,5 @@ Fai un **Tiro Incantesimo (13)**. Una volta per riposo in caso di successo, tu e
 Fai un **Tiro Incantesimo (14)**. Una volta per riposo lungo in caso di successo, apri un varco verso una località in un'altra dimensione o piano d'esistenza che hai visitato prima. Questo varco dura fino al tuo prossimo riposo.
 
 ![[BOOK OF HOMET.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.31329,31331-31346; *Daggerheart SRD 2.0* (EN), r.28688; *Daggerheart Core Book* (EN), r.32175.

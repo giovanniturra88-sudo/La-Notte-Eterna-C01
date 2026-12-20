@@ -41,3 +41,5 @@ capacita_speciali:
   - name: "Impeto"
     desc: "*- Reazione:* Quando il Capo delle Guardie effettua un attacco riuscito contro un PG, guadagni una Paura."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.19378 (nome), r.19384-19385 (statblock); *Daggerheart SRD 2.0* (EN), r.15465 (nome), r.15470-15471 (statblock); *Daggerheart Core Book* (EN), r.20259 (nome), r.20264-20265 (statblock).

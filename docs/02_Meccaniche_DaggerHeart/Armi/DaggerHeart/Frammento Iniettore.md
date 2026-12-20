@@ -17,3 +17,5 @@ Titolo Inglese: Primer Shard
 
 **_Sotto Tiro:_** Quando colpisci un bersaglio con questo attacco, il tuo prossimo attacco contro lo stesso bersaglio con la tua arma primaria ha successo automatico.
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.10754-10767; *Daggerheart Core Book* (EN), r.11115.

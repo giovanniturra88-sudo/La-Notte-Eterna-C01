@@ -43,3 +43,5 @@ tratti:
   - name: "Morso Schiacciante"
     desc: "*- Reazione:* Quando il Tiranosauro effettua un attacco standard riuscito, puoi spendere una Paura per costringere il bersaglio a marcare un PF aggiuntivo."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.8010 (ATK), r.8009 (Difficoltà), TOC r.5936; *Daggerheart SRD 2.0* (EN), r.18790 (ATK), r.18789 (Difficoltà).

@@ -40,3 +40,5 @@ capacita_speciali:
   - name: "Istinto di Sopravvivenza"
     desc: "*- Reazione:* Quando il Ruffiano marca metà dei suoi PF, tira un d6. Con un risultato di 4 o superiore, il Ruffiano fugge dalla scena. Altrimenti, guadagni una Paura."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.6086 (ATK), r.6085 (Difficoltà), TOC r.5864; *Daggerheart SRD 2.0* (EN), r.15122 (ATK), r.15121 (Difficoltà).

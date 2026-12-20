@@ -15,3 +15,5 @@ Effettua un **Tiro Incantesimo** per sollevare temporaneamente in aria un bersag
 **Marca uno Stress** per creare un cerchio magico temporaneo sul terreno dove stai. Tutti i nemici entro distanza di Mischia, o che entrano in distanza di Mischia, subiscono **2d12+4** danni magici e vengono spinti indietro fino a distanza Prossima.
 
 ![[BOOK OF KORVAX.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.30991,31034-31051,31135-31137; *Daggerheart SRD 2.0* (EN), r.28549; *Daggerheart Core Book* (EN), r.32051.

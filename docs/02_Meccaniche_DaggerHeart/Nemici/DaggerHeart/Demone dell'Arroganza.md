@@ -48,3 +48,5 @@ capacita_speciali:
   - name: "Sei Pallido in Confronto"
     desc: "*- Reazione:* Quando un PG fallisce un tiro entro distanza Ravvicinata al Demone, deve marcare uno Stress."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.21569 (nome), r.21580-21581 (statblock); *Daggerheart SRD 2.0* (EN), r.19188 (nome), r.19198-19199 (statblock); *Daggerheart Core Book* (EN), r.22141 (nome), r.22162-22163 (statblock).

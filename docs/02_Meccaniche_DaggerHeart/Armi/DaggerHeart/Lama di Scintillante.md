@@ -17,3 +17,5 @@ Titolo Inglese: Flickerfly Blade
 
 **_Ala tagliente:_** Ottieni un bonus ai tiri di danno pari al tuo punteggio di Agilità.
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.8688-8700; *Daggerheart Core Book* (EN), r.9169-9170.

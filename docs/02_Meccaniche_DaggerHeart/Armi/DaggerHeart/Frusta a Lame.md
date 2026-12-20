@@ -17,3 +17,5 @@ Titolo Inglese: Bladed Whip
 
 **_Rapido:_** Quando esegui un attacco, puoi marcare un punto di Stress per colpire un'altra creatura entro la gittata.
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.8212-8223; *Daggerheart Core Book* (EN), r.8558.

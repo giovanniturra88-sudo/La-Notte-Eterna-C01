@@ -37,3 +37,5 @@ capacita_speciali:
   - name: "Espellere Rifiuti della Realtà"
     desc: "*- Azione:* Marcare uno Stress per scaricare porzioni parzialmente digerite di realtà consumate su tutti i bersagli entro distanza Ravvicinata. I bersagli devono superare un Tiro Reazione di Conoscenza o marcare 2 Stress."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.22682 (nome), r.22697-22698 (statblock); *Daggerheart SRD 2.0* (EN), r.21464 (nome), r.21469-21470 (statblock); *Daggerheart Core Book* (EN), r.23024 (nome), r.23029-23030 (statblock).

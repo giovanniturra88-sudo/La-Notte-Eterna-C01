@@ -15,3 +15,5 @@ Effettua un **Tiro Incantesimo** contro un bersaglio entro distanza di Mischia. 
 Effettua un **Tiro Incantesimo (12)** per evocare una grande punta di ghiaccio entro distanza Lontana. Se la usi come arma, effettua il Tiro Incantesimo contro la Difficoltà del bersaglio. Se riesci, infliggi **d6** danni fisici applicando la tua Competenza.
 
 ![[BOOK OF AVA.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.30987,30993-31012,31053-31054; *Daggerheart SRD 2.0* (EN), r.28499; *Daggerheart Core Book* (EN), r.31932.

@@ -38,3 +38,5 @@ tratti:
   - name: "Schermidore"
     desc: "*- Passiva:* Quando i Pirati Predoni marcano 2 PF o meno da un attacco a distanza Ravvicinata, l'attaccante deve marcare uno Stress."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.20159 (nome), r.20183-20184 (statblock); *Daggerheart SRD 2.0* (EN), r.16137 (nome), r.16171-16172 (statblock); *Daggerheart Core Book* (EN), r.20690 (nome), r.20695-20696 (statblock).

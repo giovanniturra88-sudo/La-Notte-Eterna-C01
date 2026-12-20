@@ -40,3 +40,5 @@ capacita_speciali:
   - name: "Lanciare"
     desc: "*- Reazione:* Quando l'Elefante effettua un attacco standard riuscito, puoi spendere una Paura per farlo lanciare il bersaglio in un'altra posizione entro distanza Ravvicinata e infliggere 1d12 danni aggiuntivi."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.7152 (ATK), r.7151 (Difficoltà), TOC r.5905; *Daggerheart SRD 2.0* (EN), r.17453 (ATK), r.17452 (Difficoltà).

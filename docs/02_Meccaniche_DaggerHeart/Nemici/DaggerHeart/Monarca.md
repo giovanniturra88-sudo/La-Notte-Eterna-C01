@@ -41,3 +41,5 @@ capacita_speciali:
   - name: "Casus Belli"
     desc: "*- Reazione: Conto alla Rovescia (8):* Spendere una Paura per attivare dopo che il desiderio di guerra del Monarca è stato rivelato per la prima volta. Quando scatta, il Monarca ha una ragione per radunare la nazione in guerra e il sostegno per agire su questa ragione. Guadagni 1d4 Paura."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.22024 (nome), r.22040-22041 (statblock); *Daggerheart SRD 2.0* (EN), r.19774 (nome), r.19780-19781 (statblock); *Daggerheart Core Book* (EN), r.22346 (nome), r.22407-22408 (statblock).

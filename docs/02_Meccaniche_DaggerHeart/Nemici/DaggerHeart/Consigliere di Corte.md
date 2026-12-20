@@ -42,3 +42,5 @@ capacita_speciali:
   - name: "Capro Espiatorio"
     desc: "*- Azione:* Spendere una Paura per convincere una folla o un individuo notevole che una persona o gruppo è responsabile di qualche problema che colpisce il bersaglio. Il bersaglio diventa ostile verso il capro espiatorio fino a quando non viene convinto della sua innocenza con un tiro riuscito di Presenza (17)."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.20784 (nome), r.20797-20798 (statblock); *Daggerheart SRD 2.0* (EN), r.18459 (nome), r.18472-18473 (statblock); *Daggerheart Core Book* (EN), r.21746 (nome).

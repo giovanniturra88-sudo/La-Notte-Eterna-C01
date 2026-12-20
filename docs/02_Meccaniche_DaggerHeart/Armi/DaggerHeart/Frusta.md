@@ -17,3 +17,5 @@ Titolo Inglese: Whip
 
 **_Snervante:_** Marca un livello di Stress per scoccare la frusta e costringere tutti gli avversari entro distanza di Mischia a rientrare a distanza Ravvicinata.
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.10297-10309; *Daggerheart Core Book* (EN), r.10612.

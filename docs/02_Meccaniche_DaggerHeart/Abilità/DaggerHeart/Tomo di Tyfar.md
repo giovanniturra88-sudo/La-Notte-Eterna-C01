@@ -15,3 +15,5 @@ Evochi una mano magica della stessa grandezza e forza della tua, entro distanza 
 Fai un **Tiro Incantesimo (13)** per lanciare una foschia temporanea densa che si raccolga in una zona ferma entro distanza Prossima. La foschia oscura pesantemente questa area e tutto ciò che contiene.
 
 ![[BOOK OF TYFAR.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.31080,31082-31099; *Daggerheart SRD 2.0* (EN), r.28569; *Daggerheart Core Book* (EN), r.31934.

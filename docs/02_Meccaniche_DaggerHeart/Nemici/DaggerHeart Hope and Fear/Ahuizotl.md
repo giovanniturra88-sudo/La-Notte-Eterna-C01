@@ -42,3 +42,5 @@ capacita_speciali:
   - name: "Trascina e Affonda"
     desc: "*- Azione:* Spendere una Paura per far afferrare all'Ahuizotl un bersaglio entro distanza Ravvicinata con la coda, trascinarlo a distanza Mischia e trattenerlo temporaneamente. L'Ahuizotl ha vantaggio sugli attacchi contro bersagli Trattenuti in questo modo."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.6018 (ATK), r.6017 (Difficoltà), TOC r.5861; *Daggerheart SRD 2.0* (EN), r.15006 (ATK), r.15005 (Difficoltà).

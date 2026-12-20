@@ -50,3 +50,5 @@ capacita_speciali:
   - name: "Frantumatore del Terreno"
     desc: "*- Azione:* Spendere una Paura per far incrinare la terra al Signore di Guerra con un colpo discendente del suo martello ed effettuare un attacco contro un gruppo entro distanza Ravvicinata. I bersagli contro cui l'attacco ha successo subiscono 4d10+10 danni diretti. L'area diventa terreno accidentato, e un PG deve superare un Tiro Reazione di Agilità (16) per attraversarla."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.9460 (ATK), r.9459 (Difficoltà), TOC r.5985; *Daggerheart SRD 2.0* (EN), r.21049 (ATK), r.21048 (Difficoltà).

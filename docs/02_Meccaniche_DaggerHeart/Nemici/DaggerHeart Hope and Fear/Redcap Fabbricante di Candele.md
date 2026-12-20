@@ -44,3 +44,5 @@ capacita_speciali:
   - name: "Danza tra le Fiamme"
     desc: "*- Azione:* Spendere un gettone da questo statblock. Il Fabbricante di Candele evoca una sfera di fuoco su un gruppo di PG entro distanza Lontana. Ogni bersaglio deve effettuare un Tiro Reazione di Agilità. I bersagli che falliscono subiscono 2d10 danni magici. I bersagli che riescono subiscono la metà dei danni."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.6554 (ATK), r.6553 (Difficoltà), TOC r.5885; *Daggerheart SRD 2.0* (EN), r.16293 (ATK), r.16292 (Difficoltà).

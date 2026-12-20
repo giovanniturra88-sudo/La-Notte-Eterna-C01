@@ -38,3 +38,5 @@ capacita_speciali:
   - name: "CRONCH!"
     desc: "*- Azione:* Marcare uno Stress per far mordere al Basilisco un PG Petrificato entro distanza Ravvicinata. Il bersaglio deve effettuare una Mossa finale."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.6979 (ATK), r.6978 (Difficoltà), TOC r.5897; *Daggerheart SRD 2.0* (EN), r.17052 (ATK), r.17051 (Difficoltà).

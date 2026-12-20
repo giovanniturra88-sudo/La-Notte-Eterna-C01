@@ -44,3 +44,5 @@ capacita_speciali:
   - name: "Parola Fastidiosa"
     desc: "*- Reazione:* Dopo che un PG effettua un tiro, puoi marcare uno Stress per costringerlo a rilanciarlo. Questo tratto non può essere usato se il PG ha un successo critico."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.8054 (ATK), r.8053 (Difficoltà), TOC r.5938; *Daggerheart SRD 2.0* (EN), r.18874 (ATK), r.18873 (Difficoltà).

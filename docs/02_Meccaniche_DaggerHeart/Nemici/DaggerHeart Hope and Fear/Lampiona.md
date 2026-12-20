@@ -42,3 +42,5 @@ capacita_speciali:
   - name: "Risata Gelante"
     desc: "*- Reazione:* Quando un PG entro distanza Prossima tira con Paura, puoi marcare uno Stress per guadagnare una Paura aggiuntiva."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.7759 (ATK), r.7758 (Difficoltà), TOC r.5926; *Daggerheart SRD 2.0* (EN), r.18203 (ATK), r.18202 (Difficoltà).

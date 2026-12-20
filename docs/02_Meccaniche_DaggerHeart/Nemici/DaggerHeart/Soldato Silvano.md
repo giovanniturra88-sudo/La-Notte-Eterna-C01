@@ -42,3 +42,5 @@ capacita_speciali:
   - name: "Fondersi con l'Ambiente"
     desc: "*- Reazione:* Quando il Soldato effettua un attacco riuscito, puoi Marcare uno Stress per diventare Nascosto fino all'attacco successivo del Soldato o fino a quando un PG non supera un Tiro Istinto (14) per trovarlo."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.20382 (nome), r.20388-20389 (statblock); *Daggerheart SRD 2.0* (EN), r.16561 (nome), r.16588-16589 (statblock); *Daggerheart Core Book* (EN), r.20900 (nome), r.20905-20906 (statblock).

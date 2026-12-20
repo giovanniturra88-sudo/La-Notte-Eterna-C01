@@ -40,3 +40,5 @@ tratti:
   - name: "Tocco della Ruggine"
     desc: "*- Passiva:* La corazza del Mangiaruggine è rivestita di un acido corrosivo che buca e arrugginisce il metallo. Quando un PG entro distanza Ravvicinata del Mangiaruggine ha successo su un attacco contro di esso con un'arma metallica, riduci il dado dei danni dell'arma di un passo (ad esempio, da d8 a d6 o da d6 a d4). Se il dado dei danni di un'arma viene ridotto sotto un d4, l'arma si sfalda in ruggine. Il Mangiaruggine divora poi il mucchio di ruggine e rimuove un PF."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.7876 (ATK), r.7875 (Difficoltà), TOC r.5930; *Daggerheart SRD 2.0* (EN), r.18515 (ATK), r.18514 (Difficoltà).

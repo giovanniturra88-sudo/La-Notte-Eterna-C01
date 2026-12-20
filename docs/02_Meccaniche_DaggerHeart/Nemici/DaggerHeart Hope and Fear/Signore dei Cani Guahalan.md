@@ -47,3 +47,5 @@ capacita_speciali:
   - name: "Forma Feroce (Cambio di Fase)"
     desc: "*- Reazione:* Quando il Signore dei Cani marca il suo ultimo PF, sostituiscilo con il Guahalan Alebrujo e renderlo immediatamente protagonista."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.7617 (ATK), r.7616 (Difficoltà), TOC r.5920; *Daggerheart SRD 2.0* (EN), r.18025 (ATK), r.18024 (Difficoltà).

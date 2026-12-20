@@ -45,3 +45,5 @@ capacita_speciali:
   - name: "Urlo di Disperazione"
     desc: "*- Azione:* Marcare uno Stress per far scatenare alla Banshee un grido funebre di dolore e angoscia. Ogni PG entro distanza Ravvicinata deve effettuare un Tiro Reazione di Presenza. I bersagli che riescono subiscono 1d12+1 danni magici. I bersagli che falliscono subiscono il doppio dei danni e vengono respinti a distanza Ravvicinata."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.6924 (ATK), r.6923 (Difficoltà), TOC r.5896; *Daggerheart SRD 2.0* (EN), r.17017 (ATK), r.17016 (Difficoltà).

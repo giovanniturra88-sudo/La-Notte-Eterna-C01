@@ -37,3 +37,5 @@ capacita_speciali:
   - name: "Colpo Mortale"
     desc: "*- Azione:* Effettua un attacco contro un bersaglio Vulnerabile entro distanza Lontana. In caso di successo, marcare uno Stress per infliggere 3d4+8 danni fisici."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.20264-20265 (nome), r.20267-20268 (statblock); *Daggerheart SRD 2.0* (EN), r.16412 (nome), r.16418-16419 (statblock); *Daggerheart Core Book* (EN), r.20783 (nome), r.20789-20790 (statblock).

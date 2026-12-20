@@ -45,3 +45,5 @@ capacita_speciali:
   - name: "Sguardo Funesto"
     desc: "*- Reazione:* Quando l'Urco subisce danni da un attacco, puoi spendere una Paura per far sì che le soglie di danno dell'attaccante subiscano una penalità di -1 fino alla fine della scena. Questo effetto può accumularsi."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.8015 (ATK), r.8014 (Difficoltà), TOC r.5937; *Daggerheart SRD 2.0* (EN), r.18823 (ATK), r.18822 (Difficoltà).

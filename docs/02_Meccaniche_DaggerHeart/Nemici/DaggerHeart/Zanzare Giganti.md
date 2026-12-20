@@ -42,3 +42,5 @@ capacita_speciali:
   - name: "Sanguisuga"
     desc: "*- Reazione:* Quando l'attacco delle Zanzare causa a un bersaglio di marcare PF, puoi Marcare uno Stress per costringere il bersaglio a marcare un PF aggiuntivo."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.20426 (nome), r.20431-20432 (statblock); *Daggerheart SRD 2.0* (EN), r.15279 (nome), r.15323-15324 (statblock); *Daggerheart Core Book* (EN), r.20065 (nome), r.20080-20081 (statblock).

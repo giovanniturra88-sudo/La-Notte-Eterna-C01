@@ -40,3 +40,5 @@ tratti:
   - name: "Sputare Inchiostro"
     desc: "*- Azione:* Marcare uno Stress per far sputare inchiostro al Polpo. Sulla terraferma, l'inchiostro copre il terreno entro distanza Prossima. Ogni creatura che si muove attraverso quell'area deve superare un Tiro Reazione di Agilità o scivolare e cadere, diventando *Vulnerabile* finché non esce dall'area. Se questo tratto è usato mentre il Polpo è sott'acqua, crea invece una nube di oscurità che riempie un'area entro distanza Prossima e blocca la linea di vista."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.6427 (ATK), r.6426 (Difficoltà), TOC r.5877; *Daggerheart SRD 2.0* (EN), r.15936 (ATK), r.15935 (Difficoltà).

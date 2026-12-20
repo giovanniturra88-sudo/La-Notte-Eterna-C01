@@ -50,3 +50,5 @@ capacita_speciali:
   - name: "Invertire la Polarità"
     desc: "*- Reazione:* Fino a tre volte per scena, puoi spendere una Paura per ribaltare qualsiasi dado lanciato sul suo risultato rovescio. Questo effetto non può essere usato per alterare un successo critico."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.9838 (ATK), r.9837 (Difficoltà), TOC r.5998; *Daggerheart SRD 2.0* (EN), r.21686 (ATK), r.21685 (Difficoltà).

@@ -53,3 +53,5 @@ capacita_speciali:
   - name: "Cenere in Cenere, Polvere in Polvere"
     desc: "*- Reazione:* Quando l'Annunciatore dovrebbe marcare PF, puoi marcare uno Stress per far marcare i PF a un alleato entro distanza Lontana al suo posto."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.9599 (ATK), r.9598 (Difficoltà), TOC r.5990; *Daggerheart SRD 2.0* (EN), r.21218 (ATK), r.21217 (Difficoltà).

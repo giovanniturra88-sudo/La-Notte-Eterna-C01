@@ -35,3 +35,5 @@ tratti:
   - name: "Colpo Inaspettato"
     desc: "*- Passiva:* Se il Cecchino è Nascosto quando effettua un attacco standard riuscito contro un bersaglio, infligge 1d10+4 danni fisici invece dei danni standard."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.19357 (nome), r.19423-19424 (statblock); *Daggerheart SRD 2.0* (EN), r.15715 (nome), r.15720-15721 (statblock); *Daggerheart Core Book* (EN), r.20433 (nome), r.20438-20439 (statblock).

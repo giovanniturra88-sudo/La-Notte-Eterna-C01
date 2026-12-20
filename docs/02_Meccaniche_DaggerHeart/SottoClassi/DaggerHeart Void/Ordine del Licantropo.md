@@ -16,7 +16,7 @@ Questo ordine incanala lo spirito e la maledizione del mannaro, consentendo al B
 
 - **TRATTO DA INCANTATORE:** Forza
 
-> **Fonte:** *DaggerHeart Void* — materiale di terze parti (non ufficiale); il testo sorgente non è presente in `GdR_txt/`, la scheda è una traduzione Vault.
+> **Fonte:** *DaggerHeart Void* — materiale di terze parti (non ufficiale); il testo sorgente non è presente in `GdR_txt/`, la scheda è una traduzione Vault. Terminologia: *Daggerheart — Manuale Base 1.2* (ITA), «casella/caselle Stress» (r.1198, r.1874).
 
 ---
 

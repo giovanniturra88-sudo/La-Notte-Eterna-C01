@@ -41,3 +41,5 @@ capacita_speciali:
   - name: "Via di Lì, Via di Lì!"
     desc: "*- Reazione:* Quando un attacco dello Sciame fa marcare PF a un bersaglio, puoi marcare uno Stress per rendere il bersaglio temporaneamente *Coperto di Ragni*. Mentre è *Coperto di Ragni*, il bersaglio deve tirare un d6 quando effettua un tiro di azione. Con un risultato di 4 o superiore, deve marcare uno Stress o guadagni una Paura."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.6189 (ATK), r.6188 (Difficoltà), TOC r.5868; *Daggerheart SRD 2.0* (EN), r.15241 (ATK), r.15240 (Difficoltà).

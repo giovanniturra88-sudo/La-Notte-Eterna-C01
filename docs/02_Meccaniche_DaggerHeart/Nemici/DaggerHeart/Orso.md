@@ -42,3 +42,5 @@ capacita_speciali:
   - name: "Impeto"
     desc: "*- Reazione:* Quando l'Orso effettua un attacco riuscito contro un PG, guadagni una Paura."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.20052 (nome), r.20058-20059 (statblock); *Daggerheart SRD 2.0* (EN), r.14995 (nome), r.15023-15024 (statblock); *Daggerheart Core Book* (EN), r.20013 (nome), r.20019-20020 (statblock).

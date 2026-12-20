@@ -36,3 +36,5 @@ capacita_speciali:
   - name: "Fedeltà del Vassallo"
     desc: "*- Reazione:* Quando il Soldato si trova a distanza Prossima di un cavaliere o di un'altra nobiltà che subirebbe danno, puoi Marcare uno Stress per muoversi a distanza Ravvicinata e subire il danno al posto loro."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.21296 (nome), r.21337-21338 (statblock); *Daggerheart SRD 2.0* (EN), r.17494 (nome), r.17506-17507 (statblock); *Daggerheart Core Book* (EN), r.21430 (nome), r.21435-21436 (statblock).

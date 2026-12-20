@@ -46,3 +46,5 @@ capacita_speciali:
   - name: "Fusione Mentale"
     desc: "*- Reazione:* Tutti i Fungispunj possono comunicare telepaticamente tra loro. Quando lo Sporoforo sta per essere costretto a marcare Stress da un attacco, può far marcare agli alleati Fungispunj nella scena quello Stress al suo posto, distribuito tra gli alleati come preferisce."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.7424 (ATK), r.7423 (Difficoltà), TOC r.5915; *Daggerheart SRD 2.0* (EN), r.17760 (ATK), r.17759 (Difficoltà).

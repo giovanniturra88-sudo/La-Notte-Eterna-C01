@@ -44,3 +44,5 @@ capacita_speciali:
   - name: "Furia del Berserker"
     desc: "*- Reazione:* La prima volta in una scena in cui l'Alfa marca l'ultimo Stress, guadagna un bonus di +6 ai tiri di danno."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.6927 (ATK), r.6926 (Difficoltà), TOC r.5898; *Daggerheart SRD 2.0* (EN), r.17070 (ATK), r.17069 (Difficoltà).

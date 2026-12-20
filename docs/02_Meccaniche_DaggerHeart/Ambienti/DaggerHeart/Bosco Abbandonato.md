@@ -12,6 +12,8 @@ Titolo Inglese: Abandoned Grove
 - **Difficoltà:** 11
 - **Avversari Potenziali:** Bestie (Lupo Terribile, Orso, Serpente di Vetro), Guardiani del Bosco (Giovane Driade, Treant Arbusto, Soldato Silvano)
 
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «BOSCO ABBANDONATO» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.23126-23180); *Daggerheart SRD 2.0* (EN), «ABANDONED GROVE» (`GdR_txt/DaggerHeart/DH_SRD_2_2026_08_25.txt`, r.22221-22284).
+
 ### CARATTERISTICHE
 
 **_Campo di Battaglia Invaso dalla Vegetazione - Passiva:_** Qui c'è stata una battaglia. Un PG può effettuare un Tiro Istinto per cercare le tracce dello scontro. In caso di successo con Speranza, si ottengono tutte e tre le informazioni riportate di seguito. In caso di successo con Paura, si ottengono due informazioni. In caso di fallimento, un PG può marcare uno Stress per scoprirne una e ottenere vantaggio sul prossimo tiro azione per investigare l'ambiente. Un PG con un background o un'Esperienza appropriati può scoprire un dettaglio aggiuntivo e fare una domanda di approfondimento, ottenendo una risposta veritiera (anche se non sempre completa).

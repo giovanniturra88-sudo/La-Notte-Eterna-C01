@@ -44,3 +44,5 @@ capacita_speciali:
   - name: "Attacco di Gruppo"
     desc: "*- Azione:* Spendere una Paura per scegliere un bersaglio e rendere protagonisti tutti i Redcap Peller entro distanza Ravvicinata di esso. Quei Seguaci si muovono a distanza Ravvicinata del bersaglio ed effettuano un tiro d'attacco condiviso. In caso di successo, infliggono 2 danni fisici ciascuno. Combina questi danni."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.6617 (ATK), r.6616 (Difficoltà), TOC r.5886; *Daggerheart SRD 2.0* (EN), r.16318 (ATK), r.16317 (Difficoltà).

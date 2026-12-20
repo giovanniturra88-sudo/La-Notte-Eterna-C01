@@ -17,3 +17,5 @@ Titolo Inglese: Wand of Enthrallment
 
 **_Persuasiva:_** Prima di effettuare un Tiro Presenza, puoi marcare uno Stress per ottenere un bonus di +2 al risultato.
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.8516-8528; *Daggerheart Core Book* (EN), r.8907-8908.

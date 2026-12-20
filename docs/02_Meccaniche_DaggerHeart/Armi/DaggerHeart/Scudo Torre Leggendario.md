@@ -17,3 +17,5 @@ Titolo Inglese: Legendary Tower Shield
 
 **_Barriera:_** +5 al Punteggio di Armatura; -1 all'Evasione.
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.10713-10724; *Daggerheart Core Book* (EN), r.11017-11018.

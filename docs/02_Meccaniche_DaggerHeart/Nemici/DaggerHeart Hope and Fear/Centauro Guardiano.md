@@ -47,3 +47,5 @@ capacita_speciali:
   - name: "Volley Rapido"
     desc: "*- Reazione:* Quando il Guardiano effettua un attacco standard, puoi marcare qualsiasi numero di Stress per bersagliare lo stesso numero di creature aggiuntive entro portata."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.7008 (ATK), r.7007 (Difficoltà), TOC r.5900; *Daggerheart SRD 2.0* (EN), r.17151 (ATK), r.17150 (Difficoltà).

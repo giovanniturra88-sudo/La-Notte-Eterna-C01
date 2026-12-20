@@ -47,3 +47,5 @@ capacita_speciali:
   - name: "Colpo del Martello"
     desc: "*- Azione:* Quando un PG marca PF dall'attacco standard del Titano, puoi spendere una Paura per costringere il bersaglio a marcare una Casella Armatura senza riceverne i benefici per questo attacco (può comunque usare l'armatura per ridurre i danni)."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.7933 (ATK), r.7932 (Difficoltà), TOC r.5934; *Daggerheart SRD 2.0* (EN), r.18722 (ATK), r.18721 (Difficoltà).

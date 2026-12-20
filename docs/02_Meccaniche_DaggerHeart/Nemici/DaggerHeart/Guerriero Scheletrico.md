@@ -37,3 +37,5 @@ capacita_speciali:
   - name: "Non Resta Morto"
     desc: "*- Reazione:* Quando il Guerriero viene sconfitto, puoi renderlo protagonista e lanciare un d6. Su un risultato di 6, se ci sono altri avversari sul campo di battaglia, il Guerriero si riforma senza PF marcati."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.20218 (nome), r.20237-20238 (statblock); *Daggerheart SRD 2.0* (EN), r.16458 (nome), r.16463-16464 (statblock); *Daggerheart Core Book* (EN), r.20837 (nome), r.20842-20843 (statblock).

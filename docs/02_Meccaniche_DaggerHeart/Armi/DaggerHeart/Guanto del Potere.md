@@ -17,3 +17,5 @@ Titolo Inglese: Powered Gauntlet
 
 **_Infuso:_** Marca uno Stress per ottenere un bonus +1 alla tua Competenza in un attacco con arma primaria.
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.10603-10615; *Daggerheart Core Book* (EN), r.10932-10933.

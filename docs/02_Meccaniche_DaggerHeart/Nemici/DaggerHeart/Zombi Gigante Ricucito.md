@@ -44,3 +44,5 @@ capacita_speciali:
   - name: "Urla Tormentate"
     desc: "*- Azione:* Marcare uno Stress per far sì che tutti i PG entro distanza Lontana facciano un Tiro Reazione di Presenza (13). I bersagli che falliscono perdono una Speranza e tu guadagni una Paura per ognuno. I bersagli che riescono devono marcare uno Stress."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.20454 (nome), r.20472-20473 (statblock); *Daggerheart SRD 2.0* (EN), r.16836 (nome), r.16849-16850 (statblock); *Daggerheart Core Book* (EN), r.21058 (nome), r.21064-21065 (statblock).

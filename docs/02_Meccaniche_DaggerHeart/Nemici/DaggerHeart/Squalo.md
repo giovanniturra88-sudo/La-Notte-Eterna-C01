@@ -42,3 +42,5 @@ capacita_speciali:
   - name: "Sangue nell'Acqua"
     desc: "*- Reazione:* Quando una creatura a distanza Ravvicinata al Squalo marca PF a causa di un attacco di un'altra creatura, puoi Marcare uno Stress per rendere immediatamente protagonista lo Squalo, spostandolo a distanza Ravvicinata rispetto alla vittima ed effettuando un attacco standard."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.21512 (nome), r.21519-21520 (statblock); *Daggerheart SRD 2.0* (EN), r.18548 (nome), r.18554-18555 (statblock); *Daggerheart Core Book* (EN), r.21843 (nome), r.21849-21850 (statblock).

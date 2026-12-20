@@ -41,3 +41,5 @@ capacita_speciali:
   - name: "Tornare Peggio"
     desc: "*- Reazione:* Quando il Mawb di Rabble viene sconfitto, puoi spendere una Paura per riportarlo in vita, rimuovendo tutti i PF e lo Stress. Il Mawb di Rabble guadagna un bonus a tutti i tiri pari al numero di volte in cui questo tratto è stato usato da questo Mawb di Rabble."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.6517 (ATK), r.6516 (Difficoltà), TOC r.5881; *Daggerheart SRD 2.0* (EN), r.16175 (ATK), r.16174 (Difficoltà).

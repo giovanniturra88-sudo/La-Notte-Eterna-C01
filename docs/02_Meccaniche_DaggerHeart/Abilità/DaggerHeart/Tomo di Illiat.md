@@ -17,3 +17,5 @@ Una volta per riposo, **spendi qualsiasi numero di Speranza** e lancia proiettil
 **Spendi una Speranza** per aprire una linea di comunicazione mentale con un bersaglio che puoi vedere. Questa connessione dura fino al tuo prossimo riposo o fino a quando non lanci Telepatia di nuovo.
 
 ![[BOOK OF ILLIAT.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.31056,31058-31078; *Daggerheart SRD 2.0* (EN), r.28525; *Daggerheart Core Book* (EN), r.31988.

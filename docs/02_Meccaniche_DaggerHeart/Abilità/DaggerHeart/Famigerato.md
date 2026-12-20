@@ -11,3 +11,5 @@ La gente sa chi sei e cosa hai fatto, e ti tratta in modo diverso per questo. Qu
 Questa carta non conta contro il limite massimo di 5 carte dominio della tua dotazione e non può essere posizionata nella tua riserva.
 
 ![[NOTORIOUS.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.31732,31734-31748; *Daggerheart SRD 2.0* (EN), r.29277; *Daggerheart Core Book* (EN), r.32624.

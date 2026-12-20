@@ -42,3 +42,5 @@ capacita_speciali:
   - name: "Taglio Petrificante"
     desc: "*- Reazione:* Quando il Gargoyle infligge danni, il bersaglio deve superare un Tiro Reazione di Forza o diventare *Vulnerabile*. Se il bersaglio è già *Vulnerabile*, diventa *Trattenuto*. Se il bersaglio è già *Vulnerabile* e *Trattenuto*, deve effettuare una Mossa finale. Il PG può spendere una Speranza per condizione per rimuoverla."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.7462 (ATK), r.7461 (Difficoltà), TOC r.5916; *Daggerheart SRD 2.0* (EN), r.17790 (ATK), r.17789 (Difficoltà).

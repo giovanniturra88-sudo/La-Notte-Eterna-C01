@@ -44,3 +44,5 @@ capacita_speciali:
   - name: "Mantello dell'Incubo"
     desc: "*- Azione:* Spendere una Paura per far sì che lo Spettro si avvolga attorno a un PG a distanza Ravvicinata, Avvolgendo il bersaglio finché non supera un tiro Forza per staccare lo Spettro o lo Spettro subisce danni Maggiori o superiori. Mentre è Avvolto, il bersaglio ha svantaggio sui tiri d'attacco e marca uno Stress quando tira con Paura. Inoltre, i danni che dovrebbero essere inflitti allo Spettro vengono divisi equamente tra lo Spettro e il bersaglio Avvolto."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.9009 (ATK), r.9008 (Difficoltà), TOC r.5971; *Daggerheart SRD 2.0* (EN), r.20371 (ATK), r.20370 (Difficoltà).

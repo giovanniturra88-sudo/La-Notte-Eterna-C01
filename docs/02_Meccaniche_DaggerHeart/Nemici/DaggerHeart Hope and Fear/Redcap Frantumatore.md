@@ -40,3 +40,5 @@ tratti:
   - name: "Frantumatore di Ginocchia"
     desc: "*- Reazione:* Quando il Frantumatore effettua un attacco standard riuscito, puoi spendere una Paura per rendere il bersaglio temporaneamente *Vulnerabile*."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.6572 (ATK), r.6571 (Difficoltà), TOC r.5883; *Daggerheart SRD 2.0* (EN), r.16253 (ATK), r.16252 (Difficoltà).

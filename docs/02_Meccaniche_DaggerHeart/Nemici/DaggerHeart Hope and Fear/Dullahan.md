@@ -45,3 +45,5 @@ capacita_speciali:
   - name: "Sguardo della Morte"
     desc: "*- Azione:* Spendere una Paura per scegliere un PG entro distanza Lontana. Il bersaglio deve effettuare un Tiro Reazione di Presenza (19). In caso di successo, marca uno Stress. In caso di fallimento, marca un PF e attiva un Conto alla Rovescia della Morte (4). Si riduce quando il Dullahan diventa protagonista. Quando scatta, il bersaglio effettua una Mossa finale. Se il Dullahan viene sconfitto o i PG effettuano un riposo, tutti i Conti alla Rovina della Morte terminano."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.8283 (ATK), r.8282 (Difficoltà), TOC r.5949; *Daggerheart SRD 2.0* (EN), r.19381 (ATK), r.19380 (Difficoltà).

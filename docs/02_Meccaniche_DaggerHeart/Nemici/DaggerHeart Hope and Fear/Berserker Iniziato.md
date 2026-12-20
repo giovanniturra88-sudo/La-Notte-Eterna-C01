@@ -41,3 +41,5 @@ capacita_speciali:
   - name: "Furia del Berserker"
     desc: "*- Reazione:* La prima volta in una scena in cui l'Iniziato marca l'ultimo Stress, guadagna un bonus di +4 ai tiri di danno."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.6967 (ATK), r.6966 (Difficoltà), TOC r.5899; *Daggerheart SRD 2.0* (EN), r.17134 (ATK), r.17133 (Difficoltà).

@@ -51,3 +51,5 @@ capacita_speciali:
   - name: "Esplosione Verdeggente"
     desc: "*- Reazione:* Quando il Cipactli marca l'ultimo PF, il suo corpo esplode in vegetazione fitta che invade il paesaggio."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.9255 (ATK), r.9254 (Difficoltà), TOC r.5981; *Daggerheart SRD 2.0* (EN), r.20712 (ATK), r.20711 (Difficoltà).

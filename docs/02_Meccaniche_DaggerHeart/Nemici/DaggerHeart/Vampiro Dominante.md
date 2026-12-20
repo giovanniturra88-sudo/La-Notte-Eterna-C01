@@ -48,3 +48,5 @@ capacita_speciali:
   - name: "Assorbimento Vitale"
     desc: "*- Reazione:* Quando il Vampiro è reso protagonista, tira un d8. Su un risultato di 6 o superiore, tutti i bersagli a distanza Prossima devono marcare un PF."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.22145 (nome), r.22162-22163 (statblock); *Daggerheart SRD 2.0* (EN), r.20147 (nome), r.20152-20153 (statblock); *Daggerheart Core Book* (EN), r.22503 (nome), r.22508-22509 (statblock).

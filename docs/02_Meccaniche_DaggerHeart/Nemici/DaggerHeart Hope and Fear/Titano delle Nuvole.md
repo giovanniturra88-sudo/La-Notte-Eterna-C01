@@ -52,3 +52,5 @@ capacita_speciali:
   - name: "Tutto o Niente"
     desc: "*- Reazione:* Quando guadagneresti una Paura da un attacco contro il Titano, puoi tirare un d6. Con un risultato dispari, non guadagni la Paura. Con un risultato pari, guadagni 2 Paure invece di 1."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.9290 (ATK), r.9289 (Difficoltà), TOC r.5982; *Daggerheart SRD 2.0* (EN), r.20754 (ATK), r.20753 (Difficoltà).

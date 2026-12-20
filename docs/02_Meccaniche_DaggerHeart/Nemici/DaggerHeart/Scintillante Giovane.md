@@ -43,3 +43,5 @@ capacita_speciali:
   - name: "Respiro Allucinogeno"
     desc: "*- Reazione: Conto alla Rovescia (1d6):* Quando la Lucciola subisce danni per la prima volta, attiva il conto alla rovescia. Quando scatta, la Lucciola sospira gas allucinogeno su tutte le vittime davanti a lei fino a distanza Lontana. Le vittime devono superare un Tiro Reazione di Istinto o essere tormentate da allucinazioni paurose. Le vittime che hanno paura note alla Lucciola subiscono svantaggio su questo tiro. Le vittime che falliscono devono marcare uno Stress e perdere una Speranza."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.21294 (nome), r.21309-21310 (statblock); *Daggerheart SRD 2.0* (EN), r.18222 (nome), r.18235-18236 (statblock); *Daggerheart Core Book* (EN), r.21593-21594 (nome).

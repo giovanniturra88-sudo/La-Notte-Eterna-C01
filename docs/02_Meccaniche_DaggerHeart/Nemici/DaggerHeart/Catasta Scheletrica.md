@@ -37,3 +37,5 @@ capacita_speciali:
   - name: "Attacco di Gruppo"
     desc: "*- Azione:* Spendere una Paura per scegliere un bersaglio e rendere protagonisti tutti i Dragatori a distanza Ravvicinata. Quei Seguaci si muovono a distanza Ravvicinata del bersaglio ed effettuano un solo tiro d'attacco condiviso. In caso di successo, infliggono 1 danno fisico ciascuno. Combina i danni."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.20126 (nome), r.20143-20144 (statblock); *Daggerheart SRD 2.0* (EN), r.16365 (nome), r.16425-16426 (statblock); *Daggerheart Core Book* (EN), r.20800 (nome), r.20805-20806 (statblock).

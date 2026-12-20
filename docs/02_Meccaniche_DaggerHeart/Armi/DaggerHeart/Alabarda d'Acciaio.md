@@ -17,3 +17,5 @@ Titolo Inglese: Steelforged Halberd
 
 **_Spaventosa:_** Quando colpisci con successo, il bersaglio deve marcare un punto di Stress.
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.8173-8185; *Daggerheart Core Book* (EN), r.8571-8572.

@@ -37,3 +37,5 @@ capacita_speciali:
   - name: "Attacco di Gruppo"
     desc: "*- Azione:* Spendere una Paura per scegliere un bersaglio e rendere protagonisti tutti i Mercenari a distanza Ravvicinata. Quei Seguaci si muovono a distanza Ravvicinata del bersaglio ed effettuano un colpo condiviso. In caso di successo, infliggono 3 danni fisici ciascuno. Combina questi danni."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.20019 (nome), r.20024-20025 (statblock); *Daggerheart SRD 2.0* (EN), r.16393 (nome), r.16398-16399 (statblock); *Daggerheart Core Book* (EN), r.20764 (nome), r.20769-20770 (statblock).

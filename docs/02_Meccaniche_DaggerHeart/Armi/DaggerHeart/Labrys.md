@@ -17,3 +17,5 @@ Titolo Inglese: Labrys Axe
 
 **_Protettore:_** +1 al Punteggio di Armatura
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.8676-8686; *Daggerheart Core Book* (EN), r.9210.

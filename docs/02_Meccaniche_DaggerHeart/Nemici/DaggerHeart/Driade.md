@@ -41,3 +41,5 @@ capacita_speciali:
   - name: "Siamo Tutti Uno"
     desc: "*- Reazione:* Quando un alleato muore entro distanza Ravvicinata, puoi spendere una Paura per rimuovere 2 PF e 2 Stress poiché la forza vitale del caduto torna alla foresta."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.21765 (nome), r.21772-21773 (statblock); *Daggerheart SRD 2.0* (EN), r.19336 (nome), r.19343-19344 (statblock); *Daggerheart Core Book* (EN), r.22238 (nome), r.22295-22296 (statblock).

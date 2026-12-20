@@ -50,3 +50,5 @@ capacita_speciali:
   - name: "Smascherato! (Cambio di Fase)"
     desc: "*- Reazione:* Quando il Demone viene sconfitto o i PG scoprono la sua vera identità, sostituiscilo con *Demone Cambiamorfa Svelato* e renderlo immediatamente protagonista."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.8784 (ATK), r.8783 (Difficoltà), TOC r.5963; *Daggerheart SRD 2.0* (EN), r.19967 (ATK), r.19966 (Difficoltà).

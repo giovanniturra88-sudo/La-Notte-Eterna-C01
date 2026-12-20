@@ -45,3 +45,5 @@ capacita_speciali:
   - name: "Slancio"
     desc: "*- Reazione:* Quando il Duellante Arcano effettua un attacco riuscito contro un PG, guadagni una Paura."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.19659 (nome), r.19664-19665 (statblock); *Daggerheart SRD 2.0* (EN), r.16524 (nome), r.16558-16559 (statblock); *Daggerheart Core Book* (EN), r.20852 (nome), r.20857-20858 (statblock).

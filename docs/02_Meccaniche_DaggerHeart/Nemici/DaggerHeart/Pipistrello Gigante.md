@@ -42,3 +42,5 @@ capacita_speciali:
   - name: "Guardiano"
     desc: "*- Reazione:* Quando un vampiro alleato marca PF, puoi Marcare uno Stress per volare a distanza Ravvicinata verso l'attaccante ed effettuare un attacco con vantaggio contro di lui. In caso di successo, infliggi 2d6+2 danni fisici."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.22066 (nome), r.22073-22074 (statblock); *Daggerheart SRD 2.0* (EN), r.19246 (nome), r.19301-19302 (statblock); *Daggerheart Core Book* (EN), r.22218 (nome), r.22223-22224 (statblock).

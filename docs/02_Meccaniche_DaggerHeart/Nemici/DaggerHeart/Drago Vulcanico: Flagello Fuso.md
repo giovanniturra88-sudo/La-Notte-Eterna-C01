@@ -54,3 +54,5 @@ capacita_speciali:
   - name: "Vendetta Cinerea (Cambio di Fase)"
     desc: "*- Reazione:* Quando il Flagello Fuso marca l'ultimo PF, sostituiscilo con il Tiranno Cinereo e renderlo immediatamente protagonista."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.22432-22433 (nome), r.22452-22453 (statblock); *Daggerheart SRD 2.0* (EN), r.21742-21743 (nome), r.21762-21763 (statblock); *Daggerheart Core Book* (EN), r.23069-23070 (nome), r.23087-23088 (statblock).

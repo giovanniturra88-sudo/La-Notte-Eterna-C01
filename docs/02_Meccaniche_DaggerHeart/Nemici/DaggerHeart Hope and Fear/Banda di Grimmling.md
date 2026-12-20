@@ -41,3 +41,5 @@ capacita_speciali:
   - name: "Codardo"
     desc: "*- Reazione:* Quando la Banda marca il suo ultimo Stress o un Condottiero alleato viene sconfitto, tira un d6. Su un risultato di 2 o inferiore, la Banda fugge dalla scena."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.6259 (ATK), r.6258 (Difficoltà), TOC r.5871; *Daggerheart SRD 2.0* (EN), r.15437 (ATK), r.15436 (Difficoltà).

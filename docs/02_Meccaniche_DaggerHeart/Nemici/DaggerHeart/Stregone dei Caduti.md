@@ -44,3 +44,5 @@ capacita_speciali:
   - name: "Catene della Colpa"
     desc: "*- Reazione: Conto alla Rovescia (2d6):* Quando lo Stregone è protagonista per la prima volta, attiva il Conto alla Rovescia. Quando si attiva, tutti i bersagli a distanza Lontana diventano Vulnerabili e devono marcare uno Stress mentre rivivono i loro maggiori rimpianti. Un bersaglio può liberarsi dal suo rimorso con un successo su un Tiro Presenza o Forza. Quando un PG fallisce nel liberarsi, perde una Speranza."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.22234 (nome), r.22251-22252 (statblock); *Daggerheart SRD 2.0* (EN), r.20917 (nome), r.20922-20923 (statblock); *Daggerheart Core Book* (EN), r.22668 (nome), r.22735-22736 (statblock).

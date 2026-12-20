@@ -50,3 +50,5 @@ capacita_speciali:
   - name: "Portatore di Peste"
     desc: "*- Azione:* Marcare un numero qualsiasi di Stress fino al numero di PG nella scena. Per ogni Stress che marchi, l'Annunciatore evoca 1d4 Legioni di Zombie Contagiosi entro distanza Lontana e rende immediatamente protagonista una di esse."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.9602 (ATK), r.9601 (Difficoltà), TOC r.5992; *Daggerheart SRD 2.0* (EN), r.21300 (ATK), r.21299 (Difficoltà).

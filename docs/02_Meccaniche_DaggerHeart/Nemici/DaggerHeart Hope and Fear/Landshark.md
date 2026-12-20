@@ -42,3 +42,5 @@ capacita_speciali:
   - name: "Morsicatura Straziante"
     desc: "*- Reazione:* Quando il Landshark effettua un attacco riuscito contro un PG entro distanza Ravvicinata, puoi spendere una Paura per costringere il bersaglio a marcare una Casella Armatura senza riceverne i benefici per questo attacco (può comunque usare l'armatura per ridurre i danni)."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.7799 (ATK), r.7798 (Difficoltà), TOC r.5927; *Daggerheart SRD 2.0* (EN), r.18285 (ATK), r.18284 (Difficoltà).

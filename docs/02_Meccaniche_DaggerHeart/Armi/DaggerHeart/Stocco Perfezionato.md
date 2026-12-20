@@ -17,3 +17,5 @@ Titolo Inglese: Improved Rapier
 
 **_Rapido:_** Quando esegui un attacco, puoi marcare uno Stress per colpire un'altra creatura entro portata.
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.8146-8158; *Daggerheart Core Book* (EN), r.8437-8438.

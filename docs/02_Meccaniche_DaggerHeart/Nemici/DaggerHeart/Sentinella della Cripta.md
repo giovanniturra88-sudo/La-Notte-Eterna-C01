@@ -43,3 +43,5 @@ capacita_speciali:
   - name: "Slancio"
     desc: "*- Reazione:* Quando la Sentinella effettua un attacco riuscito contro un PG, guadagni una Paura."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.21894 (nome), r.21900-21901 (statblock); *Daggerheart SRD 2.0* (EN), r.20286 (nome), r.20301-20302 (statblock); *Daggerheart Core Book* (EN), r.22562 (nome), r.22568-22569 (statblock).

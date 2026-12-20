@@ -53,3 +53,5 @@ capacita_speciali:
   - name: "Mascelle Bloccanti"
     desc: "*- Reazione:* Quando la Manticora riesce su un attacco standard contro un bersaglio entro distanza Ravvicinata, puoi marcare uno Stress per bloccare le sue mascelle sul bersaglio, rendendolo *Trattenuto* e *Vulnerabile* finché non si libera con un Tiro Forza riuscito (19)."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.8532 (ATK), r.8531 (Difficoltà), TOC r.5956; *Daggerheart SRD 2.0* (EN), r.19748 (ATK), r.19747 (Difficoltà).

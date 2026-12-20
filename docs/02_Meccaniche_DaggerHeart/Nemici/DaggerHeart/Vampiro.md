@@ -38,3 +38,5 @@ capacita_speciali:
   - name: "Forma Nebbia"
     desc: "*- Reazione:* Quando il Vampiro subisce danni fisici, puoi Spendere una Paura per subire metà dei danni."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.22184 (nome), r.22209-22210 (statblock); *Daggerheart SRD 2.0* (EN), r.20175 (nome), r.20189-20190 (statblock); *Daggerheart Core Book* (EN), r.22455 (nome), r.22532-22533 (statblock).

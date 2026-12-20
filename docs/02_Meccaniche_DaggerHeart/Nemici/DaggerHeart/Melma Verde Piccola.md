@@ -33,3 +33,5 @@ tratti:
   - name: "Forma Acida"
     desc: "*- Passiva:* Quando la Melma effettua un attacco riuscito, la vittima deve marcare una Casella Armatura senza riceverne i benefici per questo attacco (può comunque usare l'armatura per ridurre i danni). Se non può marcare una Casella Armatura, deve marcare un PF aggiuntivo."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.19961 (nome), r.19966-19967 (statblock); *Daggerheart SRD 2.0* (EN), r.15980 (nome), r.15985-15986 (statblock); *Daggerheart Core Book* (EN), r.20606 (nome), r.20611-20612 (statblock).

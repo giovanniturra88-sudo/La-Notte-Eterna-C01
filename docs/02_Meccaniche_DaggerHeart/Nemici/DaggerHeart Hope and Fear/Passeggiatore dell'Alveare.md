@@ -40,3 +40,5 @@ tratti:
   - name: "Eruzione di Api"
     desc: "*- Reazione:* Quando il Passeggiatore marca PF, api vendicative irrompono dal suo corpo per proteggerlo. Ogni bersaglio entro distanza Prossima deve superare un Tiro Reazione di Istinto o subire 1d8 danni fisici diretti per ogni PF che il Passeggiatore dell'Alveare ha marcato. I bersagli *Trattenuti* falliscono automaticamente il tiro reazione."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.7737 (ATK), r.7736 (Difficoltà), TOC r.5925; *Daggerheart SRD 2.0* (EN), r.18181 (ATK), r.18180 (Difficoltà).

@@ -45,3 +45,5 @@ capacita_speciali:
   - name: "Slancio"
     desc: "*- Reazione:* Quando la Pietraccia effettua un attacco riuscito contro un PG, guadagni una Paura."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.21402 (nome), r.21421-21422 (statblock); *Daggerheart SRD 2.0* (EN), r.18762 (nome), r.18768-18769 (statblock); *Daggerheart Core Book* (EN), r.21945 (nome), r.21962-21963 (statblock).

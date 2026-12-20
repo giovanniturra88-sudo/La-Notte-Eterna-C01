@@ -47,3 +47,5 @@ capacita_speciali:
   - name: "La Tua Vita È Mia"
     desc: "*- Reazione: Conto alla Rovescia (Ciclo 2d6):* Quando il Necromante ha marcato 6 o più dei suoi PF, attiva il conto alla rovescia. Quando scatta, infliggi 2d10+6 danni magici diretti a un bersaglio entro distanza Ravvicinata. Il Necromante quindi rimuove una quantità di Stress o PF uguale al numero di PF marcati dal bersaglio in questo attacco."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.22232 (nome), r.22248-22249 (statblock); *Daggerheart SRD 2.0* (EN), r.20501 (nome), r.20516-20517 (statblock); *Daggerheart Core Book* (EN), r.22666 (nome), r.22679-22680 (statblock).

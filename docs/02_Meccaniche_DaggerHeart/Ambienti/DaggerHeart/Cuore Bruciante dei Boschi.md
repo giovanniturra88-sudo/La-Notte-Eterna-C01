@@ -27,3 +27,5 @@ Titolo Inglese: Burning Heart of the Woods
 **_Costrutti di Carbone - Azione:_** Animali deformi avvolti da fiamme indaco calpestano un punto a tua scelta. Tutti i bersagli entro distanza Ravvicinata da quel punto devono effettuare un Tiro Reazione di Agilità. I bersagli che falliscono subiscono **3d12+3** danni fisici. I bersagli che riescono subiscono invece la metà dei danni. _Sono veri animali consumati dalle fiamme o semplici costrutti della magia corruttrice?_
 
 **_Cenere Soffocante - Reazione: Conto alla Rovescia (Ciclo 6):_** Quando i PG entrano nel Cuore Bruciante dei Boschi, attiva il conto alla rovescia. Quando si attiva, tutti i personaggi devono effettuare un Tiro Reazione di Forza o di Istinto. I bersagli che falliscono subiscono **4d6+5** danni fisici diretti. I bersagli che riescono subiscono la metà dei danni. Maschere o vestiti protettivi conferiscono vantaggio sul tiro reazione. _Quali allucinazioni induce la cenere? Che sapore incongruo possiede?_
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «CUORE BRUCIANTE DEI BOSCHI» (r.23705, 23767); nome ufficiale del corpo: «Cuore Bruciante dei Boschi».

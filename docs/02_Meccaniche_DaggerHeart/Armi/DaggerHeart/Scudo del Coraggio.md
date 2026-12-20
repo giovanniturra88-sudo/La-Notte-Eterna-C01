@@ -17,3 +17,5 @@ Titolo Inglese: Braveshield
 
 **_Riparo:_** Quando marchi una Casella Armatura, riduci il danno per te e per tutti gli alleati entro Distanza Mischia da te che hanno subito lo stesso danno.
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.10684-10698; *Daggerheart Core Book* (EN), r.11086.

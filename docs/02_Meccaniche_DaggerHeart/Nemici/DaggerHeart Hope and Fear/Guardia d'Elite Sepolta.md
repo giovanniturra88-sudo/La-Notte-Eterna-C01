@@ -41,3 +41,5 @@ capacita_speciali:
   - name: "Lancia"
     desc: "*- Azione:* Effettua un attacco contro un bersaglio entro distanza Remota. In caso di successo, infliggi 2d6+2 danni fisici."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.7198 (ATK), r.7197 (Difficoltà), TOC r.5907; *Daggerheart SRD 2.0* (EN), r.17497 (ATK), r.17496 (Difficoltà).

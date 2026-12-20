@@ -16,3 +16,5 @@ Come mossa di interludio aggiuntiva che puoi scegliere, tira un d6 per vedere co
 6. Scegli una delle opzioni sopra.
 
 ![[FORAGER.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.32854,32858-32871,32856-32857; *Daggerheart SRD 2.0* (EN), r.29709; *Daggerheart Core Book* (EN), r.33244.

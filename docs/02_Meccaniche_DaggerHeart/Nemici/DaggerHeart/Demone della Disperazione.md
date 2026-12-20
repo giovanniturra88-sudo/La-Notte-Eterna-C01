@@ -45,3 +45,5 @@ capacita_speciali:
   - name: "Slancio"
     desc: "*- Reazione:* Quando il Demone infligge un attacco riuscito a un PG, guadagni una Paura."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.21637-21638 (nome), r.21640-21641 (statblock); *Daggerheart SRD 2.0* (EN), r.19133 (nome), r.19171-19172 (statblock); *Daggerheart Core Book* (EN), r.22098 (nome), r.22104-22105 (statblock).

@@ -39,3 +39,5 @@ capacita_speciali:
   - name: "Slancio"
     desc: "*- Reazione:* Quando il Maestro d'Armi effettua un attacco riuscito contro un PG, guadagni una Paura."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.19872 (nome), r.19881-19882 (statblock); *Daggerheart SRD 2.0* (EN), r.16717 (nome), r.16731-16732 (statblock); *Daggerheart Core Book* (EN), r.20971 (nome), r.20976-20977 (statblock).

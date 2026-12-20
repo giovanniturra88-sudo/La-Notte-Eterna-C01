@@ -42,3 +42,5 @@ capacita_speciali:
   - name: "Esilio"
     desc: "*- Azione:* Spendere una Paura e scegliere un PG. Il Nobile proclama che il bersaglio e i suoi alleati sono esiliati dal territorio nobiliare. Mentre sono esiliati, il bersaglio e i suoi alleati hanno svantaggio durante le situazioni sociali all'interno del dominio del Nobile."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.20064 (nome), r.20082-20083 (statblock); *Daggerheart SRD 2.0* (EN), r.16000 (nome), r.16017-16018 (statblock); *Daggerheart Core Book* (EN), r.20701 (nome), r.20707-20708 (statblock).

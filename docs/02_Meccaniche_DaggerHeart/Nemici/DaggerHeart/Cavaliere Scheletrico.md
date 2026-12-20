@@ -40,3 +40,5 @@ capacita_speciali:
   - name: "Scava Due Tombe"
     desc: "*- Reazione:* Quando il Cavaliere viene sconfitto, effettua un attacco contro un bersaglio entro distanza Prossima (dando priorità alla creatura che lo ha ucciso). Se ha successo, il bersaglio subisce 1d4+8 danni fisici e perde 1d4 Speranza."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.20171 (nome), r.20186-20187 (statblock); *Daggerheart SRD 2.0* (EN), r.16438 (nome), r.16443-16444 (statblock); *Daggerheart Core Book* (EN), r.20759-20760 (nome), r.20822-20823 (statblock).

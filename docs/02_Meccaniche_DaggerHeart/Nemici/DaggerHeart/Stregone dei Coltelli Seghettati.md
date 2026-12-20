@@ -38,3 +38,5 @@ capacita_speciali:
   - name: "Flusso Caotico"
     desc: "*- Azione:* Effettua un attacco contro fino a tre bersagli a distanza Prossima. Spendere una Paura per infliggere 2d6+3 danni magici ai bersagli contro cui il Maledetto ha avuto successo."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.19532 (nome), r.19538-19539 (statblock); *Daggerheart SRD 2.0* (EN), r.15509 (nome), r.15528-15529 (statblock); *Daggerheart Core Book* (EN), r.20326 (nome), r.20332-20333 (statblock).

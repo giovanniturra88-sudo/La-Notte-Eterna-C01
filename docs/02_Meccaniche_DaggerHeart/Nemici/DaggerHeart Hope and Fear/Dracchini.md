@@ -44,3 +44,5 @@ capacita_speciali:
   - name: "Sovraccarico"
     desc: "*- Reazione:* Quando i Dracchini subiscono danni Minori da un attacco a distanza Ravvicinata, puoi marcare uno Stress per effettuare un attacco standard con vantaggio contro l'attaccante."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.9990 (ATK), r.9989 (Difficoltà), TOC r.6001; *Daggerheart SRD 2.0* (EN), r.21859 (ATK), r.21858 (Difficoltà).

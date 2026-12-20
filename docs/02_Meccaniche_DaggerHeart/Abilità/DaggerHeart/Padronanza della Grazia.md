@@ -12,3 +12,5 @@ Quando 4 o più carte del dominio nella tua dotazione appartengono al dominio di
 - Quando forzi un bersaglio a marcare un certo numero di Punti Ferita, puoi invece decidere di fargli marcare quel numero di Stress.
 
 ![[GRACE-TOUCHED.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.31641-31642,31644-31655; *Daggerheart SRD 2.0* (EN), r.29221; *Daggerheart Core Book* (EN), r.32593.

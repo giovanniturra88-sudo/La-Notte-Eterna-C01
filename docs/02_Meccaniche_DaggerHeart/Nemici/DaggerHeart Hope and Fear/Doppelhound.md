@@ -39,3 +39,5 @@ capacita_speciali:
   - name: "Doppio Colpo"
     desc: "*- Azione:* Marcare uno Stress per effettuare due attacchi standard. Se entrambi gli attacchi riescono contro lo stesso bersaglio, combina i danni."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.7065 (ATK), r.7064 (Difficoltà), TOC r.5903; *Daggerheart SRD 2.0* (EN), r.17340 (ATK), r.17339 (Difficoltà).

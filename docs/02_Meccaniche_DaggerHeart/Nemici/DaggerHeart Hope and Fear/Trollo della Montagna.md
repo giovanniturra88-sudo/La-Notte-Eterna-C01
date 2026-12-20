@@ -51,3 +51,5 @@ capacita_speciali:
   - name: "Doppia Sferzata"
     desc: "*- Azione:* Spendere una Paura per muoversi fino a distanza Ravvicinata ed effettuare due attacchi standard contro un bersaglio entro distanza Ravvicinata. Se entrambi gli attacchi hanno successo, combina i danni e il bersaglio perde una Speranza."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.6369 (ATK), r.6368 (Difficoltà), TOC r.5876; *Daggerheart SRD 2.0* (EN), r.15909 (ATK), r.15908 (Difficoltà).

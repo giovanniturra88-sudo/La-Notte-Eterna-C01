@@ -17,3 +17,5 @@ Titolo Inglese: Advanced Warhammer
 
 **_Pesante:_** -1 all'Evasione
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.8702-8713; *Daggerheart Core Book* (EN), r.9038-9039.

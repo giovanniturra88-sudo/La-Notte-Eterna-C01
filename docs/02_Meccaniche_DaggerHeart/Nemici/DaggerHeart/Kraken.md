@@ -48,3 +48,5 @@ capacita_speciali:
   - name: "Slancio"
     desc: "*- Reazione:* Quando il Kraken effettua un attacco riuscito contro un PG, guadagni una Paura."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.22576 (nome), r.22583-22584 (statblock); *Daggerheart SRD 2.0* (EN), r.21394 (nome), r.21407-21408 (statblock); *Daggerheart Core Book* (EN), r.22925 (nome), r.22931-22932 (statblock).

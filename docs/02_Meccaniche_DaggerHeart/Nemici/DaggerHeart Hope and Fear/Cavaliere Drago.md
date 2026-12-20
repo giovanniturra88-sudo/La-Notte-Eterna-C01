@@ -44,3 +44,5 @@ capacita_speciali:
   - name: "Ripresa"
     desc: "*- Reazione:* Quando il Cavaliere fallisce un attacco standard, puoi spendere una Paura per rifare l'attacco con vantaggio."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.7119 (ATK), r.7118 (Difficoltà), TOC r.5904; *Daggerheart SRD 2.0* (EN), r.17379 (ATK), r.17378 (Difficoltà).

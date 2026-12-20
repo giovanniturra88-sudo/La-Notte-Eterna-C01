@@ -41,3 +41,5 @@ capacita_speciali:
   - name: "Impeto"
     desc: "*- Reazione:* Quando lo Scorpione infligge un attacco riuscito contro un PG, guadagni una Paura."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.20308 (nome), r.20314-20315 (statblock); *Daggerheart SRD 2.0* (EN), r.15376 (nome), r.15381-15382 (statblock); *Daggerheart Core Book* (EN), r.20165 (nome), r.20170-20171 (statblock).

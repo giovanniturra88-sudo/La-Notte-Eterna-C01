@@ -37,3 +37,5 @@ capacita_speciali:
   - name: "Attacco di Gruppo"
     desc: "*- Azione:* Spendere una Paura per scegliere un bersaglio e rendere protagonisti tutti i Piccoli Pastori di Alberi a distanza Ravvicinata. Quei Seguaci si muovono a distanza Ravvicinata del bersaglio ed effettuano un solo tiro d'attacco condiviso. In caso di successo, infliggono 4 danni fisici ciascuno. Combina i danni."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.20407 (nome), r.20412-20413 (statblock); *Daggerheart SRD 2.0* (EN), r.15874 (nome), r.15888-15889 (statblock); *Daggerheart Core Book* (EN), r.20563 (nome), r.20568-20569 (statblock).

@@ -50,3 +50,5 @@ capacita_speciali:
   - name: "Visioni di una Fine Violenta"
     desc: "*- Reazione:* Quando la Strega Gufo viene bersagliata da un attacco, puoi spendere una Paura per costringere l'attaccante a effettuare un Tiro Reazione di Presenza. In caso di fallimento, deve marcare 1d4 Stress mentre la sua mente è inondata di immagini terrificanti."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.9745 (ATK), r.9744 (Difficoltà), TOC r.5994; *Daggerheart SRD 2.0* (EN), r.21542 (ATK), r.21541 (Difficoltà).

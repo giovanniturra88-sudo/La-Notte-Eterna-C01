@@ -41,3 +41,5 @@ tratti:
   - name: "Affamato, non Stupido"
     desc: "*- Reazione:* Quando il Sandwyrm marca metà dei suoi PF o *Ingoia* una creatura, tira un d6. Su un risultato di 3 o inferiore, il Sandwyrm si ritira in sicurezza."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.8761 (ATK), r.8760 (Difficoltà), TOC r.5962; *Daggerheart SRD 2.0* (EN), r.19931 (ATK), r.19930 (Difficoltà).

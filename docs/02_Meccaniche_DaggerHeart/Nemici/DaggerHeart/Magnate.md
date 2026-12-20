@@ -38,3 +38,5 @@ capacita_speciali:
   - name: "La Migliore Forza Pagata con Soldi"
     desc: "*- Azione:* Una volta per scena, marcare uno Stress per evocare 1d4+1 avversari di Rango 1, che appaiono a distanza Lontana, per far rispettare la volontà del Barone."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.21189 (nome), r.21196-21197 (statblock); *Daggerheart SRD 2.0* (EN), r.18359 (nome), r.18388-18389 (statblock); *Daggerheart Core Book* (EN), r.21712 (nome).

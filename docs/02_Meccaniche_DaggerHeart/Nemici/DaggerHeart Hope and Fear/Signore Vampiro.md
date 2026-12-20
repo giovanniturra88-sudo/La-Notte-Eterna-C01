@@ -59,3 +59,5 @@ capacita_speciali:
   - name: "Ala Infernale (Evoluzione)"
     desc: "*- Evoluzione:* Quando il Signore Vampiro marca metà dei suoi PF, si trasforma nell'Ala Infernale: una creatura demoniaca a forma di pipistrello, imponente. Guadagna i tratti 'Su Ali Cremisi' e 'Bagno di Sangue' e sostituisce il suo attacco standard con 'Artigli' (Ravvicinata | 3d12+6 fisico)."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.8922 (ATK), r.8921 (Difficoltà), TOC r.5968; *Daggerheart SRD 2.0* (EN), r.20193 (ATK), r.20192 (Difficoltà).

@@ -35,3 +35,5 @@ capacita_speciali:
   - name: "Sguardo Acuto"
     desc: "*- Reazione:* Quando un PG entro distanza Ravvicinata effettua un Tiro Presenza, puoi marcare uno Stress per lanciare uno sguardo sulle conseguenze. Se il bersaglio fallisce, deve marcare 2 Stress e diventa Vulnerabile fino alla fine della scena o finché non riesce in un'azione sociale contro il Dignitario. Se il bersaglio ha successo, deve marcare uno Stress."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.20924 (nome), r.20933-20934 (statblock); *Daggerheart SRD 2.0* (EN), r.17176 (nome), r.17204-17205 (statblock); *Daggerheart Core Book* (EN), r.21314 (nome), r.21319-21320 (statblock).

@@ -43,3 +43,5 @@ capacita_speciali:
   - name: "Forma Irreale"
     desc: "*- Reazione:* Quando l'Abominio subisce danni, ridurli di 1d20. Se l'Abominio marca 1 o meno Punti Ferita da un attacco riuscito contro di esso, guadagni una Paura."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.22615 (nome), r.22620-22621 (statblock); *Daggerheart SRD 2.0* (EN), r.21396 (nome), r.21444-21445 (statblock); *Daggerheart Core Book* (EN), r.22965 (nome), r.23004-23005 (statblock).

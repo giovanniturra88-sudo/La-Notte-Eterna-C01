@@ -50,3 +50,5 @@ capacita_speciali:
   - name: "Sovraccarico"
     desc: "*- Reazione:* Conto alla Rovescia (Ciclo 2d6). Quando la Macchina diventa protagonista per la prima volta, attiva il conto alla rovescia. Si riduce ogni volta che la Macchina diventa protagonista. Quando scatta, posiziona un gettone su questa scheda mentre il crogiolo pettorale della Macchina si accende di fiamma magica. Per ogni gettoni su questa scheda, la Macchina guadagna un bonus di +1 alla Difficoltà e ai tiri d'attacco, e il suo attacco standard infligge 1d12 danni aggiuntivi. Rimuovi un gettone quando la Macchina subisce danni Gravi."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.9490 (ATK), r.9489 (Difficoltà), TOC r.5986; *Daggerheart SRD 2.0* (EN), r.21114 (ATK), r.21113 (Difficoltà).

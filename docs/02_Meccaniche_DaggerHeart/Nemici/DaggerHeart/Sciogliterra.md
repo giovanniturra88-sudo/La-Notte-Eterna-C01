@@ -45,3 +45,5 @@ capacita_speciali:
   - name: "Bagnata d'Acido"
     desc: "*- Reazione:* Quando lo Scavatore subisce danni Gravi, tutte le creature a distanza Ravvicinata vengono bagnate con il suo sangue acido, subendo 1d10 danni fisici. Questo getto copre il terreno a distanza Prossima con sangue, e tutte le creature diverse dallo Scavatore che vi si muovono subiscono 1d6 danni fisici."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.20299 (nome), r.20304-20305 (statblock); *Daggerheart SRD 2.0* (EN), r.14938 (nome), r.14951-14952 (statblock); *Daggerheart Core Book* (EN), r.19953 (nome), r.19966-19967 (statblock).

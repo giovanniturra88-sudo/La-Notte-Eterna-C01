@@ -43,3 +43,5 @@ tratti:
   - name: "Ingollare"
     desc: "*- Reazione:* Quando un PG si muove a distanza Ravvicinata, puoi spendere una Paura per effettuare un tiro d'attacco contro di lui. In caso di attacco riuscito, il bersaglio subisce 3d6 danni fisici e diventa *Ingoiato*. Mentre è *Ingoiato*, il bersaglio è *Trattenuto* e subisce 3d6 danni fisici quando il Seduttore diventa protagonista. Il Seduttore sputa tutte le creature *Ingoiate* quando subisce danni Maggiori o Gravi."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.8570 (ATK), r.8569 (Difficoltà), TOC r.5955; *Daggerheart SRD 2.0* (EN), r.19704 (ATK), r.19703 (Difficoltà).

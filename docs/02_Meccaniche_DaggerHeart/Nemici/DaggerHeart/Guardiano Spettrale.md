@@ -39,3 +39,5 @@ capacita_speciali:
   - name: "Lama della Tomba"
     desc: "*- Azione:* Spendere una Paura per effettuare un attacco contro un bersaglio entro distanza Prossima. In caso di successo, infliggi 2d10+6 danni fisici e il bersaglio deve marcare uno Stress."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.21359 (nome), r.21373-21374 (statblock); *Daggerheart SRD 2.0* (EN), r.18576 (nome), r.18604-18605 (statblock); *Daggerheart Core Book* (EN), r.21926 (nome), r.21932-21933 (statblock).

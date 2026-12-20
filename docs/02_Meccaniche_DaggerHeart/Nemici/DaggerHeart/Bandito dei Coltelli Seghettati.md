@@ -38,3 +38,5 @@ tratti:
   - name: "Dal Di Sopra"
     desc: "*- Passiva:* Quando il Bandito ha successo con un attacco standard dall'alto su una vittima, infligge 1d10+1 danni fisici invece dei danni standard."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.19402 (nome), r.19409-19410 (statblock); *Daggerheart SRD 2.0* (EN), r.15581 (nome), r.15586-15587 (statblock); *Daggerheart Core Book* (EN), r.20311 (nome), r.20316-20317 (statblock).

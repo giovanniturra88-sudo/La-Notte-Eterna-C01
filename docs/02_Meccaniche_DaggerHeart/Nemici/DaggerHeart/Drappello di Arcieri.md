@@ -40,3 +40,5 @@ capacita_speciali:
   - name: "Fuoco Soppressivo"
     desc: "*- Azione:* Marcare uno Stress per scegliere un punto a distanza Lontana. Fino al prossimo tiro con Stress, una creatura che si muove a distanza Ravvicinata di quel punto deve effettuare un Tiro Reazione di Agilità. In caso di fallimento, subisce 2d6+3 danni fisici. In caso di successo, subisce metà danno."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.20945 (nome), r.20950-20951 (statblock); *Daggerheart SRD 2.0* (EN), r.16918 (nome), r.16931-16932 (statblock); *Daggerheart Core Book* (EN), r.21123 (nome), r.21135-21136 (statblock).

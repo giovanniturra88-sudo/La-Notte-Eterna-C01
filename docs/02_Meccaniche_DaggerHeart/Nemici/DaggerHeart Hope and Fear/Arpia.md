@@ -41,3 +41,5 @@ capacita_speciali:
   - name: "Attacco in Tuffo"
     desc: "*- Azione:* Marcare uno Stress per far muovere l'Arpia in linea retta verso un punto entro distanza Lontana ed effettuare un attacco contro un bersaglio lungo il suo percorso. In caso di successo, l'Arpia infligge 3d6 danni fisici."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.6277 (ATK), r.6276 (Difficoltà), TOC r.5872; *Daggerheart SRD 2.0* (EN), r.15523 (ATK), r.15522 (Difficoltà).

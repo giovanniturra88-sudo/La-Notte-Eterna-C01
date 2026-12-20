@@ -48,3 +48,5 @@ capacita_speciali:
   - name: "Spettacolo Brutale"
     desc: "*- Reazione:* Quando l'Alebrujo infligge danni Gravi, puoi spendere una Paura per costringere tutti i bersagli entro distanza Ravvicinata a marcare uno Stress."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.7571 (ATK), r.7570 (Difficoltà), TOC r.5919; *Daggerheart SRD 2.0* (EN), r.18056 (ATK), r.18055 (Difficoltà).

@@ -39,3 +39,5 @@ capacita_speciali:
   - name: "Marea Alta"
     desc: "*- Reazione:* Quando l'Elementale effettua un attacco standard riuscito, puoi marcare uno Stress per spingere il bersaglio indietro a distanza Ravvicinata."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.21794-21795 (nome), r.21800-21801 (statblock); *Daggerheart SRD 2.0* (EN), r.19592 (nome), r.19597-19598 (statblock); *Daggerheart Core Book* (EN), r.22293 (nome), r.22327-22328 (statblock).

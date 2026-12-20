@@ -12,3 +12,5 @@ Effettua un **Tiro Incantesimo** contro un bersaglio entro distanza Ravvicinata.
 Il bersaglio e qualsiasi cosa all'interno dell'area è _Silenziato_ fino a quando il GM spende una Paura nel proprio turno per rimuovere questa condizione, tu puoi lanciare di nuovo [[Silenzio]] o subisci un danno Maggiore. Mentre è _Silenziato_, non può produrre rumore e non può lanciare magie.
 
 ![[HUSH.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.32125,32127-32143; *Daggerheart SRD 2.0* (EN), r.29329; *Daggerheart Core Book* (EN), r.32669.

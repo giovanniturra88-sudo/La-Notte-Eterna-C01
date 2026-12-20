@@ -42,3 +42,5 @@ capacita_speciali:
   - name: "Strappa e Strazia"
     desc: "*- Reazione:* Quando lo Zombie effettua un attacco standard riuscito, puoi Marcare uno Stress per rendere temporaneamente Trattenuto il bersaglio e costringerlo a marcare 2 Stress."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.20525 (nome), r.20531-20532 (statblock); *Daggerheart SRD 2.0* (EN), r.16814 (nome), r.16819-16820 (statblock); *Daggerheart Core Book* (EN), r.21010 (nome), r.21022-21023 (statblock).

@@ -54,3 +54,5 @@ capacita_speciali:
   - name: "Impeto"
     desc: "*- Reazione:* Quando il Drago effettua un attacco riuscito contro un PG, guadagni una Paura."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.21721 (nome), r.21728-21729 (statblock); *Daggerheart SRD 2.0* (EN), r.20394 (nome), r.20411-20412 (statblock); *Daggerheart Core Book* (EN), r.22619 (nome), r.22626-22627 (statblock).

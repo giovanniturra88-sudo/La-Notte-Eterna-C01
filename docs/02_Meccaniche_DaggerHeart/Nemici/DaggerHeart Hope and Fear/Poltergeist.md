@@ -42,3 +42,5 @@ capacita_speciali:
   - name: "Tempesta Spettrale"
     desc: "*- Azione:* Spendere una Paura per far trascinare al Poltergeist tutti gli oggetti non magici non indossati entro distanza Prossima in un vortice violento. Ogni bersaglio in quell'area deve effettuare un Tiro Reazione di Agilità. I bersagli che falliscono subiscono 1d12+2 danni fisici. I bersagli che riescono subiscono la metà dei danni."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.6447 (ATK), r.6446 (Difficoltà), TOC r.5880; *Daggerheart SRD 2.0* (EN), r.16146 (ATK), r.16145 (Difficoltà).

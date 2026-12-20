@@ -50,3 +50,5 @@ capacita_speciali:
   - name: "Cacciatore di Trofei"
     desc: "*- Reazione:* Quando il Titano sconfigge un PG, il Titano si impossessa del bene più prezioso del PG come trofeo."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.8475 (ATK), r.8474 (Difficoltà), TOC r.5952; *Daggerheart SRD 2.0* (EN), r.19505 (ATK), r.19504 (Difficoltà).

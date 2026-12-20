@@ -41,3 +41,5 @@ capacita_speciali:
   - name: "Covata"
     desc: "*- Reazione:* Quando il Wyvern effettua un attacco riuscito contro un PG, puoi spendere una Paura per far sì che il Wyvern renda il bersaglio Trattenuto nei suoi artigli finché il PG non supera un tiro Forza (18) o il Wyvern subisce danni Maggiori o superiori. Mentre è Trattenuto in questo modo, il PG ha svantaggio sui tiri d'attacco."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.8976 (ATK), r.8975 (Difficoltà), TOC r.5972; *Daggerheart SRD 2.0* (EN), r.20409 (ATK), r.20408 (Difficoltà).

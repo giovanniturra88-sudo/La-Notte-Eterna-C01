@@ -41,3 +41,5 @@ tratti:
   - name: "Tossina del Sonno"
     desc: "*- Reazione:* Quando la Lamia effettua un attacco standard riuscito contro un PG, puoi spendere una Paura per renderlo *Vulnerabile* finché non supera un Tiro Istinto (19)."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.8508 (ATK), r.8507 (Difficoltà), TOC r.5954; *Daggerheart SRD 2.0* (EN), r.19679 (ATK), r.19678 (Difficoltà).

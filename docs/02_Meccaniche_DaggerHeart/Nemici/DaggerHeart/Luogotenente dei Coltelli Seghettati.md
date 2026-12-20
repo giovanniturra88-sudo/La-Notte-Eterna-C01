@@ -44,3 +44,5 @@ capacita_speciali:
   - name: "Slancio"
     desc: "*- Reazione:* Quando il Tenente effettua un attacco riuscito contro un PG, guadagni una Paura."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.19453-19454 (nome), r.19460-19461 (statblock); *Daggerheart SRD 2.0* (EN), r.15631 (nome), r.15646-15647 (statblock); *Daggerheart Core Book* (EN), r.20365 (nome), r.20389-20390 (statblock).

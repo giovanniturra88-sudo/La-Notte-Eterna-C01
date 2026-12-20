@@ -38,3 +38,5 @@ capacita_speciali:
   - name: "Attacco di Gruppo"
     desc: "*- Azione:* Spendere una Paura per scegliere un bersaglio e rendere protagonisti tutti i Ratti Giganti a distanza Ravvicinata. Quei Seguaci si muovono a distanza Ravvicinata del bersaglio ed effettuano un solo tiro d'attacco condiviso. In caso di successo, infliggono 1 danno fisico ciascuno. Combina i danni."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.20199 (nome), r.20204-20205 (statblock); *Daggerheart SRD 2.0* (EN), r.15337 (nome), r.15342-15343 (statblock); *Daggerheart Core Book* (EN), r.20146 (nome), r.20151-20152 (statblock).

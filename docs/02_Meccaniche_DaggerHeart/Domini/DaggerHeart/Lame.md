@@ -7,7 +7,7 @@ Titolo Inglese: Blade
 
 Le **Lame** sono il dominio della **maestria delle armi**. Che sia con acciaio, arco o forse un'arma più specializzata, chi segue questa via possiede l'abilità di recidere brevemente le vite altrui. Chi impugna le Lame si dedica ad ottenere un potere inesorabile sulla morte. Il dominio delle Lame può essere utilizzato dalle classi [[Guardiano]], [[Guerriero]] e [[Assassin]].
 
-> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «DOMINIO DELLE LAME» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.31750-31995); per la classe [[Assassin]]: *Daggerheart: Hope & Fear* (EN), «DOMAINS — Blade and Midnight» (`GdR_txt/DaggerHeart/Daggerheart_Hope_and_Fear_Interactive_Book.txt`, r.306); elenco e livelli delle 21 carte verificati su `02_Meccaniche_DaggerHeart/Abilità/DaggerHeart/`.
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «DOMINIO DELLE LAME» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.31750-31995); per la classe [[Assassin]]: *Daggerheart: Hope & Fear* (EN), «DOMAINS — Blade and Midnight» (`GdR_txt/DaggerHeart/Daggerheart_Hope_and_Fear_Interactive_Book.txt`, r.306); elenco e livelli delle 21 carte verificati su `02_Meccaniche_DaggerHeart/Abilità/DaggerHeart/`. Nome del dominio «Lame»: indice r.35959; i titoli delle singole carte restano quelli ufficiali (es. «Padronanza della Lama», r.31919).
 
 ### CARTE DEL DOMINIO
 

@@ -44,3 +44,5 @@ capacita_speciali:
   - name: "Sanguisugamento"
     desc: "*- Azione:* Marcare uno Stress per far sì che la Sanguisuga delle Viscere beva sangue da un bersaglio Trattenuto entro distanza Ravvicinata. Il bersaglio marca un PF, e la Sanguisuga delle Viscere rimuove un PF."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.8987 (ATK), r.8986 (Difficoltà), TOC r.5970; *Daggerheart SRD 2.0* (EN), r.20349 (ATK), r.20348 (Difficoltà).

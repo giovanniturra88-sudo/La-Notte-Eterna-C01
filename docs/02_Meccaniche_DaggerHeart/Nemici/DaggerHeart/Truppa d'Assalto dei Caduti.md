@@ -40,3 +40,5 @@ capacita_speciali:
   - name: "Attacco di Gruppo"
     desc: "*- Azione:* Spendere una Paura per scegliere un bersaglio e rendere protagonisti tutti i Fanali di Shock Caduti a distanza Ravvicinata. Quei Seguaci si muovono a distanza Ravvicinata del bersaglio ed effettuano un colpo condiviso. In caso di successo, infliggono 12 danni fisici ciascuno. Combina i danni."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.22306 (nome), r.22312-22313 (statblock); *Daggerheart SRD 2.0* (EN), r.20829 (nome), r.20901-20902 (statblock); *Daggerheart Core Book* (EN), r.22708 (nome), r.22713-22714 (statblock).

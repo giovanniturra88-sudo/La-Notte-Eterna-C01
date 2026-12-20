@@ -18,3 +18,5 @@ punteggio_armatura: 8
 ### TRATTO DELL'ARMATURA
 
 **_Difficoltosa:_** -1 a tutti i Tratti del personaggio e all'Evasione
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.11166-11180; *Daggerheart Core Book* (EN), r.11476.

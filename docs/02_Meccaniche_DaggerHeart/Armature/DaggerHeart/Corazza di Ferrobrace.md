@@ -18,3 +18,5 @@ punteggio_armatura: 6
 ### TRATTO DELL'ARMATURA
 
 **_Ustionante:_** Quando un avversario ti attacca in mischia, marca un punto di Stress.
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.11130-11137; *Daggerheart Core Book* (EN), r.11449.

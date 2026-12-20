@@ -17,3 +17,5 @@ Titolo Inglese: Midas Scythe
 
 **_Avido:_** Spendi una manciata d'oro per ottenere un bonus di +1 alla tua Competenza in un lancio di danno.
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.9661-9672; *Daggerheart Core Book* (EN), r.10128.

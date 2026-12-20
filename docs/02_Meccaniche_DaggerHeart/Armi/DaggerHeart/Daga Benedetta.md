@@ -17,3 +17,5 @@ Titolo Inglese: Blessed Anlace
 
 **_Guaritore:_** Durante il riposo, elimina automaticamente un punto ferita.
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.9034-9044; *Daggerheart Core Book* (EN), r.9483-9484.

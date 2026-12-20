@@ -38,3 +38,5 @@ tratti:
   - name: "Tattiche Adattive"
     desc: "*- Passiva: Riserva.* Quando il Mechanorb fallisce un tiro d'attacco, aggiungi un gettone alla Riserva del Mechanorb. Tutti i Mechanorb nella scena guadagnano un bonus ai tiri d'attacco pari al numero di gettoni nella Riserva del Mechanorb. Rimuovi tutti i gettoni quando un qualsiasi Mechanorb subisce danni Gravi o viene sconfitto."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.6359 (ATK), r.6358 (Difficoltà), TOC r.5875; *Daggerheart SRD 2.0* (EN), r.15766 (ATK), r.15765 (Difficoltà).

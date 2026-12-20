@@ -44,3 +44,5 @@ capacita_speciali:
   - name: "Veleno Darkweave"
     desc: "*- Reazione:* Quando il Rastrellatore effettua un attacco riuscito, puoi marcare uno Stress per *Esaurire* il bersaglio finché non riesce su un Tiro Forza (9). Mentre è *Esaurito*, il bersaglio deve marcare uno Stress ogni volta che effettua un tiro di azione."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.6119 (ATK), r.6118 (Difficoltà), TOC r.5865; *Daggerheart SRD 2.0* (EN), r.15171 (ATK), r.15170 (Difficoltà).

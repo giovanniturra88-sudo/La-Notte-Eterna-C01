@@ -44,3 +44,5 @@ capacita_speciali:
   - name: "Carica del Toro"
     desc: "*- Azione:* Marcare uno Stress per scegliere un bersaglio entro distanza Ravvicinata. Il Triceratopo si muove a distanza Ravvicinata con il bersaglio ed effettua un attacco. In caso di successo, infliggi 3d10 danni fisici diretti."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.7974 (ATK), r.7973 (Difficoltà), TOC r.5935; *Daggerheart SRD 2.0* (EN), r.18743 (ATK), r.18742 (Difficoltà).

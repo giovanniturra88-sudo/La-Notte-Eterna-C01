@@ -48,3 +48,5 @@ capacita_speciali:
   - name: "Sfera di Protezione"
     desc: "*- Reazione:* Quando il Mago da Battaglia subisce danni da un attacco a distanza Ravvicinata, infligge 2d6 danni magici all'attaccante. Questa reazione non può essere usata di nuovo fino a quando il Mago da Battaglia non la rinfresca con l'azione Rinfresca Sfera di Protezione."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.21158 (nome), r.21173-21174 (statblock); *Daggerheart SRD 2.0* (EN), r.18810 (nome), r.18825-18826 (statblock); *Daggerheart Core Book* (EN), r.21997 (nome), r.22003-22004 (statblock).

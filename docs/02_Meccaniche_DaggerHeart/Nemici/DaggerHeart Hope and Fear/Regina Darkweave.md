@@ -50,3 +50,5 @@ capacita_speciali:
   - name: "Terrificante"
     desc: "*- Reazione:* Quando un PG fallisce un tiro d'attacco contro la Regina, guadagni una Paura."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.6147 (ATK), r.6146 (Difficoltà), TOC r.5866; *Daggerheart SRD 2.0* (EN), r.15199 (ATK), r.15198 (Difficoltà).

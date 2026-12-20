@@ -53,3 +53,5 @@ capacita_speciali:
   - name: "Spaventoso"
     desc: "*- Reazione:* Quando un PG fallisce un attacco contro Berzug, guadagni una Paura."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.9345 (ATK), r.9344 (Difficoltà), TOC r.5983; *Daggerheart SRD 2.0* (EN), r.20789 (ATK), r.20788 (Difficoltà).

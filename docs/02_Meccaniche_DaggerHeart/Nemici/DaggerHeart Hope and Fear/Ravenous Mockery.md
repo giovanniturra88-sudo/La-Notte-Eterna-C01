@@ -43,3 +43,5 @@ tratti:
   - name: "Mai Solo Uno"
     desc: "*- Azione:* Spendere una Paura per rivelare che un altro oggetto sul campo di battaglia è sempre stata una Derisione Vorace, poi renderlo immediatamente protagonista."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.7821 (ATK), r.7820 (Difficoltà), TOC r.5929; *Daggerheart SRD 2.0* (EN), r.18441 (ATK), r.18440 (Difficoltà).

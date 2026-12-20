@@ -50,3 +50,5 @@ capacita_speciali:
   - name: "Tuono"
     desc: "*- Azione:* Spendere una Paura per bersagliare fino a tre PG davanti al Titano entro distanza Ravvicinata. Ogni bersaglio marca uno Stress e diventa *Vulnerabile* finché non tira con Speranza."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.8833 (ATK), r.8832 (Difficoltà), TOC r.5965; *Daggerheart SRD 2.0* (EN), r.20050 (ATK), r.20049 (Difficoltà).

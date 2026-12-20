@@ -53,3 +53,5 @@ capacita_speciali:
   - name: "Rigenerazione"
     desc: "*- Azione:* Fino a tre volte per scena, spendere un numero qualsiasi di Paura per rimuovere un numero uguale di PF."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.10007 (ATK), r.10006 (Difficoltà), TOC r.6002; *Daggerheart SRD 2.0* (EN), r.21939 (ATK), r.21938 (Difficoltà).

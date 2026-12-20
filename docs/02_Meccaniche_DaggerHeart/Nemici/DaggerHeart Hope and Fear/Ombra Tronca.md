@@ -42,3 +42,5 @@ capacita_speciali:
   - name: "Attacco di Gruppo"
     desc: "*- Azione:* Spendere una Paura per scegliere un bersaglio e rendere protagonisti tutte le Ombre Tronche entro distanza Ravvicinata di esso. Quei Seguaci si muovono a distanza Ravvicinata del bersaglio ed effettuano un tiro d'attacco condiviso. In caso di successo, infliggono 10 danni magici ciascuno. Combina questi danni."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.9806 (ATK), r.9805 (Difficoltà), TOC r.5996; *Daggerheart SRD 2.0* (EN), r.21605 (ATK), r.21604 (Difficoltà).

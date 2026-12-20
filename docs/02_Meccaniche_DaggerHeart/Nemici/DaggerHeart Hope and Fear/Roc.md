@@ -50,3 +50,5 @@ capacita_speciali:
   - name: "Guardiano del Nido (Evoluzione)"
     desc: "*- Evoluzione:* Quando le uova del Roc sono minacciate, guadagna i tratti 'Sdegnato' e 'Aura Elettificante'."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.8662 (ATK), r.8661 (Difficoltà), TOC r.5961; *Daggerheart SRD 2.0* (EN), r.19885 (ATK), r.19884 (Difficoltà).

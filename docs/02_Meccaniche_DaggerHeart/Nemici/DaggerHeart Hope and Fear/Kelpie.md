@@ -45,3 +45,5 @@ capacita_speciali:
   - name: "Incanta"
     desc: "*- Azione:* Spendere una Paura per far *Affascinare* al Kelpie un PG entro distanza Ravvicinata. Il PG deve superare un Tiro Reazione di Istinto o diventare *Affascinato* finché non subisce danni. Mentre è *Affascinato*, il PG percepisce il Kelpie come un amico fidato o un alleato e farà ciò che il Kelpie dice, a meno che non contraddica le morali più profondamente radicate del PG."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.6296 (ATK), r.6295 (Difficoltà), TOC r.5873; *Daggerheart SRD 2.0* (EN), r.15682 (ATK), r.15681 (Difficoltà).

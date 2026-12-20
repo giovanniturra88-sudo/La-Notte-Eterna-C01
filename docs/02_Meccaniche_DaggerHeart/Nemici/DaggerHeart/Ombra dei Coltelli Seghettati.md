@@ -39,3 +39,5 @@ capacita_speciali:
   - name: "Coperto"
     desc: "*- Azione:* Diventa Nascosto fino alla fine del prossimo attacco dell'Ombra. Gli attacchi effettuati mentre è Nascosto grazie a questa caratteristica hanno vantaggio."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.19485 (nome), r.19500-19501 (statblock); *Daggerheart SRD 2.0* (EN), r.15661 (nome), r.15667-15668 (statblock); *Daggerheart Core Book* (EN), r.20408 (nome), r.20421-20422 (statblock).

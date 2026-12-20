@@ -53,3 +53,5 @@ capacita_speciali:
   - name: "Tocco Avvizzente"
     desc: "*- Azione:* Spendere una Paura per far accarezzare all'Annunciatore il volto di un PG *Trattenuto* entro distanza Ravvicinata. Il bersaglio marca 2 Stress e o perde una Speranza o marca 1d4 PF."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.9666 (ATK), r.9665 (Difficoltà), TOC r.5991; *Daggerheart SRD 2.0* (EN), r.21250 (ATK), r.21249 (Difficoltà).

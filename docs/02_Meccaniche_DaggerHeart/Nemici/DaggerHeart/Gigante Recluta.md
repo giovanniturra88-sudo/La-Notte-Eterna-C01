@@ -37,3 +37,5 @@ capacita_speciali:
   - name: "Attacco di Gruppo"
     desc: "*- Azione:* Spendere una Paura per scegliere un bersaglio e rendere protagonisti tutti i Recluti Giganti a distanza Ravvicinata. Quei Seguaci si muovono a distanza Ravvicinata del bersaglio ed effettuano un solo tiro d'attacco condiviso. In caso di successo, infliggono 5 danni fisici ciascuno. Combina i danni."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.21014 (nome), r.21020-21021 (statblock); *Daggerheart SRD 2.0* (EN), r.17917 (nome), r.17922-17923 (statblock); *Daggerheart Core Book* (EN), r.21466 (nome), r.21515-21516 (statblock).

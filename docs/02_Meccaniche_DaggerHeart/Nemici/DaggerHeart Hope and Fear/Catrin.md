@@ -42,3 +42,5 @@ capacita_speciali:
   - name: "Fallimento Costoso"
     desc: "*- Reazione:* Quando un PG entro distanza Ravvicinata fallisce un tiro di azione, puoi marcare uno Stress per far rubare alla Catrin, con spudoratezza, un pugno d'oro al PG."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.8102 (ATK), r.8101 (Difficoltà), TOC r.5942; *Daggerheart SRD 2.0* (EN), r.18985 (ATK), r.18984 (Difficoltà).

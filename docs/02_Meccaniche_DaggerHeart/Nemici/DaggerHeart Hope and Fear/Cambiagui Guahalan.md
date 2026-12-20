@@ -40,3 +40,5 @@ tratti:
   - name: "Attacco del Branco"
     desc: "*- Azione:* Marcare uno Stress per effettuare un attacco standard. In caso di successo, l'attacco guadagna un bonus ai danni pari al numero di altri Cambiagui entro distanza Prossima del bersaglio."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.7574 (ATK), r.7573 (Difficoltà), TOC r.5921; *Daggerheart SRD 2.0* (EN), r.18081 (ATK), r.18080 (Difficoltà).

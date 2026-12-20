@@ -15,3 +15,5 @@ Quando non hai avversari entro distanza di Mischia, fai un **Tiro Incantesimo (1
 Fai un **Tiro Incantesimo**. Se c'è qualcosa di nascosto magicamente entro distanza Ravvicinata, viene rivelato.
 
 ![[BOOK OF VAGRAS.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.31108,31110-31111,31113-31133; *Daggerheart SRD 2.0* (EN), r.28501; *Daggerheart Core Book* (EN), r.31936.

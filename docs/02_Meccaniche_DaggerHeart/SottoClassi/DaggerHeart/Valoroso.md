@@ -15,7 +15,7 @@ Titolo Inglese: Stalwart
 *Sottoclasse della classe:* [[Guardiano]]
 *Tratto da Incantatore:* **Nessuno (No Spellcast)**
 
-> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «GUARDIANO — VALOROSO» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.3152-3218) e carta *Carte Stampabili 1.1* (ITA) «VALOROSO» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Carte Stampabili 1.1.txt`, r.191-216).
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «GUARDIANO — VALOROSO» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.3152-3218) e carta *Carte Stampabili 1.1* (ITA) «VALOROSO» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Carte Stampabili 1.1.txt`, r.191-216). Per «Compagni d'Arme» prevale l'**SRD 2.0** (r.1733: «Very Close range» → **distanza Prossima**); il Manuale ITA r.3180 e le Carte r.207 recano «Ravvicinata» (refuso ITA).
 
 ## Descrizione e Focus
 Assorbire colpi colossali, resistere alle ferite più letali e bloccare i nemici.
@@ -32,7 +32,7 @@ Quando subisci danni fisici, puoi marcare una Casella Armatura aggiuntiva per ri
 Guadagni un bonus permanente di +2 alle tue soglie di danno (cumulativo con Saldo).
 
 **Compagni d'Arme (Partners-in-Arms):**
-Quando un alleato entro distanza Ravvicinata subisce danni, puoi marcare una tua Casella Armatura per ridurre la gravità del danno subito dall'alleato di una soglia.
+Quando un alleato entro distanza Prossima subisce danni, puoi marcare una tua Casella Armatura per ridurre la gravità del danno subito dall'alleato di una soglia.
 
 ## Caratteristica di Maestria (Mastery)
 **Imperturbabile (Undaunted):**

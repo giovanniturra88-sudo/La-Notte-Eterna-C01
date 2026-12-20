@@ -39,3 +39,5 @@ capacita_speciali:
   - name: "Colpo Zoppicante"
     desc: "*- Azione:* Marcare uno Stress per effettuare un attacco contro un bersaglio a distanza Ravvicinata. In caso di successo, infliggi 3d4+10 danni fisici diretti e rendi il bersaglio Vulnerabile fino a quando non elimina almeno 1 PF."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.19824 (nome), r.19858-19859 (statblock); *Daggerheart SRD 2.0* (EN), r.15277 (nome), r.15290-15291 (statblock); *Daggerheart Core Book* (EN), r.20126 (nome), r.20132-20133 (statblock).

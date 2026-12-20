@@ -18,3 +18,5 @@ punteggio_armatura: 5
 ### TRATTO DELL'ARMATURA
 
 **_Speranza:_** Quando saresti dovuto spendere una Speranza, puoi invece marcare una Casella Armatura.
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.10952-10959; *Daggerheart Core Book* (EN), r.11275.

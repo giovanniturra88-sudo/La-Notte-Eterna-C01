@@ -48,3 +48,5 @@ capacita_speciali:
   - name: "Straziatore di Carne"
     desc: "*- Azione:* Marcare uno Stress per effettuare un attacco contro un bersaglio entro distanza Ravvicinata. In caso di successo, infliggi 1d12+2 danni fisici diretti."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.6671 (ATK), r.6670 (Difficoltà), TOC r.5887; *Daggerheart SRD 2.0* (EN), r.16342 (ATK), r.16341 (Difficoltà).

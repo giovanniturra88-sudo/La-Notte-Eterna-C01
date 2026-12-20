@@ -44,3 +44,5 @@ capacita_speciali:
   - name: "Infestazione Persistente"
     desc: "*- Reazione: Conto alla Rovescia (1d6).* Quando il Fantasma viene sconfitto, puoi spendere una Paura per attivare il conto alla rovescia. Si riduce quando un PG tira con Paura. Quando scatta, rimuovi i PF del Fantasma e renderlo immediatamente protagonista."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.6489 (ATK), r.6488 (Difficoltà), TOC r.5879; *Daggerheart SRD 2.0* (EN), r.16089 (ATK), r.16088 (Difficoltà).

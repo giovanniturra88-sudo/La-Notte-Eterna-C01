@@ -17,3 +17,5 @@ Titolo Inglese: Urok Broadsword
 
 **_Letale:_** Quando infliggi un danno Grave, il bersaglio deve marcare un Punto Ferita aggiuntivo.
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.8118-8129; *Daggerheart Core Book* (EN), r.8544-8545.

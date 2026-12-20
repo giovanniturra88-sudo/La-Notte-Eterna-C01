@@ -18,3 +18,5 @@ punteggio_armatura: 6
 ### TRATTO DELL'ARMATURA
 
 **_Fisico:_** Non puoi marcare una Casella Armatura per ridurre i danni magici.
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.11050-11057; *Daggerheart Core Book* (EN), r.11364.

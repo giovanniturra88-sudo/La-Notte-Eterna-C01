@@ -10,3 +10,5 @@ Marca uno **Stress** per trasformarti in una creatura alimentata dalla paura. Me
 Prima di effettuare un tiro azione, devi spendere una **Speranza**. Se non puoi farlo, ritorni alla tua forma normale.
 
 ![[AVATAR OF TERROR.png]]
+
+> **Fonte:** *Daggerheart SRD 2.0* (EN), «DREAD DOMAIN» r.28823-29050 (carte aggiornate); *Daggerheart: Hope & Fear* (EN), r.18879-19178; terminologia ITA: *Daggerheart — Manuale Base 1.2* (ITA), «DISTANZE» r.6443-6488.

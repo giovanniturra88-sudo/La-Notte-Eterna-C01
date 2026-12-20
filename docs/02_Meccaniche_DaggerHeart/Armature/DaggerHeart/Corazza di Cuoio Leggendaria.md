@@ -14,3 +14,5 @@ punteggio_armatura: 6
 
 - **Soglie di Danno Base:** 13 / 36
 - **Punteggio di Armatura Base:** 6
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.11098-11104; *Daggerheart Core Book* (EN), r.11409.

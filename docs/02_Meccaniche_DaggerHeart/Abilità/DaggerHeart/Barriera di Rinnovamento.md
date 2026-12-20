@@ -10,3 +10,5 @@ Effettua un [[Tiro Incantesimo]] (15). Una volta per [[Riposo|riposo]] in caso d
 Quando ti muovi, la barriera ti segue.
 
 ![[REJUVENATION BARRIER.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.32913,32916-32926,32914-32915; *Daggerheart SRD 2.0* (EN), r.29842; *Daggerheart Core Book* (EN), r.33307.

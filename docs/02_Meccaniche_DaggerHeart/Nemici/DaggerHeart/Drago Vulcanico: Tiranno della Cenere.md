@@ -54,3 +54,5 @@ capacita_speciali:
   - name: "Scossone Apocalittico"
     desc: "*- Azione: Conto alla Rovescia (1d12):* Spendere una Paura per attivare. Si riduce quando un PG tira con Paura. Quando scatta, il Tiranno Cinereo si agita, causando danni ambientali (come un terremoto, una valanga o muri che crollano). Tutti i bersagli entro distanza Lontana devono effettuare un Tiro Reazione di Forza. I bersagli che falliscono subiscono 2d10+10 danni fisici e sono Trattenuti dalle macerie finché non si liberano con un successo nel Tiro Forza. I bersagli che hanno successo subiscono metà dei danni. Se il Tiranno Cinereo viene sconfitto mentre questo conto alla rovescia è attivo, attiva immediatamente il conto alla rovescia a causa del danno causato dalle sue ultime pulsazioni."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.22524-22525 (nome), r.22533-22534 (statblock); *Daggerheart SRD 2.0* (EN), r.21745-21746 (nome), r.21765-21766 (statblock); *Daggerheart Core Book* (EN), r.23160-23161 (nome), r.23167-23168 (statblock).

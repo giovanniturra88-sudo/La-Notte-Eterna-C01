@@ -18,3 +18,5 @@ punteggio_armatura: 4
 ### TRATTO DELL'ARMATURA
 
 **_Molto Pesante:_** -2 all'Evasione; -1 all'Agilità
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.10864-10870; *Daggerheart Core Book* (EN), r.11180.

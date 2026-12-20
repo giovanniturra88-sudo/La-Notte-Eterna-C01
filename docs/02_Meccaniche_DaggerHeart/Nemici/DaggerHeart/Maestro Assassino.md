@@ -45,3 +45,5 @@ capacita_speciali:
   - name: "Impeto"
     desc: "*- Reazione:* Quando l'Assassino effettua un attacco riuscito contro un PG, guadagni una Paura."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.20677 (nome), r.20688-20689 (statblock); *Daggerheart SRD 2.0* (EN), r.16920 (nome), r.16993-16994 (statblock); *Daggerheart Core Book* (EN), r.21194 (nome), r.21200-21201 (statblock).

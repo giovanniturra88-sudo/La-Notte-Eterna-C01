@@ -17,3 +17,5 @@ Titolo Inglese: Floating Bladeshards
 
 **_Potenti:_** Quando colpisci con un attacco, tira un dado del danno aggiuntivo e scarta il risultato più basso.
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.9755-9767; *Daggerheart Core Book* (EN), r.10141-10142.

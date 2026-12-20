@@ -40,3 +40,5 @@ tratti:
   - name: "Piacere e Dolore"
     desc: "*- Reazione:* Quando un PG entro distanza Ravvicinata del Prete guadagna una Speranza o marca PF, tira un d8. Su un risultato di 8, il Prete apre un portale alla sua dimensione originale e fugge lì con il membro del gruppo più vicino. Guadagni 1d6 Paura. Il portale rimane aperto finché il Prete non viene sconfitto o reso protagonista di nuovo."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.8659 (ATK), r.8658 (Difficoltà), TOC r.5958; *Daggerheart SRD 2.0* (EN), r.19827 (ATK), r.19826 (Difficoltà).

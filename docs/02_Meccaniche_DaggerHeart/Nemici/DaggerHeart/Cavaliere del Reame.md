@@ -45,3 +45,5 @@ capacita_speciali:
   - name: "Per la Corona!"
     desc: "*- Azione:* Marcare uno Stress per rendere protagonisti 1d4+1 alleati. Gli attacchi che effettuano mentre sono protagonisti in questo modo infliggono danni ridotti alla metà."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.20752 (nome), r.20758-20759 (statblock); *Daggerheart SRD 2.0* (EN), r.18258 (nome), r.18263-18264 (statblock); *Daggerheart Core Book* (EN), r.21652 (nome).

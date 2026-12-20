@@ -51,3 +51,5 @@ capacita_speciali:
   - name: "Rabbia Eruzione (Cambio di Fase)"
     desc: "*- Reazione:* Quando il Predatore di Ossidiana marca l'ultimo PF, sostituiscilo con gli Scogli Fusi e renderlo immediatamente protagonista."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.22429-22430 (nome), r.22446-22447 (statblock); *Daggerheart SRD 2.0* (EN), r.21706-21707 (nome), r.21713-21714 (statblock); *Daggerheart Core Book* (EN), r.23066-23067 (nome), r.23084-23085 (statblock).

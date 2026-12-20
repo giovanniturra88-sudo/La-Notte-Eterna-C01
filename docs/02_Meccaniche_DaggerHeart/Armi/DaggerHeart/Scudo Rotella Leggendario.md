@@ -17,3 +17,5 @@ Titolo Inglese: Legendary Round Shield
 
 **_Protettore:_** +4 al Punteggio di Armatura
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.10700-10711; *Daggerheart Core Book* (EN), r.11004-11005.

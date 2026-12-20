@@ -44,3 +44,5 @@ capacita_speciali:
   - name: "Fascinoso"
     desc: "*- Azione:* Spendere una Paura per far sì che i Fuochi Fatui traccino scie di luce a spirale attraverso l'aria, lasciando immagini residue che invitano a essere decifrate. Ogni PG entro distanza Lontana deve superare un Tiro Reazione di Istinto (13) o marcare uno Stress e muoversi fino a distanza Ravvicinata verso i Fuochi Fatui."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.6795 (ATK), r.6794 (Difficoltà), TOC r.5893; *Daggerheart SRD 2.0* (EN), r.16751 (ATK), r.16750 (Difficoltà).

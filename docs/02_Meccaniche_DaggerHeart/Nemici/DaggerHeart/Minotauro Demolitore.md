@@ -42,3 +42,5 @@ capacita_speciali:
   - name: "Sanguinamento"
     desc: "*- Azione:* Effettua un attacco contro un bersaglio a distanza Prossima, muovendo il Minotauro a distanza Ravvicinata. In caso di successo, infligge 2d8 danni fisici diretti."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.21241 (nome), r.21247-21248 (statblock); *Daggerheart SRD 2.0* (EN), r.18409 (nome), r.18414-18415 (statblock); *Daggerheart Core Book* (EN), r.21762 (nome).

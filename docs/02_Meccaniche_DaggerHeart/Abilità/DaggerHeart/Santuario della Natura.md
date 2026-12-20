@@ -16,3 +16,5 @@ Quando ottieni un successo critico su un Tiro Incantesimo per una magia di domin
 Quando fai un riposo lungo, rimuovi tutti i gettoni non spesi.
 
 ![[FANE OF THE WILDS.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.32784,32820-32833,32928-32929; *Daggerheart SRD 2.0* (EN), r.29749; *Daggerheart Core Book* (EN), r.33178.

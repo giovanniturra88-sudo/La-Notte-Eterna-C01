@@ -37,3 +37,5 @@ capacita_speciali:
   - name: "Scossa Paralizzante"
     desc: "*- Azione:* Marcare uno Stress per effettuare un attacco standard contro tutti i bersagli entro distanza Prossima. Guadagni una Paura per ogni bersaglio che marca PF."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.20574 (nome), r.20588-20589 (statblock); *Daggerheart SRD 2.0* (EN), r.17424 (nome), r.17436-17437 (statblock); *Daggerheart Core Book* (EN), r.21389 (nome), r.21419-21420 (statblock).

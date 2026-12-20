@@ -44,3 +44,5 @@ capacita_speciali:
   - name: "Assalto Aurale"
     desc: "*- Azione:* Il Coro sfoga la sua energia divina accumulata in un'unica scarica, rimuovendo tutti i gettoni da questo statblock. Infliggi 1d12 danni magici diretti a ogni nemico entro distanza Ravvicinata per ogni gettoni rimosso."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.9559 (ATK), r.9558 (Difficoltà), TOC r.5989; *Daggerheart SRD 2.0* (EN), r.21176 (ATK), r.21175 (Difficoltà).

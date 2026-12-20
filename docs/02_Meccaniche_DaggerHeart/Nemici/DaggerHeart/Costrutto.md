@@ -46,3 +46,5 @@ capacita_speciali:
   - name: "Terremoto della Morte"
     desc: "*- Reazione:* Quando il Costrutto marca l'ultimo PF, la magia che lo alimenta si rompe in un'esplosione di forza. Effettua un attacco con vantaggio contro tutti i bersagli entro distanza Prossima. I bersagli che il Costrutto colpisce subiscono 1d12+2 danni magici."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.19557 (nome), r.19564-19565 (statblock); *Daggerheart SRD 2.0* (EN), r.15043 (nome), r.15077-15078 (statblock); *Daggerheart Core Book* (EN), r.20010 (nome), r.20043-20044 (statblock).

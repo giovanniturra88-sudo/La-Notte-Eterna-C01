@@ -50,3 +50,5 @@ capacita_speciali:
   - name: "Sanguisughe Sotterranee"
     desc: "*- Reazione:* Quando l'Abominio subisce danni Maggiori o superiori, la sua pelle esplode in una massa di vermi sottocutanei. Ogni PG entro distanza Ravvicinata deve effettuare un Tiro Reazione di Agilità. I bersagli che falliscono sono coperti da 2d4 sanguisughe, che si infossano sotto la loro pelle. Finché le sanguisughe non vengono estratte con un Tiro Astuzia riuscito (21), ogni danno che il bersaglio subisce ottiene un bonus di +1 per ogni sanguisuga sotto la sua pelle."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.9098 (ATK), r.9097 (Difficoltà), TOC r.5976; *Daggerheart SRD 2.0* (EN), r.20548 (ATK), r.20547 (Difficoltà).

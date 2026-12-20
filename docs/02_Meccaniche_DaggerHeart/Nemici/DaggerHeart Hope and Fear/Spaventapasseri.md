@@ -41,3 +41,5 @@ capacita_speciali:
   - name: "Visione del Terrore"
     desc: "*- Azione:* Spendere una Paura per far fissare lo Spaventapasseri a un PG entro distanza Prossima, infliggendo 2d8 danni magici e rendendolo *Vulnerabile* finché non tira con Speranza."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.7903 (ATK), r.7902 (Difficoltà), TOC r.5932; *Daggerheart SRD 2.0* (EN), r.18492 (ATK), r.18491 (Difficoltà).

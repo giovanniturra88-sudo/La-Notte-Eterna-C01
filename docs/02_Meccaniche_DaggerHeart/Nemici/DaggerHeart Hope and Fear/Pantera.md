@@ -41,3 +41,5 @@ capacita_speciali:
   - name: "Colpo Potente"
     desc: "*- Azione:* Marcare uno Stress per far saltare la Pantera a distanza Ravvicinata di un bersaglio entro distanza Lontana ed effettuare un attacco contro di esso. In caso di successo, infliggi 1d12+2 danni fisici."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.6472 (ATK), r.6471 (Difficoltà), TOC r.5878; *Daggerheart SRD 2.0* (EN), r.16069 (ATK), r.16068 (Difficoltà).

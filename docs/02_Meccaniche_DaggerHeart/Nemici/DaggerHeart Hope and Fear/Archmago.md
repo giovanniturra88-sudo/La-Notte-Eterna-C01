@@ -50,3 +50,5 @@ capacita_speciali:
   - name: "Contrincantesimo"
     desc: "*- Reazione:* Quando un PG riesce su un Tiro Incantesimo, puoi spendere una Paura per far effettuare all'Archmago un tiro reazione con una Difficoltà pari al risultato del Tiro Incantesimo. In caso di successo, il Tiro Incantesimo del PG fallisce invece, e posizioni un gettone su questa scheda. Usare di nuovo questa capacità costa Paura aggiuntiva pari al numero di gettoni su questa scheda. Non puoi contrastare un successo critico."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.8096 (ATK), r.8095 (Difficoltà), TOC r.5941; *Daggerheart SRD 2.0* (EN), r.18948 (ATK), r.18947 (Difficoltà).

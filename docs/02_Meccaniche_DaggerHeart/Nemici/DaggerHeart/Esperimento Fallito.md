@@ -42,3 +42,5 @@ capacita_speciali:
   - name: "Balzo Incerto"
     desc: "*- Azione:* Marcare uno Stress per rendere protagonista l'Esperimento come mossa del GM aggiuntiva, invece di spendere Paura."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.20968 (nome), r.20973-20974 (statblock); *Daggerheart SRD 2.0* (EN), r.17653 (nome), r.17669-17670 (statblock); *Daggerheart Core Book* (EN), r.21464 (nome), r.21477-21478 (statblock).

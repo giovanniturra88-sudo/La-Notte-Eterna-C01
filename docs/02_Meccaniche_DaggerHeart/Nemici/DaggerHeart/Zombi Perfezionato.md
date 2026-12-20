@@ -43,3 +43,5 @@ capacita_speciali:
   - name: "Abili Opportuniste"
     desc: "*- Reazione:* Quando un altro avversario infligge danni a un bersaglio a distanza Prossima dello Zombie, puoi Spendere una Paura per aggiungere i danni dell'attacco standard dello Zombie al tiro di danno."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.22808 (nome), r.22836-22837 (statblock); *Daggerheart SRD 2.0* (EN), r.21977 (nome), r.21990-21991 (statblock); *Daggerheart Core Book* (EN), r.23201 (nome), r.23207-23208 (statblock).

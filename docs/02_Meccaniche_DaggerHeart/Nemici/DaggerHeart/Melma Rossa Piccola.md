@@ -33,3 +33,5 @@ capacita_speciali:
   - name: "Ustionante"
     desc: "*- Reazione:* Quando una creatura a distanza Ravvicinata infligge danni alla Melma, essa subisce 1d6 danni magici diretti."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.19929 (nome), r.19934-19935 (statblock); *Daggerheart SRD 2.0* (EN), r.16051 (nome), r.16056-16057 (statblock); *Daggerheart Core Book* (EN), r.20662 (nome), r.20683-20684 (statblock).

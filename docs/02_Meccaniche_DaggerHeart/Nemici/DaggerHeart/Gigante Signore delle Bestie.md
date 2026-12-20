@@ -42,3 +42,5 @@ capacita_speciali:
   - name: "Compagno Mortale"
     desc: "*- Azione:* Due volte per scena, evoca un Orso, Lupo Terribile o animale avversario Rango 1 simile sotto il controllo del Gigante. L'avversario appare a distanza Ravvicinata e viene immediatamente reso protagonista."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.21035 (nome), r.21051-21052 (statblock); *Daggerheart SRD 2.0* (EN), r.17805 (nome), r.17836-17837 (statblock); *Daggerheart Core Book* (EN), r.21490 (nome), r.21496-21497 (statblock).

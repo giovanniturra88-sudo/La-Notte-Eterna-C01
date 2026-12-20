@@ -43,3 +43,5 @@ capacita_speciali:
   - name: "Tocco Gelo"
     desc: "*- Azione:* Marcare uno Stress per effettuare un attacco standard contro un bersaglio entro distanza Ravvicinata. In caso di successo, il bersaglio subisce danni standard e deve marcare 1d4 Stress. Se il bersaglio marca l'ultimo Stress da questo attacco, guadagni una Paura."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.7306 (ATK), r.7305 (Difficoltà), TOC r.5909; *Daggerheart SRD 2.0* (EN), r.17606 (ATK), r.17605 (Difficoltà).

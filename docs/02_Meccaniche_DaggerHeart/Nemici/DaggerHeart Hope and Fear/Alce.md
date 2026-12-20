@@ -41,3 +41,5 @@ capacita_speciali:
   - name: "Scatto"
     desc: "*- Reazione:* Quando l'Alce marca un PF o uno Stress, deve superare un Tiro Reazione (10) o fuggire dalla scena."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.6225 (ATK), r.6224 (Difficoltà), TOC r.5869; *Daggerheart SRD 2.0* (EN), r.15311 (ATK), r.15310 (Difficoltà).

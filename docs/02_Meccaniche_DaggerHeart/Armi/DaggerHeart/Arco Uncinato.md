@@ -17,3 +17,5 @@ Titolo Inglese: Spiked Bow
 
 **_Versatile:_** Questa arma può essere utilizzata anche con queste statistiche: Agilità, Mischia, d10+5.
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.8968-8979; *Daggerheart Core Book* (EN), r.9292.

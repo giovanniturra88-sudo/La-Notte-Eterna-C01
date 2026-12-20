@@ -12,3 +12,5 @@ Titolo Inglese: Deathrun
 Non puoi bersagliare lo stesso avversario più di una volta per attacco.
 
 ![[DEATHRUN.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.32563,32565-32583; *Daggerheart SRD 2.0* (EN), r.28474; *Daggerheart Core Book* (EN), r.31885.

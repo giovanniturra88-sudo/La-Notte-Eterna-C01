@@ -46,3 +46,5 @@ capacita_speciali:
   - name: "Impeto"
     desc: "*- Reazione:* Quando l'Elementale effettua un attacco riuscito contro un PG, guadagni una Paura."
 ```
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.19705 (nome), r.19711-19712 (statblock); *Daggerheart SRD 2.0* (EN), r.15752 (nome), r.15827-15828 (statblock); *Daggerheart Core Book* (EN), r.20487 (nome), r.20493-20494 (statblock).

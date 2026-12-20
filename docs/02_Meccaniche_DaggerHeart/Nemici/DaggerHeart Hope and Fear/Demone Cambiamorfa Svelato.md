@@ -53,3 +53,5 @@ capacita_speciali:
   - name: "Giochi Mentali"
     desc: "*- Reazione:* Quando un attacco che bersaglia il Demone da oltre distanza Prossima ha successo con Paura, puoi marcare uno Stress per far scambiare istantaneamente il Demone di posto con un PG entro distanza Prossima. Il PG subisce i danni al suo posto."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.8747 (ATK), r.8746 (Difficoltà), TOC r.5964; *Daggerheart SRD 2.0* (EN), r.20016 (ATK), r.20015 (Difficoltà).

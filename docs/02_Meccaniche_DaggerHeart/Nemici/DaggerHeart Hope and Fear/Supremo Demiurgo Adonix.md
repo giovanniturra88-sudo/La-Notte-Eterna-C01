@@ -54,3 +54,5 @@ capacita_speciali:
   - name: "Armageddon"
     desc: "*- Reazione:* Quando Adonix viene di nuovo sconfitto, scatena una tempesta della realtà che scuote i regni fino alle loro fondamenta. Tira un d6. Su un risultato di 5–6, ogni PG deve effettuare una Mossa finale."
 ```
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.9852 (ATK), r.9851 (Difficoltà), TOC r.5997; *Daggerheart SRD 2.0* (EN), r.21644 (ATK), r.21643 (Difficoltà).
