@@ -28,7 +28,7 @@ Scegliere un lato e compiere un'ardua scelta.
 ## Luoghi
 - [[Dominio delle Trame]]
 - [[Città delle Trame]]
-- [[Foresta Pietrificata]]
+- Foresta Pietrificata
 
 ## Cosa apprendono i PG
 

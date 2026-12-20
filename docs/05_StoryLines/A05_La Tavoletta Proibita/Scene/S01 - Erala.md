@@ -53,7 +53,7 @@ Familiarizzare con i luoghi e gli abitanti più importanti di [[Erala]] e raccog
 
 ## Indizi
 - La meteora si è abbattuta vicino alla città, senza aver danneggiato campi o la stessa [[Erala]].
-- La famiglia [[Camperk]] è sul piede di guerra contro il reggente [[Crompon Salistrade]].
+- La famiglia [[Famiglia Camperk|Camperk]] è sul piede di guerra contro il reggente [[Crompon Salistrade]].
 - [[Stolkra Camperk]] potrebbe avvicinare il gruppo per cercare di assoldarlo contro il sindaco.
 
 ## Segreti

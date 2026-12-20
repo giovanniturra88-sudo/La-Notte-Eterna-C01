@@ -22,13 +22,13 @@ Evitare l'evocazione di creature da parte dell'adepto al comando dell'Ambientato
 [[Campo d'addestramento]]
 
 ## PNG Coinvolti
-- [[Adepti di Tenebris]] (l'adepto al comando dell'Ambientatore)
-- [[Assassini di Tenebris]] (due assassini)
+- [[Adepto di Tenebris|Adepti di Tenebris]] (l'adepto al comando dell'Ambientatore)
+- [[Assassino di Tenebris|Assassini di Tenebris]] (due assassini)
 - [[Paladini di Tenebris]] (un paladino)
 
 ## Cosa apprendono i PG
 - È qui che si addestrano le guardie, gli assassini e i chierici-guerrieri del culto.
-- Grazie alla presenza di un [[Ambientatore]], l'addestramento che viene offerto non riguarda solo scenari di combattimento tipici della Dimensione della Materia, ma anche ambienti della Dimensione dello Spirito.
+- Grazie alla presenza di un Ambientatore, l'addestramento che viene offerto non riguarda solo scenari di combattimento tipici della Dimensione della Materia, ma anche ambienti della Dimensione dello Spirito.
 - Gli avventurieri non riconosceranno immediatamente la funzione del congegno.
 - Se l'adepto al comando dell'Ambientatore ha motivo di dubitare della loro fedeltà a Tenebris, non esiterà a evocare delle creature da scagliargli contro.
 - Subito dopo, chiamerà a raccolta due assassini e un paladino di Tenebris in suo aiuto.

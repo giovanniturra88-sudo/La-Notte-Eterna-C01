@@ -23,7 +23,7 @@ Sconfiggere [[Papa Eclipsius]] e impedire il ritorno di Tenebris.
 
 ## PNG Coinvolti
 - [[Papa Eclipsius]]
-- [[Adepti di Tenebris]] (due adepti)
+- [[Adepto di Tenebris|Adepti di Tenebris]] (due adepti)
 - [[Paladini di Tenebris]] (un paladino)
 
 ## Cosa apprendono i PG

@@ -9,7 +9,7 @@ storyline:
 
 Dopo aver familiarizzato con i luoghi e gli abitanti più importanti di [[Erala]], i PG dovrebbero iniziare a raccogliere indizi per capire esattamente cosa stia succedendo, e come fermare la minaccia.
 
-A complicare la situazione ci sono i tentativi della famiglia [[Camperk]] di rimuovere l'attuale sindaco [[Crompon Salistrade]]. [[Stolkra Camperk]] addossa tutta la colpa delle recenti sciagure a [[Crompon Salistrade]] e ha sparso molte voci e dicerie che indicano il reggente come un essere diabolico intento a distruggere il paese. Cercando di ottenere altre prove per screditare il rivale, la mezzorca avvicinerà il gruppo offrendo una ricca ricompensa in cambio delle prove per incastrare il colpevole.
+A complicare la situazione ci sono i tentativi della famiglia [[Famiglia Camperk|Camperk]] di rimuovere l'attuale sindaco [[Crompon Salistrade]]. [[Stolkra Camperk]] addossa tutta la colpa delle recenti sciagure a [[Crompon Salistrade]] e ha sparso molte voci e dicerie che indicano il reggente come un essere diabolico intento a distruggere il paese. Cercando di ottenere altre prove per screditare il rivale, la mezzorca avvicinerà il gruppo offrendo una ricca ricompensa in cambio delle prove per incastrare il colpevole.
 
 ## Quest Secondaria — Lotta tra Fazioni
 In effetti [[Crompon Salistrade]] si comporta in modo sospetto: in realtà sta organizzando un'asta di merci illegali in una stanza della [[Locanda delle Lucciole]], che si terrà una o due sere successive rispetto all'arrivo dei PG. [[Numork e Cremy]], i due proprietari della locanda, sono d'accordo con il sindaco e sono molti anni che lo aiutano in questa attività.

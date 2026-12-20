@@ -7,7 +7,7 @@ storyline:
 # Scheletro
 
 ## Descrizione
-Non morto servitore che protegge il tesoro nella [[Stanza degli Scheletri]] del [[Pozzo dei Sigilli]].
+Non morto servitore che protegge il tesoro nella Stanza degli Scheletri del [[Pozzo dei Sigilli]].
 
 ## Aspetto
 Ossa e polvere, rianimati dalla magia.
@@ -28,7 +28,7 @@ I non morti sono una presenza sempre più diffusa a [[Neir]] e costituiscono una
 
 ## Storyline Coinvolte
 ### [[La Tavoletta Proibita]]
-Cinque scheletri presidiano la [[Stanza degli Scheletri]] nel [[Pozzo dei Sigilli]].
+Cinque scheletri presidiano la Stanza degli Scheletri nel [[Pozzo dei Sigilli]].
 
 ## Collegamenti
 - [[Pozzo dei Sigilli]]

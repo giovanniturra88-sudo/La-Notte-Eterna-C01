@@ -16,7 +16,7 @@ Gelo perenne, cristalli luminosi, trappole e mostri.
 - Corridoio ghiacciato e irto di trappole.
 - Camera delle statue congelate con [[Statue di ghiaccio animate]].
 - Ponte ghiacciato con giganti del gelo.
-- Cascata ghiacciata con [[Gigante del Gelo]].
+- Cascata ghiacciata con Gigante del Gelo.
 - Caverna cristallina con [[Mago Orco Schiavo]].
 - Tunnel sottozero con [[Jin Yetï]].
 - Quartieri degli schiavi.

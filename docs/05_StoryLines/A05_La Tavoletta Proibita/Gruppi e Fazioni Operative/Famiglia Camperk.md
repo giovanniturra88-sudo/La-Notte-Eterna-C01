@@ -12,10 +12,10 @@ Fazione politica di [[Erala]].
 Cerca di destituire il reggente [[Crompon Salistrade]].
 
 ## Descrizione
-La famiglia [[Camperk]] risiede da generazioni nei campi che si estendono a sud di [[Erala]] e ha costruito una delle prime fattorie.
+La famiglia [[Famiglia Camperk|Camperk]] risiede da generazioni nei campi che si estendono a sud di [[Erala]] e ha costruito una delle prime fattorie.
 La famiglia, composta da due sorelle e tre fratelli, si impiccia in continuazione con la vita commerciale e politica della città, tanto da essere presente praticamente ovunque.
 
-I [[Camperk]] sono particolarmente spaventati dalla caduta della meteora, tanto da essere sul piede di guerra contro il [[Crompon Salistrade|Sindaco]]: stanno invocando il diritto di revoca del suo potere come reggente.
+I [[Famiglia Camperk|Camperk]] sono particolarmente spaventati dalla caduta della meteora, tanto da essere sul piede di guerra contro il [[Crompon Salistrade|Sindaco]]: stanno invocando il diritto di revoca del suo potere come reggente.
 
 Infatti [[Stolkra Camperk]], la attuale capofamiglia, desidera assumere il potere di [[Erala]] e sta alimentando la tensione in paese, potrebbe quindi avvicinare il gruppo per cercare di assoldarlo contro il sindaco.
 
@@ -34,7 +34,7 @@ Infatti [[Stolkra Camperk]], la attuale capofamiglia, desidera assumere il poter
 ## Obiettivi
 - Assumere il potere di [[Erala]].
 - Destituire [[Crompon Salistrade]].
-- Portare il nome [[Camperk]] come nuova linea di governo.
+- Portare il nome [[Famiglia Camperk|Camperk]] come nuova linea di governo.
 
 ## Segreti
 ### Assoggettamento della famiglia
@@ -51,9 +51,9 @@ I tre fratelli e la sorella sono completamente assoggettati al volere di [[Stolk
 
 ## Coinvolgimento nella Storyline
 ### S01 - Erala
-I [[Camperk]] sono sul piede di guerra contro il reggente.
+I [[Famiglia Camperk|Camperk]] sono sul piede di guerra contro il reggente.
 ### S02 - La Leggenda di Marut
 [[Stolkra Camperk]] addossa tutta la colpa delle recenti sciagure a [[Crompon Salistrade]].
 
 ## Citazione
-> "La famiglia [[Camperk]] è degli avidi e spocchiosi proprietari terrieri, agricoltori da numerose generazioni."
+> "La famiglia [[Famiglia Camperk|Camperk]] è degli avidi e spocchiosi proprietari terrieri, agricoltori da numerose generazioni."

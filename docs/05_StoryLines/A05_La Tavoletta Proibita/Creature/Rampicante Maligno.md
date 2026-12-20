@@ -7,7 +7,7 @@ storyline:
 # Rampicante Maligno
 
 ## Descrizione
-Pianta maligna che presidia il [[Campo Desolato]] e la [[Stanza della Pietra Sigillo Azzurra]] del [[Pozzo dei Sigilli]].
+Pianta maligna che presidia il [[Campo Desolato]] e la Stanza della Pietra Sigillo Azzurra del [[Pozzo dei Sigilli]].
 
 ## Aspetto
 Rampicante maligno, parte della vegetazione sinistre del [[Campo Desolato]].
@@ -27,7 +27,7 @@ Le piante maligne sono una minaccia comune nelle zone corrotte.
 ## Storyline Coinvolte
 ### [[La Tavoletta Proibita]]
 - 10 rampicanti maligni presidiano il [[Campo Desolato]].
-- 2 rampicanti maligni presidiano la [[Stanza della Pietra Sigillo Azzurra]] nel [[Pozzo dei Sigilli]].
+- 2 rampicanti maligni presidiano la Stanza della Pietra Sigillo Azzurra nel [[Pozzo dei Sigilli]].
 
 ## Collegamenti
 - [[Campo Desolato]]

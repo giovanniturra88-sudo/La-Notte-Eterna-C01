@@ -22,7 +22,7 @@ Scoprire i dettagli sulle attività del tempio.
 - [[Cucina]]
 
 ## PNG Coinvolti
-- [[Adepti di Tenebris]] (3 adepti)
+- [[Adepto di Tenebris|Adepti di Tenebris]] (3 adepti)
 - [[Paladini di Tenebris]] (2 paladini)
 - Fanciulli in catene
 

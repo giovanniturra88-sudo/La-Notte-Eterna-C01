@@ -11,11 +11,11 @@ Questa sala è adibita a refettorio per le guardie e per i vari adepti in pelleg
 Ricco e crudele.
 
 ## Pericoli
-- 3 [[Adepti di Tenebris]] e 2 [[Paladini di Tenebris]] sono presenti.
+- 3 [[Adepto di Tenebris|Adepti di Tenebris]] e 2 [[Paladini di Tenebris]] sono presenti.
 - Fanciulli in catene servono i pasti.
 
 ## Collegamenti
 - [[Oscura Chiesa di Tenebris]]
-- [[Adepti di Tenebris]]
+- [[Adepto di Tenebris|Adepti di Tenebris]]
 - [[Paladini di Tenebris]]
 - [[Cucina]]

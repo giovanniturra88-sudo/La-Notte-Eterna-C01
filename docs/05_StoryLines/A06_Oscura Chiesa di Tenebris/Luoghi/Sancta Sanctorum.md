@@ -14,13 +14,13 @@ Culminante e terrificante.
 
 ## Pericoli
 - [[Papa Eclipsius]]
-- Due [[Adepti di Tenebris]]
+- Due [[Adepto di Tenebris|Adepti di Tenebris]]
 - Un [[Paladini di Tenebris]]
 - Il catalizzatore in ottone può attivare il ritorno di Tenebris.
 
 ## Collegamenti
 - [[Oscura Chiesa di Tenebris]]
 - [[Papa Eclipsius]]
-- [[Adepti di Tenebris]]
+- [[Adepto di Tenebris|Adepti di Tenebris]]
 - [[Paladini di Tenebris]]
 - [[Celle dei Sacrifici]]

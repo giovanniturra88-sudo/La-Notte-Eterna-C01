@@ -48,8 +48,8 @@ La Chiesa di Tenebris è riuscita o ha intenzione di infiltrare la milizia di [[
 - [[Papa Eclipsius]]
 - [[Capitano dei Paladini di Tenebris]]
 - [[Paladini di Tenebris]]
-- [[Adepti di Tenebris]]
-- [[Assassini di Tenebris]]
+- [[Adepto di Tenebris|Adepti di Tenebris]]
+- [[Assassino di Tenebris|Assassini di Tenebris]]
 - [[Burocrate Infernale]]
 ### Organizzazioni
 - [[Città Senza Nome]]

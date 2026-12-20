@@ -49,8 +49,8 @@ Quando sufficienti anime saranno state sacrificate a Tenebris, il malvagio semid
 ### Alleati
 - [[Capitano dei Paladini di Tenebris]]
 - [[Paladini di Tenebris]]
-- [[Adepti di Tenebris]]
-- [[Assassini di Tenebris]]
+- [[Adepto di Tenebris|Adepti di Tenebris]]
+- [[Assassino di Tenebris|Assassini di Tenebris]]
 - [[Burocrate Infernale]]
 ### Organizzazioni
 - Chiesa di Tenebris

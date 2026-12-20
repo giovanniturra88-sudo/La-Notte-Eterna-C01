@@ -40,4 +40,4 @@ Nelle Pianure di Xanesh, una pioggia di meteore ha colpito il [[Campo Desolato]]
 - [[S04 - Il Pozzo dei Sigilli]]
 
 ## Epilogo
-Una volta concluso il rituale di sigillatura, la [[Tavoletta Proibita]] è resa inerte e gli effetti dei suoi poteri si dissiperanno nel giro di poche ore. [[Erala]] potrà riprendere la semina e la Festa delle Primizie, ricordata come il "Giorno della Nuova Semina". La minaccia di [[Marut]] però non è sventata: il suo nome tornerà a farsi vivo nelle Pianure di Xanesh, e una squadra di [[Archivisti]] da [[Mubunash]] si prepara a scoprire gli altri artefatti disseminati dallo stregone.
+Una volta concluso il rituale di sigillatura, la [[Tavoletta Proibita]] è resa inerte e gli effetti dei suoi poteri si dissiperanno nel giro di poche ore. [[Erala]] potrà riprendere la semina e la Festa delle Primizie, ricordata come il "Giorno della Nuova Semina". La minaccia di [[Marut]] però non è sventata: il suo nome tornerà a farsi vivo nelle Pianure di Xanesh, e una squadra di [[Gilda degli Archivisti|Archivisti]] da [[Mubunash]] si prepara a scoprire gli altri artefatti disseminati dallo stregone.

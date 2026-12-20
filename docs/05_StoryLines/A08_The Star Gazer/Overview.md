@@ -47,7 +47,7 @@ Gli avventurieri sono assunti per scortare il [[Vescovo Hemer]], figura di spicc
 - [[S06 - La Stanza a Destra]]
 - [[S07 - La Stanza a Sinistra e Carlus]]
 - [[S08 - Il Salone e il Ventriloquo]]
-- [[S09 - Missione Secondaria: La Strega di Buiocuore]]
+- [[S09 - Missione Secondaria La Strega di Buiocuore]]
 - [[S10 - Missione Compita e Casa Liberata]]
 
 ## Epilogo

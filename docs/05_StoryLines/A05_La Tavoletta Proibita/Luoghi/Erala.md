@@ -32,7 +32,7 @@ Un paese agricolo in piena Festa delle Primizie, ma attraversato da voci, paure 
 ## Pericoli
 - La "malattia della terra" e la morìa delle coltivazioni.
 - La leggenda di [[Marut]].
-- La lotta tra la famiglia [[Camperk]] e il reggente [[Crompon Salistrade]].
+- La lotta tra la famiglia [[Famiglia Camperk|Camperk]] e il reggente [[Crompon Salistrade]].
 
 ## Collegamenti
 - [[Municipio]]

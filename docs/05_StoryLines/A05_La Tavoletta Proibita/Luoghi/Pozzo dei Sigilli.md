@@ -19,11 +19,11 @@ Dopo aver dato precise disposizioni, si è gettato nel pozzo insieme alla [[Tavo
 Un sotterraneo antico e umido, pieno di trappole, mostri e enigmi, con un'atmosfera di mistero e pericolo.
 
 ## Pericoli
-- [[Scheletro|Scheletri]] nella [[Stanza degli Scheletri]].
-- [[Melma Grigia|Melme grigie]] nella [[Stanza della Pietra Sigillo Salmone]].
-- [[Elementale del Fuoco]] nella [[Stanza della Lava]].
-- [[Arbusto Maligno|Arbusti maligni]] e [[Rampicante Maligno|rampicanti maligni]] nella [[Stanza della Pietra Sigillo Azzurra]].
-- [[Affamato Fustigatore]] nella [[Stanza della Pietra Sigillo Verde e la Pietra Falsa]].
+- [[Scheletro|Scheletri]] nella Stanza degli Scheletri.
+- [[Melma Grigia|Melme grigie]] nella Stanza della Pietra Sigillo Salmone.
+- [[Elementale del Fuoco]] nella Stanza della Lava.
+- [[Arbusto Maligno|Arbusti maligni]] e [[Rampicante Maligno|rampicanti maligni]] nella Stanza della Pietra Sigillo Azzurra.
+- [[Affamato Fustigatore]] nella Stanza della Pietra Sigillo Verde e la Pietra Falsa.
 - Trappola-mostro (Mimic) nella porta 3.
 - Muro illusorio nella porta 4.
 

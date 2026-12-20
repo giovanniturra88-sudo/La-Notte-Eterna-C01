@@ -29,7 +29,7 @@ Il modulo offre al Game Master vari scenari integrabili, ampliabili e modificabi
 - [[Namass'rya]]
 - [[Agan]]
 - [[Azanzan]]
-- [[Hra Enterya Sumad]]
+- [[Enterya|Hra Enterya Sumad]]
 - [[Sagister]]
 - [[Amarax]]
 
@@ -41,7 +41,7 @@ Il modulo offre al Game Master vari scenari integrabili, ampliabili e modificabi
 - [[Oasi di Zey]]
 - [[Pianure di Xanesh]]
 - [[Città delle Trame]]
-- [[Foresta Pietrificata]]
+- Foresta Pietrificata
 
 ## Storyline
 - [[S01 - Il Ritorno dei Draghi]]
@@ -50,18 +50,18 @@ Il modulo offre al Game Master vari scenari integrabili, ampliabili e modificabi
 - [[S04 - Valli dei Giganti]]
 - [[S05 - Oasi di Zey]]
 - [[S06 - Pianure di Xanesh]]
-- [[S07 - Tunnel d'ingresso]]
-- [[S08 - Sala ghiacciata]]
-- [[S09 - Corridoio ghiacciato]]
-- [[S10 - Corridoio irto di trappole]]
-- [[S11 - Camera delle statue congelate]]
-- [[S12 - Ponte ghiacciato]]
-- [[S13 - Cascata ghiacciata]]
-- [[S14 - Caverna cristallina]]
-- [[S15 - Tunnel sottozero]]
-- [[S16 - Quartieri degli schiavi]]
-- [[S17 - Caverna del ghiaccio lucente]]
-- [[S18 - Covo della Regina del Gelo]]
+- S07 - Tunnel d'ingresso
+- S08 - Sala ghiacciata
+- S09 - Corridoio ghiacciato
+- S10 - Corridoio irto di trappole
+- S11 - Camera delle statue congelate
+- S12 - Ponte ghiacciato
+- S13 - Cascata ghiacciata
+- S14 - Caverna cristallina
+- S15 - Tunnel sottozero
+- S16 - Quartieri degli schiavi
+- S17 - Caverna del ghiaccio lucente
+- S18 - Covo della Regina del Gelo
 
 ## Epilogo
 Vinta la battaglia contro la [[Regina del Gelo]], la maledizione che affligge [[Nokinair]] cessa e le membra del barbaro acquisiscono il loro antico vigore. Gli uomini e le donne liberati saranno per sempre grati agli avventurieri, che potranno contare sul loro aiuto in ogni momento. Ma attenzione: se è riuscita a fuggire, la [[Regina del Gelo]] potrebbe fare ritorno in futuro con un esercito più vasto e potente. Forse tra un mese, forse tra un anno, ma i draghi non perdonano e la vendetta è un piatto che va servito… freddo.

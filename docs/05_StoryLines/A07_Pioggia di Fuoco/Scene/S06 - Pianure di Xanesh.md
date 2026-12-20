@@ -24,7 +24,7 @@ Assassinare [[Amarax]] e porre fine al blocco economico.
 
 ## Luoghi
 - [[Pianure di Xanesh]]
-- [[Regno di Uskar]]
+- Regno di Uskar
 
 ## Cosa apprendono i PG
 
@@ -36,4 +36,4 @@ Assassinare [[Amarax]] e porre fine al blocco economico.
 
 ## Prossime Scene
 
-- [[S07 - Tunnel d'ingresso]]
+- S07 - Tunnel d'ingresso

@@ -29,7 +29,7 @@ Rovesciare la [[Regina del Gelo]] e liberare le [[Valli dei Giganti]].
 
 ## Cosa apprendono i PG
 
-- [[Nokinair]], un valoroso guerriero della tribù Akrar, rappresenta un barlume di speranza in una notte tempestosa. Il barbaro è alla ricerca di coraggiosi avventurieri che lo aiutino a rovesciare la [[Regina del Gelo]] e a liberare le [[Valli]] dalla sua tirannia.
+- [[Nokinair]], un valoroso guerriero della tribù Akrar, rappresenta un barlume di speranza in una notte tempestosa. Il barbaro è alla ricerca di coraggiosi avventurieri che lo aiutino a rovesciare la [[Regina del Gelo]] e a liberare le [[Valli dei Giganti]] dalla sua tirannia.
 - Con il loro supporto, [[Nokinair]] mira a ristabilire l'equilibrio nella regione, liberare le tribù schiavizzate e assicurare la sopravvivenza del suo popolo.
 - La determinazione di [[Nokinair]] è salda ma il fiero barbaro è stato maledetto dalla [[Regina del Gelo]], che ne ha indebolito le membra al punto da rendergli faticoso ogni sforzo fisico, anche camminare.
 - Il barbaro si offre di aiutare gli avventurieri a espugnare la [[Caverna dei Cristalli]]: grazie al suo sostegno i PG ottengono vantaggio alle prove di Persuasione verso gli schiavi, ma dovranno spesso farsi carico del corpo di [[Nokinair]] nel superare punti particolarmente ostici.
@@ -37,4 +37,4 @@ Rovesciare la [[Regina del Gelo]] e liberare le [[Valli dei Giganti]].
 ## Prossime Scene
 
 - [[S05 - Oasi di Zey]]
-- [[S07 - Tunnel d'ingresso]]
+- S07 - Tunnel d'ingresso

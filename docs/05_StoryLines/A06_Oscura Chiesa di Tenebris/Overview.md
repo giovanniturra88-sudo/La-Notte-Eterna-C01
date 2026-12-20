@@ -14,7 +14,7 @@ ambientazione:
 
 ## Riassunto
 
-Dopo aver superato cunicoli irti di trappole e mostri, gli avventurieri giungono di fronte al maestoso portale in adamantio dell'[[Oscura Chiesa di Tenebris]], il tempio sotterraneo del malvagio semidio Tenebris. Per varcarlo devono recitare l'iscrizione infernale "Tenebris, lux mea", un'invocazione che mette alla prova la volontà di ogni fedele. All'interno esplorano le sale del tempio — dalla [[Sala dell'accoglienza]] al [[Sancta Sanctorum]] — affrontando [[Paladini di Tenebris]], [[Adepti di Tenebris]], [[Assassini di Tenebris]] e il temibile [[Predatore Sotterraneo Corrotto]], fino al confronto finale con il Gran Sacerdote [[Papa Eclipsius]], che officia una messa sacrilega per riportare Tenebris dal suo esilio.
+Dopo aver superato cunicoli irti di trappole e mostri, gli avventurieri giungono di fronte al maestoso portale in adamantio dell'[[Oscura Chiesa di Tenebris]], il tempio sotterraneo del malvagio semidio Tenebris. Per varcarlo devono recitare l'iscrizione infernale "Tenebris, lux mea", un'invocazione che mette alla prova la volontà di ogni fedele. All'interno esplorano le sale del tempio — dalla [[Sala dell'accoglienza]] al [[Sancta Sanctorum]] — affrontando [[Paladini di Tenebris]], [[Adepto di Tenebris|Adepti di Tenebris]], [[Assassino di Tenebris|Assassini di Tenebris]] e il temibile [[Predatore Sotterraneo Corrotto]], fino al confronto finale con il Gran Sacerdote [[Papa Eclipsius]], che officia una messa sacrilega per riportare Tenebris dal suo esilio.
 
 ## PNG Principali
 - [[Papa Eclipsius]]

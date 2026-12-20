@@ -7,7 +7,7 @@ storyline:
 # Affamato Fustigatore
 
 ## Descrizione
-Creatura in agguato nella [[Stanza della Pietra Sigillo Verde e la Pietra Falsa]] del [[Pozzo dei Sigilli]].
+Creatura in agguato nella Stanza della Pietra Sigillo Verde e la Pietra Falsa del [[Pozzo dei Sigilli]].
 
 ## Aspetto
 Nascosto sotto un tappeto vegetale molto alto e rigoglioso, attorno ad una larga stalagmite.
@@ -25,7 +25,7 @@ Le creature in agguato sono una minaccia comune nei sotterranei.
 
 ## Storyline Coinvolte
 ### [[La Tavoletta Proibita]]
-Un affamato fustigatore è in agguato nella [[Stanza della Pietra Sigillo Verde e la Pietra Falsa]] nel [[Pozzo dei Sigilli]].
+Un affamato fustigatore è in agguato nella Stanza della Pietra Sigillo Verde e la Pietra Falsa nel [[Pozzo dei Sigilli]].
 
 ## Collegamenti
 - [[Pozzo dei Sigilli]]

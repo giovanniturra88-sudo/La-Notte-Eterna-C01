@@ -7,20 +7,20 @@ storyline:
 
 ## Situazione
 
-[[Hra Enterya Sumad]] è tornata all'[[Oasi di Zey]], un tempo governata dalla sua prozia, la dragona Hra Qwara Lasad. La sua missione è quella di recuperare l'uovo che la sua antenata depose all'interno del misterioso monumento noto come la Piramide del Dio Dimenticato, prima di cadere in battaglia contro invasori umanoidi.
+[[Enterya|Hra Enterya Sumad]] è tornata all'[[Oasi di Zey]], un tempo governata dalla sua prozia, la dragona Hra Qwara Lasad. La sua missione è quella di recuperare l'uovo che la sua antenata depose all'interno del misterioso monumento noto come la Piramide del Dio Dimenticato, prima di cadere in battaglia contro invasori umanoidi.
 
-Ora la dragona d'ottone adulta è determinata a salvare il prezioso uovo dalle grinfie di [[Sagister]], il famoso gnomo illusionista che ha dedicato anni della sua vita alla ricerca di un modo per accedere all'impenetrabile dungeon. Per raggiungere il suo obiettivo [[Hra Enterya Sumad]] assumerà le sembianze di una maga umana, facendosi chiamare Enterya, e cercherà l'aiuto degli avventurieri. Ha scoperto da poco un modo per entrare nella prigione e proporrà come ricompensa un'equa spartizione del bottino per chi decidesse di accompagnarla.
+Ora la dragona d'ottone adulta è determinata a salvare il prezioso uovo dalle grinfie di [[Sagister]], il famoso gnomo illusionista che ha dedicato anni della sua vita alla ricerca di un modo per accedere all'impenetrabile dungeon. Per raggiungere il suo obiettivo [[Enterya|Hra Enterya Sumad]] assumerà le sembianze di una maga umana, facendosi chiamare Enterya, e cercherà l'aiuto degli avventurieri. Ha scoperto da poco un modo per entrare nella prigione e proporrà come ricompensa un'equa spartizione del bottino per chi decidesse di accompagnarla.
 
 ## Scopo
 
-Presentare la competizione per l'uovo di drago tra [[Hra Enterya Sumad]] e [[Sagister]].
+Presentare la competizione per l'uovo di drago tra [[Enterya|Hra Enterya Sumad]] e [[Sagister]].
 
 ## Obiettivo
 
 Mettere le mani sull'ambitissimo uovo di drago.
 
 ## PNG Coinvolti
-- [[Hra Enterya Sumad]]
+- [[Enterya|Hra Enterya Sumad]]
 - [[Sagister]]
 
 ## Luoghi

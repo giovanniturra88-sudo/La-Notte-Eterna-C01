@@ -7,7 +7,7 @@ storyline:
 # Elementale del Fuoco
 
 ## Descrizione
-Elementale di taglia Media evocato dalla bacinella di lava nella [[Stanza della Lava]] del [[Pozzo dei Sigilli]].
+Elementale di taglia Media evocato dalla bacinella di lava nella Stanza della Lava del [[Pozzo dei Sigilli]].
 
 ## Aspetto
 Elementale del fuoco di taglia Media.
@@ -19,14 +19,14 @@ Elementale del fuoco di taglia Media.
 - Ignora il dolore e continua a combattere anche quando gravemente danneggiato.
 
 ## Origine
-Evocato dalla bacinella di lava nella [[Stanza della Lava]].
+Evocato dalla bacinella di lava nella Stanza della Lava.
 
 ## Nella Notte Eterna
 Gli elementali sono creature potenti e pericolose.
 
 ## Storyline Coinvolte
 ### [[La Tavoletta Proibita]]
-Un elementale del fuoco presidia la [[Stanza della Lava]] nel [[Pozzo dei Sigilli]].
+Un elementale del fuoco presidia la Stanza della Lava nel [[Pozzo dei Sigilli]].
 
 ## Collegamenti
 - [[Pozzo dei Sigilli]]

@@ -38,5 +38,5 @@ Il salone del piano terra.
 Con la morte del [[Vescovo Hemer]] la missione degli avventurieri è andata in malora. Gli resta però una sontuosa carrozza da restituire alla cattedrale del dio-tiranno in [[Mubunash]], pena una taglia sulla loro testa.
 
 ## Prossime Scene
-- [[S09 - Missione Secondaria: La Strega di Buiocuore]]
+- [[S09 - Missione Secondaria La Strega di Buiocuore]]
 - [[S10 - Missione Compita e Casa Liberata]]
