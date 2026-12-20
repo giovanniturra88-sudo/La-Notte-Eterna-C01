@@ -1,9 +1,10 @@
 ---
 type:
   - "[[Ambiente]]"
+Titolo Inglese: Necromancer's Ossuary
 ---
 
-# Ossario del Necromante
+# Ossario del Negromante
 
 **_Esplorazione di Rango 4.**_ _Una cripta polverosa con una biblioteca, corridoi tortuosi e numerosi sarcofagi, cosparsa del sangue di invasori sfortunati._
 

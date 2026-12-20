@@ -1,6 +1,7 @@
 ---
 type:
   - "[[Ambiente]]"
+Titolo Inglese: Dragon's Lair
 ---
 
 # Tana del Drago

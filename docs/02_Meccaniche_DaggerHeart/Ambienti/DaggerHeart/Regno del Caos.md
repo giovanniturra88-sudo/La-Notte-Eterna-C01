@@ -1,6 +1,7 @@
 ---
 type:
   - "[[Ambiente]]"
+Titolo Inglese: Chaos Realm
 ---
 
 # Regno del Caos

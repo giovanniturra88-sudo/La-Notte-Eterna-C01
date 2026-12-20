@@ -1,6 +1,7 @@
 ---
 type:
   - "[[Ambiente]]"
+Titolo Inglese: Ocean Voyage
 ---
 
 # Viaggio per Mare

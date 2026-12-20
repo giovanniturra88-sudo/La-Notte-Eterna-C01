@@ -1,6 +1,7 @@
 ---
 type:
   - "[[Ambiente]]"
+Titolo Inglese: Raiding Party
 ---
 
 # Incursione dei Pirati

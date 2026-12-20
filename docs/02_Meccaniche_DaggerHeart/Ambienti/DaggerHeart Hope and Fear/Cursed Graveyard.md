@@ -1,6 +1,7 @@
 ---
 type:
   - "[[Ambiente]]"
+Titolo Inglese: Cursed Graveyard
 ---
 
 # Cimitero Maledetto

@@ -1,6 +1,7 @@
 ---
 type:
   - "[[Ambiente]]"
+Titolo Inglese: Deadly Dungeon
 ---
 
 # Dungeon Mortale

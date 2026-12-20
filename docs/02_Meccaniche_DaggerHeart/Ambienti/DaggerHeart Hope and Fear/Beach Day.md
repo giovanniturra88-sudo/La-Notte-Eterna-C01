@@ -1,6 +1,7 @@
 ---
 type:
   - "[[Ambiente]]"
+Titolo Inglese: Beach Day
 ---
 
 # Giorno al Mare

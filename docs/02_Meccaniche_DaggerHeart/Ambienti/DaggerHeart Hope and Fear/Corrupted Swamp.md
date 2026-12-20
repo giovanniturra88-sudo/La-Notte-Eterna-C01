@@ -1,6 +1,7 @@
 ---
 type:
   - "[[Ambiente]]"
+Titolo Inglese: Corrupted Swamp
 ---
 
 # Palude Corrotta

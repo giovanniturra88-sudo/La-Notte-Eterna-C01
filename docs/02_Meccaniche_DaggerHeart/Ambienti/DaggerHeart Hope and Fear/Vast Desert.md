@@ -1,6 +1,7 @@
 ---
 type:
   - "[[Ambiente]]"
+Titolo Inglese: Vast Desert
 ---
 
 # Vasto Deserto

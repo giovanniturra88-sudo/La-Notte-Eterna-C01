@@ -1,6 +1,7 @@
 ---
 type:
   - "[[Ambiente]]"
+Titolo Inglese: Sunken Citadel
 ---
 
 # Cittadella Sommersa

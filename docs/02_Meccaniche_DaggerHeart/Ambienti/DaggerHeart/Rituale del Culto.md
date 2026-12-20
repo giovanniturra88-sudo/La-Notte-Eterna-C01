@@ -1,9 +1,10 @@
 ---
 type:
   - "[[Ambiente]]"
+Titolo Inglese: Cult Ritual
 ---
 
-# Rituale della Setta
+# Rituale del Culto
 
 **_Evento di Rango 2.**_ _Una setta dei Caduti si raduna attorno a un sigillo degli dèi sconfitti e a un falò che arde di un verde malaticcio._
 

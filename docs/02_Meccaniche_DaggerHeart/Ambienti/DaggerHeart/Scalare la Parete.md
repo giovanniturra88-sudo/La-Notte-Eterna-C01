@@ -1,9 +1,10 @@
 ---
 type:
   - "[[Ambiente]]"
+Titolo Inglese: Cliffside Ascent
 ---
 
-# Ascesa della Scogliera
+# Scalare la Parete
 
 **_Attraversamento di Rango 1.**_ _Una parete rocciosa scoscesa, alta abbastanza da rendere pericolosa la traversata._
 

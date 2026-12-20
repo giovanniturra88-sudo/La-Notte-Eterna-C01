@@ -1,9 +1,10 @@
 ---
 type:
   - "[[Ambiente]]"
+Titolo Inglese: Burning Heart of the Woods
 ---
 
-# Cuore Incendiato dei Boschi
+# Cuore Bruciante dei Boschi
 
 **_Esplorazione di Rango 3.**_ _Una densa cenere indaco riempie l'aria attorno a un albero imponente ricoperto di muschio che brucia in eterno con fiamme di un blu malaticcio._
 

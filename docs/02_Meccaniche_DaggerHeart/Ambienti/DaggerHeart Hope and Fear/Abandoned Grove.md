@@ -1,6 +1,7 @@
 ---
 type:
   - "[[Ambiente]]"
+Titolo Inglese: Abandoned Grove
 ---
 
 # Bosco Abbandonato

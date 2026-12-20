@@ -1,6 +1,7 @@
 ---
 type:
   - "[[Ambiente]]"
+Titolo Inglese: Crystal Wasteland
 ---
 # Terra Desolata di Cristallo
 *Rango 3 Attraversamento*

@@ -1,6 +1,7 @@
 ---
 type:
   - "[[Ambiente]]"
+Titolo Inglese: Archmage's Tower
 ---
 
 # Torre dell'Archimago

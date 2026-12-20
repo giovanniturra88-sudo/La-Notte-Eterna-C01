@@ -1,6 +1,7 @@
 ---
 type:
   - "[[Ambiente]]"
+Titolo Inglese: Alchemist's Abandoned Workshop
 ---
 
 # Laboratorio Abbandonato dell'Alchimista

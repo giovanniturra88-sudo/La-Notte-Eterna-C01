@@ -1,6 +1,7 @@
 ---
 type:
   - "[[Ambiente]]"
+Titolo Inglese: Imperial Court
 ---
 
 # Corte Imperiale

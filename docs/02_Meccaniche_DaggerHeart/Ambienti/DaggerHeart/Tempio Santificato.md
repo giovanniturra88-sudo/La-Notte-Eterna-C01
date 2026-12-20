@@ -1,9 +1,10 @@
 ---
 type:
   - "[[Ambiente]]"
+Titolo Inglese: Hallowed Temple
 ---
 
-# Tempio Consacrato
+# Tempio Santificato
 
 **_Sociale di Rango 2.**_ _Un tempio vivace ma ben tenuto che offre guarigioni e ospita funzioni regolari, sorvegliato da un sacerdote o da un serafino._
 

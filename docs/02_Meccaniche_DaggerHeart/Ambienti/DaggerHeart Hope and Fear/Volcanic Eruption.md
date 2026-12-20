@@ -1,6 +1,7 @@
 ---
 type:
   - "[[Ambiente]]"
+Titolo Inglese: Volcanic Eruption
 ---
 
 # Eruzione Vulcanica

@@ -1,6 +1,7 @@
 ---
 type:
   - "[[Ambiente]]"
+Titolo Inglese: Local Festival
 ---
 # Festival Locale
 *Rango 1 Contesto Sociale*

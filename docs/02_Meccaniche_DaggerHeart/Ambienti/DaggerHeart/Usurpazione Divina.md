@@ -1,6 +1,7 @@
 ---
 type:
   - "[[Ambiente]]"
+Titolo Inglese: Divine Usurpation
 ---
 
 # Usurpazione Divina

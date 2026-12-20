@@ -1,6 +1,7 @@
 ---
 type:
   - "[[Ambiente]]"
+Titolo Inglese: Realm of the Dead
 ---
 
 # Reame dei Morti

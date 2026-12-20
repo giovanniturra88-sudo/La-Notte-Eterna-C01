@@ -1,6 +1,7 @@
 ---
 type:
   - "[[Ambiente]]"
+Titolo Inglese: Pitched Battle
 ---
 
 # Battaglia Campale

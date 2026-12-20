@@ -1,6 +1,7 @@
 ---
 type:
   - "[[Ambiente]]"
+Titolo Inglese: Astral Realm
 ---
 
 # Regno Astrale

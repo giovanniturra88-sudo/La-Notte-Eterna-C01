@@ -1,6 +1,7 @@
 ---
 type:
   - "[[Ambiente]]"
+Titolo Inglese: Moon Kingdom
 ---
 
 # Regno della Luna

@@ -1,6 +1,7 @@
 ---
 type:
   - "[[Ambiente]]"
+Titolo Inglese: Witch's Hut
 ---
 
 # Capanna della Strega

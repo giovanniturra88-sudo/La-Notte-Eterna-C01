@@ -1,9 +1,10 @@
 ---
 type:
   - "[[Ambiente]]"
+Titolo Inglese: Outpost Town
 ---
 
-# Città di Avamposto
+# Avamposto
 
 **_Sociale di Rango 1.**_ _Una piccola città ai margini di una nazione o di una regione, vicina a segrete, tombe o altre destinazioni da avventurieri._
 

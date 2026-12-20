@@ -1,6 +1,7 @@
 ---
 type:
   - "[[Ambiente]]"
+Titolo Inglese: Castle Siege
 ---
 
 # Assedio al Castello

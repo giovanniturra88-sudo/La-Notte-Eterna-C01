@@ -1,9 +1,10 @@
 ---
 type:
   - "[[Ambiente]]"
+Titolo Inglese: Bustling Marketplace
 ---
 
-# Mercato Brulicante
+# Mercato Affollato
 
 **_Sociale di Rango 1.**_ _Il cuore economico dell'insediamento, con artigiani locali, mercanti itineranti e avventori di ogni classe sociale._
 

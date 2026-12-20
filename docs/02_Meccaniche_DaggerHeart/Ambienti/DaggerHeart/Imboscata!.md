@@ -1,9 +1,10 @@
 ---
 type:
   - "[[Ambiente]]"
+Titolo Inglese: Ambushed
 ---
 
-# Imboscata
+# Imboscata!
 
 **_Evento di Rango 1.**_ _Un'imboscata è pronta a cogliere di sorpresa un gruppo ignaro._
 

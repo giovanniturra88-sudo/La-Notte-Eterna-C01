@@ -1,6 +1,7 @@
 ---
 type:
   - "[[Ambiente]]"
+Titolo Inglese: Convergence, the City of Portals
 ---
 
 # Convergenza, la Città dei Portali

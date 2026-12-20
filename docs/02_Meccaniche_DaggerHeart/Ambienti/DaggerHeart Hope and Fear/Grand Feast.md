@@ -1,6 +1,7 @@
 ---
 type:
   - "[[Ambiente]]"
+Titolo Inglese: Grand Feast
 ---
 
 # Gran Banchetto

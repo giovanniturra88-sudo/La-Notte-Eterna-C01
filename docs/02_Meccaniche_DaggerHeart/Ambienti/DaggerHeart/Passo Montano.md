@@ -1,9 +1,10 @@
 ---
 type:
   - "[[Ambiente]]"
+Titolo Inglese: Mountain Pass
 ---
 
-# Passo di Montagna
+# Passo Montano
 
 **_Attraversamento di Rango 2.**_ _Vette rocciose che squarciano le nuvole, con un sentiero tortuoso che si snoda in salita e oltre, tra innumerevoli tornanti._
 

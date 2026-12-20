@@ -1,9 +1,10 @@
 ---
 type:
   - "[[Ambiente]]"
+Titolo Inglese: Ambushers
 ---
 
-# Agguatori
+# Agguato
 
 **_Evento di Rango 1.**_ _Un'imboscata viene organizzata dai PG per cogliere di sorpresa avversari ignari._
 

@@ -1,6 +1,7 @@
 ---
 type:
   - "[[Ambiente]]"
+Titolo Inglese: Raging River
 ---
 
 # Fiume Impetuoso
