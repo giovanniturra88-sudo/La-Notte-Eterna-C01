@@ -5,6 +5,7 @@ alias: ["Phial_of_Deep_Ink"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 45
+Titolo Inglese: Phial of Deep Ink
 ---
 
 # Fiala di Inchiostro Profondo

@@ -5,6 +5,7 @@ alias: ["Lyrebird_Lozenge"]
 rarity: "Comune"
 original_rarity: "Common"
 roll: 6
+Titolo Inglese: Lyrebird Lozenge
 ---
 
 # Pastiglia del Lyrebird

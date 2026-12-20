@@ -5,6 +5,7 @@ alias: ["Moonlight_Orb"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 31
+Titolo Inglese: Moonlight Orb
 ---
 
 # Sfera di Luna

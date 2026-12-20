@@ -5,6 +5,7 @@ alias: ["Eschers_Mirrorball"]
 rarity: "Non Comune"
 original_rarity: "Uncommon"
 roll: 27
+Titolo Inglese: Escher's Mirrorball
 ---
 
 # Sfera Specchiante di Escher

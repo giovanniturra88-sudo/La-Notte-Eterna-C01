@@ -5,6 +5,7 @@ alias: ["Invisibility_Potion"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 47
+Titolo Inglese: Invisibility Potion
 ---
 
 # Pozione di Invisibilità

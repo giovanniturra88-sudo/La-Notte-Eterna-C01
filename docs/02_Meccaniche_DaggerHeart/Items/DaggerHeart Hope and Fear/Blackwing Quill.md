@@ -5,6 +5,7 @@ alias: ["Blackwing_Quill"]
 rarity: "Comune"
 original_rarity: "Common"
 roll: 9
+Titolo Inglese: Blackwing Quill
 ---
 
 # Piuma d'Ala Nera

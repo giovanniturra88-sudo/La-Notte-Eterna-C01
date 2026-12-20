@@ -5,6 +5,7 @@ alias: ["Snapthorn_Seed"]
 rarity: "Comune"
 original_rarity: "Common"
 roll: 19
+Titolo Inglese: Snapthorn Seed
 ---
 
 # Seme di Snapthorn

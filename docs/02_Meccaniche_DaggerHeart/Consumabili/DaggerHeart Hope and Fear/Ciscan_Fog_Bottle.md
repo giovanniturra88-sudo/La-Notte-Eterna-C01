@@ -5,6 +5,7 @@ alias: ["Ciscan_Fog_Bottle"]
 rarity: "Comune"
 original_rarity: "Common"
 roll: 18
+Titolo Inglese: Ciscan Fog Bottle
 ---
 
 # Bottiglia di Nebbia Ciscan

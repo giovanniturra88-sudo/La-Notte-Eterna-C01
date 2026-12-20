@@ -5,6 +5,7 @@ alias: ["Rings_of_Alliance"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 54
+Titolo Inglese: Rings of Alliance
 ---
 
 # Anelli dell'Alleanza

@@ -1,5 +1,6 @@
 ---
 type: "[[Consumabile]]"
+Titolo Inglese: Hornet's Secret Potion
 ---
 
 # Pozione Segreta dell'Orsogna

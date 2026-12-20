@@ -5,6 +5,7 @@ alias: ["Sunlight_Orb"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 30
+Titolo Inglese: Sunlight Orb
 ---
 
 # Sfera di Sole

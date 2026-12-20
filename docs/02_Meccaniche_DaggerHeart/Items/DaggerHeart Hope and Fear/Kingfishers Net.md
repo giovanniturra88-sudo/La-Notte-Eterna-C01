@@ -5,6 +5,7 @@ alias: ["Kingfishers_Net"]
 rarity: "Non Comune"
 original_rarity: "Uncommon"
 roll: 21
+Titolo Inglese: Kingfisher's Net
 ---
 
 # Rete del Martin Pescatore

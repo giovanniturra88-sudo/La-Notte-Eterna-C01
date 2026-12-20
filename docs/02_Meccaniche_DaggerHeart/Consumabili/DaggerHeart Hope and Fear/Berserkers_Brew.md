@@ -5,6 +5,7 @@ alias: ["Berserkers_Brew"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 34
+Titolo Inglese: Berserker's Brew
 ---
 
 # Bevanda del Berserker

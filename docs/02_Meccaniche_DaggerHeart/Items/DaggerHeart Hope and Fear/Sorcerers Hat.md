@@ -5,6 +5,7 @@ alias: ["Sorcerers_Hat"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 35
+Titolo Inglese: Sorcerer's Hat
 ---
 
 # Cappello dello Stregone

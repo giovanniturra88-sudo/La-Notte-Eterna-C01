@@ -5,6 +5,7 @@ alias: ["Iron_Dagger_Pendant"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 48
+Titolo Inglese: Iron Dagger Pendant
 ---
 
 # Ciondolo del Pugnale di Ferro

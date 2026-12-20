@@ -5,6 +5,7 @@ alias: ["Wildriders_Saddle"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 39
+Titolo Inglese: Wildrider's Saddle
 ---
 
 # Sella del Cavaliere Selvaggio

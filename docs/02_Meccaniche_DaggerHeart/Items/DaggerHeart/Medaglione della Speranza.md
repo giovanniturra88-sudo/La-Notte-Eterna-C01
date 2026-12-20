@@ -1,0 +1,11 @@
+---
+type: 
+  - "[[Item]]"
+Titolo Inglese: Hopekeeper Locket
+---
+
+# Medaglione della Speranza
+
+**_Item_**
+
+Durante un riposo lungo, se hai 6 Speranze, puoi spendere una Speranza per infondere questo medaglione con la tua generosa determinazione. Quando hai 0 Speranza, puoi usare il medaglione per guadagnare immediatamente una Speranza. Il medaglione deve essere re-infuso prima di poter essere usato di nuovo in questo modo.

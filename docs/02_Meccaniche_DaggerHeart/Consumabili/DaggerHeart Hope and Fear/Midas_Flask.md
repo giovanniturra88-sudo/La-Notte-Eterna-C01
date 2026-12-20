@@ -5,6 +5,7 @@ alias: ["Midas_Flask"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 32
+Titolo Inglese: Midas Flask
 ---
 
 # Fiaschetta di Midas

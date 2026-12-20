@@ -5,6 +5,7 @@ alias: ["Nightmare_Mead"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 42
+Titolo Inglese: Nightmare Mead
 ---
 
 # Idromele dell'Incubo

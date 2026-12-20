@@ -5,6 +5,7 @@ alias: ["Windup_Toy"]
 rarity: "Comune"
 original_rarity: "Common"
 roll: 11
+Titolo Inglese: Windup Toy
 ---
 
 # Giocattolo a Molla

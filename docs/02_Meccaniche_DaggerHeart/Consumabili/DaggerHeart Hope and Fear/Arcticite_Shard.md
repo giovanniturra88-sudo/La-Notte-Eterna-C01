@@ -5,6 +5,7 @@ alias: ["Arcticite_Shard"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 36
+Titolo Inglese: Arcticite Shard
 ---
 
 # Scheggia di Articaite

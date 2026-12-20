@@ -5,6 +5,7 @@ alias: ["Grapnel"]
 rarity: "Comune"
 original_rarity: "Common"
 roll: 2
+Titolo Inglese: Grapnel
 ---
 
 # Rampino

@@ -5,6 +5,7 @@ alias: ["Thiefs_Compass"]
 rarity: "Comune"
 original_rarity: "Common"
 roll: 15
+Titolo Inglese: Thief's Compass
 ---
 
 # Bussola del Ladro

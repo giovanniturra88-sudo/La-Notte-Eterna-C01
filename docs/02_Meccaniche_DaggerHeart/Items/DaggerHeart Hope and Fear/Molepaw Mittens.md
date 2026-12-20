@@ -5,6 +5,7 @@ alias: ["Molepaw_Mittens"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 46
+Titolo Inglese: Molepaw Mittens
 ---
 
 # Guanti di Zampa di Talpa

@@ -5,6 +5,7 @@ alias: ["Potion_of_Vigilance"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 40
+Titolo Inglese: Potion of Vigilance
 ---
 
 # Pozione di Vigilanza

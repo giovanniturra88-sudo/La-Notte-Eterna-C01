@@ -5,6 +5,7 @@ alias: ["Fulgurite_Shard"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 37
+Titolo Inglese: Fulgurite Shard
 ---
 
 # Scheggia di Fulgurite

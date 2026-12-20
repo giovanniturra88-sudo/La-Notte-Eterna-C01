@@ -5,6 +5,7 @@ alias: ["Zephyrs_Jar"]
 rarity: "Comune"
 original_rarity: "Common"
 roll: 19
+Titolo Inglese: Zephyr's Jar
 ---
 
 # Barattolo dello Zefiro

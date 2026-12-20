@@ -5,6 +5,7 @@ alias: ["Featherstep_Potion"]
 rarity: "Leggendaria"
 original_rarity: "Legendary"
 roll: 60
+Titolo Inglese: Featherstep Potion
 ---
 
 # Pozione del Passo Piumato

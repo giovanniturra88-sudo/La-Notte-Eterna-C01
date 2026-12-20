@@ -5,6 +5,7 @@ alias: ["Hollowbark_Horn"]
 rarity: "Comune"
 original_rarity: "Common"
 roll: 13
+Titolo Inglese: Hollowbark Horn
 ---
 
 # Corno di Corteccia Cava

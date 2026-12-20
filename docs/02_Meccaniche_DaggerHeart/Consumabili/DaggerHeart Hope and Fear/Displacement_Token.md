@@ -5,6 +5,7 @@ alias: ["Displacement_Token"]
 rarity: "Non Comune"
 original_rarity: "Uncommon"
 roll: 23
+Titolo Inglese: Displacement Token
 ---
 
 # Gettone dello Spostamento

@@ -5,6 +5,7 @@ alias: ["Warding_Candle"]
 rarity: "Comune"
 original_rarity: "Common"
 roll: 1
+Titolo Inglese: Warding Candle
 ---
 
 # Candela Protettiva

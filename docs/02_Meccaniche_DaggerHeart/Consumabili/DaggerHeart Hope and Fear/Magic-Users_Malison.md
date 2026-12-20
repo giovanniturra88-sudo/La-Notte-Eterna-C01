@@ -5,6 +5,7 @@ alias: ["Magic-Users_Malison"]
 rarity: "Leggendaria"
 original_rarity: "Legendary"
 roll: 52
+Titolo Inglese: Magic-User's Malison
 ---
 
 # Malison del Mago

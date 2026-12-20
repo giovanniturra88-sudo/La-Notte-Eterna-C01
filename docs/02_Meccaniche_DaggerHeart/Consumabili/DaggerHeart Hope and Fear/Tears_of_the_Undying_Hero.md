@@ -5,6 +5,7 @@ alias: ["Tears_of_the_Undying_Hero"]
 rarity: "Leggendaria"
 original_rarity: "Legendary"
 roll: 59
+Titolo Inglese: Tears of the Undying Hero
 ---
 
 # Lacrime dell'Eroe Immortale

@@ -5,6 +5,7 @@ alias: ["Cockerel_Claw_Tea"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 39
+Titolo Inglese: Cockerel Claw Tea
 ---
 
 # Tè della Zampa del Gallo

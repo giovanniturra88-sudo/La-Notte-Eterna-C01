@@ -5,6 +5,7 @@ alias: ["Pipeweed"]
 rarity: "Comune"
 original_rarity: "Common"
 roll: 10
+Titolo Inglese: Pipeweed
 ---
 
 # Pipeweed

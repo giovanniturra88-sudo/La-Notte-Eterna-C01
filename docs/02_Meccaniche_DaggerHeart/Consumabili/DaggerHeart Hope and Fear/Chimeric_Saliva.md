@@ -5,6 +5,7 @@ alias: ["Chimeric_Saliva"]
 rarity: "Comune"
 original_rarity: "Common"
 roll: 8
+Titolo Inglese: Chimeric Saliva
 ---
 
 # Saliva Chimera

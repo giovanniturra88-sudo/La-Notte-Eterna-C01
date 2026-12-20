@@ -5,6 +5,7 @@ alias: ["Snakeskin_Spirit"]
 rarity: "Leggendaria"
 original_rarity: "Legendary"
 roll: 51
+Titolo Inglese: Snakeskin Spirit
 ---
 
 # Spirito della Pelle di Serpente

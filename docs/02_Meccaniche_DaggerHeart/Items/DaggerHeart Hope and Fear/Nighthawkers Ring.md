@@ -5,6 +5,7 @@ alias: ["Nighthawkers_Ring"]
 rarity: "Comune"
 original_rarity: "Common"
 roll: 5
+Titolo Inglese: Nighthawker's Ring
 ---
 
 # Anello del Falco Notturno

@@ -5,6 +5,7 @@ alias: ["Quillshawl"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 56
+Titolo Inglese: Quillshawl
 ---
 
 # Scialle di Penne

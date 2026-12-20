@@ -5,6 +5,7 @@ alias: ["Augurs_Relic"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 60
+Titolo Inglese: Augur's Relic
 ---
 
 # Reliquia dell'Augure

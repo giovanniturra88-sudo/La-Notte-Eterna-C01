@@ -5,6 +5,7 @@ alias: ["Communion_Relic"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 59
+Titolo Inglese: Communion Relic
 ---
 
 # Reliquia della Comunione

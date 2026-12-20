@@ -5,6 +5,7 @@ alias: ["Mask_of_the_Echoed_Self"]
 rarity: "Leggendaria"
 original_rarity: "Legendary"
 roll: 54
+Titolo Inglese: Mask of the Echoed Self
 ---
 
 # Maschera dell'Io Riflesso

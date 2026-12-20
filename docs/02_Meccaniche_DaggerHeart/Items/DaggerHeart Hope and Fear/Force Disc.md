@@ -5,6 +5,7 @@ alias: ["Force_Disc"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 45
+Titolo Inglese: Force Disc
 ---
 
 # Disco di Forza

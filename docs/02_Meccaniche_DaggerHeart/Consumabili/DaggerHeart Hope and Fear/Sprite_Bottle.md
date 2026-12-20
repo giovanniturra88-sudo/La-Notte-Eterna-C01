@@ -5,6 +5,7 @@ alias: ["Sprite_Bottle"]
 rarity: "Non Comune"
 original_rarity: "Uncommon"
 roll: 20
+Titolo Inglese: Sprite Bottle
 ---
 
 # Bottiglia dello Sprite

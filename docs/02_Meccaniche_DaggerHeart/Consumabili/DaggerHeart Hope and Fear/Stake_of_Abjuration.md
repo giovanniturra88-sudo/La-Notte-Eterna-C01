@@ -5,6 +5,7 @@ alias: ["Stake_of_Abjuration"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 43
+Titolo Inglese: Stake of Abjuration
 ---
 
 # Palo dell'Abiurazione

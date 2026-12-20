@@ -5,6 +5,7 @@ alias: ["Red_Ooze_Oil"]
 rarity: "Comune"
 original_rarity: "Common"
 roll: 15
+Titolo Inglese: Red Ooze Oil
 ---
 
 # Olio di Muco Rosso

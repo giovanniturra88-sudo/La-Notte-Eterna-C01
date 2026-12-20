@@ -5,6 +5,7 @@ alias: ["Staff_of_Reversal"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 33
+Titolo Inglese: Staff of Reversal
 ---
 
 # Bastone dell'Inversione

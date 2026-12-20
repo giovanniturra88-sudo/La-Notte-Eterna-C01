@@ -5,6 +5,7 @@ alias: ["Quintessential_Severant"]
 rarity: "Leggendaria"
 original_rarity: "Legendary"
 roll: 53
+Titolo Inglese: Quintessential Severant
 ---
 
 # Severante Quintessenziale

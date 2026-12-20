@@ -5,6 +5,7 @@ alias: ["Enchanters_Loupe"]
 rarity: "Non Comune"
 original_rarity: "Uncommon"
 roll: 26
+Titolo Inglese: Enchanter's Loupe
 ---
 
 # Lente dell'Incantatore

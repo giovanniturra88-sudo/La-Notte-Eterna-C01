@@ -5,6 +5,7 @@ alias: ["Gossip_Flower"]
 rarity: "Non Comune"
 original_rarity: "Uncommon"
 roll: 22
+Titolo Inglese: Gossip Flower
 ---
 
 # Fiore Pettegolo

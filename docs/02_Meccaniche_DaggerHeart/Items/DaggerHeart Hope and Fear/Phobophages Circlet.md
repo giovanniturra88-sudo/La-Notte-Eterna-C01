@@ -5,6 +5,7 @@ alias: ["Phobophages_Circlet"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 55
+Titolo Inglese: Phobophage's Circlet
 ---
 
 # Cerchietto del Fobofago

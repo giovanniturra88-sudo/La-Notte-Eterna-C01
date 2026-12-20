@@ -5,6 +5,7 @@ alias: ["Mossmantle_Potion"]
 rarity: "Comune"
 original_rarity: "Common"
 roll: 5
+Titolo Inglese: Mossmantle Potion
 ---
 
 # Pozione del Mantello di Muschio

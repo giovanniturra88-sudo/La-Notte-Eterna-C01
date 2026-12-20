@@ -5,6 +5,7 @@ alias: ["Insomniacs_Periapt"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 38
+Titolo Inglese: Insomniac's Periapt
 ---
 
 # Periamma dell'Insonne

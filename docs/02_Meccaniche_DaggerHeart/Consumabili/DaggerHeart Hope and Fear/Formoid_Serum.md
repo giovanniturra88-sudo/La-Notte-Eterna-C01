@@ -5,6 +5,7 @@ alias: ["Formoid_Serum"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 48
+Titolo Inglese: Formoid Serum
 ---
 
 # Siero Formoid

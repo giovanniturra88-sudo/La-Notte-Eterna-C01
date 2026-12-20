@@ -5,6 +5,7 @@ alias: ["Necroprancers_Bell"]
 rarity: "Leggendaria"
 original_rarity: "Legendary"
 roll: 55
+Titolo Inglese: Necroprancer's Bell
 ---
 
 # Campana del Necrodanzatore

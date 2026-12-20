@@ -5,6 +5,7 @@ alias: ["Rings_of_Camaraderie"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 53
+Titolo Inglese: Rings of Camaraderie
 ---
 
 # Anelli della Camaraderie

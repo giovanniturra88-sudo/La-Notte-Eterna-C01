@@ -5,6 +5,7 @@ alias: ["Packet_of_Space_Dust"]
 rarity: "Comune"
 original_rarity: "Common"
 roll: 9
+Titolo Inglese: Packet of Space Dust
 ---
 
 # Pacco di Polvere Spaziale

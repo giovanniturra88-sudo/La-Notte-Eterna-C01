@@ -5,6 +5,7 @@ alias: ["Returning_Ring"]
 rarity: "Comune"
 original_rarity: "Common"
 roll: 20
+Titolo Inglese: Returning Ring
 ---
 
 # Anello del Ritorno

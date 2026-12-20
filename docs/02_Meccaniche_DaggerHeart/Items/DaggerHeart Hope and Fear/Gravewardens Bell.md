@@ -5,6 +5,7 @@ alias: ["Gravewardens_Bell"]
 rarity: "Non Comune"
 original_rarity: "Uncommon"
 roll: 29
+Titolo Inglese: Gravewarden's Bell
 ---
 
 # Campana del Custode delle Tombe

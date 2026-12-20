@@ -5,6 +5,7 @@ alias: ["Mandragorian_Torch"]
 rarity: "Comune"
 original_rarity: "Common"
 roll: 17
+Titolo Inglese: Mandragorian Torch
 ---
 
 # Torcia Mandragorica

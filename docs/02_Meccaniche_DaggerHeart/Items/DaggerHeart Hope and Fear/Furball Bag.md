@@ -5,6 +5,7 @@ alias: ["Furball_Bag"]
 rarity: "Non Comune"
 original_rarity: "Uncommon"
 roll: 24
+Titolo Inglese: Furball Bag
 ---
 
 # Borsa di Palle di Pelo

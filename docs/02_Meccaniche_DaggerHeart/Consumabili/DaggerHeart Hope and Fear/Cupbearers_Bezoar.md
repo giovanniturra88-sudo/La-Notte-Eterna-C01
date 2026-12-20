@@ -5,6 +5,7 @@ alias: ["Cupbearers_Bezoar"]
 rarity: "Comune"
 original_rarity: "Common"
 roll: 4
+Titolo Inglese: Cupbearer's Bezoar
 ---
 
 # Bezoar del Portacoppa

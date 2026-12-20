@@ -5,6 +5,7 @@ alias: ["Collapsible_Pole"]
 rarity: "Comune"
 original_rarity: "Common"
 roll: 8
+Titolo Inglese: Collapsible Pole
 ---
 
 # Asta Pieghevole

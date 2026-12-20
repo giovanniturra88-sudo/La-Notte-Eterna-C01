@@ -5,6 +5,7 @@ alias: ["Bundle_of_Spiderlegs"]
 rarity: "Comune"
 original_rarity: "Common"
 roll: 17
+Titolo Inglese: Bundle of Spiderlegs
 ---
 
 # Fascio di Zampe di Ragno

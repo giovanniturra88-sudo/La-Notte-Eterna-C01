@@ -5,6 +5,7 @@ alias: ["Deathseers_Powder"]
 rarity: "Comune"
 original_rarity: "Common"
 roll: 11
+Titolo Inglese: Deathseer's Powder
 ---
 
 # Polvere del Veggente della Morte

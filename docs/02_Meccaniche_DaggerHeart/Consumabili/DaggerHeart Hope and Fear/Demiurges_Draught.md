@@ -5,6 +5,7 @@ alias: ["Demiurges_Draught"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 38
+Titolo Inglese: Demiurge's Draught
 ---
 
 # Bevanda del Demiurgo

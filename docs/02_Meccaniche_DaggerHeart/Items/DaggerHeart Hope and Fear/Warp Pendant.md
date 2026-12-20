@@ -5,6 +5,7 @@ alias: ["Warp_Pendant"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 57
+Titolo Inglese: Warp Pendant
 ---
 
 # Ciondolo del Varco

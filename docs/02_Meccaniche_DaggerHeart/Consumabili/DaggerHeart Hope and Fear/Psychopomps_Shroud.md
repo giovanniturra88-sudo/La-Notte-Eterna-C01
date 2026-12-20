@@ -5,6 +5,7 @@ alias: ["Psychopomps_Shroud"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 44
+Titolo Inglese: Psychopomp's Shroud
 ---
 
 # Velo del Psicopompo

@@ -1,6 +1,7 @@
 ---
 type: 
   - "[[Item]]"
+Titolo Inglese: Explosive Rounds
 ---
 
 # Cartucce Esplosive

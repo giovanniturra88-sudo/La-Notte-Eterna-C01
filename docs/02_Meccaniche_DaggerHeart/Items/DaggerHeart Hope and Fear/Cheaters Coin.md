@@ -5,6 +5,7 @@ alias: ["Cheaters_Coin"]
 rarity: "Non Comune"
 original_rarity: "Uncommon"
 roll: 28
+Titolo Inglese: Cheater's Coin
 ---
 
 # Moneta del Baro

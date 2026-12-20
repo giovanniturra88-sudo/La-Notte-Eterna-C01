@@ -5,6 +5,7 @@ alias: ["Slayers_Salt"]
 rarity: "Comune"
 original_rarity: "Common"
 roll: 12
+Titolo Inglese: Slayer's Salt
 ---
 
 # Sale dell'Uccisore

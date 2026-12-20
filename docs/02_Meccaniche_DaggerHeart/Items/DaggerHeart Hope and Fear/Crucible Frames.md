@@ -5,6 +5,7 @@ alias: ["Crucible_Frames"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 42
+Titolo Inglese: Crucible Frames
 ---
 
 # Occhiali del Crogiuolo

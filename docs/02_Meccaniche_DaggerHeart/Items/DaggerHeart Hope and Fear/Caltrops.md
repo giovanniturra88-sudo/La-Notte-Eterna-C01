@@ -5,6 +5,7 @@ alias: ["Caltrops"]
 rarity: "Comune"
 original_rarity: "Common"
 roll: 1
+Titolo Inglese: Caltrops
 ---
 
 # Triboli

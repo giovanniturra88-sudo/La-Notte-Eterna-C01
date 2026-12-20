@@ -5,6 +5,7 @@ alias: ["Two-Faced_Aegis_Brooch"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 43
+Titolo Inglese: Two-Faced Aegis Brooch
 ---
 
 # Spilla Egida dai Due Volti

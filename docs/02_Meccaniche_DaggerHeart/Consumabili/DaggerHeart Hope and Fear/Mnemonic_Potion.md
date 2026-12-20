@@ -5,6 +5,7 @@ alias: ["Mnemonic_Potion"]
 rarity: "Non Comune"
 original_rarity: "Uncommon"
 roll: 27
+Titolo Inglese: Mnemonic Potion
 ---
 
 # Pozione Mnemonica

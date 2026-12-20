@@ -5,6 +5,7 @@ alias: ["Gourmet_Granules"]
 rarity: "Comune"
 original_rarity: "Common"
 roll: 7
+Titolo Inglese: Gourmet Granules
 ---
 
 # Granuli Gourmet

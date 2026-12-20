@@ -5,6 +5,7 @@ alias: ["Cacophonous_Concoction"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 41
+Titolo Inglese: Cacophonous Concoction
 ---
 
 # Concozione Cacofonica

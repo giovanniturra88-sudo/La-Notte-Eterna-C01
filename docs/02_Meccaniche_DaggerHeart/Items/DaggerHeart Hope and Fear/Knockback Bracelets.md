@@ -5,6 +5,7 @@ alias: ["Knockback_Bracelets"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 44
+Titolo Inglese: Knockback Bracelets
 ---
 
 # Bracciali del Contraccolpo

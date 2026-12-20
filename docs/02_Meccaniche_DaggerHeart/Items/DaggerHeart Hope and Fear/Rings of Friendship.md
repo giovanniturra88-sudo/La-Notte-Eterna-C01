@@ -5,6 +5,7 @@ alias: ["Rings_of_Friendship"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 52
+Titolo Inglese: Rings of Friendship
 ---
 
 # Anelli dell'Amicizia

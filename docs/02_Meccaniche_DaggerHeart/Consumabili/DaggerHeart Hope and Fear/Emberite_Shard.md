@@ -5,6 +5,7 @@ alias: ["Emberite_Shard"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 35
+Titolo Inglese: Emberite Shard
 ---
 
 # Scheggia di Emberite

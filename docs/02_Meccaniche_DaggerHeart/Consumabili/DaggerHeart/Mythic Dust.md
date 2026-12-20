@@ -1,7 +1,0 @@
----
-type: "[[Consumabile]]"
----
-
-# Polvere Mistica
-
-Puoi applicare questa polvere a un'arma che infligge danni magici per aggiungere un d12 al tuo prossimo tiro di danno con quell'arma.

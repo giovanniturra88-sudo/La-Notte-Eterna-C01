@@ -5,6 +5,7 @@ alias: ["Loaded_Dice"]
 rarity: "Comune"
 original_rarity: "Common"
 roll: 12
+Titolo Inglese: Loaded Dice
 ---
 
 # Dadi Truccati

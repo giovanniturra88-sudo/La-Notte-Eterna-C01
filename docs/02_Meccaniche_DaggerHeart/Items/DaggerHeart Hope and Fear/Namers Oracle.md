@@ -5,6 +5,7 @@ alias: ["Namers_Oracle"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 41
+Titolo Inglese: Namer's Oracle
 ---
 
 # Oracolo del Nominatore

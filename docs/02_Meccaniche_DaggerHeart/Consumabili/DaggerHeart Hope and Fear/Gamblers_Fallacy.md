@@ -5,6 +5,7 @@ alias: ["Gamblers_Fallacy"]
 rarity: "Leggendaria"
 original_rarity: "Legendary"
 roll: 57
+Titolo Inglese: Gambler's Fallacy
 ---
 
 # Fallacia del Giocatore

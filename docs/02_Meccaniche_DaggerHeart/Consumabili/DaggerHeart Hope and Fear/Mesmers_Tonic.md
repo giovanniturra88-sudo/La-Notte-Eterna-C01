@@ -5,6 +5,7 @@ alias: ["Mesmers_Tonic"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 46
+Titolo Inglese: Mesmer's Tonic
 ---
 
 # Tonico dell'Ipnos

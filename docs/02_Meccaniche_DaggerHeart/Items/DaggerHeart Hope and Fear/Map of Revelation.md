@@ -5,6 +5,7 @@ alias: ["Map_of_Revelation"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 31
+Titolo Inglese: Map of Revelation
 ---
 
 # Mappa della Rivelazione

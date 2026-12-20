@@ -5,6 +5,7 @@ alias: ["Yakamel_Milk"]
 rarity: "Comune"
 original_rarity: "Common"
 roll: 13
+Titolo Inglese: Yakamel Milk
 ---
 
 # Latte di Yakamel

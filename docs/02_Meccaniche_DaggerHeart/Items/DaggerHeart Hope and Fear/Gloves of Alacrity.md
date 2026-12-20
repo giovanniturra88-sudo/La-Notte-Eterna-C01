@@ -5,6 +5,7 @@ alias: ["Gloves_of_Alacrity"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 37
+Titolo Inglese: Gloves of Alacrity
 ---
 
 # Guanti di Rapidità

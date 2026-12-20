@@ -5,6 +5,7 @@ alias: ["Verglasian_Seed"]
 rarity: "Comune"
 original_rarity: "Common"
 roll: 3
+Titolo Inglese: Verglasian Seed
 ---
 
 # Seme Verglasiano

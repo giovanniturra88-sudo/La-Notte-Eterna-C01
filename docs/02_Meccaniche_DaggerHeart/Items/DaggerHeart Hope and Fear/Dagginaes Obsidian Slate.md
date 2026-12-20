@@ -5,6 +5,7 @@ alias: ["Dagginaes_Obsidian_Slate"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 32
+Titolo Inglese: Dagginae's Obsidian Slate
 ---
 
 # Ardesia di Ossidiana di Dagginae

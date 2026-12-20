@@ -5,6 +5,7 @@ alias: ["Drakemantle"]
 rarity: "Leggendaria"
 original_rarity: "Legendary"
 roll: 56
+Titolo Inglese: Drakemantle
 ---
 
 # Drakemantle

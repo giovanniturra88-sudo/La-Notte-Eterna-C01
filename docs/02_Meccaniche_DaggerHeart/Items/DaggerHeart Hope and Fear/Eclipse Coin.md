@@ -5,6 +5,7 @@ alias: ["Eclipse_Coin"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 34
+Titolo Inglese: Eclipse Coin
 ---
 
 # Moneta dell'Eclissi

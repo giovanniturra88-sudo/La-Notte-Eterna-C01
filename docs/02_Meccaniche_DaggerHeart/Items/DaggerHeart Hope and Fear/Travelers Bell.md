@@ -5,6 +5,7 @@ alias: ["Travelers_Bell"]
 rarity: "Comune"
 original_rarity: "Common"
 roll: 16
+Titolo Inglese: Traveler's Bell
 ---
 
 # Campana del Viaggiatore

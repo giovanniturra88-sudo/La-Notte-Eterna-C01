@@ -5,6 +5,7 @@ alias: ["Titans_Girdle"]
 rarity: "Non Comune"
 original_rarity: "Uncommon"
 roll: 22
+Titolo Inglese: Titan's Girdle
 ---
 
 # Cintura del Titano

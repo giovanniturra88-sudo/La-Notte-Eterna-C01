@@ -5,6 +5,7 @@ alias: ["Instant_Camp"]
 rarity: "Comune"
 original_rarity: "Common"
 roll: 16
+Titolo Inglese: Instant Camp
 ---
 
 # Campo Istantaneo

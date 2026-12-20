@@ -5,6 +5,7 @@ alias: ["Ghoulskin_Gloves"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 36
+Titolo Inglese: Ghoulskin Gloves
 ---
 
 # Guanti di Pelle di Ghoul

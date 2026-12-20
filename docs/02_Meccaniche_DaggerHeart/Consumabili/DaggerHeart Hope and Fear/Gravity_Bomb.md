@@ -5,6 +5,7 @@ alias: ["Gravity_Bomb"]
 rarity: "Non Comune"
 original_rarity: "Uncommon"
 roll: 21
+Titolo Inglese: Gravity Bomb
 ---
 
 # Bomba di Gravità

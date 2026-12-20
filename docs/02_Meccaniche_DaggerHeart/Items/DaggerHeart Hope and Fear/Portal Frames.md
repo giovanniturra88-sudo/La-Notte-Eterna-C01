@@ -5,6 +5,7 @@ alias: ["Portal_Frames"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 58
+Titolo Inglese: Portal Frames
 ---
 
 # Cornici del Portale

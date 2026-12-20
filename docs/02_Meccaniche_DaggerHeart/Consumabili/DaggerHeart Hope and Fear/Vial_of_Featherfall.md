@@ -5,6 +5,7 @@ alias: ["Vial_of_Featherfall"]
 rarity: "Comune"
 original_rarity: "Common"
 roll: 7
+Titolo Inglese: Vial of Featherfall
 ---
 
 # Fiala della Caduta Piumata

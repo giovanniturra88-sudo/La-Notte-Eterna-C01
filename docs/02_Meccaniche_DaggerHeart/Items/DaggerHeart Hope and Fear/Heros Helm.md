@@ -5,6 +5,7 @@ alias: ["Heros_Helm"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 51
+Titolo Inglese: Hero's Helm
 ---
 
 # Elmo dell'Eroe

@@ -5,6 +5,7 @@ alias: ["Gadimans_Backpack"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 33
+Titolo Inglese: Gadiman's Backpack
 ---
 
 # Zaino di Gadiman

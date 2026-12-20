@@ -5,6 +5,7 @@ alias: ["Timekeepers_Pendant"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 47
+Titolo Inglese: Timekeeper's Pendant
 ---
 
 # Ciondolo del Cronometrista

@@ -5,6 +5,7 @@ alias: ["Iridian_Dust"]
 rarity: "Comune"
 original_rarity: "Common"
 roll: 2
+Titolo Inglese: Iridian Dust
 ---
 
 # Polvere Iridiana

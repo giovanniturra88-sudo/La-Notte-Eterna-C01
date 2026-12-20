@@ -5,6 +5,7 @@ alias: ["Steelskin_Salve"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 49
+Titolo Inglese: Steelskin Salve
 ---
 
 # Unguento della Pelle d'Acciaio

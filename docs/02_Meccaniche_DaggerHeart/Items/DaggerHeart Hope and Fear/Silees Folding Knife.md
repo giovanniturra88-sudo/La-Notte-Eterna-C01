@@ -5,6 +5,7 @@ alias: ["Silees_Folding_Knife"]
 rarity: "Comune"
 original_rarity: "Common"
 roll: 10
+Titolo Inglese: Silee's Folding Knife
 ---
 
 # Coltellino Pieghevole di Silee

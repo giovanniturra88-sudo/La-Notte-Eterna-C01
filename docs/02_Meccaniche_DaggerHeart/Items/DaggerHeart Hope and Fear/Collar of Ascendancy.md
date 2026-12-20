@@ -5,6 +5,7 @@ alias: ["Collar_of_Ascendancy"]
 rarity: "Raro"
 original_rarity: "Rare"
 roll: 49
+Titolo Inglese: Collar of Ascendancy
 ---
 
 # Collare dell'Ascendenza

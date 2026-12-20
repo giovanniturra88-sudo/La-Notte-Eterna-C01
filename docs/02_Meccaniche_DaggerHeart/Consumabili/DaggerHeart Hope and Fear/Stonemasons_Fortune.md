@@ -5,6 +5,7 @@ alias: ["Stonemasons_Fortune"]
 rarity: "Non Comune"
 original_rarity: "Uncommon"
 roll: 26
+Titolo Inglese: Stonemason's Fortune
 ---
 
 # Fortuna del Marmista

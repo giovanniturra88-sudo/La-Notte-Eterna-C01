@@ -5,6 +5,7 @@ alias: ["Lionheart_Tonic"]
 rarity: "Leggendaria"
 original_rarity: "Legendary"
 roll: 58
+Titolo Inglese: Lionheart Tonic
 ---
 
 # Tonico del Cuore di Leone
