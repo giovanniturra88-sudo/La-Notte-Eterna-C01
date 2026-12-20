@@ -2,9 +2,10 @@
 type:
   - "[[Forme Bestiali]]"
 tier: 1
+Titolo Inglese: Household Friend
 ---
 
-# Amico di Casa
+# Animale Domestico
 
 **_Rango 1_** _(Gatto, Cane, Coniglio, ecc.)_
 

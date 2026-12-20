@@ -2,9 +2,10 @@
 type:
   - "[[Forme Bestiali]]"
 tier: 4
+Titolo Inglese: Mythic Aerial Hunter
 ---
 
-# Cacciatore Alato Mitico
+# Signore dei Cieli
 
 **_Rango 4_** _(Drago, Pterodattilo, Roc, Viverna, ecc.)_
 

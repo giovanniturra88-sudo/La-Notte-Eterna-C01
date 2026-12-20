@@ -2,6 +2,7 @@
 type:
   - "[[Forme Bestiali]]"
 tier: 4
+Titolo Inglese: Epic Aquatic Beast
 ---
 
 # Bestia Acquatica Epica

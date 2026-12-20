@@ -2,6 +2,7 @@
 type:
   - "[[Forme Bestiali]]"
 tier: 4
+Titolo Inglese: Mythic Hybrid
 ---
 
 # Ibrido Mitico

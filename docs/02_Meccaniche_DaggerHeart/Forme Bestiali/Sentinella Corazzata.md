@@ -2,6 +2,7 @@
 type:
   - "[[Forme Bestiali]]"
 tier: 2
+Titolo Inglese: Armored Sentry
 ---
 
 # Sentinella Corazzata

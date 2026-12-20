@@ -2,9 +2,10 @@
 type:
   - "[[Forme Bestiali]]"
 tier: 1
+Titolo Inglese: Agile Scout
 ---
 
-# Esploratore Agile
+# Esploratore Scattante
 
 **_Rango 1_** _(Volpe, Topo, Donnola, ecc.)_
 

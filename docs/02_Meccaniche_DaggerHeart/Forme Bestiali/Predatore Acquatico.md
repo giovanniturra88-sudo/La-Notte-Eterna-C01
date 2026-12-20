@@ -2,6 +2,7 @@
 type:
   - "[[Forme Bestiali]]"
 tier: 3
+Titolo Inglese: Aquatic Predator
 ---
 
 # Predatore Acquatico

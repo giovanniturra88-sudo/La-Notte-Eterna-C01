@@ -2,9 +2,10 @@
 type:
   - "[[Forme Bestiali]]"
 tier: 2
+Titolo Inglese: Mighty Strider
 ---
 
-# Corridore Possente
+# Corridore Potente
 
 **_Rango 2_** _(Cammello, Cavallo, Zebra, ecc.)_
 

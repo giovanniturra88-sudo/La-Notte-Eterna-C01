@@ -2,9 +2,10 @@
 type:
   - "[[Forme Bestiali]]"
 tier: 1
+Titolo Inglese: Nimble Grazer
 ---
 
-# Erbivoro Agile
+# Erbivoro Rapido
 
 **_Rango 1_** _(Cervo, Gazzella, Capra, ecc.)_
 

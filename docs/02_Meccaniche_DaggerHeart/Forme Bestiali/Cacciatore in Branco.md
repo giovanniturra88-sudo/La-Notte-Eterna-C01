@@ -2,9 +2,10 @@
 type:
   - "[[Forme Bestiali]]"
 tier: 1
+Titolo Inglese: Pack Predator
 ---
 
-# Predatore da Branco
+# Cacciatore in Branco
 
 **_Rango 1_** _(Coyote, Iena, Lupo, ecc.)_
 

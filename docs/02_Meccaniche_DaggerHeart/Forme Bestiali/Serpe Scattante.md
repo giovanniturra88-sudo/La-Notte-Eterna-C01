@@ -2,9 +2,10 @@
 type:
   - "[[Forme Bestiali]]"
 tier: 2
+Titolo Inglese: Striking Serpent
 ---
 
-# Serpente Colpente
+# Serpe Scattante
 
 **_Rango 2_** _(Cobra, Serpente a Sonagli, Vipera, ecc.)_
 

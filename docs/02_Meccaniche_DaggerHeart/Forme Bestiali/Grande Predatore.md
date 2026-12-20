@@ -2,6 +2,7 @@
 type:
   - "[[Forme Bestiali]]"
 tier: 3
+Titolo Inglese: Great Predator
 ---
 
 # Grande Predatore

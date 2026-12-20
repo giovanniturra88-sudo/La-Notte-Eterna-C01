@@ -2,9 +2,10 @@
 type:
   - "[[Forme Bestiali]]"
 tier: 2
+Titolo Inglese: Powerful Beast
 ---
 
-# Bestia Potente
+# Bestia Possente
 
 **_Rango 2_** _(Orso, Toro, Alce, ecc.)_
 

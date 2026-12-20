@@ -2,9 +2,10 @@
 type:
   - "[[Forme Bestiali]]"
 tier: 2
+Titolo Inglese: Pouncing Predator
 ---
 
-# Predatore Balzante
+# Predatore Felino
 
 **_Rango 2_** _(Ghepardo, Leone, Pantera, ecc.)_
 

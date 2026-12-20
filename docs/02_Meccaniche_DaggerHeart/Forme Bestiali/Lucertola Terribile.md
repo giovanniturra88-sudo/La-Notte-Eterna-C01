@@ -2,6 +2,7 @@
 type:
   - "[[Forme Bestiali]]"
 tier: 4
+Titolo Inglese: Terrible Lizard
 ---
 
 # Lucertola Terribile

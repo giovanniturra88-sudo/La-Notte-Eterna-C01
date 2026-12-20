@@ -2,9 +2,10 @@
 type:
   - "[[Forme Bestiali]]"
 tier: 4
+Titolo Inglese: Massive Behemoth
 ---
 
-# Colosso Massiccio
+# Mastodonte Colossale
 
 **_Rango 4_** _(Elefante, Mammut, Rinoceronte, ecc.)_
 

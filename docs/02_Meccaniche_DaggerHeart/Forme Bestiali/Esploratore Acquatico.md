@@ -2,6 +2,7 @@
 type:
   - "[[Forme Bestiali]]"
 tier: 1
+Titolo Inglese: Aquatic Scout
 ---
 
 # Esploratore Acquatico
