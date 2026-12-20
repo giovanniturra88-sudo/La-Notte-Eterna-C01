@@ -17,6 +17,7 @@ type: Indice
 
 ## 🗺️ Campagna
 - **Documento principale**: [[La Notte Eterna]]
+- **Personaggi giocanti**: [[Laguz]]
 - **Atto I**: [[A01_La_Morte_Strisciante]] — L'indagine sui Bassifondi
 - **Atto II**: [Da sviluppare]
 - **Atto III**: [Da sviluppare]
@@ -25,7 +26,7 @@ type: Indice
 - **Indici**: [[Indice Luoghi]] · [[Indice NPC]] · [[Indice Artefatti]]
 - **Lore**: [[Neir]] · [[Notte Eterna]]
 - **Materiale homebrew**: [[06_Materiale_Notte_Eterna]]
-- **Regole di casa**: [[Vampirismo]] · [[Teriantropia]] · [[Ispirazione Divina]]
+- **Regole di casa**: [[Vampirismo]] · [[Teriantropia]] · [[Ispirazione Divina]] · [[Oscurità e Scurovisione]]
 
 ## 🧩 Template
 - [[Template Ancestry]] · [[Template Avversario]] · [[Template Scena]]
