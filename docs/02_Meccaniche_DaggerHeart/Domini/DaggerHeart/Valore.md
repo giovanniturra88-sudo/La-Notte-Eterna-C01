@@ -13,13 +13,13 @@ Il Valore è il dominio della **protezione**. Che si tratti di attacco o difesa,
 
 | **Livello** | **Opzione 1**            | **Opzione 2**             | **Opzione 3**         |
 | :---------: | ------------------------ | ------------------------- | --------------------- |
-|    **1**    | [[Ossa e Pelle]]         | [[Spinta Forzata]]        | [[Sono Il Tuo Scudo]] |
-|    **2**    | [[Distruttore di Corpi]] | [[Presenza Audace]]       | —                     |
-|    **3**    | [[Ispirazione Critica]]  | [[Appoggiati]]            | —                     |
-|    **4**    | [[Provocazione]]         | [[Scudo di Supporto]]     | —                     |
-|    **5**    | [[Corazza]]              | [[Colpo Risonante]]       | —                     |
-|    **6**    | [[Inevitabile]]          | [[Risorgi]]               | —                     |
-|    **7**    | [[Scuotiti]]             | [[Toccato dal Valore]]    | —                     |
-|    **8**    | [[Piena Ondata]]         | [[Colpire al Suolo]]      | —                     |
-|    **9**    | [[Tieni la Linea]]       | [[Guida con l'Esempio]]   | —                     |
-|   **10**    | [[Infrangibile]]         | [[Armatura Infrangibile]] | —                     |
+|    **1**    | [[A Petto Nudo]]         | [[Spinta Energica]]        | [[Sono il Tuo Scudo]] |
+|    **2**    | [[A Peso Morto]] | [[Audacia]]       | —                     |
+|    **3**    | [[Ispirazione Tempestiva]]  | [[Conta su di Me]]            | —                     |
+|    **4**    | [[Provocazione]]         | [[Bastione]]     | —                     |
+|    **5**    | [[Armaiolo]]              | [[Colpo Trascinante]]       | —                     |
+|    **6**    | [[Ineluttabile]]          | [[In Piedi!]]               | —                     |
+|    **7**    | [[Solo un Graffio]]             | [[Padronanza del Valore]]    | —                     |
+|    **8**    | [[A Tutta Forza]]         | [[Schianto Tellurico]]      | —                     |
+|    **9**    | [[Serrare i Ranghi]]       | [[Guidarli con l'Esempio]]   | —                     |
+|   **10**    | [[Indistruttibile]]         | [[Corazza Inviolabile]] | —                     |

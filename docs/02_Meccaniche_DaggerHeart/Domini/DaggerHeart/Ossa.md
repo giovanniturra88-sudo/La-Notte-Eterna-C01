@@ -13,13 +13,13 @@ Ossa è il dominio della **tattica e del corpo.** Chi pratica questo dominio ha 
 
 | **Livello** | **Opzione 1**             | **Opzione 2**              | **Opzione 3**   |
 | :---------: | ------------------------- | -------------------------- | --------------- |
-|    **1**    | [[Manovre Agili]]         | [[Vedo Che Arriva]]        | [[Intoccabile]] |
+|    **1**    | [[Manovre Evasive]]         | [[In Arrivo]]        | [[Intoccabile]] |
 |    **2**    | [[Ferocia]]               | [[Approccio Strategico]]   | —               |
-|    **3**    | [[Rafforzamento]]         | [[Tattico]]                | —               |
-|    **4**    | [[Potenziamento]]         | [[Ridirezione]]            | —               |
-|    **5**    | [[Conosci il tuo nemico]] | [[Mossa Caratteristica]]   | —               |
-|    **6**    | [[Risposta Rapida]]       | [[Recupero]]               | —               |
-|    **7**    | [[Toccando l'Osso]]       | [[Precisione Crudele]]     | —               |
-|    **8**    | [[Colpo di Rottura]]      | [[Controllare]]            | —               |
-|    **9**    | [[Sul Limite]]            | [[Colpo di Frantumazione]] | —               |
-|   **10**    | [[Corsa verso la Morte]]  | [[Passo Rapido]]           | —               |
+|    **3**    | [[Risoltezza]]         | [[Tattiche]]                | —               |
+|    **4**    | [[Lanciami!]]         | [[Ritorcere]]            | —               |
+|    **5**    | [[Conosci il Tuo Nemico]] | [[Mossa Distintiva]]   | —               |
+|    **6**    | [[Botta e Risposta]]       | [[Recupero]]               | —               |
+|    **7**    | [[Padronanza delle Ossa]]       | [[Precisione Crudele]]     | —               |
+|    **8**    | [[Fendente Frantumatore]]      | [[Adunata]]            | —               |
+|    **9**    | [[Al Limite]]            | [[Colpo Frammentante]] | —               |
+|   **10**    | [[Corsa di Morte]]  | [[Passo Lesto]]           | —               |

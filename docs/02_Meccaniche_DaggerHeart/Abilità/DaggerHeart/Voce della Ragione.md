@@ -4,7 +4,7 @@ Livello: 3
 Dominio: "[[Splendore]]"
 Costo di Richiamo: 1
 Tipologia Carta: "[[Abilità]]"
-Titolo Inglese: Voice of reason
+Titolo Inglese: Voice of Reason
 ---
 
 Parli con un potere e un'autorità senza eguali. Hai vantaggio sui tiri d'azione per disinnescare situazioni violente o convincere qualcuno a seguire la tua guida.

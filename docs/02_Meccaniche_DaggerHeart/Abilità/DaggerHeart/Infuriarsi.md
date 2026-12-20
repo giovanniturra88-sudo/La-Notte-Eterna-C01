@@ -1,0 +1,14 @@
+---
+type: Abilità
+Livello: 6
+Dominio: "[[Lama]]"
+Costo di Richiamo: 1
+Tipologia Carta: "[[Abilità]]"
+Titolo Inglese: Rage Up
+---
+
+Prima di effettuare un attacco, puoi **marcare uno Stress** per ottenere un bonus al tuo tiro di danno pari a due volte la tua Forza.
+
+Puoi usare Infuriarsi due volte per attacco.
+
+![[RAGE UP.png]]

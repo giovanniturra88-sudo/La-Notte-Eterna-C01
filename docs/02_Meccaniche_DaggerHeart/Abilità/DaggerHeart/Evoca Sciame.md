@@ -4,7 +4,7 @@ Livello: 2
 Dominio: "[[Saggezza]]"
 Costo di Richiamo: 1
 Tipologia Carta: "[[Incantesimo]]"
-Titolo Inglese: Conjure swarm
+Titolo Inglese: Conjure Swarm
 ---
 
 ## Tekaira Coleotteri Corazzati

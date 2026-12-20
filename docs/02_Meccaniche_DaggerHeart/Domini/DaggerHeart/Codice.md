@@ -13,13 +13,13 @@ Il Codice è il dominio dello **studio magico intenso**. Coloro che cercano cono
 
 | **Livello** | **Opzione 1**       | **Opzione 2**               | **Opzione 3**      |
 | :---------: | ------------------- | --------------------------- | ------------------ |
-|    **1**    | [[Libro di Ava]]    | [[Libro di Illiat]]         | [[Libro di Tyfar]] |
-|    **2**    | [[Libro di Sitil]]  | [[Libro di Vagras]]         | —                  |
-|    **3**    | [[Libro di Korvax]] | [[Libro di Norai]]          | —                  |
-|    **4**    | [[Libro di Exota]]  | [[Libro di Grynn]]          | —                  |
-|    **5**    | [[Muro Manifesto]]  | [[Teletrasporto]]           | —                  |
-|    **6**    | [[Cacciare]]        | [[Sigillo di Ritorsione]]   | —                  |
-|    **7**    | [[Libro di Homet]]  | [[Toccato dal Codice]]      | —                  |
-|    **8**    | [[Libro di Vyola]]  | [[Rifugio Sicuro]]          | —                  |
-|    **9**    | [[Libro di Ronin]]  | [[Onda di Disintegrazione]] | —                  |
-|   **10**    | [[Libro di Yarrow]] | [[Unione Trascendente]]     | —                  |
+|    **1**    | [[Tomo di Ava]]    | [[Tomo di Illiat]]         | [[Tomo di Tyfar]] |
+|    **2**    | [[Tomo di Sitil]]  | [[Tomo di Vagras]]         | —                  |
+|    **3**    | [[Tomo di Korvax]] | [[Tomo di Norai]]          | —                  |
+|    **4**    | [[Tomo di Exota]]  | [[Tomo di Grynn]]          | —                  |
+|    **5**    | [[Evocare Muraglia]]  | [[Teletrasporto]]           | —                  |
+|    **6**    | [[Esilio]]        | [[Sigillo del Castigo]]   | —                  |
+|    **7**    | [[Tomo di Homet]]  | [[Padronanza del Codice]]      | —                  |
+|    **8**    | [[Tomo di Vyola]]  | [[Rifugio Sicuro]]          | —                  |
+|    **9**    | [[Tomo di Ronin]]  | [[Onda Disgregatrice]] | —                  |
+|   **10**    | [[Tomo di Yarrow]] | [[Unione Trascendente]]     | —                  |

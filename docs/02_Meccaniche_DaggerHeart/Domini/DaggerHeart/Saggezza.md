@@ -13,13 +13,13 @@ La Saggezza è il dominio **del mondo naturale.** Coloro che percorrono questa v
 
 | **Livello** | **Opzione 1**                | **Opzione 2**                 | **Opzione 3**        |
 | :---------: | ---------------------------- | ----------------------------- | -------------------- |
-|    **1**    | [[Tracciatore Dotato]]       | [[Lingua della Natura]]       | [[Intrico Violento]] |
+|    **1**    | [[Segugio Infallibile]]       | [[Lingua della Natura]]       | [[Rovi Maligni]] |
 |    **2**    | [[Evoca Sciame]]             | [[Famiglio della Natura]]     | —                    |
-|    **3**    | [[Proiettile Corrosivo]]     | [[Fusto Maestoso]]            | —                    |
-|    **4**    | [[Morsa Mortale]]            | [[Campo di Guarigione]]       | —                    |
-|    **5**    | [[Pelle di Spine]]           | [[Fortezza Selvaggia]]        | —                    |
-|    **6**    | [[Equidi Evocati]]           | [[Raccoglitore]]              | —                    |
-|    **7**    | [[Tocco del Saggio]]         | [[Impeto Selvaggio]]         | —                    |
-|    **8**    | [[Spiritelli della Foresta]] | [[Barriera di Rigenerazione]] | —                    |
-|    **9**    | [[Santuario della Selva]]    | [[Dominio Vegetale]]          | —                    |
+|    **3**    | [[Dardo Corrosivo]]     | [[Stelo Torreggiante]]            | —                    |
+|    **4**    | [[Stretta Letale]]            | [[Prato del Risanamento]]       | —                    |
+|    **5**    | [[Pelle di Spine]]           | [[Fortezza della Selva]]        | —                    |
+|    **6**    | [[Evoca Destrieri]]           | [[Foraggiare]]              | —                    |
+|    **7**    | [[Padronanza della Saggezza]]         | [[Impeto Selvaggio]]         | —                    |
+|    **8**    | [[Spiriti della Foresta]] | [[Barriera di Rinnovamento]] | —                    |
+|    **9**    | [[Santuario della Natura]]    | [[Dominio Vegetale]]          | —                    |
 |   **10**    | [[Forza della Natura]]       | [[Tempesta]]                  | —                    |

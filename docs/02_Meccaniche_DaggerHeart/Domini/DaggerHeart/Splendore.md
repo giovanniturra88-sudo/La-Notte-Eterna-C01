@@ -13,13 +13,13 @@ Lo Splendore è il dominio della **vita.** Attraverso questa magia, i seguaci ac
 
 | **Livello** | **Opzione 1**          | **Opzione 2**             | **Opzione 3**      |
 | :---------: | ---------------------- | ------------------------- | ------------------ |
-|    **1**    | [[Proiettile di Luce]] | [[Tocco Riparatore]]      | [[Rassicurazione]] |
-|    **2**    | [[Ultime Parole]]      | [[Mani Curatrici]]        | —                  |
-|    **3**    | [[Secondo Respiro]]    | [[Voce della Ragione]]    | —                  |
-|    **4**    | [[Divinazione]]        | [[Vita Protetta]]         | —                  |
-|    **5**    | [[Forma Materiale]]    | [[Colpo]]                 | —                  |
-|    **6**    | [[Ristoro]]            | [[Zona di Protezione]]    | —                  |
-|    **7**    | [[Colpo Guaritore]]    | [[Tocco dello Splendore]] | —                  |
-|    **8**    | [[Scudo d'Aura]]       | [[Splendida Luce Solare]] | —                  |
-|    **9**    | [[Aura Sovrastante]]   | [[Raggio Salvifico]]      | —                  |
-|   **10**    | [[Rinvigorimento]]     | [[Risurrezione]]          | —                  |
+|    **1**    | [[Dardo Tracciante]] | [[Tocco Risanatore]]      | [[Rassicurare]] |
+|    **2**    | [[Ultime Parole]]      | [[Mani Guaritrici]]        | —                  |
+|    **3**    | [[Rinvigorire]]    | [[Voce della Ragione]]    | —                  |
+|    **4**    | [[Divinazione]]        | [[Salvaguardia]]         | —                  |
+|    **5**    | [[Plasmare]]    | [[Castigo]]                 | —                  |
+|    **6**    | [[Ristorare]]            | [[Aura di Protezione]]    | —                  |
+|    **7**    | [[Colpo Risanante]]    | [[Padronanza dello Splendore]] | —                  |
+|    **8**    | [[Scudo Magico]]       | [[Bagliore Solare]] | —                  |
+|    **9**    | [[Aura Soverchiante]]   | [[Bagliore di Salvezza]]      | —                  |
+|   **10**    | [[Ravvivare]]     | [[Resurrezione]]          | —                  |

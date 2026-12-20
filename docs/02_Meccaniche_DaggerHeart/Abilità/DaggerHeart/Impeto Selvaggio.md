@@ -4,7 +4,7 @@ Livello: 7
 Dominio: "[[Saggezza]]"
 Costo di Richiamo: 2
 Tipologia Carta: "[[Incantesimo]]"
-Titolo Inglese: Wild surge
+Titolo Inglese: Wild Surge
 ---
 
 Una volta per riposo lungo, **marca uno Stress** per incanalare il mondo naturale che ti circonda e migliorarti. Descrivi come cambia il tuo aspetto, quindi posiziona un **d6** su questa carta con il valore 1 rivolto verso l'alto.

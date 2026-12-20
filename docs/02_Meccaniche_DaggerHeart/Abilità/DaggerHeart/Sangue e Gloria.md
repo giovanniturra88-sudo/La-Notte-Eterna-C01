@@ -4,7 +4,7 @@ Livello: 9
 Dominio: "[[Lama]]"
 Costo di Richiamo: 2
 Tipologia Carta: "[[Abilità]]"
-Titolo Inglese: Gore and glory
+Titolo Inglese: Gore and Glory
 ---
 Quando colpisci un nemico con un attacco armato e ottieni un successo critico, guadagni una Speranza in più o elimina uno Stress in più.
 

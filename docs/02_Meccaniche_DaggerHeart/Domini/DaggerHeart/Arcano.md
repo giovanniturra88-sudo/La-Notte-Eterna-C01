@@ -13,13 +13,13 @@ L'Arcano è il dominio della magia **innata e istintiva**. Chi sceglie questa vi
 
 | **Livello** | **Opzione 1**              | **Opzione 2**                   | **Opzione 3**            |
 | :---------: | -------------------------- | ------------------------------- | ------------------------ |
-|    **1**    | [[Custode delle Rune]]     | [[Libera il Caos]]              | [[Cammino sulle Pareti]] |
-|    **2**    | [[Presa Cinerea]]          | [[Occhio Fluttuante]]           | —                        |
-|    **3**    | [[ControIncantesimo]]      | [[Volo]]                        | —                        |
-|    **4**    | [[Sparizione]]             | [[Esplosione di Conservazione]] | —                        |
-|    **5**    | [[Catena di Fulmini]]      | [[Premonizione]]                | —                        |
-|    **6**    | [[Camminatore di Fessura]] | [[Telecinesi]]                  | —                        |
-|    **7**    | [[Toccato dall'Arcano]]    | [[Esplosione Ammantata]]        | —                        |
-|    **8**    | [[Riflesso Arcano]]        | [[Aura Confondente]]            | —                        |
+|    **1**    | [[Sigillo Runico]]     | [[Scatenare il Caos]]              | [[Camminare sui Muri]] |
+|    **2**    | [[Tocco delle Braci]]          | [[Occhio Fluttuante]]           | —                        |
+|    **3**    | [[Contromagia]]      | [[Volare]]                        | —                        |
+|    **4**    | [[Intermittenza]]             | [[Deflagrazione Protettrice]] | —                        |
+|    **5**    | [[Fulmine a Catena]]      | [[Premonizione]]                | —                        |
+|    **6**    | [[Passabreccia]] | [[Telecinesi]]                  | —                        |
+|    **7**    | [[Padronanza dell'Arcano]]    | [[Esplosione Ammantante]]        | —                        |
+|    **8**    | [[Riflessione Arcana]]        | [[Aura di Confusione]]            | —                        |
 |    **9**    | [[Terremoto]]              | [[Proiezione Sensoriale]]       | —                        |
-|   **10**    | [[Regola la Realtà]]       | [[Cieli che Cadono]]            | —                        |
+|   **10**    | [[Piegare la Realtà]]       | [[Frattura Celeste]]            | —                        |

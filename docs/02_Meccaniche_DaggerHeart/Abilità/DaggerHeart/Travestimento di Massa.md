@@ -4,7 +4,7 @@ Livello: 6
 Dominio: "[[Mezzanotte]]"
 Costo di Richiamo: 0
 Tipologia Carta: "[[Incantesimo]]"
-Titolo Inglese: Mass disguise
+Titolo Inglese: Mass Disguise
 ---
 
 Quando hai un paio di minuti di silenzio per concentrarti, puoi **marcare uno Stress** per cambiare l'aspetto di tutte le creature che vogliono entro distanza Ravvicinata. Le loro nuove forme devono condividere una struttura e una dimensione corporea generale, e possono essere qualcuno o qualcosa che hai visto in precedenza o completamente inventato. Una creatura travestita ha vantaggio sui Lanci di Presenza per evitare l'attenzione.

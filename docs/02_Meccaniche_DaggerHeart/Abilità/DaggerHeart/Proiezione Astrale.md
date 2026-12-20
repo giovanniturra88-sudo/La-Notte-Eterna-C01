@@ -4,7 +4,7 @@ Livello: 8
 Dominio: "[[Grazia]]"
 Costo di Richiamo: 0
 Tipologia Carta: "[[Incantesimo]]"
-Titolo Inglese: Astral projection
+Titolo Inglese: Astral Projection
 ---
 
 Una volta per riposo lungo, **marca uno Stress** per creare una copia proiettata di te stesso che può apparire ovunque tu sia stato in passato.

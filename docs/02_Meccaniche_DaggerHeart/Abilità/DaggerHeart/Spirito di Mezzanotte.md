@@ -4,7 +4,7 @@ Livello: 2
 Dominio: "[[Mezzanotte]]"
 Costo di Richiamo: 1
 Tipologia Carta: "[[Incantesimo]]"
-Titolo Inglese: Midnight spirit
+Titolo Inglese: Midnight Spirit
 ---
 
 **Spendi una Speranza** per evocare uno spirito dell'altezza di un umano che può muoversi o trasportare cose per te fino al tuo prossimo riposo.

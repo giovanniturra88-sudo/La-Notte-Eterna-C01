@@ -13,13 +13,13 @@ Mezzanotte è il dominio delle **ombre e del segreto.** Che si tratti di ingegno
 
 | **Livello** | **Opzione 1**                | **Opzione 2**              | **Opzione 3**                |
 | :---------: | ---------------------------- | -------------------------- | ---------------------------- |
-|    **1**    | [[Prendi e Tira]]            | [[Pioggia di Lame]]        | [[Travestimento Misterioso]] |
-|    **2**    | [[Spirito di Mezzanotte]]    | [[Legame dell'Ombra]]      | —                            |
-|    **3**    | [[Presa alla Gola]]          | [[Velo Notturno]]          | —                            |
-|    **4**    | [[Esperto di Furtività]]     | [[Glifo dell'Oscurità]]    | —                            |
+|    **1**    | [[Rapidità di Mano]]            | [[Pioggia di Lame]]        | [[Travestimento Perfetto]] |
+|    **2**    | [[Spirito di Mezzanotte]]    | [[Legacci dell'Ombra]]      | —                            |
+|    **3**    | [[Strangolare]]          | [[Velo Notturno]]          | —                            |
+|    **4**    | [[Perizia Furtiva]]     | [[Punto Debole]]    | —                            |
 |    **5**    | [[Silenzio]]                 | [[Ritirata Fantasma]]      | —                            |
-|    **6**    | [[Sussurri Oscuri]]          | [[Travestimento di Massa]] | —                            |
-|    **7**    | [[Toccato dalla Mezzanotte]] | [[Schivata Elusiva]]       | —                            |
-|    **8**    | [[Cacciatore d'Ombre]]       | [[Carica di Incantesimo]]  | —                            |
-|    **9**    | [[Terrore della Notte]]      | [[Tassa del Crepuscolo]]   | —                            |
-|   **10**    | [[Eclissi]]                  | [[Spettro del Buio]]       | —                            |
+|    **6**    | [[Oscuri Bisbigli]]          | [[Travestimento di Massa]] | —                            |
+|    **7**    | [[Padronanza della Mezzanotte]] | [[Schivata Evanescente]]       | —                            |
+|    **8**    | [[Caccia Notturna]]       | [[Carica Magica]]  | —                            |
+|    **9**    | [[Terrore Notturno]]      | [[Rintocco del Crepuscolo]]   | —                            |
+|   **10**    | [[Eclissi]]                  | [[Spettro nel Buio]]       | —                            |

@@ -4,7 +4,7 @@ Livello: 5
 Dominio: "[[Lama]]"
 Costo di Richiamo: 1
 Tipologia Carta: "[[Abilità]]"
-Titolo Inglese: Champion's edge
+Titolo Inglese: Champion's Edge
 ---
 
 Quando colpisci con successo in modo critico, puoi **spendere fino a 3 Speranze** e scegliere una delle seguenti opzioni per ogni Speranza spesa:

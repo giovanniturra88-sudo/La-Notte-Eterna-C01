@@ -13,13 +13,13 @@ La Grazia è il dominio del **carisma.** Attraverso racconti entusiasmanti, inca
 
 | **Livello** | **Opzione 1**             | **Opzione 2**               | **Opzione 3**            |
 | :---------: | ------------------------- | --------------------------- | ------------------------ |
-|    **1**    | [[Abile Inganno]]         | [[Estasi]]                  | [[Parole d'Ispirazione]] |
-|    **2**    | [[Non Dire Mai Bugie]]    | [[PiantaGrane]]             | —                        |
-|    **3**    | [[Velo Ipnotico]]         | [[Invisibilità]]            | —                        |
-|    **4**    | [[Discorso Rassicurante]] | [[Attraverso i Tuoi Occhi]] | —                        |
-|    **5**    | [[Scavatore di Pensieri]] | [[Parole di Discordia]]     | —                        |
-|    **6**    | [[Mai Sopraffatto]]       | [[Condividi il Carico]]     | —                        |
-|    **7**    | [[Carisma Infinito]]      | [[Tocco della Grazia]]      | —                        |
-|    **8**    | [[Proiezione Astrale]]    | [[Entusiasmo di Massa]]     | —                        |
-|    **9**    | [[Imitatore]]             | [[Maestro dell'Arte]]       | —                        |
-|   **10**    | [[Ripetizione]]           | [[Famoso]]                  | —                        |
+|    **1**    | [[Astuto Ingannatore]]         | [[Fascinazione]]                  | [[Parole Ispiratrici]] |
+|    **2**    | [[Nessuna Menzogna]]    | [[Piantagrane]]             | —                        |
+|    **3**    | [[Scintillio Ipnotico]]         | [[Invisibilità]]            | —                        |
+|    **4**    | [[Parole di Conforto]] | [[Attraverso i Tuoi Occhi]] | —                        |
+|    **5**    | [[Lettura della Mente]] | [[Voce della Discordia]]     | —                        |
+|    **6**    | [[Insuperabile]]       | [[Condividere l'Onere]]     | —                        |
+|    **7**    | [[Carisma Infinito]]      | [[Padronanza della Grazia]]      | —                        |
+|    **8**    | [[Proiezione Astrale]]    | [[Affascinare le Masse]]     | —                        |
+|    **9**    | [[Imitazione]]             | [[Segreti del Mestiere]]       | —                        |
+|   **10**    | [[Bis]]           | [[Famigerato]]                  | —                        |

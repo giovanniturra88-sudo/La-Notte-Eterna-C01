@@ -13,13 +13,13 @@ La Lama è il dominio della **maestria delle armi**. Che sia con acciaio, arco o
 
 | **Livello** | **Opzione 1**               | **Opzione 2**             | **Opzione 3** |
 | :---------: | --------------------------- | ------------------------- | ------------- |
-|    **1**    | [[Rialzati]]                | [[Non Abbastanza Buono]]  | [[Vortice]]   |
-|    **2**    | [[Legame di un Soldato]]    | [[Audace]]                | —             |
-|    **3**    | [[Mischia]]                 | [[Combattente Versatile]] | —             |
-|    **4**    | [[Concentrazione Letale]]   | [[Armatura Fortificata]]  | —             |
+|    **1**    | [[Rinforzo]]                | [[Non È Abbastanza]]  | [[Turbine]]   |
+|    **2**    | [[Cameratismo]]    | [[Spericolato]]                | —             |
+|    **3**    | [[Mischiare le Carte]]                 | [[Combattente Versatile]] | —             |
+|    **4**    | [[Focus Letale]]   | [[Armatura Rinforzata]]  | —             |
 |    **5**    | [[Vantaggio del Campione]]  | [[Vitalità]]              | —             |
-|    **6**    | [[Rafforzato in Battaglia]] | [[Furia Crescente]]       | —             |
-|    **7**    | [[Colpito dalla Lama]]      | [[Colpo di Sfioramento]]  | —             |
+|    **6**    | [[Temprato dalla Battaglia]] | [[Infuriarsi]]       | —             |
+|    **7**    | [[Padronanza della Lama]]      | [[Colpo di Striscio]]  | —             |
 |    **8**    | [[Grido di Battaglia]]      | [[Frenesia]]              | —             |
-|    **9**    | [[Sangue e Gloria]]         | [[Colpo del Mietitore]]   | —             |
-|   **10**    | [[Mostro da Battaglia]]     | [[Assalto]]               | —             |
+|    **9**    | [[Sangue e Gloria]]         | [[Fendente del Mietitore]]   | —             |
+|   **10**    | [[Mastino della Guerra]]     | [[Massacro]]               | —             |

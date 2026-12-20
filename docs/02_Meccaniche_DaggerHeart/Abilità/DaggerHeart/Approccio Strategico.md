@@ -4,7 +4,7 @@ Livello: 2
 Dominio: "[[Ossa]]"
 Costo di Richiamo: 1
 Tipologia Carta: "[[Abilità]]"
-Titolo Inglese: Strategic approach
+Titolo Inglese: Strategic Approach
 ---
 Dopo un [[Riposo Lungo|riposo lungo]], posiziona un numero di [[Gettone|gettone]] uguale alla tua Conoscenza su questa carta (minimo 1). La prima volta che ti muovi entro distanza Ravvicinata da un avversario e fai un [[Attacco|attacco]] contro di lui, puoi spendere un [[Gettone|gettone]] per scegliere una delle seguenti opzioni:
 - Fai l'[[Attacco|attacco]] con [[Vantaggio|vantaggio]].
