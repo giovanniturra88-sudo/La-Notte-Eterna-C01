@@ -3,6 +3,7 @@ type:
   - "[[Comunità]]"
 source: DaggerHeart Hope and Fear
 status: Deprecato
+Titolo Inglese: Heathborne
 ---
 
 # Heathborne

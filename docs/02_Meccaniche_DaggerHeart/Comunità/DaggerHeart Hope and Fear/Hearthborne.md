@@ -2,6 +2,7 @@
 type:
   - "[[Comunità]]"
 source: DaggerHeart Hope and Fear
+Titolo Inglese: Hearthborne
 ---
 
 # Hearthborne
