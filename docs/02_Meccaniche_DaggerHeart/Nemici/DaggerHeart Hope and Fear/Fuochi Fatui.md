@@ -3,13 +3,13 @@ type:
   - "[[Creatura]]"
   - "[[Orda]]"
 aliases:
- - "Will-O'-The-Wisps"
-Titolo Inglese: Will-O'-The-Wisps
+ - "Will-o'-the-Wisps"
+Titolo Inglese: Will-o'-the-Wisps
 ---
 
 ## Fuochi Fatui
 * **Descrizione:** Pigri orbe fluttuanti di luce fatua, che cambiano colore.
-* **Rango:** 1 (Orda)
+* **Rango:** 1 (Orda, 8/PF)
 * **Difficoltà:** 9
 * **Soglie di Danno:** 5/9
 * **Punti Ferita:** 4 | **Stress:** 2

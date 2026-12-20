@@ -4,7 +4,7 @@ type:
   - "[[Solitario]]"
 aliases:
  - "Manticora"
-Titolo Inglese: Manticora
+Titolo Inglese: Manticore
 ---
 
 ## Manticora

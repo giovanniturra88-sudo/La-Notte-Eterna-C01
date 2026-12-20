@@ -4,7 +4,7 @@ type:
   - "[[Base]]"
 aliases:
  - "Derisione Vorace"
-Titolo Inglese: Derisione Vorace
+Titolo Inglese: Ravenous Mockery
 ---
 
 ## Derisione Vorace

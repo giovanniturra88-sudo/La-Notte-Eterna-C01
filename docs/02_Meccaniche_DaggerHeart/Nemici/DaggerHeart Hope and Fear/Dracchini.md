@@ -9,7 +9,7 @@ Titolo Inglese: Wyrmlings
 
 ## Dracchini
 * **Descrizione:** Una covata di draghi appena nati. Come neonati, sono furiosi, affamati e stupidi.
-* **Rango:** 4 (Orda)
+* **Rango:** 4 (Orda, 3/PF)
 * **Difficoltà:** 17
 * **Soglie di Danno:** 25/45
 * **Punti Ferita:** 8 | **Stress:** 5

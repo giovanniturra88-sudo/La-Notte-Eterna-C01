@@ -3,8 +3,8 @@ type:
   - "[[Creatura]]"
   - "[[Seguace]]"
 aliases:
- - "Jack-O'-Lantern"
-Titolo Inglese: Jack-O'-Lantern
+ - "Jack-o'-Lantern"
+Titolo Inglese: Jack-o'-Lantern
 ---
 
 ## Lampiona

@@ -4,7 +4,7 @@ type:
   - "[[Orda]]"
 aliases:
  - "Coro Sacro"
-Titolo Inglese: Coro Sacro
+Titolo Inglese: Hallowed Choir
 ---
 
 ## Coro Sacro

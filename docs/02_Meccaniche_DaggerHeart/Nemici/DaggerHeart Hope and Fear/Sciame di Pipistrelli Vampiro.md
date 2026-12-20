@@ -9,7 +9,7 @@ Titolo Inglese: Vampire Bat Swarm
 
 ## Sciame di Pipistrelli Vampiro
 * **Descrizione:** Una nube di pipistrelli che succhiano sangue.
-* **Rango:** 3 (Orda)
+* **Rango:** 3 (Orda, 5/PF)
 * **Difficoltà:** 15
 * **Soglie di Danno:** 16/30
 * **Punti Ferita:** 8 | **Stress:** 3

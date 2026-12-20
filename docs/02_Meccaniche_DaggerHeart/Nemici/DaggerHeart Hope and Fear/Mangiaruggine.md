@@ -3,8 +3,8 @@ type:
   - "[[Creatura]]"
   - "[[Base]]"
 aliases:
- - "Rust eater"
-Titolo Inglese: Rust eater
+ - "Rust Eater"
+Titolo Inglese: Rust Eater
 ---
 
 ## Mangiaruggine

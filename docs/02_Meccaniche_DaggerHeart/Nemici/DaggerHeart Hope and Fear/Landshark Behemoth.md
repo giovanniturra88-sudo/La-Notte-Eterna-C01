@@ -4,7 +4,7 @@ type:
   - "[[Solitario]]"
 aliases:
  - "Colosso Landshark"
-Titolo Inglese: Colosso Landshark
+Titolo Inglese: Landshark Behemoth
 ---
 
 ## Colosso Landshark

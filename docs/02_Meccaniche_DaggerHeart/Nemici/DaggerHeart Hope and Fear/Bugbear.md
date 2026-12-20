@@ -2,7 +2,7 @@
 type:
   - "[[Creatura]]"
   - "[[Bruto]]"
-Titolo Inglese: Bugbear
+Titolo Inglese: Bugboar
 ---
 
 ## Bugbear
