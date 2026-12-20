@@ -4,7 +4,7 @@ status: Canonico
 ---
 ## Berberoka
 * **Descrizione:** Ammasso intelligente di alghe lacustri/marine con linfa bluastra luminescente che cattura e trascina le prede negli abissi.
-* **Rango:** 2 (Controllore / Agguato)
+* **Rango:** 2 (Supporto / Agguato)
 * **Difficoltà:** 15
 * **Soglie di Danno:** 9/14
 * **Punti Ferita:** 5 | **Stress:** 4
@@ -21,7 +21,7 @@ layout: DaggerHeart Nemici
 name: "Berberoka"
 description: "Ammasso intelligente di alghe lacustri/marine con linfa bluastra luminescente che cattura e trascina le prede negli abissi."
 tier: "2"
-ruolo: "Controllore / Agguato"
+ruolo: "Supporto / Agguato"
 difficolta: "15"
 hp: "5"
 stress: "4"

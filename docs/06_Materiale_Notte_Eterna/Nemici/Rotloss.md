@@ -4,7 +4,7 @@ status: Canonico
 ---
 ## Rotloss
 * **Descrizione:** Umanoide non-morto coperto di piaghe e marciume fungino che infetta chiunque lo tocchi.
-* **Rango:** 1 (Seguace semplice)
+* **Rango:** 1 (Seguace)
 * **Difficoltà:** 10
 * **Soglie di Danno:** Nessuna
 * **Punti Ferita:** 1 | **Stress:** 1
@@ -20,7 +20,7 @@ layout: DaggerHeart Nemici
 name: "Rotloss"
 description: "Umanoide non-morto coperto di piaghe e marciume fungino che infetta chiunque lo tocchi."
 tier: "1"
-ruolo: "Seguace semplice"
+ruolo: "Seguace"
 difficolta: "10"
 hp: "1"
 stress: "1"

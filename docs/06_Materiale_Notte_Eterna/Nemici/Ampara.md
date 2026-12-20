@@ -4,7 +4,7 @@ status: Canonico
 ---
 ## Ampara
 * **Descrizione:** Piccola tartaruga acquatica ultra-longeva dal guscio simile a una pietra levigata del fiume. Sacra ai druidi e ricercata dagli alchimisti.
-* **Rango:** 1 (Ambiente / Avversario semplice)
+* **Rango:** 1 (Avversario Base)
 * **Difficoltà:** 10
 * **Soglie di Danno:** 4/8
 * **Punti Ferita:** 2 | **Stress:** 2
@@ -20,7 +20,7 @@ layout: DaggerHeart Nemici
 name: "Ampara"
 description: "Piccola tartaruga acquatica ultra-longeva dal guscio simile a una pietra levigata del fiume. Sacra ai druidi e ricercata dagli alchimisti."
 tier: "1"
-ruolo: "Ambiente / Avversario semplice"
+ruolo: "Avversario Base"
 difficolta: "10"
 hp: "2"
 stress: "2"

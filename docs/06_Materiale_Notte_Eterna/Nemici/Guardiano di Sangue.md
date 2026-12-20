@@ -4,7 +4,7 @@ status: Canonico
 ---
 ## Guardiano di Sangue
 * **Descrizione:** Costrutto o non-morto rituale animato dal sangue e dal sacrificio, guardiano irremovibile di cripte e reliquie.
-* **Rango:** 3 (Scelto / Difensore)
+* **Rango:** 3 (Bruto / Difensore)
 * **Difficoltà:** 17
 * **Soglie di Danno:** 16/30
 * **Punti Ferita:** 6 | **Stress:** 5
@@ -21,7 +21,7 @@ layout: DaggerHeart Nemici
 name: "Guardiano di Sangue"
 description: "Costrutto o non-morto rituale animato dal sangue e dal sacrificio, guardiano irremovibile di cripte e reliquie."
 tier: "3"
-ruolo: "Scelto / Difensore"
+ruolo: "Bruto / Difensore"
 difficolta: "17"
 hp: "6"
 stress: "5"

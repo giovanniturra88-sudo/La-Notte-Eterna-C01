@@ -4,7 +4,7 @@ status: Canonico
 ---
 ## Choptok
 * **Descrizione:** Piccolo folletto acquatico con il volto da pesce gatto, ossessionato dall'oro e ricoperto di vestiti fatti di foglie.
-* **Rango:** 1 (Sicario / Supporto)
+* **Rango:** 1 (Sicario)
 * **Difficoltà:** 13
 * **Soglie di Danno:** 4/8
 * **Punti Ferita:** 3 | **Stress:** 3
@@ -21,7 +21,7 @@ layout: DaggerHeart Nemici
 name: "Choptok"
 description: "Piccolo folletto acquatico con il volto da pesce gatto, ossessionato dall'oro e ricoperto di vestiti fatti di foglie."
 tier: "1"
-ruolo: "Sicario / Supporto"
+ruolo: "Sicario"
 difficolta: "13"
 hp: "3"
 stress: "3"

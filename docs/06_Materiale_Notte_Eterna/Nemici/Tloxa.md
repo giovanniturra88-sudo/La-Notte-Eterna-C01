@@ -4,7 +4,7 @@ status: Canonico
 ---
 ## Tloxa
 * **Descrizione:** Umanoide anfibio abitatore delle zone costiere e delle rovine sommerse, devoto a demoni del mare.
-* **Rango:** 1 (Seguace semplice / Sicario)
+* **Rango:** 1 (Seguace)
 * **Difficoltà:** 11
 * **Soglie di Danno:** Nessuna
 * **Punti Ferita:** 1 | **Stress:** 1
@@ -20,7 +20,7 @@ layout: DaggerHeart Nemici
 name: "Tloxa"
 description: "Umanoide anfibio abitatore delle zone costiere e delle rovine sommerse, devoto a demoni del mare."
 tier: "1"
-ruolo: "Seguace semplice / Sicario"
+ruolo: "Seguace"
 difficolta: "11"
 hp: "1"
 stress: "1"

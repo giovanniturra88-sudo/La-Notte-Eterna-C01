@@ -4,7 +4,7 @@ status: Canonico
 ---
 ## Ninfa della Discordia
 * **Descrizione:** Spirito corrotto della natura che instilla odio, paranoia e follia tra i compagni di viaggio.
-* **Rango:** 2 (Controparte / Controllore)
+* **Rango:** 2 (Controparte)
 * **Difficoltà:** 15
 * **Soglie di Danno:** 7/14
 * **Punti Ferita:** 4 | **Stress:** 5
@@ -19,7 +19,7 @@ layout: DaggerHeart Nemici
 name: "Ninfa della Discordia"
 description: "Spirito corrotto della natura che instilla odio, paranoia e follia tra i compagni di viaggio."
 tier: "2"
-ruolo: "Controparte / Controllore"
+ruolo: "Controparte"
 difficolta: "15"
 hp: "4"
 stress: "5"

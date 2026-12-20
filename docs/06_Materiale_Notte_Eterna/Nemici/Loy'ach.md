@@ -4,7 +4,7 @@ status: Canonico
 ---
 ## Loy'ach
 * **Descrizione:** Orribili mastini demoniaci ombra evocati per dare la caccia agli eroi, usati originariamente da [[Najestarr]].
-* **Rango:** 2 (Cacciatore)
+* **Rango:** 2 (Sicario)
 * **Difficoltà:** 14
 * **Soglie di Danno:** 8/14
 * **Punti Ferita:** 4 | **Stress:** 4
@@ -19,7 +19,7 @@ layout: DaggerHeart Nemici
 name: "Loy'ach"
 description: "Orribili mastini demoniaci ombra evocati per dare la caccia agli eroi, usati originariamente da Najestarr."
 tier: "2"
-ruolo: "Cacciatore"
+ruolo: "Sicario"
 difficolta: "14"
 hp: "4"
 stress: "4"

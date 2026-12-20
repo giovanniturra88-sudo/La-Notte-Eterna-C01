@@ -4,7 +4,7 @@ status: Canonico
 ---
 ## Smarrito
 * **Descrizione:** Anima errante di un viaggiatore perso nelle tenebre perpetue di Neir, ora guscio vuoto e spettrale.
-* **Rango:** 1 (Seguace semplice)
+* **Rango:** 1 (Seguace)
 * **Difficoltà:** 10
 * **Soglie di Danno:** Nessuna
 * **Punti Ferita:** 1 | **Stress:** 1
@@ -20,7 +20,7 @@ layout: DaggerHeart Nemici
 name: "Smarrito"
 description: "Anima errante di un viaggiatore perso nelle tenebre perpetue di Neir, ora guscio vuoto e spettrale."
 tier: "1"
-ruolo: "Seguace semplice"
+ruolo: "Seguace"
 difficolta: "10"
 hp: "1"
 stress: "1"

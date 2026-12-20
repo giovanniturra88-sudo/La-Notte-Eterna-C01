@@ -4,7 +4,7 @@ status: Canonico
 ---
 ## Elementale del Buio
 * **Descrizione:** Ombra gigantesca e amorfa originaria di Hadaknaton, che assorbe la luce e riduce ogni forma di vita al nulla.
-* **Rango:** 2 (Sicario / Controllore)
+* **Rango:** 2 (Sicario)
 * **Difficoltà:** 15
 * **Soglie di Danno:** 9/14
 * **Punti Ferita:** 5 | **Stress:** 4
@@ -21,7 +21,7 @@ layout: DaggerHeart Nemici
 name: "Elementale del Buio"
 description: "Ombra gigantesca e amorfa originaria di Hadaknaton, che assorbe la luce e riduce ogni forma di vita al nulla."
 tier: "2"
-ruolo: "Sicario / Controllore"
+ruolo: "Sicario"
 difficolta: "15"
 hp: "5"
 stress: "4"
