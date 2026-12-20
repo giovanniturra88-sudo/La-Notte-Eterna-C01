@@ -1,7 +1,7 @@
 ---
 type: Sottoclasse
 classe:
- - "[[Sorcerer]]"
+ - "[[Stregone]]"
 tratto_incantatore: Istinto
 Dominio:
  - "[[Arcano]]"

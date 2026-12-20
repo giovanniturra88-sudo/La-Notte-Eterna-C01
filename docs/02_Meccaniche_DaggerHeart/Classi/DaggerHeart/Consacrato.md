@@ -1,6 +1,7 @@
 ---
 type: Classe
 source: DaggerHeart
+Titolo Inglese: Seraph
 ---
 
 Hai scelto il percorso del Consacrato.

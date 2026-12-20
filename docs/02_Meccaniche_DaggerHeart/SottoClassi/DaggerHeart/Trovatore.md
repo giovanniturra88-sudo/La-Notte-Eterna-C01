@@ -2,7 +2,7 @@
 type: Sottoclasse
 source: DaggerHeart
 classe:
-  - "[[Bard]]"
+  - "[[Bardo]]"
 Dominio:
   - "[[Grazia]]"
   - "[[Codice]]"
@@ -11,7 +11,7 @@ tratto_incantatore: Presenza
 
 # Trovatore (Troubadour)
 
-*Sottoclasse della classe:* [[Bard]]
+*Sottoclasse della classe:* [[Bardo]]
 *Tratto da Incantatore:* **Presenza (Presence)**
 
 > **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «TROVATORE» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.2191-2242).

@@ -1,6 +1,7 @@
 ---
 type: Classe
 source: DaggerHeart Hope and Fear
+Titolo Inglese: Brawler
 ---
 
 Hai scelto il percorso del Combattente.

@@ -1,7 +1,7 @@
 ---
 type: Sottoclasse
 classe:
- - "[[Rogue]]"
+ - "[[Fuorilegge]]"
 Dominio:
  - "[[Mezzanotte]]"
  - "[[Grazia]]"

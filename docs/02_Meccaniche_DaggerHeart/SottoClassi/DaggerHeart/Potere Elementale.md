@@ -2,7 +2,7 @@
 type: Sottoclasse
 source: DaggerHeart
 classe:
-  - "[[Sorcerer]]"
+  - "[[Stregone]]"
 Dominio:
   - "[[Arcano]]"
   - "[[Mezzanotte]]"
@@ -11,7 +11,7 @@ tratto_incantatore: Istinto
 
 # Potere Elementale (Elemental Origin)
 
-*Sottoclasse della classe:* [[Sorcerer]]
+*Sottoclasse della classe:* [[Stregone]]
 *Tratto da Incantatore:* **Istinto (Instinct)**
 
 > **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «POTERE ELEMENTALE» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.3926-3957).

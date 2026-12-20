@@ -1,6 +1,7 @@
 ---
 type: Classe
 source: DaggerHeart Hope and Fear
+Titolo Inglese: Warlock
 ---
 
 Hai scelto il percorso del Warlock.

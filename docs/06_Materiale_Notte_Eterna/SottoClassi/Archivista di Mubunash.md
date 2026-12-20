@@ -1,7 +1,7 @@
 ---
 type: Sottoclasse
 classe:
-  - "[[Wizard]]"
+  - "[[Mago]]"
 Dominio:
   - "[[Codice]]"
   - "[[Splendore]]"

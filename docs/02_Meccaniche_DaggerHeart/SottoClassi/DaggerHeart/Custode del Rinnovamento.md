@@ -2,7 +2,7 @@
 type: Sottoclasse
 source: DaggerHeart
 classe:
-  - "[[Druid]]"
+  - "[[Druido]]"
 Dominio:
   - "[[Saggezza]]"
   - "[[Arcano]]"
@@ -11,7 +11,7 @@ tratto_incantatore: Istinto
 
 # Custode del Rinnovamento (Warden of Renewal)
 
-*Sottoclasse della classe:* [[Druid]]
+*Sottoclasse della classe:* [[Druido]]
 *Tratto da Incantatore:* **Istinto (Instinct)**
 
 > **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «CUSTODE DEL RINNOVAMENTO» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.2482-2536).

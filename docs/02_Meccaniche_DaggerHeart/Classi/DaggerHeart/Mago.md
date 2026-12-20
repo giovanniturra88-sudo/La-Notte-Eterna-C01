@@ -1,6 +1,7 @@
 ---
 type: Classe
 source: DaggerHeart
+Titolo Inglese: Wizard
 ---
 
 Hai scelto il percorso del Mago.

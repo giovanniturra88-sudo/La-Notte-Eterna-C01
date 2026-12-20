@@ -1,6 +1,7 @@
 ---
 type: Classe
 source: DaggerHeart
+Titolo Inglese: Rogue
 ---
 
 Hai scelto il percorso del Fuorilegge.

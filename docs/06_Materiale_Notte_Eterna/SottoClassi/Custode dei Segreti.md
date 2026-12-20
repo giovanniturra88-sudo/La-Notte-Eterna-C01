@@ -2,7 +2,7 @@
 type: Sottoclasse
 status: Da verificare
 classe:
- - "[[Druid]]"
+ - "[[Druido]]"
 tratto_incantatore: Istinto
 Dominio:
  - "[[Saggezza]]"

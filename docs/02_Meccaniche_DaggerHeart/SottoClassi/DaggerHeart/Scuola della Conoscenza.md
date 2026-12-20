@@ -2,7 +2,7 @@
 type: Sottoclasse
 source: DaggerHeart
 classe:
-  - "[[Wizard]]"
+  - "[[Mago]]"
 Dominio:
   - "[[Splendore]]"
   - "[[Codice]]"
@@ -11,7 +11,7 @@ tratto_incantatore: Conoscenza
 
 # Scuola della Conoscenza (School of Knowledge)
 
-*Sottoclasse della classe:* [[Wizard]]
+*Sottoclasse della classe:* [[Mago]]
 *Tratto da Incantatore:* **Conoscenza (Knowledge)**
 
 > **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «SCUOLA DELLA CONOSCENZA» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.3434-3489).

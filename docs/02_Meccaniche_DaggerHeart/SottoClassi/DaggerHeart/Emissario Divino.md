@@ -2,7 +2,7 @@
 type: Sottoclasse
 source: DaggerHeart
 classe:
-  - "[[Seraph]]"
+  - "[[Consacrato]]"
 Dominio:
   - "[[Splendore]]"
   - "[[Valore]]"
@@ -10,7 +10,7 @@ tratto_incantatore: Forza
 ---
 # Emissario Divino (Divine Wielder)
 
-*Sottoclasse della classe:* [[Seraph]]
+*Sottoclasse della classe:* [[Consacrato]]
 *Tratto da Incantatore:* **Forza (Strength)**
 
 > **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «EMISSARIO DIVINO» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.2290-2321).

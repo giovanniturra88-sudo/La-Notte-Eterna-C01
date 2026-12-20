@@ -2,7 +2,7 @@
 type: Sottoclasse
 source: DaggerHeart
 classe:
-  - "[[Warrior]]"
+  - "[[Guerriero]]"
 Dominio:
   - "[[Lama]]"
   - "[[Ossa]]"
@@ -11,7 +11,7 @@ tratto_incantatore:
 
 # Chiamata dello Sterminatore (Call of the Slayer)
 
-*Sottoclasse della classe:* [[Warrior]]
+*Sottoclasse della classe:* [[Guerriero]]
 *Tratto da Incantatore:* **Nessuno (No Spellcast)**
 
 > **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «CHIAMATA DELLO STERMINATORE» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.3349-3406).

@@ -2,7 +2,7 @@
 type: Sottoclasse
 source: DaggerHeart
 classe:
-  - "[[Warrior]]"
+  - "[[Guerriero]]"
 Dominio:
   - "[[Lama]]"
   - "[[Ossa]]"
@@ -11,7 +11,7 @@ tratto_incantatore:
 
 # Chiamata del Coraggio (Call of the Brave)
 
-*Sottoclasse della classe:* [[Warrior]]
+*Sottoclasse della classe:* [[Guerriero]]
 *Tratto da Incantatore:* **Nessuno (No Spellcast)**
 
 > **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «CHIAMATA DEL CORAGGIO» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.3285-3348).

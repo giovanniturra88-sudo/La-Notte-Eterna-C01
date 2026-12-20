@@ -1,6 +1,7 @@
 ---
 type: Classe
 source: DaggerHeart
+Titolo Inglese: Sorcerer
 ---
 
 Hai scelto il percorso dello Stregone.

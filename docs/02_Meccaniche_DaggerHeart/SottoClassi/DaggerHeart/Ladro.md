@@ -2,7 +2,7 @@
 type: Sottoclasse
 source: DaggerHeart
 classe:
-  - "[[Rogue]]"
+  - "[[Fuorilegge]]"
 Dominio:
   - "[[Grazia]]"
   - "[[Mezzanotte]]"
@@ -11,7 +11,7 @@ tratto_incantatore: Astuzia
 
 # Ladro (Syndicate)
 
-*Sottoclasse della classe:* [[Rogue]]
+*Sottoclasse della classe:* [[Fuorilegge]]
 *Tratto da Incantatore:* **Astuzia (Finesse)**
 
 > **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «LADRO» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.3032-3078).

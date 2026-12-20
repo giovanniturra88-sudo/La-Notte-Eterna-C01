@@ -4,7 +4,7 @@ type: Indice
 
 # Indice delle Forme Bestiali
 
-Forme che il [[Druid|Druido]] può assumere con la meccanica di Trasformazione Bestiale.
+Forme che il [[Druido|Druido]] può assumere con la meccanica di Trasformazione Bestiale.
 Ogni scheda indica Rango (`tier`), bonus di Tratto/Evasione, dado d'attacco e Vantaggi.
 
 ```dataview

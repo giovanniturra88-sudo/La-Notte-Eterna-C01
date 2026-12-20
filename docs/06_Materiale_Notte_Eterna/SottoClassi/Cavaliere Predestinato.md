@@ -1,7 +1,7 @@
 ---
 type: Sottoclasse
 classe:
- - "[[Seraph]]"
+ - "[[Consacrato]]"
 tratto_incantatore: Presenza
 Dominio:
  - "[[Splendore]]"

@@ -1,6 +1,7 @@
 ---
 type: Classe
 source: DaggerHeart
+Titolo Inglese: Bard
 ---
 
 Hai scelto il percorso del Bardo.

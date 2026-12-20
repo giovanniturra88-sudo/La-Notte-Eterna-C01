@@ -1,6 +1,7 @@
 ---
 type: Classe
 source: DaggerHeart Void
+Titolo Inglese: Blood Hunter
 ---
 
 Hai scelto il percorso del Cacciatore di Sangue.

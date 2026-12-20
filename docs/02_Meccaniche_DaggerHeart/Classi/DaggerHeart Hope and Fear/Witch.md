@@ -1,6 +1,7 @@
 ---
 type: Classe
 source: DaggerHeart Hope and Fear
+Titolo Inglese: Witch
 ---
 
 Hai scelto il percorso della Strega.

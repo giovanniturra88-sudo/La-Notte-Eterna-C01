@@ -1,7 +1,7 @@
 ---
 type: Sottoclasse
 classe:
-  - "[[Warrior]]"
+  - "[[Guerriero]]"
 Dominio:
   - "[[Lama]]"
   - "[[Ossa]]"

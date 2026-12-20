@@ -1,7 +1,7 @@
 ---
 type: Sottoclasse
 classe:
-  - "[[Sorcerer]]"
+  - "[[Stregone]]"
 Dominio:
   - "[[Arcano]]"
   - "[[Mezzanotte]]"
@@ -27,7 +27,7 @@ Porti con te un monile o un frammento di roccia meteoritica che brilla di una de
 Possiedi una conoscenza enciclopedica delle costellazioni e del moto dei corpi celesti. Una volta per scena puoi ottenere **Vantaggio** a una prova di *Istinto* o *Conoscenza* relativa a orientamento, materiali cosmici, ars o metalli celesti.
 
 ### Bagliore della Caduta
-Quando scateni una capacità della tua classe [[Sorcerer]] o una carta Dominio di attacco, puoi marcare **1 Stress** per far esplodere una pioggia di scintille purpuree attorno al bersaglio.
+Quando scateni una capacità della tua classe [[Stregone]] o una carta Dominio di attacco, puoi marcare **1 Stress** per far esplodere una pioggia di scintille purpuree attorno al bersaglio.
 
 Il bersaglio è temporaneamente **vulnerabile**. Se l’attacco infligge almeno danno Grave, Tutti i nemici entro portata **Prossima** dal bersaglio primario subiscono la condizione **Vulnerabile**.
 ## Caratteristiche di Maestria

@@ -1,6 +1,7 @@
 ---
 type: Classe
 source: DaggerHeart
+Titolo Inglese: Guardian
 ---
 
 Hai scelto il percorso del Guardiano.

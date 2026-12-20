@@ -1,6 +1,7 @@
 ---
 type: Classe
 source: DaggerHeart Void
+Titolo Inglese: Summoner
 ---
 
 Hai scelto il percorso dell'Evocatore.

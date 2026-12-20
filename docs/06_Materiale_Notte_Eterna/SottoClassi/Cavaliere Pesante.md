@@ -1,7 +1,7 @@
 ---
 type: Sottoclasse
 classe:
-  - "[[Guardian]]"
+  - "[[Guardiano]]"
 Dominio:
   - "[[Valore]]"
   - "[[Lama]]"

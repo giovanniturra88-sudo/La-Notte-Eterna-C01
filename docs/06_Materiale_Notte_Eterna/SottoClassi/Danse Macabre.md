@@ -1,7 +1,7 @@
 ---
 type: Sottoclasse
 classe:
- - "[[Bard]]"
+ - "[[Bardo]]"
 tratto_incantatore: Presenza
 Dominio:
  - "[[Terrore]]"

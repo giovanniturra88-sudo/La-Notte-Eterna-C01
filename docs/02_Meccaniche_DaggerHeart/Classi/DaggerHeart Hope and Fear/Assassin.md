@@ -1,6 +1,7 @@
 ---
 type: Classe
 source: DaggerHeart Hope and Fear
+Titolo Inglese: Assassin
 ---
 
 Hai scelto il percorso dell'Assassino.

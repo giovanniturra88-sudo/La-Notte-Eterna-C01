@@ -2,7 +2,7 @@
 type: Sottoclasse
 source: DaggerHeart
 classe:
-  - "[[Guardian]]"
+  - "[[Guardiano]]"
 Dominio:
   - "[[Valore]]"
   - "[[Lama]]"
@@ -11,7 +11,7 @@ tratto_incantatore:
 
 # Vendicatore (Vengeance)
 
-*Sottoclasse della classe:* [[Guardian]]
+*Sottoclasse della classe:* [[Guardiano]]
 *Tratto da Incantatore:* **Nessuno (No Spellcast)**
 
 > **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «GUARDIANO — VENDICATORE» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.3220-3240).

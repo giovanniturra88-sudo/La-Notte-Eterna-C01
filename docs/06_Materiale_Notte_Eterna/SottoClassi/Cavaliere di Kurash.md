@@ -1,7 +1,7 @@
 ---
 type: Sottoclasse
 classe:
-  - "[[Wizard]]"
+  - "[[Mago]]"
 tratto_incantatore: Conoscenza
 Dominio:
   - "[[Codice]]"

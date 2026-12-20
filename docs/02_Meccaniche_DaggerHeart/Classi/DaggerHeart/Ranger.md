@@ -1,6 +1,7 @@
 ---
 type: Classe
 source: DaggerHeart
+Titolo Inglese: Ranger
 ---
 
 Hai scelto il percorso del Ranger.

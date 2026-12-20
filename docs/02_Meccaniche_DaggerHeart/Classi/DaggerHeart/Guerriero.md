@@ -1,6 +1,7 @@
 ---
 type: Classe
 source: DaggerHeart
+Titolo Inglese: Warrior
 ---
 
 Hai scelto il percorso del Guerriero.

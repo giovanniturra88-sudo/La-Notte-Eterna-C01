@@ -2,7 +2,7 @@
 type: Sottoclasse
 source: DaggerHeart
 classe:
-  - "[[Rogue]]"
+  - "[[Fuorilegge]]"
 Dominio:
   - "[[Mezzanotte]]"
   - "[[Grazia]]"
@@ -11,7 +11,7 @@ tratto_incantatore: Astuzia
 
 # Ombra Notturna (Nightwalker)
 
-*Sottoclasse della classe:* [[Rogue]]
+*Sottoclasse della classe:* [[Fuorilegge]]
 *Tratto da Incantatore:* **Astuzia (Finesse)**
 
 > **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «OMBRA NOTTURNA» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.3079-3137).

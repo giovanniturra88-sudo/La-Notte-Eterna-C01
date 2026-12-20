@@ -1,6 +1,7 @@
 ---
 type: Classe
 source: DaggerHeart
+Titolo Inglese: Druid
 ---
 
 Hai scelto il percorso del Druido.
