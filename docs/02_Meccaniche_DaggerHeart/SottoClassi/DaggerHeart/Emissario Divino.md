@@ -7,6 +7,7 @@ Dominio:
   - "[[Splendore]]"
   - "[[Valore]]"
 tratto_incantatore: Forza
+Titolo Inglese: Divine Wielder
 ---
 # Emissario Divino (Divine Wielder)
 

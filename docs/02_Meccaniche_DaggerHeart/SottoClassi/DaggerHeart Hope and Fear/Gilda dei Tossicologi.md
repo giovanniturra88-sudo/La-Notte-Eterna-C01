@@ -7,6 +7,7 @@ Dominio:
   - "[[Lama]]"
   - "[[Mezzanotte]]"
 tratto_incantatore: Conoscenza
+Titolo Inglese: Poisoners Guild
 ---
 
 # Gilda dei Tossicologi

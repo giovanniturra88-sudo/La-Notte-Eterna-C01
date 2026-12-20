@@ -7,6 +7,7 @@ Dominio:
   - "[[Saggezza]]"
   - "[[Arcano]]"
 tratto_incantatore: Istinto
+Titolo Inglese: Warden of the Elements
 ---
 
 # Custode degli Elementi (Warden of the Elements)

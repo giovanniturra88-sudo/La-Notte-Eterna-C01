@@ -1,6 +1,7 @@
 ---
 type: Trasformazione
 source: DaggerHeart Hope and Fear
+Titolo Inglese: Demigod
 ---
 
 # Demiurgo (Demigod)

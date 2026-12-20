@@ -2,6 +2,7 @@
 type:
   - "[[Origine]]"
 source: DaggerHeart
+Titolo Inglese: Fae
 ---
 
 ![](../../../04_Risorse/Pictures/faerie_pic.png)

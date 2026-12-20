@@ -2,6 +2,7 @@
 type:
   - "[[Origine]]"
 source: DaggerHeart
+Titolo Inglese: Goblin
 ---
 
 ![](../../../04_Risorse/Pictures/goblin_pic.png)

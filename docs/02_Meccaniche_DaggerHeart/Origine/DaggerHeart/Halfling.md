@@ -2,6 +2,7 @@
 type:
   - "[[Origine]]"
 source: DaggerHeart
+Titolo Inglese: Halfling
 ---
 
 ![](../../../04_Risorse/Pictures/halfling_pic.png)

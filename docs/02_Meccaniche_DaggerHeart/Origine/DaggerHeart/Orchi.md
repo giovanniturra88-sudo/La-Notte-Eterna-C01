@@ -2,6 +2,7 @@
 type:
   - "[[Origine]]"
 source: DaggerHeart
+Titolo Inglese: Orc
 ---
 
 ![](../../../04_Risorse/Pictures/orchi_pic.png)

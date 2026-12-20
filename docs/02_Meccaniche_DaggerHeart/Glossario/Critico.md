@@ -2,6 +2,7 @@
 type:
  - "Glossario"
 source: DaggerHeart
+Titolo Inglese: Critical Success
 ---
 
 # Critico

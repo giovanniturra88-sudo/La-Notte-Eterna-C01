@@ -2,6 +2,7 @@
 type:
   - "[[Origine]]"
 source: DaggerHeart
+Titolo Inglese: Firbolg
 ---
 
 ![](../../../04_Risorse/Pictures/firbolg_pic.png)

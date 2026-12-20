@@ -4,6 +4,7 @@ type:
 aliases:
  - 'Punto Ferita'
 source: DaggerHeart
+Titolo Inglese: Hit Points
 ---
 
 # Punti Ferita

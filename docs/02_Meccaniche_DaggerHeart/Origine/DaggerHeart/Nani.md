@@ -2,6 +2,7 @@
 type:
   - "[[Origine]]"
 source: DaggerHeart
+Titolo Inglese: Dwarf
 ---
 
 ![](../../../04_Risorse/Pictures/nani_pic.png)

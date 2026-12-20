@@ -2,6 +2,7 @@
 type:
   - "[[Origine]]"
 source: DaggerHeart
+Titolo Inglese: Drakona
 ---
 
 ![](../../../04_Risorse/Pictures/drakona_pic.png)

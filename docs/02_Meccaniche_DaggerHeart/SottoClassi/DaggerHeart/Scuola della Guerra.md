@@ -7,6 +7,7 @@ Dominio:
   - "[[Splendore]]"
   - "[[Codice]]"
 tratto_incantatore: Conoscenza
+Titolo Inglese: School of War
 ---
 
 # Scuola della Guerra (School of War)

@@ -7,6 +7,7 @@ Dominio:
   - "[[Arcano]]"
   - "[[Mezzanotte]]"
 tratto_incantatore: Istinto
+Titolo Inglese: Primal Origin
 ---
 
 # Potere Primordiale (Primal Origin)

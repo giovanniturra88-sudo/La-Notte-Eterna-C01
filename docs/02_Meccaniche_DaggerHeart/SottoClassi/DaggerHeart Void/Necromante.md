@@ -7,6 +7,7 @@ Dominio:
   - "[[Sangue]]"
   - "[[Splendore]]"
 tratto_incantatore: Conoscenza
+Titolo Inglese: Necromancer
 ---
 
 # Necromante

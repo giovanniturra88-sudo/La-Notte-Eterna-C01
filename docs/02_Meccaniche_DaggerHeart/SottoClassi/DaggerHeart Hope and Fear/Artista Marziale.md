@@ -7,6 +7,7 @@ Dominio:
   - "[[Valore]]"
   - "[[Ossa]]"
 tratto_incantatore:
+Titolo Inglese: Martial Artist
 ---
 
 # Artista Marziale

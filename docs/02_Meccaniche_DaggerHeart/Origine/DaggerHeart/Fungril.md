@@ -2,6 +2,7 @@
 type:
   - "[[Origine]]"
 source: DaggerHeart
+Titolo Inglese: Fungril
 ---
 
 ![](../../../04_Risorse/Pictures/fungril_pic.png)

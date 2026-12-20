@@ -7,6 +7,7 @@ Dominio:
   - "[[Terrore]]"
   - "[[Grazia]]"
 tratto_incantatore: Presenza
+Titolo Inglese: Pact of the Endless
 ---
 
 # Patto dell'Infinito

@@ -2,6 +2,7 @@
 type:
   - "[[Domini delle Classi]]"
 source: DaggerHeart
+Titolo Inglese: Splendor
 ---
 
 Lo Splendore è il dominio della **vita.** Attraverso questa magia, i seguaci acquisiscono la capacità di guarire e, in misura limitata, controllare la morte. Lo Splendore offre ai suoi discepoli la magnifica capacità di dare e porre fine alla vita. Il dominio dello Splendore può essere utilizzato dalle classi [[Consacrato]] e [[Mago]].

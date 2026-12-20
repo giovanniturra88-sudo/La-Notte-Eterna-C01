@@ -2,6 +2,7 @@
 type:
   - "[[Origine]]"
 source: DaggerHeart Hope and Fear
+Titolo Inglese: Earthkin
 ---
 
 > **Fonte:** *Daggerheart: Hope & Fear* (EN), «EARTHKIN» (`GdR_txt/DaggerHeart/Daggerheart_Hope_and_Fear_Interactive_Book.txt`, r.1235-1266); ripreso nell'SRD 2.0 (`GdR_txt/DaggerHeart/DH_SRD_2_2026_08_25.txt`, r.3292-3322). Traduzione Vault: non esiste una resa ufficiale ITA.

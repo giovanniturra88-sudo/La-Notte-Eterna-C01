@@ -2,6 +2,7 @@
 type:
   - "[[Origine]]"
 source: DaggerHeart
+Titolo Inglese: Katari
 ---
 
 ![](../../../04_Risorse/Pictures/katari_pic.png)

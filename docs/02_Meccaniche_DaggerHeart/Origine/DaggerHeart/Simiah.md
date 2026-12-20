@@ -2,6 +2,7 @@
 type:
   - "[[Origine]]"
 source: DaggerHeart
+Titolo Inglese: Simiah
 ---
 
 ![](../../../04_Risorse/Pictures/simiah_pic.png)

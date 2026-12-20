@@ -2,6 +2,7 @@
 type:
  - "Glossario"
 source: DaggerHeart
+Titolo Inglese: Duality Dice
 ---
 
 # Dadi Dualità

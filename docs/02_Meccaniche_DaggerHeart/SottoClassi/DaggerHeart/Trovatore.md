@@ -7,6 +7,7 @@ Dominio:
   - "[[Grazia]]"
   - "[[Codice]]"
 tratto_incantatore: Presenza
+Titolo Inglese: Troubadour
 ---
 
 # Trovatore (Troubadour)

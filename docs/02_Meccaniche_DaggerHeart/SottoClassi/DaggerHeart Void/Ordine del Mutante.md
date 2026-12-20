@@ -7,6 +7,7 @@ Dominio:
   - "[[Sangue]]"
   - "[[Ossa]]"
 tratto_incantatore: Agilità
+Titolo Inglese: Order of the Mutant
 ---
 
 # Ordine del Mutante (Order of the Mutant)

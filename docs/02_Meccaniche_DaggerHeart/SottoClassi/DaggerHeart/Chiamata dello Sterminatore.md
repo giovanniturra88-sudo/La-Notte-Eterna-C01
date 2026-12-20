@@ -7,6 +7,7 @@ Dominio:
   - "[[Lama]]"
   - "[[Ossa]]"
 tratto_incantatore:
+Titolo Inglese: Call of the Slayer
 ---
 
 # Chiamata dello Sterminatore (Call of the Slayer)

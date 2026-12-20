@@ -7,6 +7,7 @@ Dominio:
   - "[[Splendore]]"
   - "[[Valore]]"
 tratto_incantatore: Forza
+Titolo Inglese: Winged Sentinel
 ---
 
 # Sentinella Alata (Winged Sentinel)

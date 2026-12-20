@@ -7,6 +7,7 @@ Dominio:
   - "[[Codice]]"
   - "[[Grazia]]"
 tratto_incantatore: Presenza
+Titolo Inglese: Wordsmith
 ---
 
 # Oratore (Wordsmith)

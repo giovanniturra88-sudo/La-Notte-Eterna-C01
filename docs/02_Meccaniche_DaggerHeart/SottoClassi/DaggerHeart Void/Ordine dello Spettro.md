@@ -7,6 +7,7 @@ Dominio:
   - "[[Sangue]]"
   - "[[Ossa]]"
 tratto_incantatore: Agilità
+Titolo Inglese: Order of the Specter
 ---
 
 # Ordine dello Spettro (Order of the Specter)

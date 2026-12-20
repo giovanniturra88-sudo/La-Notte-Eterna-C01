@@ -7,6 +7,7 @@ Dominio:
   - "[[Lama]]"
   - "[[Ossa]]"
 tratto_incantatore:
+Titolo Inglese: Call of the Brave
 ---
 
 # Chiamata del Coraggio (Call of the Brave)

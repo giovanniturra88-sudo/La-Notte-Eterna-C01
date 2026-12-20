@@ -2,6 +2,7 @@
 type:
   - "[[Domini delle Classi]]"
 source: DaggerHeart
+Titolo Inglese: Valor
 ---
 
 Il Valore è il dominio della **protezione**. Che si tratti di attacco o difesa, chi sceglie questa disciplina canalizza una forza formidabile per proteggere gli alleati in battaglia. Il dominio del Valore offre grande potere a chi alza lo scudo per difendere gli altri. Il dominio del Valore può essere utilizzato dalle classi [[Guardiano]], [[Consacrato]] e [[Brawler]].

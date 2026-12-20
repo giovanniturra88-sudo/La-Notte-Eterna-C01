@@ -2,6 +2,7 @@
 type:
   - "[[Origine]]"
 source: DaggerHeart
+Titolo Inglese: Elf
 ---
 
 ![](../../../04_Risorse/Pictures/elfi_pic.png)

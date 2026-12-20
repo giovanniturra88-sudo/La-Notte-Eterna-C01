@@ -2,6 +2,7 @@
 type:
   - "[[Origine]]"
 source: DaggerHeart
+Titolo Inglese: Clank
 ---
 ![](../../../04_Risorse/Pictures/clank_pic.png)
 

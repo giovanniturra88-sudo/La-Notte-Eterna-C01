@@ -7,6 +7,7 @@ Dominio:
   - "[[Grazia]]"
   - "[[Mezzanotte]]"
 tratto_incantatore: Astuzia
+Titolo Inglese: Syndicate
 ---
 
 # Ladro (Syndicate)

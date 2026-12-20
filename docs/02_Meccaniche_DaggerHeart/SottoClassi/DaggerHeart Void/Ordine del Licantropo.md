@@ -7,6 +7,7 @@ Dominio:
   - "[[Sangue]]"
   - "[[Ossa]]"
 tratto_incantatore: Forza
+Titolo Inglese: Order of the Lycan
 ---
 
 # Ordine del Licantropo (Order of the Lycan)

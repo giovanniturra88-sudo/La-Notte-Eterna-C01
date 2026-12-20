@@ -2,6 +2,7 @@
 type:
   - "[[Origine]]"
 source: DaggerHeart
+Titolo Inglese: Infernis
 ---
 
 ![](../../../04_Risorse/Pictures/infernis_pic.png)

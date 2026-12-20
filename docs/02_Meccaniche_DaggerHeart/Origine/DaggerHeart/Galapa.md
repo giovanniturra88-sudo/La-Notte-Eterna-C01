@@ -2,6 +2,7 @@
 type:
   - "[[Origine]]"
 source: DaggerHeart
+Titolo Inglese: Galapa
 ---
 
 ![](../../../04_Risorse/Pictures/galapa_pic.png)

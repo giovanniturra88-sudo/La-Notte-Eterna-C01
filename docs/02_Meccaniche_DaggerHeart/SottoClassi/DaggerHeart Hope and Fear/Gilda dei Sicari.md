@@ -7,6 +7,7 @@ Dominio:
   - "[[Lama]]"
   - "[[Mezzanotte]]"
 tratto_incantatore: Agilità
+Titolo Inglese: Executioners Guild
 ---
 
 # Gilda dei Sicari

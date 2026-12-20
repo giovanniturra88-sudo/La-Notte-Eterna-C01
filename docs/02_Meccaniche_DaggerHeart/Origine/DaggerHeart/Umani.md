@@ -2,6 +2,7 @@
 type:
   - "[[Origine]]"
 source: DaggerHeart
+Titolo Inglese: Human
 ---
 
 ![](../../../04_Risorse/Pictures/umani_pic.png)

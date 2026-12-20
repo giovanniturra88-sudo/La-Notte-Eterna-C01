@@ -2,6 +2,7 @@
 type:
   - "[[Origine]]"
 source: DaggerHeart Hope and Fear
+Titolo Inglese: Tidekin
 ---
 
 > **Fonte:** *Daggerheart: Hope & Fear* (EN), «TIDEKIN» (`GdR_txt/DaggerHeart/Daggerheart_Hope_and_Fear_Interactive_Book.txt`, r.1433-1463); ripreso nell'SRD 2.0 (`GdR_txt/DaggerHeart/DH_SRD_2_2026_08_25.txt`, r.3411-3446). Traduzione Vault: non esiste una resa ufficiale ITA.

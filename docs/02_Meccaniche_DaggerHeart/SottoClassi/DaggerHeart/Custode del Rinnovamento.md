@@ -7,6 +7,7 @@ Dominio:
   - "[[Saggezza]]"
   - "[[Arcano]]"
 tratto_incantatore: Istinto
+Titolo Inglese: Warden of Renewal
 ---
 
 # Custode del Rinnovamento (Warden of Renewal)

@@ -2,6 +2,7 @@
 type:
   - "[[Origine]]"
 source: DaggerHeart Hope and Fear
+Titolo Inglese: Skykin
 ---
 
 > **Fonte:** *Daggerheart: Hope & Fear* (EN), «SKYKIN» (`GdR_txt/DaggerHeart/Daggerheart_Hope_and_Fear_Interactive_Book.txt`, r.1370-1413); ripreso nell'SRD 2.0 (`GdR_txt/DaggerHeart/DH_SRD_2_2026_08_25.txt`, r.3381-3409). Traduzione Vault: non esiste una resa ufficiale ITA.

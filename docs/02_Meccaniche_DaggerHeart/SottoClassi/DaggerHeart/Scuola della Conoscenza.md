@@ -7,6 +7,7 @@ Dominio:
   - "[[Splendore]]"
   - "[[Codice]]"
 tratto_incantatore: Conoscenza
+Titolo Inglese: School of Knowledge
 ---
 
 # Scuola della Conoscenza (School of Knowledge)

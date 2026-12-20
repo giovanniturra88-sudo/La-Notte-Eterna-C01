@@ -2,6 +2,7 @@
 type:
   - "[[Origine]]"
 source: DaggerHeart
+Titolo Inglese: Ribbet
 ---
 
 ![](../../../04_Risorse/Pictures/ribbet_pic.png)

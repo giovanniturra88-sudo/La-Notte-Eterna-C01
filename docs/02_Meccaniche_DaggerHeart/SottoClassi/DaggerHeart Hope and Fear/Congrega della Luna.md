@@ -7,6 +7,7 @@ Dominio:
   - "[[Terrore]]"
   - "[[Saggezza]]"
 tratto_incantatore: Istinto
+Titolo Inglese: Moon
 ---
 
 # Congrega della Luna

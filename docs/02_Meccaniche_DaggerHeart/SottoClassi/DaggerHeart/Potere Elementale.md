@@ -7,6 +7,7 @@ Dominio:
   - "[[Arcano]]"
   - "[[Mezzanotte]]"
 tratto_incantatore: Istinto
+Titolo Inglese: Elemental Origin
 ---
 
 # Potere Elementale (Elemental Origin)

@@ -2,6 +2,7 @@
 type:
   - "[[Origine]]"
 source: DaggerHeart
+Titolo Inglese: Faun
 ---
 
 ![](../../../04_Risorse/Pictures/fauno_pic.png)

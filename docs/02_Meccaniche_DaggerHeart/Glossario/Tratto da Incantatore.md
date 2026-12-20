@@ -2,6 +2,7 @@
 type:
  - "Glossario"
 source: DaggerHeart
+Titolo Inglese: Spellcast Trait
 ---
 
 # Tratto da Incantatore

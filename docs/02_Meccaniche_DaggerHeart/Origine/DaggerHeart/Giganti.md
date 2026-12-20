@@ -2,6 +2,7 @@
 type:
   - "[[Origine]]"
 source: DaggerHeart
+Titolo Inglese: Giant
 ---
 
 ![](../../../04_Risorse/Pictures/giganti_pic.png)

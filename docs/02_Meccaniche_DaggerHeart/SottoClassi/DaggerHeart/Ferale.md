@@ -7,6 +7,7 @@ Dominio:
   - "[[Ossa]]"
   - "[[Saggezza]]"
 tratto_incantatore: Agilità
+Titolo Inglese: Beastbound
 ---
 
 # Ferale (Beastbound)

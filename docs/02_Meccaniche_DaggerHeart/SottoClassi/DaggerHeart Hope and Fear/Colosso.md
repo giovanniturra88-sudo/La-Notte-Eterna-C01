@@ -7,6 +7,7 @@ Dominio:
   - "[[Valore]]"
   - "[[Ossa]]"
 tratto_incantatore:
+Titolo Inglese: Juggernaut
 ---
 # Colosso
 Sottoclasse del [[Brawler|Combattente]]

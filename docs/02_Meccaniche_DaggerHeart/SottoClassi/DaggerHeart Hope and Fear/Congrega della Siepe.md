@@ -7,6 +7,7 @@ Dominio:
   - "[[Saggezza]]"
   - "[[Terrore]]"
 tratto_incantatore: Conoscenza
+Titolo Inglese: Hedge
 ---
 
 # Congrega della Siepe

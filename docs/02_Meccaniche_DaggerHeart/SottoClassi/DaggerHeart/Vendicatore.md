@@ -7,6 +7,7 @@ Dominio:
   - "[[Valore]]"
   - "[[Lama]]"
 tratto_incantatore:
+Titolo Inglese: Vengeance
 ---
 
 # Vendicatore (Vengeance)

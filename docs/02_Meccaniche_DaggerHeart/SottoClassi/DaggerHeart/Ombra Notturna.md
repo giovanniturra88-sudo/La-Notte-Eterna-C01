@@ -7,6 +7,7 @@ Dominio:
   - "[[Mezzanotte]]"
   - "[[Grazia]]"
 tratto_incantatore: Astuzia
+Titolo Inglese: Nightwalker
 ---
 
 # Ombra Notturna (Nightwalker)
