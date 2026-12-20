@@ -18,4 +18,4 @@ Titolo Inglese: Improved Round Shield
 **_Protettore:_** +2 al Punteggio di Armatura
 ---
 
-> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.10379-10390; *Daggerheart Core Book* (EN), r.10678-10679.
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.10379-10390; *Daggerheart SRD 2.0* (EN), r.9241-9242; *Daggerheart Core Book* (EN), r.10678-10679.

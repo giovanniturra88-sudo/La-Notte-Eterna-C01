@@ -14,3 +14,5 @@ Titolo Inglese: Improved Spear
 ---
 
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.8225-8236; *Daggerheart SRD 2.0* (EN), r.6402; *Daggerheart Core Book* (EN), r.8464-8465.

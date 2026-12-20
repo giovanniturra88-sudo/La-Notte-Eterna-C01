@@ -18,3 +18,5 @@ Titolo Inglese: Improved Fighting Cloak
 **_Imbottito: +3 alle soglie di danno_**
 
 ---
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.3972-3973 (tabelle armi).

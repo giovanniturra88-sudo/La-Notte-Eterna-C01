@@ -12,3 +12,5 @@ Effettua un attacco con la tua arma principale contro un bersaglio entro distanz
 Inoltre, puoi **spendere una Speranza** per renderlo temporaneamente _Vulnerabile.
 
 ![[FORCEFUL PUSH.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.33325,33329-33338,33327-33328; *Daggerheart SRD 2.0* (EN), r.30108; *Daggerheart Core Book* (EN), r.33720.

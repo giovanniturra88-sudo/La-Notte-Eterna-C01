@@ -23,3 +23,5 @@ Titolo Inglese: Cursed Graveyard
 **_I Morti Risorgono - Azione:** Spendi una Paura per far sì che mani di non morti erompano dal terreno sotto un PG. Il bersaglio deve superare un Tiro Reazione di Agilità o Presenza o marcare uno Stress e diventare temporaneamente _Trattenuto_ mentre le mani lo afferrano. _Chi erano queste persone in vita? Perché sono state sepolte qui? Perché non restano morte?_
 
 **_I Morti Non Muoiono Facilmente - Reazione:** Quando un avversario dovrebbe marcare il suo ultimo PF, tira un d6. Su un risultato di 5 o 6, l'avversario non lo marca. _Chi ha ordinato a questa terra di rifiutare la morte? Come tornano i morti in modo diverso qui?_
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.10207; *Daggerheart SRD 2.0* (EN), r.22558.

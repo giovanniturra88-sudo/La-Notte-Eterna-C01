@@ -17,3 +17,5 @@ Titolo Inglese: Advanced Greatsword
 
 **_Massiccio:_** all'Evasione: -1; in caso di successo all'attacco, lancia un dado di danno aggiuntivo e scarta il risultato più basso.
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.8835-8848; *Daggerheart SRD 2.0* (EN), r.7226-7227; *Daggerheart Core Book* (EN), r.9010-9011.

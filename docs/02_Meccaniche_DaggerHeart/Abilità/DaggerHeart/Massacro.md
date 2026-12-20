@@ -13,3 +13,5 @@ Inoltre, quando una creatura entro il raggio della tua arma infligge danni ad un
 In caso di [[Fallimento|fallimento]], il bersaglio deve marcare un Punto [[Ferita]].
 
 ![[ONSLAUGHT.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.31979,31981-31994; *Daggerheart SRD 2.0* (EN), r.28265; *Daggerheart Core Book* (EN), r.31653.

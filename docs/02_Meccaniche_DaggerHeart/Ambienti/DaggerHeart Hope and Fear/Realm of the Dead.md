@@ -23,3 +23,5 @@ Titolo Inglese: Realm of the Dead
 **_Il Freddo della Morte - Azione:** **Spendi una Paura** per costringere un PG a effettuare un Tiro Reazione di Presenza mentre il Mare di Desolazione risucchia il calore dal suo sangue e dalle sue ossa. Su un fallimento, subisce 4d10 danni magici diretti. Su un successo, deve marcare uno Stress. _Cosa si prova quando la volontà di vivere ti viene prosciugata con la forza? Come riesci a concentrarti attraverso la disperazione?_
 
 **_Abbandona Ogni Speranza - Reazione:** Quando un PG spende Speranza nel Reame dei Morti, deve tirare un d6. Su un risultato dispari, deve spendere una Speranza aggiuntiva o perdere il beneficio della Speranza già spesa. _Quali rimpianti rodono i margini della tua coscienza mentre ti trovi qui? Quali ricordi ti tengono ancora legato al Reame Mortale?_
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.10090; *Daggerheart SRD 2.0* (EN), r.24574.

@@ -16,3 +16,5 @@ punteggio_armatura: 5
 - **Punteggio di Armatura:** 5
 
 > Fodera: Marca uno Stress per negare danno Minore.
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.4585; *Daggerheart SRD 2.0* (EN), r.10720.

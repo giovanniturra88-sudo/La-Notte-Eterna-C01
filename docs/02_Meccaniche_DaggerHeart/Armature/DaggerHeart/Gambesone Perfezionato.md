@@ -18,3 +18,5 @@ punteggio_armatura: 4
 ### TRATTO DELL'ARMATURA
 
 **_Flessibile:_** +1 all'Evasione
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.10883-10889; *Daggerheart SRD 2.0* (EN), r.10516; *Daggerheart Core Book* (EN), r.11199.

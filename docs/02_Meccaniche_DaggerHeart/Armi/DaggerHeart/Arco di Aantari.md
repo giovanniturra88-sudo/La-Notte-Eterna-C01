@@ -17,3 +17,5 @@ Titolo Inglese: Aantari Bow
 
 **_Affidabile:_** +1 ai tiri d'attacco
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.9555-9565; *Daggerheart SRD 2.0* (EN), r.8463; *Daggerheart Core Book* (EN), r.9913.

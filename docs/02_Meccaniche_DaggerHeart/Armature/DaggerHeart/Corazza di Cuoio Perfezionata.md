@@ -14,3 +14,5 @@ punteggio_armatura: 4
 
 - **Soglie di Danno:** 9 / 20
 - **Punteggio di Armatura:** 4
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.10891-10897; *Daggerheart SRD 2.0* (EN), r.10532; *Daggerheart Core Book* (EN), r.11207.

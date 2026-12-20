@@ -14,3 +14,5 @@ Titolo Inglese: Advanced Cutlass
 ---
 
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.8783-8794; *Daggerheart SRD 2.0* (EN), r.7293-7294; *Daggerheart Core Book* (EN), r.9077-9078.

@@ -18,3 +18,5 @@ Titolo Inglese: Advanced Shadowblade
 **_Ultraterreno: Con un attacco riuscito, puoi infliggere danni fisici o magici_**
 
 ---
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.3238-3239 (tabelle armi); *Daggerheart SRD 2.0* (EN), r.7733-7734 (tabelle armi).

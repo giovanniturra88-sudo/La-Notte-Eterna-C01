@@ -18,4 +18,4 @@ Titolo Inglese: Axe of Fortunis
 **_Buona sorte:_** Quando un attacco fallisce, puoi marcare uno Stress per ripetere il tiro attacco.
 ---
 
-> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.9021-9032; *Daggerheart Core Book* (EN), r.9469-9470.
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.9021-9032; *Daggerheart Core Book* (EN), r.9469-9470. Carta non inclusa nell'SRD 2.0: il testo EN è da *Core Book* (EN), r.9469-9470.

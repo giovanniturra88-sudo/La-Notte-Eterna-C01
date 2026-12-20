@@ -27,3 +27,5 @@ Titolo Inglese: Moon Kingdom
  _Che aspetto ha questa macchina, e come funziona? Cosa imparano i PG sulla storia del Regno della Luna?_
 
 **_La Tomba della Regina della Luna - Reazione:** L'ultima sovrana del Regno della Luna è stata conservata in una bara di selenite nelle profondità della cittadella. Su un tiro con Paura per investigare sulla sua camera, la sua ombra minacciosa si risveglia e attacca il gruppo. Evoca lo Spirito della Regina della Luna (Archi-Necromante) accanto alla sua bara e mettila immediatamente protagonista. _Chi l'ha sepolta qui, e perché? Può essere resuscitata, o distruggere il suo spirito è l'unica strada da percorrere?_
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.11451; *Daggerheart SRD 2.0* (EN), r.24448.

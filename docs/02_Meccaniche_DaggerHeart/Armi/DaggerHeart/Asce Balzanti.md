@@ -17,3 +17,5 @@ Titolo Inglese: Ricochet Axes
 
 **_Rimbalzo:_** Marca 1 o più Stress per colpire un numero di bersagli pari a quello marcato, entro la gittata dell'attacco.
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.9567-9578; *Daggerheart SRD 2.0* (EN), r.8450; *Daggerheart Core Book* (EN), r.9900.

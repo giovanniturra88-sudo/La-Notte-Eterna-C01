@@ -23,3 +23,5 @@ Titolo Inglese: Imperial Court
 **_Decreto Imperiale - Azione:_** **Spendi una Paura** per far scendere di **1d4** un conto alla rovescia a lungo termine legato all'agenda dell'impero. Se questo attiva il conto alla rovescia, un proclama legato all'agenda viene annunciato a corte mentre il piano viene eseguito. _Quale dimostrazione di potere o trasferimento di ricchezze è stato necessario per accelerare questo piano? La vita di chi è stata sconvolta o stravolta perché tutto questo accadesse?_
 
 **_Occhi Ovunque - Reazione:_** Con un risultato con Paura, puoi **spendere una Paura** per far sì che qualcuno fedele all'impero origli un discorso sovversivo a corte. Un PG deve superare un Tiro Reazione di Istinto per accorgersi che il gruppo è stato origliato, così da poter tentare di intercettare il testimone prima che i PG vengano smascherati. _Come ha compromesso l'impero questo testimone? Perché il suo primo istinto è proteggere l'impero, anche se non lo tratta bene?_
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «CORTE IMPERIALE» (r.24022); *Daggerheart SRD 2.0* (EN), «IMPERIAL COURT» (r.24446).

@@ -12,3 +12,5 @@ Effettua un **Tiro Incantesimo** contro un bersaglio entro distanza Lontana. In 
 Inoltre, in caso di successo, puoi **spendere una Speranza** per _Trattenuto_ temporaneamente un altro avversario entro distanza Prossima al tuo bersaglio.
 
 ![[VICIOUS ENTANGLE.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.32653,32657-32667,32655-32656; *Daggerheart SRD 2.0* (EN), r.29582; *Daggerheart Core Book* (EN), r.33050.

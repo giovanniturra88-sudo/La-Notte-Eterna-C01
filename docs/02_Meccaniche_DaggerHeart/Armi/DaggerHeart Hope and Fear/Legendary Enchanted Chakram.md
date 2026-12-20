@@ -18,3 +18,5 @@ Titolo Inglese: Legendary Enchanted Chakram
 **_Rimbalzo: Quando lanci questa arma, torna nella tua mano_**
 
 ---
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.3654-3656 (tabelle armi); *Daggerheart SRD 2.0* (EN), r.8628-8630 (tabelle armi).

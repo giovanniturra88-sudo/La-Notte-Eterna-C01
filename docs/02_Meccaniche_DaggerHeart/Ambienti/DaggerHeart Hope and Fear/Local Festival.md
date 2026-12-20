@@ -23,3 +23,5 @@ Titolo Inglese: Local Festival
  * *Quali abilità o capacità mette alla prova questa competizione? Cosa vince il vincitore? Perché il fallimento non è un'opzione per i PG o per i loro rivali?*
 * **Leggenda Locale - Azione:** Il festival culmina con l'arrivo di una figura del folklore locale che svolge compiti speciali per la comunità, come distribuire dolcetti ai bambini, prendere in giro i nobili o benedire i raccolti dell'anno successivo. Se i PG mostrano a questa figura la dovuta deferenza e il dovuto rispetto, ottengono una benedizione appropriata, come una profezia criptica o un ninnolo magico, e ottengono 1d4 Speranze da distribuire tra il gruppo. Se insultano la figura, subiscono 1d6+2 danni magici mentre la figura li maledice, e ottieni una Paura.
  * *È un'entità singola o un manto che passa di persona in persona? Che forma distintiva possiede? Qual è la fonte del suo potere di concedere favori e maledizioni?*
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.10436; *Daggerheart SRD 2.0* (EN), r.22668.

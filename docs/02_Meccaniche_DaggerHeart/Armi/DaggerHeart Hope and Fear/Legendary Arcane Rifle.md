@@ -18,3 +18,5 @@ Titolo Inglese: Legendary Arcane Rifle
 **_Mira: Il tuo attacco ha svantaggio se il bersaglio è entro distanza Prossima da te_**
 
 ---
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.3702-3703 (tabelle armi); *Daggerheart SRD 2.0* (EN), r.8742-8743 (tabelle armi).

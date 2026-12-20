@@ -18,3 +18,5 @@ Titolo Inglese: Advanced Enchanted Chakram
 **_Rimbalzo: Quando lanci questa arma, torna nella tua mano_**
 
 ---
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.3253-3255 (tabelle armi); *Daggerheart SRD 2.0* (EN), r.7774-7776 (tabelle armi).

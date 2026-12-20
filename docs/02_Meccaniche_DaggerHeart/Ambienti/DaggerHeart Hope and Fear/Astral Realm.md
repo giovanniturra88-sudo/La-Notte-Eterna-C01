@@ -21,3 +21,5 @@ Titolo Inglese: Astral Realm
 **_La Materia è Illusione - Passiva:** Conto alla Rovescia (10). Qui tempo e distanza sono relativi, e semplicemente muoversi nello spazio richiede un atto di volontà. Per attraversare il Regno Astrale, il gruppo deve completare il conto alla rovescia usando solo Tiri Conoscenza, Istinto o Presenza. Su un fallimento con Paura, un PG subisce 3d8 danni magici diretti. _Pensi o senti la tua strada attraverso questo luogo? Che differenza fa qui?_
 
 **_Avversari Astrali - Passiva:** Gli avversari nel Regno Astrale sono immuni ai danni fisici, poiché sono proiezioni psichiche invece che carne e sangue. _In che modo la forma astrale di un avversario differisce dalla sua forma fisica? Perché queste proiezioni psichiche sono attratte dai PG?_
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.11022; *Daggerheart SRD 2.0* (EN), r.23663.

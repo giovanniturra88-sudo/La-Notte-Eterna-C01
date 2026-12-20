@@ -18,3 +18,5 @@ Titolo Inglese: Rime Scepter
 **_Congelante: Quando un attacco con questa arma fa marcare a un bersaglio 2 o più PF, questi diventa temporaneamente Trattenuto_**
 
 ---
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.3356 (tabelle armi); *Daggerheart SRD 2.0* (EN), r.7960 (tabelle armi).

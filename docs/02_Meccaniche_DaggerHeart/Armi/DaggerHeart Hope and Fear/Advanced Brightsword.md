@@ -17,3 +17,5 @@ Titolo Inglese: Advanced Brightsword
 
 
 ---
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.3225-3226 (tabelle armi); *Daggerheart SRD 2.0* (EN), r.7707-7708 (tabelle armi).

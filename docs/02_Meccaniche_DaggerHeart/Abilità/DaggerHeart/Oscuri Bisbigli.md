@@ -13,3 +13,5 @@ Puoi parlare nella mente di qualsiasi persona con cui hai avuto contatto fisico.
 - Di cosa hanno paura?
 - Cosa amano di più nel mondo?
 ![[DARK WHISPERS.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.32162,32168-32180,32205-32206; *Daggerheart SRD 2.0* (EN), r.29409; *Daggerheart Core Book* (EN), r.32826.

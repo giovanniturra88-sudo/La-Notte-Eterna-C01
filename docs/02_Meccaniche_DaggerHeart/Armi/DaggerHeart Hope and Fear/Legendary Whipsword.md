@@ -18,3 +18,5 @@ Titolo Inglese: Legendary Whipsword
 **_Versatile: Questa arma può anche essere usata con queste statistiche—Astuzia, Mischia, d10+9_**
 
 ---
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.3482-3483 (tabelle armi); *Daggerheart SRD 2.0* (EN), r.8234-8235 (tabelle armi).

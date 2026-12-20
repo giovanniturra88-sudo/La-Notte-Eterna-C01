@@ -18,3 +18,5 @@ Titolo Inglese: Starmetal Blade
 **_Seghettato: Quando tiri un 1 su un dado di danno, infligge invece 8 danni_**
 
 ---
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.3718-3719 (tabelle armi); *Daggerheart SRD 2.0* (EN), r.8773 (tabelle armi).

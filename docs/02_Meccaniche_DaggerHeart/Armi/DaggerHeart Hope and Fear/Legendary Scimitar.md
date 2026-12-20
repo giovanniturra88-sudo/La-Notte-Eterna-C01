@@ -17,3 +17,5 @@ Titolo Inglese: Legendary Scimitar
 
 
 ---
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.3454-3455 (tabelle armi); *Daggerheart SRD 2.0* (EN), r.8183 (tabelle armi).

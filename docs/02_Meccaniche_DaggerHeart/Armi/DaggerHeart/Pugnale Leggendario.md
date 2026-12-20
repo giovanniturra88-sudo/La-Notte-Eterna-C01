@@ -14,3 +14,5 @@ Titolo Inglese: Legendary Dagger
 ---
 
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.9366-9377; *Daggerheart SRD 2.0* (EN), r.8133; *Daggerheart Core Book* (EN), r.9707.

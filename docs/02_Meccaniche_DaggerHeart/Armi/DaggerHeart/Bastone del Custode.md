@@ -17,3 +17,5 @@ Titolo Inglese: Keeper's Staff
 
 **_Affidabile:_** +1 ai tiri d'attacco
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.8543-8554; *Daggerheart SRD 2.0* (EN), r.7131; *Daggerheart Core Book* (EN), r.8921.

@@ -14,3 +14,5 @@ Titolo Inglese: Legendary Longsword
 ---
 
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.9446-9457; *Daggerheart SRD 2.0* (EN), r.8055-8056; *Daggerheart Core Book* (EN), r.9641-9642.

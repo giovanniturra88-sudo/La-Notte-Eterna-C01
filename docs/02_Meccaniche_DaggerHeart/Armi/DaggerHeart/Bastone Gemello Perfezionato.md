@@ -14,3 +14,5 @@ Titolo Inglese: Improved Dualstaff
 ---
 
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.8556-8567; *Daggerheart SRD 2.0* (EN), r.6838-6839; *Daggerheart Core Book* (EN), r.8755-8756.

@@ -21,3 +21,5 @@ Titolo Inglese: Hold the Line
 **_Moltitudini Sciamanti - Passiva:** Tutti gli avversari ottengono la caratteristica "Implacabile (2)": possono essere resi protagonisti fino a due volte per turno del GM. Spendi Paura come di consueto per renderli protagonisti. _Da dove viene il nuovo potere di questi nemici? C'è un modo per tagliarli fuori da esso?_
 
 **_Onde su Onde - Reazione:** Quando non ci sono avversari nella scena, evoca un'ondata di avversari a distanza Lontana dal Protetto. Ogni ondata è composta da due Seguaci di Rango 1 per ogni PG nella scena. _Da dove vengono questi avversari? Chi li guida dalle ombre?_
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.10328; *Daggerheart SRD 2.0* (EN), r.22666.

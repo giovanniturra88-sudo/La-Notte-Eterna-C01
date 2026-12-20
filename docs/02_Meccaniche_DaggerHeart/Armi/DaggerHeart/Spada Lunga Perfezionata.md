@@ -14,3 +14,5 @@ Titolo Inglese: Improved Longsword
 ---
 
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.8092-8103; *Daggerheart SRD 2.0* (EN), r.6212-6213; *Daggerheart Core Book* (EN), r.8331-8332.

@@ -18,3 +18,5 @@ Titolo Inglese: Demon's Edge
 **_Disturbante: Quando sconfiggi una creatura con questa arma, tutti gli avversari entro distanza Ravvicinata devono marcare uno Stress_**
 
 ---
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.3746 (tabelle armi); *Daggerheart SRD 2.0* (EN), r.8813 (tabelle armi).

@@ -11,3 +11,5 @@ Fai un [[Tiro Incantesimo]] (15). Se ha successo, piazzi una marcatura arcana su
 Puoi interrompere la magia in qualsiasi momento per lanciare nuovamente Passabreccia e piazzare la marcatura in un nuovo punto.
 
 ![[RIFT WALKER.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.30824,30830-30843,30866-30867; *Daggerheart SRD 2.0* (EN), r.27968; *Daggerheart Core Book* (EN), r.31280.

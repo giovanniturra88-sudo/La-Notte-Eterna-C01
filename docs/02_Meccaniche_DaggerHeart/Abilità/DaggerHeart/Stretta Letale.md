@@ -15,3 +15,5 @@ Effettua un **Tiro Incantesimo** contro un bersaglio entro distanza Ravvicinata 
 In caso di successo, le liane si allungano dalle tue mani, causando l'effetto scelto e _Trattenuto_ temporaneamente il bersaglio.
 
 ![[DEATH GRIP.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.32726,32731-32746,32727-32729; *Daggerheart SRD 2.0* (EN), r.29707; *Daggerheart Core Book* (EN), r.32998.

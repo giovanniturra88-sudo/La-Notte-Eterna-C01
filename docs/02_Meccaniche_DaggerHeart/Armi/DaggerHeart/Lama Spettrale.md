@@ -18,4 +18,4 @@ Titolo Inglese: Ghostblade
 **_Ultraterreno:_** Quando realizzi un attacco con successo, puoi scegliere di infliggere danno fisico o magico.
 ---
 
-> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.9059-9070; *Daggerheart Core Book* (EN), r.9497. Carta non inclusa nell'SRD 2.0: tipo danno «phy or mag» da Manuale ITA r.9059-9070 e Core Book r.9497.
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.9059-9070; *Daggerheart Core Book* (EN), r.9497. Carta non inclusa nell'SRD 2.0: il testo EN è da *Core Book* (EN), r.9497.

@@ -22,3 +22,5 @@ Titolo Inglese: Crystal Wasteland
  * *Che aspetto ha il cristallo mentre cresce? Cosa si prova?*
 * **Rimescolamento Psichico - Reazione:** Quando i PG effettuano un riposo lungo, puoi spendere una Paura per scambiare le loro psiche. Raccogli tutte le schede dei personaggi dei giocatori, poi mescolale e ridistribuiscile a caso. Ogni scheda del personaggio include le carte Dominio e gli ausili per il giocatore di quel PG. Un PG può recuperare la propria psiche con un Tiro Conoscenza riuscito, a quel punto scambia le schede con il giocatore che ha la sua scheda originale.
  * *Cosa si prova a essere nella pelle di qualcun altro? Se potessi scegliere di restare come loro sotto un aspetto, quale sarebbe?*
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.11116; *Daggerheart SRD 2.0* (EN), r.23875.

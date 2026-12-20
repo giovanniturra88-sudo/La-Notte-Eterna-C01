@@ -14,3 +14,5 @@ Titolo Inglese: Shortstaff
 ---
 
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.7920-7930; *Daggerheart SRD 2.0* (EN), r.8676; *Daggerheart Core Book* (EN), r.8239.

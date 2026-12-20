@@ -14,3 +14,5 @@ Titolo Inglese: Force of Nature
 Prima di effettuare un Lancio d'Azione, devi **spendere una Speranza**. Se non puoi farlo, torni alla tua forma normale.
 
 ![[FORCE OF NATURE.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.32943,32947-32960,32945-32946; *Daggerheart SRD 2.0* (EN), r.29815; *Daggerheart Core Book* (EN), r.33321.

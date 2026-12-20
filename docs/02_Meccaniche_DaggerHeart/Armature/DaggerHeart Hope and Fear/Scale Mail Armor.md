@@ -16,3 +16,5 @@ punteggio_armatura: 3
 - **Punteggio di Armatura:** 3
 
 > Ingombrante: −1 ad Agilità
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.4428; *Daggerheart SRD 2.0* (EN), r.10463.

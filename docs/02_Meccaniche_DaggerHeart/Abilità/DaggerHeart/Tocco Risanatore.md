@@ -11,3 +11,5 @@ Poni le mani su una creatura e canalizza magia curativa per chiudere le sue feri
 Una volta per riposo lungo, quando passi questo tempo curativo scoprendo qualcosa di nuovo su di essa o rivelando qualcosa di te stesso, puoi rimuovere 2 Punti Ferita o 2 Stress su di essa.
 
 ![[MENDING TOUCH.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.33034,33038-33049,33036-33037; *Daggerheart SRD 2.0* (EN), r.29893; *Daggerheart Core Book* (EN), r.33422.

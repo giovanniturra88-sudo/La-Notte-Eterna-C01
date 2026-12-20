@@ -14,3 +14,5 @@ Titolo Inglese: Improved Dagger
 ---
 
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.8066-8077; *Daggerheart SRD 2.0* (EN), r.6291-6292; *Daggerheart Core Book* (EN), r.8398-8399.

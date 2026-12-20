@@ -27,4 +27,4 @@ Titolo Inglese: Hallowed Temple
 
 **_Censura Divina - Reazione:_** Quando i PG hanno violato il tempio, bestemmiato o offeso il clero, puoi **spendere una Paura** per evocare un Campione Consacrato e **1d4** Guardie con Lama entro distanza Ravvicinata dal sacerdote anziano per imporre la loro volontà. _Quali simboli o icone portano a segnalare che sono agenti consacrati della divinità? Chi guida il gruppo e cosa l'ha portato a questa vocazione?_
 
-> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «TEMPIO SANTIFICATO» (r.23477, 23578); nome ufficiale del corpo: «Tempio Santificato».
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «TEMPIO SANTIFICATO» (r.23477, 23578); *Daggerheart SRD 2.0* (EN), «HALLOWED TEMPLE» (r.23202); nome ufficiale del corpo: «Tempio Santificato».

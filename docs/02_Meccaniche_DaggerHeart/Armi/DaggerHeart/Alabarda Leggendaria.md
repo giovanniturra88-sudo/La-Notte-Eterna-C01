@@ -17,3 +17,5 @@ Titolo Inglese: Legendary Halberd
 
 **_Ingombrante:_** -1 all'Agilità
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.9489-9500; *Daggerheart SRD 2.0* (EN), r.8210; *Daggerheart Core Book* (EN), r.9757.

@@ -16,3 +16,5 @@ punteggio_armatura: 5
 - **Punteggio di Armatura:** 5
 
 > Vigile: +2 all'Evasione
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.4635; *Daggerheart SRD 2.0* (EN), r.10820.

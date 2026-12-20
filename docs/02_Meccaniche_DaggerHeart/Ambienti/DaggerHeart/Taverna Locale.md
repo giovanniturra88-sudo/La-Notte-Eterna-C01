@@ -28,3 +28,5 @@ Titolo Inglese: Local Tavern
 **_Qualcuno Arriva in Città - Azione:_** Introduci un PNG importante che vuole assumere il gruppo per qualcosa o che è legato al background di un PG. _Sapeva che i PG erano qui? Cosa vuole in questa città?_
 
 **_Rissa al Bar! - Azione:_** **Spendi una Paura** per far scoppiare una rissa nella taverna. Quando un PG tenta di muoversi per la taverna mentre la rissa prosegue, deve superare un Tiro Agilità o di Presenza o subire **1d6+2** danni fisici da un colpo incontrollato o da un oggetto lanciato. Un PG può tentare di attivare questa caratteristica riuscendo in un tiro d'azione che provocherebbe gli avventori della taverna. _Chi ha iniziato la rissa? Cosa servirà per fermarla?_
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «TAVERNA LOCALE» (r.23263); *Daggerheart SRD 2.0* (EN), «LOCAL TAVERN» (r.22782).

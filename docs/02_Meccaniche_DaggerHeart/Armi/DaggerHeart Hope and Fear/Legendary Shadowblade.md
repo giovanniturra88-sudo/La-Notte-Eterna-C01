@@ -18,3 +18,5 @@ Titolo Inglese: Legendary Shadowblade
 **_Ultraterreno: Con un attacco riuscito, puoi infliggere danni fisici o magici_**
 
 ---
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.3639-3640 (tabelle armi); *Daggerheart SRD 2.0* (EN), r.8573-8574 (tabelle armi).

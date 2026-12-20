@@ -16,3 +16,5 @@ punteggio_armatura: 6
 - **Punteggio di Armatura:** 6
 
 > Acquatico: Puoi respirare sott'acqua e avere vantaggio su tiri Agilità mentre sei sommerso.
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.4652; *Daggerheart SRD 2.0* (EN), r.10837.

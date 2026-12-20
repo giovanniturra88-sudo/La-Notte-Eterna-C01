@@ -18,3 +18,5 @@ Titolo Inglese: Arc Wand
 **_Rimbalzo: Marca qualsiasi numero di Stress per colpire altrettante creature aggiuntive in gittata_**
 
 ---
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.3343 (tabelle armi); *Daggerheart SRD 2.0* (EN), r.7947 (tabelle armi).

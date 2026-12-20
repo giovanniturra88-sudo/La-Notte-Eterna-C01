@@ -18,4 +18,4 @@ Titolo Inglese: Advanced Tower Shield
 **_Barriera:_** +4 al Punteggio di Armatura; -1 all'Evasione
 ---
 
-> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.10549-10560; *Daggerheart Core Book* (EN), r.10972-10973.
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.10549-10560; *Daggerheart SRD 2.0* (EN), r.9557-9558; *Daggerheart Core Book* (EN), r.10972-10973.

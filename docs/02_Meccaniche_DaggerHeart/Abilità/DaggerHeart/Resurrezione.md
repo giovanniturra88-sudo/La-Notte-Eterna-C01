@@ -12,3 +12,5 @@ Effettua un **Tiro Incantesimo (20)**. In caso di successo, resuscita una creatu
 In caso di fallimento, non potrai lanciare nuovamente Resurrezione per una settimana.
 
 ![[RESURRECTION.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.33296,33300-33308,33298-33299; *Daggerheart SRD 2.0* (EN), r.30095; *Daggerheart Core Book* (EN), r.33662.

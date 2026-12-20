@@ -14,3 +14,5 @@ Quando colpisci con successo in modo critico, puoi **spendere fino a 3 Speranze*
 Non puoi scegliere la stessa opzione più di una volta.
 
 ![[CHAMPION’S EDGE.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.31889-31902; *Daggerheart SRD 2.0* (EN), r.28080; *Daggerheart Core Book* (EN), r.31590.

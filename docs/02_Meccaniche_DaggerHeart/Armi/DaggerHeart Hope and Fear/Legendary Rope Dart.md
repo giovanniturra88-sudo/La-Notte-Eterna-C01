@@ -17,3 +17,5 @@ Titolo Inglese: Legendary Rope Dart
 
 
 ---
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.3496-3497 (tabelle armi); *Daggerheart SRD 2.0* (EN), r.8248 (tabelle armi).

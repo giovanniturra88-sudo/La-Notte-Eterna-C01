@@ -12,3 +12,5 @@ Quando aiuti un Alleato, questo può spendere una Speranza per aggiungere una de
 Quando effettui un Lancio Tag Team, puoi lanciare un **d20** come Dado Speranza.
 
 ![[TACTICIAN.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.32429,32431-32438; *Daggerheart SRD 2.0* (EN), r.28335; *Daggerheart Core Book* (EN), r.31673.

@@ -11,3 +11,5 @@ Effettua un **Tiro Incantesimo (10)**. Se ha successo, **marca uno Stress** e sc
 Puoi mantenere l'Invisibilità su una sola creatura alla volta.
 
 ![[INVISIBILITY.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.31529,31531-31549; *Daggerheart SRD 2.0* (EN), r.29055; *Daggerheart Core Book* (EN), r.32445.

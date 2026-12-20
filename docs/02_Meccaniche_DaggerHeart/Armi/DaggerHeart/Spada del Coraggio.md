@@ -17,3 +17,5 @@ Titolo Inglese: Bravesword
 
 **_Coraggioso:_** -1 all'Evasione; +3 alla Soglia di Danno Grave
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.8796-8807; *Daggerheart SRD 2.0* (EN), r.7481; *Daggerheart Core Book* (EN), r.9183.

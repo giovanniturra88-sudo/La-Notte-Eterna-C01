@@ -14,3 +14,5 @@ Quando scegli di non indossare armatura, hai un punteggio base di Armatura di 3 
 - _Livello 4_: 15/38
 
 ![[BARE BONES.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.33311,33315-33323,33313-33314; *Daggerheart SRD 2.0* (EN), r.30106; *Daggerheart Core Book* (EN), r.33695.

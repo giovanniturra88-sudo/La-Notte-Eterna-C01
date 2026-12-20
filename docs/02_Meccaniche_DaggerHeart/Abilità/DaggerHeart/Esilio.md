@@ -11,3 +11,5 @@ Effettua un [[Tiro Incantesimo]] contro un bersaglio entro [[Ravvicinato]]. Se r
 Quando i PG tirano con [[Paura]], la [[Difficoltà]] subisce una penalità di -1 e il bersaglio effettua un altro [[Tiro Reazione]]. Se riesce, torna dall'espulsione.
 
 ![[BANISH.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.31186,31211-31224,31323-31324; *Daggerheart SRD 2.0* (EN), r.28726; *Daggerheart Core Book* (EN), r.32222.

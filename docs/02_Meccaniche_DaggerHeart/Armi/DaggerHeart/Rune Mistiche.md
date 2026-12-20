@@ -14,3 +14,5 @@ Titolo Inglese: Hand Runes
 ---
 
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.7894-7904; *Daggerheart SRD 2.0* (EN), r.7762; *Daggerheart Core Book* (EN), r.8212.

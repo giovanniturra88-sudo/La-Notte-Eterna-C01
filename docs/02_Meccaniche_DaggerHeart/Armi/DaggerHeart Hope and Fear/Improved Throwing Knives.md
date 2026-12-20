@@ -18,3 +18,5 @@ Titolo Inglese: Improved Throwing Knives
 **_Riserva: Puoi lanciare questa arma entro distanza Ravvicinata effettuando un tiro attacco usando Astuzia_**
 
 ---
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.3957-3958 (tabelle armi); *Daggerheart SRD 2.0* (EN), r.9281-9283 (tabelle armi).

@@ -18,3 +18,5 @@ Titolo Inglese: Improved Focus Runes
 **_Focalizzato: +1 ai danni dell'arma primaria contro bersagli entro distanza Prossima_**
 
 ---
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.3998-3999 (tabelle armi); *Daggerheart SRD 2.0* (EN), r.9322-9323 (tabelle armi).

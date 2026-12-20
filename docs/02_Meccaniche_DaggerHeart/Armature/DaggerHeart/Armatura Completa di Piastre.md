@@ -19,4 +19,4 @@ punteggio_armatura: 4
 
 **_Rinforzata:_** Quando marchi una Casella Armatura, riduci la gravità di un attacco di due Soglie di Danno invece di una.
 
-> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.11148-11155; *Daggerheart Core Book* (EN), r.11458.
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.11148-11155; *Daggerheart SRD 2.0* (EN), r.10951; *Daggerheart Core Book* (EN), r.11458.

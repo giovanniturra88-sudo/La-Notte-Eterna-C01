@@ -12,3 +12,5 @@ Scegli un bersaglio entro distanza Lontana. Quando riesci in un tiro d'azione co
 Quando scegli un nuovo bersaglio o riposi, rimuovi tutti i gettoni non spesi.
 
 ![[TWILIGHT TOLL.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.32166,32191-32203,32258-32259; *Daggerheart SRD 2.0* (EN), r.29470; *Daggerheart Core Book* (EN), r.32868.

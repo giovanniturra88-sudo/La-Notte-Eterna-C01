@@ -18,4 +18,4 @@ Titolo Inglese: Wand of Essek
 **_Torcitempo:_** Puoi scegliere il bersaglio del tuo attacco dopo aver effettuato il tiro d'attacco.
 ---
 
-> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.9794-9806; *Daggerheart Core Book* (EN), r.10181.
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.9794-9806; *Daggerheart SRD 2.0* (EN), r.8956; *Daggerheart Core Book* (EN), r.10181.

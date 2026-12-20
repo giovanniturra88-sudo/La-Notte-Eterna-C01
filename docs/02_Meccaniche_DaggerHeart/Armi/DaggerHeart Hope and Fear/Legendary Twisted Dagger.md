@@ -18,3 +18,5 @@ Titolo Inglese: Legendary Twisted Dagger
 **_Perforante: I danni inflitti con questa arma trattano la soglia Maggiore del bersaglio come se avesse una penalità di −2_**
 
 ---
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.3467-3469 (tabelle armi); *Daggerheart SRD 2.0* (EN), r.8195-8196 (tabelle armi).

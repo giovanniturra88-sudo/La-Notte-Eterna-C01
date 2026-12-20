@@ -11,3 +11,5 @@ Titolo Inglese: Natural Familiar
 Quando infliggi danni a un avversario entro distanza di Mischia del tuo famiglio, aggiungi un **d6** al tuo lancio di danno.
 
 ![[NATURAL FAMILIAR.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.32601,32618-32632,32691-32692; *Daggerheart SRD 2.0* (EN), r.29618; *Daggerheart Core Book* (EN), r.33073.

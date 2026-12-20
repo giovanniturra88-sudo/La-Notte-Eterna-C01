@@ -18,4 +18,4 @@ Titolo Inglese: Extended Polearm
 **_Allungata:_** L'attacco di quest'arma colpisce tutti gli avversari disposti in una linea entro la sua portata.
 ---
 
-> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.9515-9526; *Daggerheart Core Book* (EN), r.9873.
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.9515-9526; *Daggerheart SRD 2.0* (EN), r.8408; *Daggerheart Core Book* (EN), r.9873.

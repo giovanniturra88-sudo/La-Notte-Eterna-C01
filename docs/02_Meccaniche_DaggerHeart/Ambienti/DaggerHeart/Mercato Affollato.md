@@ -21,3 +21,5 @@ Titolo Inglese: Bustling Marketplace
 **_Mani Lunghe - Azione:_** Un ladro tenta di rubare qualcosa a un PG. Il PG deve superare un Tiro Istinto per notare il ladro o perdere un oggetto a scelta del GM mentre il ladro fugge fino a distanza Ravvicinata. Per recuperare l'oggetto rubato, i PG devono completare un Conto alla Rovescia di Progresso (6) per inseguire il ladro prima che il ladro completi un Conto alla Rovescia di Conseguenze (4) e fugga nel suo nascondiglio. _Cosa ha spinto questa persona al borseggio? Dov'è il nascondiglio del ladro e come ha fatto a passare inosservato?_
 
 **_La Folla si Avvicina - Reazione:_** Quando uno dei PG si allontana dal gruppo, la folla si muove e lo taglia fuori dalla compagnia. _Dove li trascina il movimento della folla? Come si sentono a essere soli ma circondati?_
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «MERCATO AFFOLLATO» (r.23207); *Daggerheart SRD 2.0* (EN), «BUSTLING MARKETPLACE» (r.22410).

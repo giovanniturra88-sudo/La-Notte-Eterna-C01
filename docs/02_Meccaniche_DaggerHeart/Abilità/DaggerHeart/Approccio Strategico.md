@@ -13,3 +13,5 @@ Dopo un [[Riposo Lungo|riposo lungo]], posiziona un numero di [[Gettone|gettone]
 Quando fai un [[Riposo Lungo|riposo lungo]], rimuovi tutti i [[Gettone|gettone]] non spesi.
 
 ![[STRATEGIC APPROACH.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.32374,32380-32394,32417-32418; *Daggerheart SRD 2.0* (EN), r.28280; *Daggerheart Core Book* (EN), r.31728.

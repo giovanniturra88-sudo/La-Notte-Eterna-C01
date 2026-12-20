@@ -16,3 +16,5 @@ punteggio_armatura: 7
 - **Punteggio di Armatura:** 7
 
 > Sintonizzato: Il numero massimo di carte Dominio nel tuo equipaggiamento è ridotto di uno, ma ottieni un bonus alle soglie di danno pari al tuo rango.
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.4735; *Daggerheart SRD 2.0* (EN), r.11012.

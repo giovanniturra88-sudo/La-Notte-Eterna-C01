@@ -18,3 +18,5 @@ Titolo Inglese: Dancing Chain
 **_Estendibile: Puoi aumentare la gittata di questa arma fino a Remota. Ottieni una penalità di −1 ai tiri di attacco per ogni passo che aumenti_**
 
 ---
+
+> **Fonte:** materiale di terze parti/fan (non ufficiale: non presente in *Daggerheart: Hope & Fear* né nell'SRD 2.0); terminologia Daggerheart: *Daggerheart — Manuale Base 1.2* (ITA), «DISTANZE» r.6443-6488.

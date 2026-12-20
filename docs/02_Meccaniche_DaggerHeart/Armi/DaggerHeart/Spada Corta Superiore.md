@@ -17,3 +17,5 @@ Titolo Inglese: Advanced Shortsword
 
 **_Accoppiata:_** +4 al danno dell'arma primaria contro i bersagli entro distanza Mischia.
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.10562-10573; *Daggerheart SRD 2.0* (EN), r.9514-9515; *Daggerheart Core Book* (EN), r.10959-10960.

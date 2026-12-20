@@ -20,3 +20,5 @@ Quando osservi una creatura, puoi effettuare un **Tiro d'istinto** contro di ess
 In aggiunta, in caso di successo, puoi **marcare uno Stress** per rimuovere una Paura dalla riserva della paura del GM.
 
 ![[KNOW THY ENEMY.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.32376,32396-32409,32440-32441; *Daggerheart SRD 2.0* (EN), r.28381; *Daggerheart Core Book* (EN), r.31794.

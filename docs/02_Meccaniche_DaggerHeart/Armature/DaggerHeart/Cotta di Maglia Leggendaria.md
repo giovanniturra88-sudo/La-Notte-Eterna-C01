@@ -18,3 +18,5 @@ punteggio_armatura: 7
 ### TRATTO
 
 **_Pesante:_** -1 all'Evasione
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.11106-11112; *Daggerheart SRD 2.0* (EN), r.10926; *Daggerheart Core Book* (EN), r.11417.

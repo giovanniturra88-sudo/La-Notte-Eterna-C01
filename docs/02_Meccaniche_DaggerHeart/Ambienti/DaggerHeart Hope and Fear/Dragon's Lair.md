@@ -21,3 +21,5 @@ Titolo Inglese: Dragon's Lair
 **_Attività Vulcanica - Azione:** Spendi una Paura per innescare un'eruzione vulcanica. Ogni personaggio deve effettuare un Tiro Reazione di Agilità. I bersagli che falliscono vengono ustionati da getti di lava e fiamme mentre la terra si spacca intorno a loro e subiscono 3d8+5 danni fisici. I bersagli che riescono subiscono metà danno. _Quali vie di fuga vengono bloccate dalla mutevole conformazione del vulcano? Come si proteggono i PG dal calore soffocante?_
 
 **_Cani da Guardia - Reazione:** Quando un PG fallisce un tiro per orientarsi nella tana, puoi spendere una Paura per evocare 1d6 Draghi Minori e fino a due Viverne, che compaiono entro distanza Ravvicinata da un PG e finiscono immediatamente protagonista. _Perché queste creature servono il drago dormiente? Quali segni trova il gruppo che preannunciano la loro presenza?_
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.11118; *Daggerheart SRD 2.0* (EN), r.23877.

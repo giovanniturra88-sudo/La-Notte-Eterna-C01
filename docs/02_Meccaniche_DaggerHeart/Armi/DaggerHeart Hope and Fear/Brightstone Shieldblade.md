@@ -18,3 +18,5 @@ Titolo Inglese: Brightstone Shieldblade
 **_Protettivo: +2 al Punteggio di Armatura. Con un attacco riuscito, puoi trasferire il tuo Punteggio di Armatura a un alleato entro distanza di Mischia_**
 
 ---
+
+> **Fonte:** materiale di terze parti/fan (non ufficiale: non presente in *Daggerheart: Hope & Fear* né nell'SRD 2.0); terminologia Daggerheart: *Daggerheart — Manuale Base 1.2* (ITA), «DISTANZE» r.6443-6488.

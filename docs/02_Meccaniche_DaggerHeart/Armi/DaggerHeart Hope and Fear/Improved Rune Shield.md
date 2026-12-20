@@ -18,3 +18,5 @@ Titolo Inglese: Improved Rune Shield
 **_Protettivo: +2 al Punteggio di Armatura_**
 
 ---
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.3985-3986 (tabelle armi); *Daggerheart SRD 2.0* (EN), r.9309-9310 (tabelle armi).

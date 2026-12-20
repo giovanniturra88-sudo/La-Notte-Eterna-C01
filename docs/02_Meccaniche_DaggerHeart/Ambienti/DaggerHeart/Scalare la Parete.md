@@ -27,3 +27,5 @@ Quando il conto alla rovescia si attiva, il gruppo è arrivato in cima alla scog
 **_Aste Lasciate Indietro - Passiva:_** I precedenti scalatori hanno lasciato grandi aste di metallo che chi si arrampica può usare per aiutarsi nella salita. Se un PG che usa le aste fallisce un tiro d'azione per arrampicarsi, può marcare uno Stress invece di far salire il conto alla rovescia. _Cosa ti dicono forma e materiale di queste aste sui precedenti scalatori? Quanto sono distanti l'una dall'altra?_
 
 **_Caduta - Azione:_** **Spendi una Paura** per far cedere la presa a un PG, facendolo precipitare verso il suolo. Se non viene salvato alla prossima azione, tocca terra e il conto alla rovescia sale di 2. Il PG subisce **1d12** danni fisici se il conto alla rovescia è tra 8 e 12, **2d12** tra 4 e 7 e **3d12** a 3 o meno. _Come fai a capire che molti altri sono caduti qui prima d'ora? Cosa vive in queste pareti e potrebbe cercare di spaventare gli avventurieri facendoli cadere per un pasto facile?_
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «SCALARE LA PARETE» (r.23261); *Daggerheart SRD 2.0* (EN), «CLIFFSIDE ASCENT» (r.22456).

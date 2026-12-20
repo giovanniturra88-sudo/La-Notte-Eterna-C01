@@ -19,4 +19,4 @@ punteggio_armatura: 5
 
 **_Impenetrabile:_** Una volta al riposo breve, quando saresti costretto a marcare il tuo ultimo Punto Ferita, puoi invece marcare un punto di Stress.
 
-> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.11024-11031; *Daggerheart Core Book* (EN), r.11346.
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.11024-11031; *Daggerheart SRD 2.0* (EN), r.10811; *Daggerheart Core Book* (EN), r.11346.

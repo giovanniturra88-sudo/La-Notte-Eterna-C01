@@ -17,3 +17,5 @@ Titolo Inglese: Broadsword
 
 **_Affidabile:_** +1 ai tiri d'attacco
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.7732-7742; *Daggerheart SRD 2.0* (EN), r.8030; *Daggerheart Core Book* (EN), r.7977.

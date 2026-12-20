@@ -18,3 +18,5 @@ Titolo Inglese: Fighting Cloak
 **_Imbottito: +2 alle soglie di danno_**
 
 ---
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.4303 (tabelle armi); *Daggerheart SRD 2.0* (EN), r.9893-9894 (tabelle armi).

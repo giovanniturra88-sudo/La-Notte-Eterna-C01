@@ -11,3 +11,5 @@ Effettua un [[Tiro Incantesimo]] (15) per potenziare magicamente la tua aura. In
 Finché questa magia è attiva, un avversario deve marcare uno [[Stress]] quando ti attacca.
 
 ![[OVERWHELMING AURA.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.33266,33270-33278,33268-33269; *Daggerheart SRD 2.0* (EN), r.30067; *Daggerheart Core Book* (EN), r.33605.

@@ -19,4 +19,4 @@ punteggio_armatura: 4
 
 **_Rinforzato:_** Quando marchi l'ultima Casella Armatura, aumenta le tue Soglie di Danno di +2 finché non svuoti almeno 1 Casella Armatura.
 
-> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.10943-10950; *Daggerheart Core Book* (EN), r.11249.
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.10943-10950; *Daggerheart SRD 2.0* (EN), r.10635; *Daggerheart Core Book* (EN), r.11249.

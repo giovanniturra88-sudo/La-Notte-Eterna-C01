@@ -16,3 +16,5 @@ punteggio_armatura: 4
 - **Punteggio di Armatura:** 4
 
 > Incantesimo: Ottieni un bonus alle tue soglie di danno pari al tuo tratto da Incantatore.
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.4576; *Daggerheart SRD 2.0* (EN), r.10703.

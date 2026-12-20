@@ -18,3 +18,5 @@ Titolo Inglese: Legendary Casting Dagger
 **_Versatile: Questa arma può anche essere usata con queste statistiche—Istinto, Mischia, d8+9_**
 
 ---
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.3671-3673 (tabelle armi); *Daggerheart SRD 2.0* (EN), r.8661-8662 (tabelle armi).

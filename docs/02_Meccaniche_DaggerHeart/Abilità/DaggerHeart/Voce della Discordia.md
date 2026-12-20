@@ -12,3 +12,5 @@ Sussurra parole di discordia ad un avversario entro distanza di Mischia e effett
 Una volta terminato questo attacco, la vittima comprende ciò che è successo. La prossima volta che lanci Voce della Discordia su di lei, ottieni una penalità di -5 al Tiro Incantesimo.
 
 ![[WORDS OF DISCORD.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.31609,31611-31623; *Daggerheart SRD 2.0* (EN), r.29167; *Daggerheart Core Book* (EN), r.32525.

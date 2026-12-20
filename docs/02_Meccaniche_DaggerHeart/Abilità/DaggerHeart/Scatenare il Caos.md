@@ -14,3 +14,5 @@ Effettua un **Tiro Incantesimo** contro un bersaglio entro distanza Lontana e sp
 Alla fine di ogni sessione, rimuovi tutti i gettoni non spesi.
 
 ![[UNLEASH CHAOS.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.30699,30701-30716; *Daggerheart SRD 2.0* (EN), r.27855; *Daggerheart Core Book* (EN), r.31154.

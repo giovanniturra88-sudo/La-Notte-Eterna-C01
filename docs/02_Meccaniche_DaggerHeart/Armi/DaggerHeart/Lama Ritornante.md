@@ -17,3 +17,5 @@ Titolo Inglese: Returning Blade
 
 **_Ritornante:_** Quando questa arma viene lanciata entro la sua portata, ritorna istantaneamente nella tua mano al termine dell'attacco.
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.7906-7918; *Daggerheart SRD 2.0* (EN), r.8647; *Daggerheart Core Book* (EN), r.8224-8225.

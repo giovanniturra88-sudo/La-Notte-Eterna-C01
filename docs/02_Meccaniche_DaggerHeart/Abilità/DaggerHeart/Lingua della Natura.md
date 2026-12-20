@@ -12,3 +12,5 @@ Puoi parlare la lingua del mondo della natura. Quando desideri parlare alle pian
 Inoltre, prima di effettuare un **Tiro Incantesimo** mentre sei in un ambiente naturale, puoi **spendere una Speranza** per ottenere un bonus di +2 al tiro.
 
 ![[NATURE’S TONGUE.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.32637,32641-32651,32638-32639; *Daggerheart SRD 2.0* (EN), r.29552; *Daggerheart Core Book* (EN), r.33033.

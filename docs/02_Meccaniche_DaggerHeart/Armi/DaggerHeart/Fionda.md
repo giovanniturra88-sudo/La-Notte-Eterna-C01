@@ -17,3 +17,5 @@ Titolo Inglese: Hand Sling
 
 **_Versatile:_** Questa arma può essere utilizzata anche con le seguenti statistiche: Astuzia, Ravvicinata, d8+4.
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.10644-10655; *Daggerheart SRD 2.0* (EN), r.9764; *Daggerheart Core Book* (EN), r.10946.

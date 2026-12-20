@@ -16,3 +16,5 @@ punteggio_armatura: 4
 - **Punteggio di Armatura:** 4
 
 > Mnemonico: Una volta per scena, puoi richiamare una carta dominio dalla tua riserva senza pagare il suo Costo di Richiamo.
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.4490; *Daggerheart SRD 2.0* (EN), r.10573.

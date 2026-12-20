@@ -18,4 +18,4 @@ Titolo Inglese: Advanced Round Shield
 **_Protettore:_** +3 al Punteggio di Armatura
 ---
 
-> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.10536-10547; *Daggerheart Core Book* (EN), r.10966-10968.
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.10536-10547; *Daggerheart SRD 2.0* (EN), r.9544-9545; *Daggerheart Core Book* (EN), r.10966-10968.

@@ -21,3 +21,5 @@ Titolo Inglese: Sunken Citadel
 **_Tecnologia Perduta - Passiva:** Le rovine sono scolpite con strane rune magiche e cosparse di tecnologia perduta. Un PG può effettuare un Tiro Conoscenza per apprendere informazioni utili su questa civiltà perduta dalle rune o dai dispositivi che incontra. _Chi chiamava questo luogo casa? Come funzionava la loro tecnologia? Perché alla fine sono stati distrutti e precipitati negli abissi?_
 
 **_Abitanti delle Acque Profonde - Azione:** Spendi una Paura per evocare fino a due Abitanti degli Abissi e 1d6 Uomini Pesce Maledetti che cercano di piegare i PG alla loro volontà. Questi avversari compaiono a distanza Ravvicinata da un PG, poi uno prende immediatamente i riflettori. _Perché queste creature restano qui tra le rovine? Non vogliono o non possono risorgere questa civiltà un tempo prospera?_
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.11236; *Daggerheart SRD 2.0* (EN), r.24093.

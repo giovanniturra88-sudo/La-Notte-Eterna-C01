@@ -21,3 +21,5 @@ Titolo Inglese: Duel
 **_Regole d'Ingaggio - Passiva:** Durante il Duello, il PG sfidato è l'unico che può effettuare tiri d'azione. Gli altri PG possono solo aiutare il PG sfidato indirettamente: possono Aiutare un Alleato, avviare tiri d'azione di gruppo o Tiri di Gruppo e usare qualsiasi loro caratteristica che non colpisca direttamente l'avversario sfidante. _Dove si svolge questo conflitto? In che modo l'ambiente offre al resto del gruppo l'opportunità di aiutare il proprio alleato senza interferire?_
 
 **_Trucchi Sporchi - Azione:** Spendi una Paura per far barare all'avversario sfidante o a uno dei suoi alleati. Un PG può notare la loro azione subdola con un Tiro Reazione di Istinto riuscito e rispondere per le rime. _Cosa è fuori limite in questo conflitto? Come piega l'alleato dell'avversario le regole senza infrangerle, o infrange le regole senza farsi scoprire? Come possono i PG riequilibrare la bilancia?_
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.10668; *Daggerheart SRD 2.0* (EN), r.23093.

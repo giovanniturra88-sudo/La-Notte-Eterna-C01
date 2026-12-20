@@ -19,4 +19,4 @@ punteggio_armatura: 5
 
 **_Incanalante:_** +1 ai tiri per lanciare incantesimi
 
-> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.11122-11128; *Daggerheart Core Book* (EN), r.11441.
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.11122-11128; *Daggerheart SRD 2.0* (EN), r.10960; *Daggerheart Core Book* (EN), r.11441.

@@ -14,3 +14,5 @@ Titolo Inglese: Arcane Gauntlets
 ---
 
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.7870-7880; *Daggerheart SRD 2.0* (EN), r.8535; *Daggerheart Core Book* (EN), r.8175-8176.

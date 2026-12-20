@@ -18,4 +18,4 @@ Titolo Inglese: Gilded Bow
 **_Tracciante:_** Quando ottieni un 1 su un dado del danno, questo infligge 6 danni al suo posto.
 ---
 
-> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.9153-9164; *Daggerheart Core Book* (EN), r.9539.
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.9153-9164; *Daggerheart Core Book* (EN), r.9539. Carta non inclusa nell'SRD 2.0: il testo EN è da *Core Book* (EN), r.9539.

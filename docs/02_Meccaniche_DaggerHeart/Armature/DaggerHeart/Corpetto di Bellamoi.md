@@ -18,3 +18,5 @@ punteggio_armatura: 5
 ### TRATTO DELL'ARMATURA
 
 **_Dorato:_** +1 a Presenza
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.11033-11039; *Daggerheart SRD 2.0* (EN), r.10794; *Daggerheart Core Book* (EN), r.11338.

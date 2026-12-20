@@ -14,3 +14,5 @@ Titolo Inglese: Advanced Hand Crossbow
 ---
 
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.10631-10642; *Daggerheart SRD 2.0* (EN), r.9669-9671; *Daggerheart Core Book* (EN), r.10904-10906.

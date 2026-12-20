@@ -17,3 +17,5 @@ Titolo Inglese: Improved Small Dagger
 
 **_Accoppiato:_** +3 al danno dell'arma primaria contro i bersagli entro Distanza di Mischia
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.10419-10430; *Daggerheart SRD 2.0* (EN), r.9267-9268; *Daggerheart Core Book* (EN), r.10704-10705.

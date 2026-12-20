@@ -12,3 +12,5 @@ Titolo Inglese: Shape Material
 Puoi influenzare solo il materiale entro la distanza Ravvicinata da dove lo stai toccando.
 
 ![[SHAPE MATERIAL.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.32995,33020-33029,33139-33141; *Daggerheart SRD 2.0* (EN), r.29971; *Daggerheart Core Book* (EN), r.33525.

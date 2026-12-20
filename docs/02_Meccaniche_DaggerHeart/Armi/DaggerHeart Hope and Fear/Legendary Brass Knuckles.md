@@ -17,3 +17,5 @@ Titolo Inglese: Legendary Brass Knuckles
 
 
 ---
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.3440-3442 (tabelle armi); *Daggerheart SRD 2.0* (EN), r.8080-8081 (tabelle armi).

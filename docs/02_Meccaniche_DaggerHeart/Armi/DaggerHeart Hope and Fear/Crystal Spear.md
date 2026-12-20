@@ -18,3 +18,5 @@ Titolo Inglese: Crystal Spear
 **_Perforante: I danni inflitti con questa arma trattano la soglia Maggiore del bersaglio come se avesse una penalità di −2_**
 
 ---
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.3330 (tabelle armi); *Daggerheart SRD 2.0* (EN), r.7934 (tabelle armi).

@@ -14,3 +14,5 @@ Titolo Inglese: Advanced Dagger
 ---
 
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.8741-8752; *Daggerheart SRD 2.0* (EN), r.7267-7268; *Daggerheart Core Book* (EN), r.9051-9052.

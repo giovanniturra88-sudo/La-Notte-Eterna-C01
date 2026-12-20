@@ -12,3 +12,5 @@ Effettua un **Tiro Incantesimo (13)**. Se ha successo, **spendi 2 Speranze** per
 Soglie: 15/30
 
 ![[WILD FORTRESS.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.32780,32786-32799,32835-32836; *Daggerheart SRD 2.0* (EN), r.29653; *Daggerheart Core Book* (EN), r.33174.

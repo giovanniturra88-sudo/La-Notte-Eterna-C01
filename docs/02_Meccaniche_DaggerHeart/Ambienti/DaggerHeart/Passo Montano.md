@@ -21,3 +21,5 @@ Titolo Inglese: Mountain Pass
 **_Nido di Rapaci - Reazione:_** Quando i PG entrano nei terreni di caccia dei rapaci, due Aquile Giganti appaiono a distanza Remota da un PG scelto, identificando i PG come probabili prede. _Quanto è passato dall'ultima volta che le aquile hanno trovato una preda? Hanno uova nel nido o piccoli implumi?_
 
 **_Venti Gelidi - Reazione: Conto alla Rovescia (Ciclo 4):_** Quando i PG entrano nel passo di montagna, attiva il conto alla rovescia. Quando si attiva, tutti i personaggi che viaggiano attraverso il passo devono superare un Tiro Reazione di Forza o marcare uno Stress. Un PG che indossa abiti adatti al freddo estremo ottiene vantaggio su questi tiri. _Quali parti del corpo dei PG si intorpidiscono per prime? Come cercano di tenersi al caldo mentre proseguono?_
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «PASSO MONTANO» (r.23588); *Daggerheart SRD 2.0* (EN), «MOUNTAIN PASS» (r.23423).

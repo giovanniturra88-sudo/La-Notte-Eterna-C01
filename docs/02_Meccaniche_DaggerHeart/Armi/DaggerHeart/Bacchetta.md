@@ -14,3 +14,5 @@ Titolo Inglese: Wand
 ---
 
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.7932-7942; *Daggerheart SRD 2.0* (EN), r.7947; *Daggerheart Core Book* (EN), r.8275.

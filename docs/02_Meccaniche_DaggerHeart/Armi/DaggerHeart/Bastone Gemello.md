@@ -14,3 +14,5 @@ Titolo Inglese: Dualstaff
 ---
 
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.7944-7954; *Daggerheart SRD 2.0* (EN), r.8689; *Daggerheart Core Book* (EN), r.8251.

@@ -17,3 +17,5 @@ Titolo Inglese: Improved Broadsword
 
 **_Affidabile:_** +1 ai tiri d'attacco
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.8105-8116; *Daggerheart SRD 2.0* (EN), r.6185-6186; *Daggerheart Core Book* (EN), r.8318-8319.

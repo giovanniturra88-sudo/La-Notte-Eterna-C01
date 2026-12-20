@@ -18,3 +18,5 @@ Titolo Inglese: Throwing Knives
 **_Riserva: Puoi lanciare questa arma entro distanza Ravvicinata effettuando un tiro attacco usando Astuzia_**
 
 ---
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.4288 (tabelle armi); *Daggerheart SRD 2.0* (EN), r.9877-9878 (tabelle armi).

@@ -13,3 +13,5 @@ Scegli una delle seguenti tempeste e fai un **Tiro Incantesimo** contro tutti i 
 - _Tempesta di Sabbia_: Infliggi **5d6+9** danni magici. Gli attacchi effettuati da oltre distanza Mischia subiscono svantaggio.
 
 ![[TEMPEST.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.32962,32966-32984,32964-32965; *Daggerheart SRD 2.0* (EN), r.29838; *Daggerheart Core Book* (EN), r.33362.

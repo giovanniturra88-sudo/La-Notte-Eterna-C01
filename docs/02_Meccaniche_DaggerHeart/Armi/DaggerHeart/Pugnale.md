@@ -14,3 +14,5 @@ Titolo Inglese: Dagger
 ---
 
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.7708-7718; *Daggerheart SRD 2.0* (EN), r.9863; *Daggerheart Core Book* (EN), r.8051.

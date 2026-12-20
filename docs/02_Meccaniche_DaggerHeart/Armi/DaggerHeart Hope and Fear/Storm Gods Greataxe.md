@@ -18,3 +18,5 @@ Titolo Inglese: Storm God's Greataxe
 **_Rimbalzo: Marca qualsiasi numero di Stress per colpire altrettante creature aggiuntive in gittata_**
 
 ---
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.3760-3761 (tabelle armi); *Daggerheart SRD 2.0* (EN), r.8854-8855 (tabelle armi).

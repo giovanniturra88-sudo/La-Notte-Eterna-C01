@@ -17,3 +17,5 @@ Titolo Inglese: Improved Longbow
 
 **_Ingombrante:_** -1 all'Astuzia
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.8303-8314; *Daggerheart SRD 2.0* (EN), r.6467-6468; *Daggerheart Core Book* (EN), r.8503-8504.

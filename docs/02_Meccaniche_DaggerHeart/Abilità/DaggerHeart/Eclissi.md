@@ -12,3 +12,5 @@ Inoltre, quando tu o un alleato avete successo con Speranza contro un avversario
 Questa magia dura fino a quando il GM non spende una Paura nel proprio turno per rimuovere questo effetto o fino a quando non subisci danni Gravi.
 
 ![[ECLIPSE.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.32261,32263-32279; *Daggerheart SRD 2.0* (EN), r.29526; *Daggerheart Core Book* (EN), r.32944.

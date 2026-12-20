@@ -30,3 +30,5 @@ Titolo Inglese: Upscale Casino
 **_Salotto dei Grandi Giocatori - Passiva:** Un PG può effettuare un Tiro Presenza per negoziare con i grandi giocatori nel tentativo di riconquistare ciò che hanno perso. Su un successo, il PG recupera parte dello Stress o dei Dadi del Destino marcati o persi come parte di una scommessa precedente nella scena. _Chi è già stato qui? Cosa è successo mentre si trovava qui?_
 
 **_La Casa Controattacca - Azione:** Spendi una Paura per far sì che il capo sala attivi il campo anti-magia del casinò, annullando qualsiasi capacità magica e dando a tutti gli avversari vantaggio sui loro tiri fino alla fine della scena successiva. Un PG può effettuare un Tiro Istinto o Conoscenza per disattivarlo in anticipo. _Come è protetto questo luogo? Perché è stata aggiunta questa regola?_
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.11341; *Daggerheart SRD 2.0* (EN), r.24095.

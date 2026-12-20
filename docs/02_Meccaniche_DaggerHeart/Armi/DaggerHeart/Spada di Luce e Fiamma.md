@@ -18,4 +18,4 @@ Titolo Inglese: "Sword of Light & Flame"
 **_Calda:_** Questo manufatto incide e attraversa qualsiasi materiale solido.
 ---
 
-> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.9701-9712; *Daggerheart Core Book* (EN), r.10101-10102.
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.9701-9712; *Daggerheart SRD 2.0* (EN), r.8786-8787; *Daggerheart Core Book* (EN), r.10101-10102.

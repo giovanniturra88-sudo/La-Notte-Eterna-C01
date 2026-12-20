@@ -11,3 +11,5 @@ Quando hai un paio di minuti di silenzio per concentrarti, puoi **marcare uno St
 Attiva un Conto alla Rovescia (8). Scorre via in base alla scelta del GM. Quando si conclude, il travestimento cessa.
 
 ![[MASS DISGUISE.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.32208,32210-32226; *Daggerheart SRD 2.0* (EN), r.29425; *Daggerheart Core Book* (EN), r.32846.

@@ -28,4 +28,4 @@ Titolo Inglese: Burning Heart of the Woods
 
 **_Cenere Soffocante - Reazione: Conto alla Rovescia (Ciclo 6):_** Quando i PG entrano nel Cuore Bruciante dei Boschi, attiva il conto alla rovescia. Quando si attiva, tutti i personaggi devono effettuare un Tiro Reazione di Forza o di Istinto. I bersagli che falliscono subiscono **4d6+5** danni fisici diretti. I bersagli che riescono subiscono la metà dei danni. Maschere o vestiti protettivi conferiscono vantaggio sul tiro reazione. _Quali allucinazioni induce la cenere? Che sapore incongruo possiede?_
 
-> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «CUORE BRUCIANTE DEI BOSCHI» (r.23705, 23767); nome ufficiale del corpo: «Cuore Bruciante dei Boschi».
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «CUORE BRUCIANTE DEI BOSCHI» (r.23705, 23767); *Daggerheart SRD 2.0* (EN), «BURNING HEART OF THE WOODS» (r.23754); nome ufficiale del corpo: «Cuore Bruciante dei Boschi».

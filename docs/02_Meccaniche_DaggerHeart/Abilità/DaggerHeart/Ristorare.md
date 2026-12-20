@@ -14,3 +14,5 @@ Puoi anche spendere un gettone da questa carta quando tocchi una creatura per ri
 Quando fai un riposo lungo, rimuovi tutti i gettoni non spesi.
 
 ![[RESTORATION.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.33155,33159-33172,33157-33158; *Daggerheart SRD 2.0* (EN), r.29991; *Daggerheart Core Book* (EN), r.33542.

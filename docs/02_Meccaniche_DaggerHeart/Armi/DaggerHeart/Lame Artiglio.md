@@ -17,3 +17,5 @@ Titolo Inglese: Talon Blades
 
 **_Brutale:_** Quando ottieni il valore massimo su un dado del danno, lancia un dado del danno aggiuntivo.
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.8889-8900; *Daggerheart SRD 2.0* (EN), r.7616; *Daggerheart Core Book* (EN), r.9264.

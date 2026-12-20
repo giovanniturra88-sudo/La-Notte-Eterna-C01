@@ -11,3 +11,5 @@ Quando colpisci un nemico con un attacco armato e ottieni un successo critico, g
 Inoltre, quando infliggi danni sufficienti per sconfiggere un nemico, guadagni una Speranza o elimina uno Stress.
 
 ![[GORE AND GLORY.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.31790,31806-31812,31956-31957; *Daggerheart SRD 2.0* (EN), r.28244; *Daggerheart Core Book* (EN), r.31623.

@@ -25,3 +25,5 @@ Titolo Inglese: Cult Ritual
 **_L'Evocazione - Reazione: Conto alla Rovescia (6):_** Quando i PG entrano in scena o il culto inizia il rituale per evocare un demone, attiva il conto alla rovescia. Designa un avversario per condurre il rituale. Il conto alla rovescia scende quando un PG tira con Paura. Quando si attiva, evoca un Demone Minore entro distanza Prossima dal conduttore del rituale. Se il conduttore viene sconfitto, il conto alla rovescia termina senza effetti, poiché il rituale fallisce. _Cosa farà il culto con questo demone al guinzaglio se ci riesce? Cosa cercheranno di evocare dopo?_
 
 **_Completa il Rituale - Reazione:_** Se il conduttore del rituale viene preso di mira da un attacco o da un incantesimo, un alleato entro distanza Prossima da lui può **marcare uno Stress** per essere preso di mira da quell'attacco o incantesimo al suo posto. _Cosa si prova a vedere una devozione simile votata alla ricerca della paura e del dominio?_
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «RITUALE DEL CULTO» (r.23475); *Daggerheart SRD 2.0* (EN), «CULT RITUAL» (r.22994).

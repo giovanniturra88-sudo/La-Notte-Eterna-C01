@@ -16,3 +16,5 @@ punteggio_armatura: 4
 - **Punteggio di Armatura:** 4
 
 > Arrampicata: +1 all'Evasione; puoi camminare sui muri facilmente come sul terreno.
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.4508; *Daggerheart SRD 2.0* (EN), r.10591.

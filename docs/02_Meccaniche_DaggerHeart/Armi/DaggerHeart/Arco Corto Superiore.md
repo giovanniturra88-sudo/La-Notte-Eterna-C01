@@ -14,3 +14,5 @@ Titolo Inglese: Advanced Shortbow
 ---
 
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.8914-8925; *Daggerheart SRD 2.0* (EN), r.7415-7416; *Daggerheart Core Book* (EN), r.9130-9131.

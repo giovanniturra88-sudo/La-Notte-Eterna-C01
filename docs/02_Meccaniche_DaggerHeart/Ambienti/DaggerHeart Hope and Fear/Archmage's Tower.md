@@ -19,3 +19,5 @@ Titolo Inglese: Archmage's Tower
 **_Nido dell'Archimago - Passiva:** L'ultimo piano della torre è un laboratorio, una biblioteca e un'officina pieni di stanze, contenente tutto il necessario per studiare la magia nelle sue forme più elevate. Un PG con un Tratto da Incantatore può effettuare un Tiro Conoscenza per prendere parte alle ricerche dell'archimago. Su un successo, ottiene un bonus di +1 ai suoi Tiri Incantesimo fino al suo prossimo riposo lungo. Su un fallimento, la sua investigazione va storta e subisce 3d8+4 danni magici. _Quale parte del nido ti chiama a sé? Cosa ti rivelano gli appunti dell'archimago?_
 
 **_Avversari Amalgamati - Reazione:** **Spendi una Paura** per evocare due avversari entro distanza Ravvicinata da un PG. Ogni avversario può usare le caratteristiche dell'altro come se fossero proprie. _Quali creature ha scelto di combinare l'archimago? Cosa spera di imparare facendolo?_
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.11020; *Daggerheart SRD 2.0* (EN), r.23661.

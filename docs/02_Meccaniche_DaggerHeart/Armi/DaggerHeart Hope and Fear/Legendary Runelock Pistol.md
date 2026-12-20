@@ -18,3 +18,5 @@ Titolo Inglese: Legendary Runelock Pistol
 **_Ricarica: Dopo un attacco, tira un d6. Con un risultato di 1, devi marcare uno Stress per ricaricare_**
 
 ---
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.3686-3688 (tabelle armi); *Daggerheart SRD 2.0* (EN), r.8715-8716 (tabelle armi).

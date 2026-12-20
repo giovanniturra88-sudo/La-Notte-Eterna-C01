@@ -18,3 +18,5 @@ Titolo Inglese: Legendary Katana
 **_Rapido: Quando effettui un attacco, puoi marcare uno Stress per colpire un'altra creatura in gittata_**
 
 ---
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.3426-3427 (tabelle armi); *Daggerheart SRD 2.0* (EN), r.8042 (tabelle armi).

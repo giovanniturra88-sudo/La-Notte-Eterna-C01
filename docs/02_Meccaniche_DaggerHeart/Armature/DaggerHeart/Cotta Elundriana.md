@@ -19,4 +19,4 @@ punteggio_armatura: 4
 
 **_Protetta:_** Riduci il danno magico subito del tuo Punteggio di Armatura prima di applicarlo alle tue Soglie di Danno.
 
-> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.10925-10932; *Daggerheart Core Book* (EN), r.11231.
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.10925-10932; *Daggerheart SRD 2.0* (EN), r.10617; *Daggerheart Core Book* (EN), r.11231.

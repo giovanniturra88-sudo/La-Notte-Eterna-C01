@@ -18,3 +18,5 @@ Titolo Inglese: Improved Hatchet
 **_Seguito: Con un attacco riuscito con la tua arma primaria entro distanza di Mischia, puoi marcare uno Stress per ottenere un bonus di +1 alla tua Competenza per questo attacco_**
 
 ---
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.3927-3928 (tabelle armi); *Daggerheart SRD 2.0* (EN), r.9197-9198 (tabelle armi).

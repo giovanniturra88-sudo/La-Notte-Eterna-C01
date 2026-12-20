@@ -18,3 +18,5 @@ Titolo Inglese: Void Needle
 **_Etereo: Puoi far apparire e scomparire questa arma a piacere_**
 
 ---
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.4342 (tabelle armi); *Daggerheart SRD 2.0* (EN), r.10004 (tabelle armi).

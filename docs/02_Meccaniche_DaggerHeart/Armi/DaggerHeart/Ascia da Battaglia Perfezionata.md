@@ -14,3 +14,5 @@ Titolo Inglese: Improved Battleaxe
 ---
 
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.8000-8011; *Daggerheart SRD 2.0* (EN), r.6225-6226; *Daggerheart Core Book* (EN), r.8344-8345.

@@ -12,3 +12,5 @@ Quando hai un paio di minuti di calma per concentrarti, puoi **spendere 2 Speran
 Quando fai una pausa all'interno del tuo Rifugio Sicuro, puoi scegliere un ulteriore mossa di interludio.
 
 ![[SAFE HAVEN.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.31243,31261-31276,31366-31367; *Daggerheart SRD 2.0* (EN), r.28758; *Daggerheart Core Book* (EN), r.32275.

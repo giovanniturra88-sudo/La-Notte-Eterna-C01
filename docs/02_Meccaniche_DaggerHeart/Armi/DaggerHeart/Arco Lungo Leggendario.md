@@ -17,3 +17,5 @@ Titolo Inglese: Legendary Longbow
 
 **_Ingombrante:_** -1 all'Astuzia
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.9593-9604; *Daggerheart SRD 2.0* (EN), r.8284; *Daggerheart Core Book* (EN), r.9807.

@@ -18,3 +18,5 @@ Titolo Inglese: Rune Shield
 **_Protettivo: +1 al Punteggio di Armatura_**
 
 ---
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.4316 (tabelle armi); *Daggerheart SRD 2.0* (EN), r.9907 (tabelle armi).

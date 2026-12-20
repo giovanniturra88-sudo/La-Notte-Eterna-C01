@@ -14,3 +14,5 @@ Titolo Inglese: Conjure Swarm
 Effettua un **Tiro Incantesimo** contro tutti i nemici entro distanza Ravvicinata. **Spendi una Speranza** per infliggere **2d8+3** danni magici ai bersagli contro cui hai avuto successo.
 
 ![[CONJURE SWARM.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.32669,32673-32685,32671-32672; *Daggerheart SRD 2.0* (EN), r.29597; *Daggerheart Core Book* (EN), r.32996.

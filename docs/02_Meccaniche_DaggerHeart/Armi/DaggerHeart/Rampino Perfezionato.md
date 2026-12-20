@@ -17,3 +17,5 @@ Titolo Inglese: Improved Grappler
 
 **_Agganciato:_** Se l'attacco ha successo, potete trascinare il bersaglio a distanza di Mischia.
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.10463-10475; *Daggerheart SRD 2.0* (EN), r.9350-9351; *Daggerheart Core Book* (EN), r.10732-10733.

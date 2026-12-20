@@ -23,3 +23,5 @@ Titolo Inglese: Megastorm
 **_Cuore della Tempesta - Azione:** **Spendi una Paura** per rivelare la batteria vivente della Megatempesta. Evoca un Gigante della Tempesta o un Elementale dell'Acqua Superiore entro distanza Lontana da un PG, poi mettili immediatamente protagonista. Finché questo avversario non viene sconfitto, il conto alla rovescia di "Fronte della Tempesta" non scorre. Quando questo avversario viene sconfitto, la Megatempesta termina. _Questa creatura ha evocato la tempesta per i propri scopi, o serve un'entità ancora più grande? Perché ha destinato questo luogo alla distruzione?_
 
 **_Panico nelle Strade - Azione:** La Megatempesta sta seminando paura e caos tra i locali. Descrivi come la tempesta mette in pericolo un PNG. Se il PG che prende per primo i riflettori non usa la sua azione per soccorrere il PNG in pericolo, ottieni una Paura. _Chi sta approfittando della situazione? Chi dovrebbe essere al comando qui, e cosa gli è successo?_
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.11234; *Daggerheart SRD 2.0* (EN), r.23992.

@@ -12,3 +12,5 @@ Quando hai un paio di minuti per prepararti, puoi **marcare uno Stress** per pre
 Piazza un numero di gettoni uguale al tuo tratto da Incantatore su questa carta. Quando compi un'azione mentre sei travestito, spendi un gettone da questa carta. Dopo che l'azione che spende l'ultimo gettone è stata risolta, la maschera cade.
 
 ![[UNCANNY DISGUISE.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.32038,32040-32055; *Daggerheart SRD 2.0* (EN), r.29291; *Daggerheart Core Book* (EN), r.32711.

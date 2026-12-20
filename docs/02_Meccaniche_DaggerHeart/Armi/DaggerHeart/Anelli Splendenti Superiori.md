@@ -14,3 +14,5 @@ Titolo Inglese: Advanced Glowing Rings
 ---
 
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.9072-9083; *Daggerheart SRD 2.0* (EN), r.7748-7749; *Daggerheart Core Book* (EN), r.9359-9360.

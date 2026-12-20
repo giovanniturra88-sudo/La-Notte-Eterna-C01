@@ -18,4 +18,4 @@ Titolo Inglese: Bloodstaff
 **_Doloroso:_** Ogni volta che colpisci con successo, devi marcare uno Stress.
 ---
 
-> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.9821-9833; *Daggerheart Core Book* (EN), r.10156.
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.9821-9833; *Daggerheart SRD 2.0* (EN), r.8898; *Daggerheart Core Book* (EN), r.10156.

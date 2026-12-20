@@ -14,3 +14,5 @@ Titolo Inglese: Advanced Longsword
 ---
 
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.8810-8821; *Daggerheart SRD 2.0* (EN), r.7187-7188; *Daggerheart Core Book* (EN), r.8984-8985.

@@ -17,3 +17,5 @@ Titolo Inglese: Legendary Brightsword
 
 
 ---
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.3626-3627 (tabelle armi); *Daggerheart SRD 2.0* (EN), r.8547-8548 (tabelle armi).

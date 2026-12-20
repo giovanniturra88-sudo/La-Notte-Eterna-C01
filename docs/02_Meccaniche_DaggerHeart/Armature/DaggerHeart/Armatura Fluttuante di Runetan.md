@@ -19,4 +19,4 @@ punteggio_armatura: 4
 
 **_Semovente:_** Quando un attacco ti prende di mira, puoi marcare una Casella Armatura per infliggere svantaggio al tiro attacco contro di te.
 
-> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.10934-10941; *Daggerheart Core Book* (EN), r.11258.
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.10934-10941; *Daggerheart SRD 2.0* (EN), r.10644; *Daggerheart Core Book* (EN), r.11258.

@@ -28,3 +28,5 @@ Titolo Inglese: Vast Desert
 _Come appare la tempesta agli eroi mentre si avvicina da miglia di distanza? La tempesta è naturale o innaturale? Come puoi capirlo?_
 
 **_Tempesta di Sabbia - Azione:** Spendi una Paura per evocare una tempesta di sabbia che disorienta e assilla i viaggiatori. Ogni PG subisce 2d6+3 danni fisici. Finché la tempesta di sabbia non si dissipa, un PG che effettua un tiro d'azione deve superare un Tiro Reazione di Agilità per evitare il turbine di rocce e detriti o subire 2d6+3 danni fisici. _Cosa indossano gli abitanti di questo deserto per affrontare le tempeste di sabbia? Come sono progettate le abitazioni che il gruppo trova qui per resistere ai venti?_
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.10895; *Daggerheart SRD 2.0* (EN), r.23538.

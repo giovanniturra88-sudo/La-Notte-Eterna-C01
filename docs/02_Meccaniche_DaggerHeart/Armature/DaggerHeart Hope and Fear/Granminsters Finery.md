@@ -16,3 +16,5 @@ punteggio_armatura: 2
 - **Punteggio di Armatura:** 2
 
 > Magnifico: Ottieni un bonus al tuo Punteggio di Armatura pari alla tua Presenza.
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.4610; *Daggerheart SRD 2.0* (EN), r.10769.

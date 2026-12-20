@@ -24,3 +24,5 @@ Titolo Inglese: Castle Siege
 
 - I bersagli che falliscono subiscono **3d8+3** danni fisici o magici e devono marcare uno Stress.
 - I bersagli che riescono devono marcare uno Stress.
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «ASSEDIO AL CASTELLO» (r.23774); *Daggerheart SRD 2.0* (EN), «CASTLE SIEGE» (r.23756).

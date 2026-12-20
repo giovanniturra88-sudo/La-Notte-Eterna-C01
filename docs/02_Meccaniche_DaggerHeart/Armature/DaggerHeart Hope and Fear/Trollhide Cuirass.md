@@ -16,3 +16,5 @@ punteggio_armatura: 5
 - **Punteggio di Armatura:** 5
 
 > Auto-Rigenerante: Quando riposi, libera una Casella Armatura.
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.4535; *Daggerheart SRD 2.0* (EN), r.10679.

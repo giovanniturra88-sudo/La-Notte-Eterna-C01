@@ -23,3 +23,5 @@ Titolo Inglese: Ocean Voyage
 **_Maltempo - Reazione:** Quando il Conto alla Rovescia di Mare Aperto scorre fino a un numero dispari, tira un d6. Su un risultato di 4 o superiore, la nave incontra una zona di maltempo, come un banco di nebbia che rende difficile la navigazione o una bufera che minaccia di far capovolgere la nave. Ogni PG deve superare un tiro reazione usando un tratto pertinente scelto dal GM o marcare 1d4 Stress. _Cosa rende questo tempo diverso da qualsiasi cosa i PG abbiano mai vissuto? Come si coordinano con l'equipaggio per farsi strada attraverso questo pericolo?_
 
 **_Qui Ci Sono Mostri - Reazione:** Quando il Conto alla Rovescia di Mare Aperto scorre fino a un numero pari, tira un d6. Su un risultato di 4 o superiore, evoca 1d4 Abitanti degli Abissi. _Cosa attira queste creature verso la nave? C'è un modo per scacciarle senza combattere?_
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.10786; *Daggerheart SRD 2.0* (EN), r.23425.

@@ -16,3 +16,5 @@ punteggio_armatura: 5
 - **Punteggio di Armatura:** 5
 
 > Favorito dal Destino: Una volta per scena, puoi cambiare un fallimento con Speranza in successo con Paura.
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.4626; *Daggerheart SRD 2.0* (EN), r.10802.

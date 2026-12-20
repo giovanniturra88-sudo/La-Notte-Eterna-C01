@@ -21,3 +21,5 @@ Titolo Inglese: Beach Day
 **_Problemi Locali - Azione:** **Spendi una Paura** per interrompere il riposo di un PG con una complicazione minore, come una gang di fannulloni da spiaggia scorbutici, un fan fin troppo esuberante o una scottatura solare davvero brutta. Il PG deve risolvere la situazione con garbo o marcare uno Stress per l'imbarazzo o la frustrazione che ne derivano. _Perché questo PG attira la loro attenzione? A cosa tengono di più i locali rispetto a questi avventurieri appena arrivati?_
 
 **_Sfilata di Moda - Reazione:** Quando il gruppo si prepara per il loro primo giorno in spiaggia, chiedi a ogni giocatore di descrivere come il suo PG cambia abbigliamento per renderlo più adatto all'ambiente. Il GM consegna al PG dall'aspetto più fresco un Dado Fresco d6 che può essere speso per aggiungersi a qualsiasi tiro d'azione o di reazione. _Qual è la moda di questa zona? Da dove si procurano i PG i loro nuovi capi e accessori a tema balneare?_
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.10558; *Daggerheart SRD 2.0* (EN), r.22992.

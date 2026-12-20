@@ -27,3 +27,5 @@ _Aiuto: _Cosa estraevano qui i minatori? Chi nel gruppo sa orientarsi sottoterra
 **_Nella Tela del Ragno - Azione:** **Spendi una Paura** per evocare una Regina di Tessuto Oscuro nella sua tana costellata di fili di seta. Cala dal soffitto entro distanza Ravvicinata da un PG e prende immediatamente i riflettori. _Come sfrutta la Regina di Tessuto Oscuro la sua tana a proprio vantaggio? Quali resti dei suoi pasti passati può trovare il gruppo qui?_
 
 **_Collasso Imminente - Reazione:** Conto alla Rovescia (2). La prima volta che i PG tirano con Paura, descrivi come il terreno vibra sottilmente mentre le rocce si spostano in alto e attiva il conto alla rovescia. Scorre quando un PG tira con Paura. Quando scatta, ogni PG deve superare un Tiro Reazione di Agilità o subire 1d8+3 danni fisici e diventare temporaneamente *Trattenuto* dalle macerie. _Quali altri segni di instabilità offre la miniera al gruppo? A quali nuovi pericoli espone il gruppo la nuova conformazione del sistema di gallerie?_
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.10103; *Daggerheart SRD 2.0* (EN), r.22223.

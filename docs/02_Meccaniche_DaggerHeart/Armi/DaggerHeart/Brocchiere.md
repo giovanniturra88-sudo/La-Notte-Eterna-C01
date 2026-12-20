@@ -18,4 +18,4 @@ Titolo Inglese: Buckler
 **_Deflettente:_** Quando vieni attaccato, puoi marcare una Casella Armatura per ottenere un bonus alla tua Evasione pari al tuo Punteggio di Armatura disponibile contro l'attacco.
 ---
 
-> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.10522-10534; *Daggerheart Core Book* (EN), r.10918.
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.10522-10534; *Daggerheart SRD 2.0* (EN), r.9683; *Daggerheart Core Book* (EN), r.10918.

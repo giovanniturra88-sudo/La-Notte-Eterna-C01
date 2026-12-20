@@ -14,3 +14,5 @@ Titolo Inglese: Glowing Rings
 ---
 
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.7882-7892; *Daggerheart SRD 2.0* (EN), r.8589; *Daggerheart Core Book* (EN), r.8200.

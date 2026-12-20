@@ -16,3 +16,5 @@ punteggio_armatura: 4
 - **Punteggio di Armatura:** 4
 
 > Assorbente: Una volta per scena quando subisci danno magico, puoi liberare una Casella Armatura.
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.4517; *Daggerheart SRD 2.0* (EN), r.10608.

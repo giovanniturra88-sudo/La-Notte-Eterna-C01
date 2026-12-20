@@ -14,3 +14,5 @@ Titolo Inglese: Legendary Spear
 ---
 
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.9502-9513; *Daggerheart SRD 2.0* (EN), r.8222; *Daggerheart Core Book* (EN), r.9769.

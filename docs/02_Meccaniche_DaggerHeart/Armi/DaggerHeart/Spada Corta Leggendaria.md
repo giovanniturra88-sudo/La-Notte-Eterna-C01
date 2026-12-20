@@ -18,4 +18,4 @@ Titolo Inglese: Legendary Shortsword
 **_Accoppiata:_** +5 al danno dell'arma primaria contro i bersagli entro Distanza Mischia
 ---
 
-> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.10726-10737; *Daggerheart Core Book* (EN), r.10990-10991.
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.10726-10737; *Daggerheart SRD 2.0* (EN), r.9807-9808; *Daggerheart Core Book* (EN), r.10990-10991.

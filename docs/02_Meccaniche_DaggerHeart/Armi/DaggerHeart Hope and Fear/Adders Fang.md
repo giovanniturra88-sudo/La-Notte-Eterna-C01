@@ -18,3 +18,5 @@ Titolo Inglese: Adder's Fang
 **_Velenoso: Quando infliggi danni Magici o superiori con questa arma, il bersaglio diventa temporaneamente Vulnerabile_**
 
 ---
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.3732 (tabelle armi); *Daggerheart SRD 2.0* (EN), r.8799 (tabelle armi).

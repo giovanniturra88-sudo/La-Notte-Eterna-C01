@@ -17,3 +17,5 @@ Titolo Inglese: Elder Bow
 
 **_Potente:_** Quando colpisci con successo, tira un dado del danno aggiuntivo e scarta il risultato più basso.
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.8488-8500; *Daggerheart SRD 2.0* (EN), r.7089; *Daggerheart Core Book* (EN), r.8880.

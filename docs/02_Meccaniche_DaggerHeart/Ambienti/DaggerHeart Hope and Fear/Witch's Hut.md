@@ -24,3 +24,5 @@ Titolo Inglese: Witch's Hut
 _Quali tipi di intrugli prepara di solito la strega proprietaria di questa capanna? Cosa farebbe la strega se trovasse i PG a usare le sue cose?_
 
 **_Dislocata - Reazione:** Il tempo scorre in modo diverso nella Capanna della Strega. Quando la porta della capanna viene chiusa, tira un d6. Su un risultato di 4 o superiore, la capanna si sposta in un luogo diverso — spesso incredibilmente lontano — che viene rivelato ai PG solo quando riaprono la porta della capanna. _Perché la capanna si sposta così spesso? Dove desidera portare i PG? C'è un modo per puntarla verso un luogo specifico?_
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.10897; *Daggerheart SRD 2.0* (EN), r.23540.

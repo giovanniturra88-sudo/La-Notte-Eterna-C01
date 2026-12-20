@@ -17,3 +17,5 @@ Titolo Inglese: Legendary Returning Blade
 
 **_Ritornante:_** Quando lanci questa arma entro la sua portata, essa torna immediatamente nella tua mano al termine dell'attacco.
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.9740-9753; *Daggerheart SRD 2.0* (EN), r.8646-8647; *Daggerheart Core Book* (EN), r.10019-10020.

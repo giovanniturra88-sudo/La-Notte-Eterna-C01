@@ -12,3 +12,5 @@ Titolo Inglese: Rain of Blades
 Se un bersaglio colpito è _Vulnerabile_, prende un danno extra di **1d8**.
 
 ![[RAIN OF BLADES.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.32025,32027-32036; *Daggerheart SRD 2.0* (EN), r.29305; *Daggerheart Core Book* (EN), r.32683.

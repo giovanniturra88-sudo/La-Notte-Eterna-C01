@@ -23,3 +23,5 @@ Titolo Inglese: Time Court
 **_L'Accusa - Azione:** L'accusa presenta un elemento di prova dannoso (come la testimonianza di un testimone oculare, i risultati di un test o un reperto fisico prelevato dalla scena del crimine) e ottieni un Dado di Giudizio d6. Un PG può marcare uno Stress per tentare una confutazione delle prove con un Tiro Reazione di Conoscenza, Istinto o Presenza. Su un successo, il gruppo ottiene il Dado di Giudizio al posto tuo. Su un fallimento, ottieni un Dado di Giudizio d6 aggiuntivo. _Chi guida l'accusa, e qual è il suo rapporto con il Consiglio Temporale? Quale magia o tecnologia usa questa corte per presentare e registrare le prove?_
 
 **_"Ordine in Aula!" - Reazione:** Quando i PG tentano di fuggire o porre fine al processo con la forza, evoca un numero di Agenti Temporali pari al numero di PG nella scena entro distanza Ravvicinata e mettine immediatamente uno protagonista. _L'autorità di questa corte merita rispetto? Cosa, oltre alla potenza del Consiglio Temporale e dei suoi agenti, giustifica il loro controllo sulla linea temporale?_
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.10091; *Daggerheart SRD 2.0* (EN), r.24676.

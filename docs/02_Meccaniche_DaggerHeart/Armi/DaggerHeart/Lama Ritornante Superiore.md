@@ -17,3 +17,5 @@ Titolo Inglese: Advanced Returning Blade
 
 **_Ritornante:_** Quando lanci questa arma entro la sua portata, essa ritorna immediatamente nella tua mano al termine dell'attacco.
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.9112-9125; *Daggerheart SRD 2.0* (EN), r.7791-7793; *Daggerheart Core Book* (EN), r.9385-9387.

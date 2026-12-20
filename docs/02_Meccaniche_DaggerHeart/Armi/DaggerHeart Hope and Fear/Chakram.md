@@ -18,3 +18,5 @@ Titolo Inglese: Chakram
 **_Rimbalzo: Quando lanci questa arma, torna nella tua mano_**
 
 ---
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.3656 (tabelle armi); *Daggerheart SRD 2.0* (EN), r.8630 (tabelle armi).

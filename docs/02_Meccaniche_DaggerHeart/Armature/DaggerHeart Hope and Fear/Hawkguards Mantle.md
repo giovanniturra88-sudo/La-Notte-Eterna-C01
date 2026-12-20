@@ -16,3 +16,5 @@ punteggio_armatura: 4
 - **Punteggio di Armatura:** 4
 
 > Volo: Puoi planare fino a distanza Lontana e sei immune al danno da caduta.
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.4499; *Daggerheart SRD 2.0* (EN), r.10582.

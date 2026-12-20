@@ -14,3 +14,5 @@ Titolo Inglese: Legendary Shortbow
 ---
 
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.9542-9553; *Daggerheart SRD 2.0* (EN), r.8260; *Daggerheart Core Book* (EN), r.9781-9782.

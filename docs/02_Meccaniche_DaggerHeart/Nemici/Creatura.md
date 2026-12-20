@@ -347,3 +347,5 @@ Questa pagina elenca tutti i nemici presenti nel progetto, organizzati per fonte
 - [[Tloxa]]
 - [[Vaïkas]]
 - [[Voranox]]
+
+> **Fonte:** indice generato dalle schede in `Nemici/DaggerHeart/` (129) e `Nemici/DaggerHeart Hope and Fear/` (135); fonti delle schede: *Daggerheart — Manuale Base 1.2* (ITA), *Daggerheart SRD 2.0* (EN), *Daggerheart Core Book* (EN), *Daggerheart: Hope & Fear* (EN).

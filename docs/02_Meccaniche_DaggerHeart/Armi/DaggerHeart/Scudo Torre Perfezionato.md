@@ -17,3 +17,5 @@ Titolo Inglese: Improved Tower Shield
 
 **_Barriera:_** +3 al Punteggio di Armatura; -1 all'Evasione
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.10392-10403; *Daggerheart SRD 2.0* (EN), r.9254-9255; *Daggerheart Core Book* (EN), r.10691-10692.

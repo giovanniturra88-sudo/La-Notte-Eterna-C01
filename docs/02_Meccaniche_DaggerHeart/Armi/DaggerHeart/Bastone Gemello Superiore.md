@@ -14,3 +14,5 @@ Titolo Inglese: Advanced Dualstaff
 ---
 
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.9193-9204; *Daggerheart SRD 2.0* (EN), r.7835-7836; *Daggerheart Core Book* (EN), r.9414-9415.

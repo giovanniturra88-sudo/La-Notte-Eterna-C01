@@ -16,3 +16,5 @@ punteggio_armatura: 5
 - **Punteggio di Armatura:** 5
 
 > Fantasma: Una volta per riposo, marca uno Stress per muoverti fino a Ravvicinata attraverso oggetti solidi.
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.4708; *Daggerheart SRD 2.0* (EN), r.10968.

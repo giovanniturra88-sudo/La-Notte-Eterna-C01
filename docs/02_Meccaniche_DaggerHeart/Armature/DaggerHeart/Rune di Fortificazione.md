@@ -19,4 +19,4 @@ punteggio_armatura: 6
 
 **_Dolorose:_** Ogni volta che marchi una Casella Armatura, devi marcare un punto di Stress.
 
-> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.11068-11075; *Daggerheart Core Book* (EN), r.11380.
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.11068-11075; *Daggerheart SRD 2.0* (EN), r.10862; *Daggerheart Core Book* (EN), r.11380.

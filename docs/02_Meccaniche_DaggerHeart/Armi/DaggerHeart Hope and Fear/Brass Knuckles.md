@@ -18,3 +18,5 @@ Titolo Inglese: Brass Knuckles
 **_Accoppiato: +2 ai danni dell'arma primaria contro bersagli entro distanza di Mischia_**
 
 ---
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.15322-15323 (tabelle armi); *Daggerheart SRD 2.0* (EN), r.27280-27281 (tabelle armi).

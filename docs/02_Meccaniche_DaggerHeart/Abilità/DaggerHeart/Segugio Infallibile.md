@@ -15,3 +15,5 @@ Quando stai tracciando una creatura specifica o un gruppo di creature in base al
 Quando incontri creature che hai tracciato in questo modo, ottieni un bonus di +1 alla tua Evasione contro di loro.
 
 ![[GIFTED TRACKER.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.32599,32603-32616,32634-32635; *Daggerheart SRD 2.0* (EN), r.29550; *Daggerheart Core Book* (EN), r.32994.

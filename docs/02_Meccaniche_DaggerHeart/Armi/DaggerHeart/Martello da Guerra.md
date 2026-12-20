@@ -17,3 +17,5 @@ Titolo Inglese: Warhammer
 
 **_Pesante:_** -1 all'Evasione
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.7683-7694; *Daggerheart SRD 2.0* (EN), r.8121; *Daggerheart Core Book* (EN), r.8039.

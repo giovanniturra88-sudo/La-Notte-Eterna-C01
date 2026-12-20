@@ -18,3 +18,5 @@ Titolo Inglese: Blade of Intent
 **_Ultraterreno: Con un attacco riuscito, puoi infliggere danni fisici o magici_**
 
 ---
+
+> **Fonte:** materiale di terze parti/fan (non ufficiale: non presente in *Daggerheart: Hope & Fear* né nell'SRD 2.0); terminologia Daggerheart: *Daggerheart — Manuale Base 1.2* (ITA), «DISTANZE» r.6443-6488.

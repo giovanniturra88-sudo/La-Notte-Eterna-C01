@@ -19,4 +19,4 @@ punteggio_armatura: 6
 
 **_Molto Pesante:_** -2 all'Evasione; -1 all'Agilità
 
-> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.11016-11022; *Daggerheart Core Book* (EN), r.11330.
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.11016-11022; *Daggerheart SRD 2.0* (EN), r.10761; *Daggerheart Core Book* (EN), r.11330.

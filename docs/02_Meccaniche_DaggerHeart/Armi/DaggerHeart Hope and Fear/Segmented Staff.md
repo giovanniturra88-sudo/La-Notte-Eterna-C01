@@ -18,3 +18,5 @@ Titolo Inglese: Segmented Staff
 **_Doppio Uso: +1 al Punteggio di Armatura; +1 ai danni dell'arma primaria entro distanza di Mischia_**
 
 ---
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.4041 (tabelle armi); *Daggerheart SRD 2.0* (EN), r.9438-9439 (tabelle armi).

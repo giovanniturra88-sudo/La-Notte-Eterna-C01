@@ -12,3 +12,5 @@ Possiedi un oggetto personale che può essere iniettato di magia protettiva e te
 Se il risultato del Dado del Talismano è 8, il potere del talismano termina dopo che ha ridotto i danni in questo turno. Può essere ricaricato gratuitamente al tuo prossimo riposo.
 
 ![[RUNE WARD.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.30656,30662-30674,30696-30697; *Daggerheart SRD 2.0* (EN), r.27832; *Daggerheart Core Book* (EN), r.31118.

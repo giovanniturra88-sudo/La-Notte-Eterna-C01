@@ -11,3 +11,5 @@ Titolo Inglese: Hollowbark Horn
 # Corno di Corteccia Cava
 
 Puoi soffiare in questo corno per evocare una piccola creatura del bosco che esegua un compito semplice.
+
+> **Fonte:** *Daggerheart: Hope & Fear* (EN), r.4887-4888; *Daggerheart SRD 2.0* (EN), r.11636.

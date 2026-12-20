@@ -14,3 +14,5 @@ Titolo Inglese: Legendary Mace
 ---
 
 ---
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.9353-9364; *Daggerheart SRD 2.0* (EN), r.8108; *Daggerheart Core Book* (EN), r.9682.

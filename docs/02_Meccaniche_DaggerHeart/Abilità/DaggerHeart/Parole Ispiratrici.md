@@ -14,3 +14,5 @@ La tua parola è carica di potere. Dopo un riposo lungo, posiziona un numero di 
 Quando fai un riposo lungo, rimuovi tutti i gettoni non spesi.
 
 ![[INSPIRATIONAL WORDS.png]]
+
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), r.31478,31480-31492; *Daggerheart SRD 2.0* (EN), r.29083; *Daggerheart Core Book* (EN), r.32397.
