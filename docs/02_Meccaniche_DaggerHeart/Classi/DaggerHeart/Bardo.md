@@ -8,7 +8,7 @@ Hai scelto il percorso del Bardo.
 
 I bardi sono i maestri della captazione e del fascino in tutti i regni. Esperti in canti, esibizioni, storie e giochi di parole, prosperano nelle situazioni sociali e sanno ispirare i compagni sul campo di battaglia.
 
-> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «BARDO» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.2120-2155).
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «BARDO» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.2120-2155). Per «Chiamata A Raccolta»: SRD 2.0 r.830-836 (d8 al livello 5; tiro del Dado A Raccolta).
 
 ---
 - **DOMINI -** [[Grazia]] & [[Codice]]
@@ -30,7 +30,7 @@ I bardi sono i maestri della captazione e del fascino in tutti i regni. Esperti 
 Scegli tra la sottoclasse del [[Trovatore]] o del [[Oratore]] (o [[06_Materiale_Notte_Eterna/SottoClassi/Danse Macabre|Danse Macabre]] da [[La Notte Eterna]]).
 
 # Caratteristiche di Classe
-**_Chiamata A Raccolta:_** Una volta per sessione, descrivi come incoraggi il gruppo e fornisci a te stesso e a ogni alleato un Dado A Raccolta (d6 al livello 1). Un PG può spendere il Dado A Raccolta per aggiungerlo al proprio tiro di azione, reazione, danno o per curare Stress pari al risultato. Rimuovi tutti i dadi inutilizzati a fine sessione.
+**_Chiamata A Raccolta:_** Una volta per sessione, descrivi come incoraggi il gruppo e fornisci a te stesso e a ogni alleato un Dado A Raccolta (d6 al livello 1, d8 al livello 5). Un PG può spendere il Dado A Raccolta per tirarlo e aggiungere il risultato al proprio tiro di azione, reazione o danno, oppure per curare Stress pari al risultato. Rimuovi tutti i dadi inutilizzati a fine sessione.
 
 # Domande di Sfondo
 _Rispondi a una qualsiasi delle seguenti domande di background._

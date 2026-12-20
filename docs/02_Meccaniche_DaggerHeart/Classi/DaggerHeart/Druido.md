@@ -8,7 +8,7 @@ Hai scelto il percorso del Druido.
 
 I druidi proteggono la natura selvaggia e ne traggono un potere magico immenso, controllando gli elementi della terra e trasformandosi in possenti bestie feroci.
 
-> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «DRUIDO» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.2377-2452).
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «DRUIDO» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.2377-2452). Per «Forma Bestiale»: SRD 2.0 r.1201-1215 (bonus di Evasione aggiunto, non sostituito; privilegi e incantesimi attivi).
 
 ---
 - **DOMINI -** [[Saggezza]] & [[Arcano]]
@@ -30,7 +30,7 @@ I druidi proteggono la natura selvaggia e ne traggono un potere magico immenso, 
 Scegli tra la sottoclasse [[Custode degli Elementi]] o [[Custode del Rinnovamento]].
 
 # Caratteristiche di Classe
-**_Forma Bestiale (Beastform):_** Marca uno Stress per trasformarti magicamente in una creatura del tuo rango o inferiore dal listino delle [[Forme Bestiali]]. Ottieni l'Evasione e l'attacco della forma scelta, ma non puoi usare armi o lanciare magie delle carte dominio finché sei trasformato.
+**_Forma Bestiale (Beastform):_** Marca uno Stress per trasformarti magicamente in una creatura del tuo rango o inferiore dal listino delle [[Forme Bestiali]] (puoi abbandonare la forma in qualsiasi momento). Durante la trasformazione non puoi usare armi né lanciare magie dalle carte dominio, ma puoi usare altri privilegi o abilità; gli incantesimi lanciati prima restano attivi e puoi parlare e comunicare normalmente. Ottieni i privilegi della forma, aggiungi il suo bonus di Evasione alla tua Evasione e usi il tratto indicato nelle sue statistiche per l'attacco. L'armatura diventa parte del tuo corpo (le Caselle Armatura segnate restano tali quando lasci la forma); se marchi l'ultimo Punto Ferita, esci automaticamente dalla forma.
 **_Tocco della Natura (Wildtouch):_** Puoi eseguire piccoli effetti magici innocui legati alla natura (far sbocciare un fiore, accendere un piccolo fuoco, creare una brezza) a piacimento.
 
 # Domande di Sfondo

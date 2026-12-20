@@ -8,7 +8,7 @@ Hai scelto il percorso dello Stregone.
 
 Gli stregoni nascono con un talento magico innato, un potere grezzo che scorre nelle loro vene e che imparano a incanalare ed estendere in modi imprevedibili.
 
-> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «STREGONE» (EN *Sorcerer*) (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.3868-3917).
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «STREGONE» (EN *Sorcerer*) (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.3868-3917). Per «Illusione Minore»: SRD 2.0 r.2396-2399.
 
 ---
 - **DOMINI -** [[Arcano]] & [[Mezzanotte]]
@@ -30,7 +30,7 @@ Scegli tra la sottoclasse [[Potere Elementale]] o [[Potere Primordiale]].
 
 # Caratteristiche di Classe
 **_Percezione Arcana (Arcane Sense):_** Puoi percepire la presenza di oggetti e creature magiche entro distanza Ravvicinata.
-**_Illusione Minore (Minor Illusion):_** Effettua un Tiro Incantesimo (10). In caso di successo, crei un'illusione visiva non più grande di te entro distanza Ravvicinata.
+**_Illusione Minore (Minor Illusion):_** Effettua un Tiro Incantesimo (10). In caso di successo, crei un'illusione visiva non più grande di te entro distanza Ravvicinata. Questa illusione è convincente per chiunque si trovi a distanza Ravvicinata o maggiore.
 **_Incanalare il Potere Grezzo (Channel Raw Power):_** Una volta per riposo lungo, puoi mettere una carta dominio dalla dotazione nella riserva per ottenere Speranza pari al livello della carta o raddoppiare il livello della carta come bonus al danno di una magia.
 
 # Domande di Sfondo

@@ -8,7 +8,7 @@ Hai scelto il percorso del Guardiano.
 
 I guardiani sono formidabili difensori, pronti a lanciarsi nel pericolo per assorbire i colpi diretti ai compagni ed ergersi come un baluardo invalicabile.
 
-> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «GUARDIANO» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.3138-3211).
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «GUARDIANO» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.3138-3211). Per «Inarrestabile»: SRD 2.0 r.1747-1756, r.1768-1785 (benefici elencati).
 
 ---
 - **DOMINI -** [[Valore]] & [[Lame]]
@@ -29,7 +29,10 @@ I guardiani sono formidabili difensori, pronti a lanciarsi nel pericolo per asso
 Scegli tra la sottoclasse [[Valoroso]] o [[Vendicatore]].
 
 # Caratteristiche di Classe
-**_Inarrestabile (Unstoppable):_** Una volta per riposo lungo, puoi diventare Inarrestabile e guadagnare un **Dado Inarrestabile** (d4 al livello 1, d6 al livello 5). Posizionalo sulla scheda con il valore 1 rivolto verso l'alto. Dopo aver effettuato un tiro di danno che infligge almeno 1 PF a un bersaglio, aumenta il valore del dado di uno. Quando il valore supererebbe il massimo o la scena termina, rimuovi il dado e esci dallo stato Inarrestabile. Finché sei Inarrestabile ottieni i benefici indicati dal privilegio.
+**_Inarrestabile (Unstoppable):_** Una volta per riposo lungo, puoi diventare Inarrestabile e guadagnare un **Dado Inarrestabile** (d4 al livello 1, d6 al livello 5). Posizionalo sulla scheda con il valore 1 rivolto verso l'alto. Dopo aver effettuato un tiro di danno che infligge almeno 1 PF a un bersaglio, aumenta il valore del dado di uno. Quando il valore supererebbe il massimo o la scena termina, rimuovi il dado e esci dallo stato Inarrestabile. Finché sei Inarrestabile ottieni i seguenti benefici:
+* Riduci la gravità dei danni fisici di una soglia (da Grave a Maggiore, da Maggiore a Minore, da Minore a Nessuno).
+* Aggiungi il valore attuale del Dado Inarrestabile al tiro di danno.
+* Non puoi essere Trattenuto o Vulnerabile.
 
 # Domande di Sfondo
 _Rispondi a una qualsiasi delle seguenti domande di background._

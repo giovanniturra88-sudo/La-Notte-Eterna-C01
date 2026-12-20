@@ -8,7 +8,7 @@ Hai scelto il percorso del Consacrato.
 
 I serafini sono guerrieri celesti imbevuti di potere divino, scelti dalle divinità per amministrare la guarigione o scatenare la punizione sacra sui nemici.
 
-> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «CONSACRATO» (EN *Seraph*) (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.2243-2284).
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «CONSACRATO» (EN *Seraph*) (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.2243-2284). Per «Dado Preghiera»: SRD 2.0 r.2253-2261 (aiuto entro distanza Lontana; pulizia a fine sessione).
 
 ---
 - **DOMINI -** [[Splendore]] & [[Valore]]
@@ -30,7 +30,7 @@ I serafini sono guerrieri celesti imbevuti di potere divino, scelti dalle divini
 Scegli tra la sottoclasse [[Emissario Divino]] o [[Sentinella Alata]].
 
 # Caratteristiche di Classe
-**_Dado Preghiera:_** All'inizio di ogni sessione, lancia d4 pari al tratto da Incantatore della tua sottoclasse. Puoi spendere questi dadi per ridurre il danno subito, aggiungere il valore a un tiro d'azione dopo il lancio o ottenere Speranza pari al risultato.
+**_Dado Preghiera:_** All'inizio di ogni sessione, lancia un numero di d4 pari al tratto da Incantatore della tua sottoclasse e posizionali sulla scheda: sono i tuoi Dadi Preghiera. Puoi spenderli per aiutare te stesso o un alleato entro distanza Lontana: il valore di un dado speso può ridurre il danno in arrivo, aggiungersi a un tiro dopo che è stato effettuato o farti ottenere Speranza pari al risultato. Alla fine di ogni sessione, rimuovi tutti i Dadi Preghiera non spesi.
 
 # Domande di Sfondo
 _Rispondi a una qualsiasi delle seguenti domande di background._

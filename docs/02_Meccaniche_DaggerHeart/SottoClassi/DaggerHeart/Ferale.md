@@ -15,7 +15,7 @@ Titolo Inglese: Beastbound
 *Sottoclasse della classe:* [[Ranger]]
 *Tratto da Incantatore:* **Agilità (Agility)**
 
-> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «FERALE» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.3611-3647).
+> **Fonte:** *Daggerheart — Manuale Base 1.2* (ITA), «FERALE» (`GdR_txt/DaggerHeart/ITA_ufficiale/Daggerheart - Manuale Base 1.2.txt`, r.3611-3647). Per «Amico Fedele» prevale l'SRD 2.0 r.1907-1911 («Close range» → distanza Ravvicinata); ITA r.3644/Carte r.307 recano «Prossima» (refuso ITA).
 
 ## Descrizione e Focus
 Combattere in perfetta simbiosi con un fedele compagno animale.
@@ -36,4 +36,4 @@ Quando un avversario effettua un attacco contro di te mentre si trova entro la d
 Scegli due opzioni di avanzamento aggiuntive per il tuo compagno animale dalla sua scheda.
 
 **Amico Fedele (Loyal Friend):**
-Una volta per riposo lungo, quando il danno di un attacco sta per marcare l'ultimo Stress del tuo compagno o il tuo ultimo Punto Ferita, e vi trovate entro distanza Prossima l'uno dall'altro, uno di voi può scattare al fianco dell'altro e subire quel danno al suo posto.
+Una volta per riposo lungo, quando il danno di un attacco sta per marcare l'ultimo Stress del tuo compagno o il tuo ultimo Punto Ferita, e vi trovate entro distanza Ravvicinata l'uno dall'altro, uno di voi può scattare al fianco dell'altro e subire quel danno al suo posto.
